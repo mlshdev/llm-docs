@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/batch-jobs.mdx](https://github.com/runpod/docs/blob/c845f73c104cb4b69f4caa11f27180533ad8546f/serverless/batch-jobs.mdx)
+> Pinned source for Runpod main: [serverless/batch-jobs.mdx](https://github.com/runpod/docs/blob/b10f533206074bd5254e1ad1b2deb81d0de48ed9/serverless/batch-jobs.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/batch-jobs
 
 # Batch jobs

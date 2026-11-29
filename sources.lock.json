@@ -89,7 +89,7 @@
       "branch": "master",
       "sourceCommit": "7f32f9dccc74d6afedcf32fd5595b05b9c9eee69",
       "sourceCommittedAt": "2026-11-19T12:16:14Z",
-      "observedCommit": "7f32f9dccc74d6afedcf32fd5595b05b9c9eee69",
+      "observedCommit": "fd87ea0c4c26f2fa6d178c2c9654440a135019ac",
       "documentationDigest": "11e543e4fe204f39ea13fd7609c7e43ccc102261cb381fecad18250469e5a577"
     },
     "yt-dlp": {
@@ -103,7 +103,7 @@
       "branch": "master",
       "sourceCommit": "de722ab1bc957fd2e648bc2404b9155db69c617f",
       "sourceCommittedAt": "2026-11-10T19:05:53Z",
-      "observedCommit": "b5605b8f2fa2591108ab8e3f4fc16e88f7d66fe4",
+      "observedCommit": "d96f0ec9bbb8555bd379334a4adcbd1dc06575d5",
       "documentationDigest": "fadf4da8a949da4ad04cc1aadb2569b220025b22b61331ea2784ba649c737f20"
     },
     "bun": {
@@ -140,10 +140,10 @@
     "runpod": {
       "tag": "main",
       "branch": "main",
-      "sourceCommit": "c845f73c104cb4b69f4caa11f27180533ad8546f",
-      "sourceCommittedAt": "2026-11-25T17:56:25Z",
-      "observedCommit": "c845f73c104cb4b69f4caa11f27180533ad8546f",
-      "documentationDigest": "2f511cb330f7b2b08ea0c3e1e7d63d4e372b777e4ebb0ac85b5bd1e4214b6bdc"
+      "sourceCommit": "b10f533206074bd5254e1ad1b2deb81d0de48ed9",
+      "sourceCommittedAt": "2026-11-28T23:35:24Z",
+      "observedCommit": "b10f533206074bd5254e1ad1b2deb81d0de48ed9",
+      "documentationDigest": "505119a4f20b555a99e5f283be817d2a8712b3994e58bd6f6e35a2a876c6feea"
     },
     "discord-py-self": {
       "tag": "v2.1.0",

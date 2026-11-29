@@ -1,13 +1,13 @@
-> Pinned source for Runpod main: [storage/globalvolume/globalvolume-serverless.mdx](https://github.com/runpod/docs/blob/c845f73c104cb4b69f4caa11f27180533ad8546f/storage/globalvolume/globalvolume-serverless.mdx)
+> Pinned source for Runpod main: [storage/globalvolume/globalvolume-serverless.mdx](https://github.com/runpod/docs/blob/b10f533206074bd5254e1ad1b2deb81d0de48ed9/storage/globalvolume/globalvolume-serverless.mdx)
 > Canonical documentation: https://docs.runpod.io/storage/globalvolume/globalvolume-serverless
 
 # Global volumes for Serverless
 
-Attach a global volume to a GPU Serverless endpoint so workers share access to model weights and other read-heavy data across all data centers.
+Attach a global volume to a Serverless endpoint so workers share access to model weights and other read-heavy data across all data centers.
 
 Attaching a global volume to a Serverless endpoint gives its workers shared, region-independent access to model weights and other read-heavy data. Because a global volume has no data center, attaching one doesn't restrict where your workers run. Your endpoint keeps access to the full GPU pool, unlike a network volume, which limits an endpoint to a single region.
 
-Global volumes are available on GPU endpoints only. CPU endpoints don't support them.
+Global volumes work on both GPU and CPU endpoints.
 
 If you don't have a global volume yet, [create one first](https://docs.runpod.io/storage/globalvolume/overview#create-a-global-volume).
 

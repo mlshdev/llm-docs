@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [integrations/mods.mdx](https://github.com/runpod/docs/blob/c845f73c104cb4b69f4caa11f27180533ad8546f/integrations/mods.mdx)
+> Pinned source for Runpod main: [integrations/mods.mdx](https://github.com/runpod/docs/blob/b10f533206074bd5254e1ad1b2deb81d0de48ed9/integrations/mods.mdx)
 > Canonical documentation: https://docs.runpod.io/integrations/mods
 
 # Running Runpod on Mods

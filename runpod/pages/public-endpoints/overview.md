@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [public-endpoints/overview.mdx](https://github.com/runpod/docs/blob/c845f73c104cb4b69f4caa11f27180533ad8546f/public-endpoints/overview.mdx)
+> Pinned source for Runpod main: [public-endpoints/overview.mdx](https://github.com/runpod/docs/blob/b10f533206074bd5254e1ad1b2deb81d0de48ed9/public-endpoints/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/overview
 
 # Overview

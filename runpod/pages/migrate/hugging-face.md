@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/hugging-face.mdx](https://github.com/runpod/docs/blob/c845f73c104cb4b69f4caa11f27180533ad8546f/migrate/hugging-face.mdx)
+> Pinned source for Runpod main: [migrate/hugging-face.mdx](https://github.com/runpod/docs/blob/b10f533206074bd5254e1ad1b2deb81d0de48ed9/migrate/hugging-face.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/hugging-face
 
 # Migrate from Hugging Face Inference Endpoints to Runpod
