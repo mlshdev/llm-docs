@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/7f32f9dccc74d6afedcf32fd5595b05b9c9eee69/doc/ffmpeg-codecs.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/7a1b6c9025084b893cbf325327879ec8c3158e3b/doc/ffmpeg-codecs.texi)
 
 # Description
 
@@ -1549,6 +1549,45 @@ PCM DVD-Audio decoder.
 Decodes the LPCM variant stored in DVD-Audio AOB files. Unlike DVD-Video
 LPCM it supports sample rates up to 192 kHz and allows splitting the
 channels into two groups with different quantization.
+
+## s302m
+
+SMPTE ST 302 decoder.
+
+SMPTE ST 302 is a method for storing AES3 data format within an MPEG Transport
+Stream. AES3 streams can contain LPCM streams of 2, 4, 6 or 8 channels with a
+bit depth of 16, 20 or 24-bits at a sample rate of 48 kHz.
+They can also contain non-PCM codec streams such as AC-3 or Dolby-E.
+
+Decoding non-PCM streams directly requires that the necessary stream decoder be
+present in the build. At present, only Dolby-E decoding is supported.
+The decoded sample format, sample rate and channel layout must remain constant.
+It also requires that the carrier stream not contain a mix of other signals like
+LPCM or pauses alongside the non-PCM data. Finally, each non-PCM packet must be
+fully contained within its parent S302M packet.
+
+### Options
+
+The following options are supported by the s302m decoder.
+
+- non\_pcm\_mode *mode*
+  Specify how to process non-PCM streams
+
+  - copy
+    Treat data as if it were LPCM.
+  - drop
+    Discard the stream.
+  - decode\_copy
+    Decode if possible else treat the same as `copy`.
+  - decode\_drop
+    Decode if possible else treat the same as `drop`.
+
+The default value is `decode_drop`. This option does not affect the processing of
+LPCM streams.
+
+- non\_pcm\_options *options*
+  Set options for non-PCM decoder using a list of key=value pairs separated by ":".
+  Consult the docs for the non-PCM decoder for its options.
 
 # Subtitles Decoders
 

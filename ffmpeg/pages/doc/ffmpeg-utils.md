@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-utils.texi](https://github.com/FFmpeg/FFmpeg/blob/7f32f9dccc74d6afedcf32fd5595b05b9c9eee69/doc/ffmpeg-utils.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-utils.texi](https://github.com/FFmpeg/FFmpeg/blob/7a1b6c9025084b893cbf325327879ec8c3158e3b/doc/ffmpeg-utils.texi)
 
 # Description
 

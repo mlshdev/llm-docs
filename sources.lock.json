@@ -87,10 +87,10 @@
     "ffmpeg": {
       "tag": "master",
       "branch": "master",
-      "sourceCommit": "7f32f9dccc74d6afedcf32fd5595b05b9c9eee69",
-      "sourceCommittedAt": "2026-11-19T12:16:14Z",
-      "observedCommit": "fd87ea0c4c26f2fa6d178c2c9654440a135019ac",
-      "documentationDigest": "11e543e4fe204f39ea13fd7609c7e43ccc102261cb381fecad18250469e5a577"
+      "sourceCommit": "7a1b6c9025084b893cbf325327879ec8c3158e3b",
+      "sourceCommittedAt": "2026-11-28T21:44:45Z",
+      "observedCommit": "7a1b6c9025084b893cbf325327879ec8c3158e3b",
+      "documentationDigest": "c51f9adbe6b3d80a6aaafdaeb75379385682dcacd4a8a9308c264c760d8287ee"
     },
     "yt-dlp": {
       "tag": "2026.11.23",
@@ -103,7 +103,7 @@
       "branch": "master",
       "sourceCommit": "de722ab1bc957fd2e648bc2404b9155db69c617f",
       "sourceCommittedAt": "2026-11-10T19:05:53Z",
-      "observedCommit": "d96f0ec9bbb8555bd379334a4adcbd1dc06575d5",
+      "observedCommit": "254cb81591b13db0814f1dd2f38e20143839681a",
       "documentationDigest": "fadf4da8a949da4ad04cc1aadb2569b220025b22b61331ea2784ba649c737f20"
     },
     "bun": {
