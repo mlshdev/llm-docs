@@ -34,7 +34,7 @@
 - [Apple SwiftUI snapshot-8247613c923d](apple-swiftui/llms.txt): [full corpus](apple-swiftui/llms-full.txt), [manifest](apple-swiftui/manifest.json)
 - [Apple WebKit and Safari snapshot-8cd502625a0a](apple-webkit/llms.txt): [full corpus](apple-webkit/llms-full.txt), [manifest](apple-webkit/manifest.json)
 - [Apple Xcode and developer tools snapshot-6bb1532b03d3](apple-xcode/llms.txt): [full corpus](apple-xcode/llms-full.txt), [manifest](apple-xcode/manifest.json)
-- [Apple iOS and iPadOS snapshot-5c9fd14c92ba](apple-ios/llms.txt): [full corpus](apple-ios/llms-full.txt), [manifest](apple-ios/manifest.json)
+- [Apple iOS and iPadOS snapshot-e12937372d80](apple-ios/llms.txt): [full corpus](apple-ios/llms-full.txt), [manifest](apple-ios/manifest.json)
 - [Apple macOS snapshot-8257b11be327](apple-macos/llms.txt): [full corpus](apple-macos/llms-full.txt), [manifest](apple-macos/manifest.json)
 - [Apple watchOS snapshot-a77e67da8d8e](apple-watchos/llms.txt): [full corpus](apple-watchos/llms-full.txt), [manifest](apple-watchos/manifest.json)
 - [Apple cross-platform frameworks snapshot-2d7a1d789740](apple-frameworks/llms.txt): [full corpus](apple-frameworks/llms-full.txt), [manifest](apple-frameworks/manifest.json)

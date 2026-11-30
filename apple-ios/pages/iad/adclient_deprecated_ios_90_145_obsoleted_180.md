@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-5c9fd14c92ba; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-e12937372d80; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/iad/adclient_deprecated_ios_90_145_obsoleted_180
 
 # ADCLIENT_DEPRECATED_IOS_90_145_OBSOLETED_180
