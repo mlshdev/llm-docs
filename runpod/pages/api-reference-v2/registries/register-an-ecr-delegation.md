@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/registries/register-an-ecr-delegation.mdx](https://github.com/runpod/docs/blob/b10f533206074bd5254e1ad1b2deb81d0de48ed9/api-reference-v2/registries/register-an-ecr-delegation.mdx)
+> Pinned source for Runpod main: [api-reference-v2/registries/register-an-ecr-delegation.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/api-reference-v2/registries/register-an-ecr-delegation.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/registries/register-an-ecr-delegation
 
 # Register An Ecr Delegation

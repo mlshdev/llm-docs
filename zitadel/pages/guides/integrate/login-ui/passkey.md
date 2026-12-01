@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.6: [apps/docs/content/guides/integrate/login-ui/passkey.mdx](https://github.com/zitadel/zitadel/blob/602e546331ac4e88a5958e5c78c8bc263c39ce61/apps/docs/content/guides/integrate/login-ui/passkey.mdx)
+> Pinned source for ZITADEL v4.20.7: [apps/docs/content/guides/integrate/login-ui/passkey.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/guides/integrate/login-ui/passkey.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/login-ui/passkey
 
 Passkeys are a replacement for passwords that provide faster, easier, and more secure sign-ins to websites and apps even across multiple devices.
@@ -14,7 +14,7 @@ Passkeys and there underlying protocols are a standard defined by the [FIDO Stan
 
 ### Flow
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/602e546331ac4e88a5958e5c78c8bc263c39ce61/apps/docs/public/img/guides/login-ui/passkey-registration-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/public/img/guides/login-ui/passkey-registration-flow.png)
 
 There are two options to onboard users with passkeys:
 
@@ -222,7 +222,7 @@ Next step is to authenticate the user with the new registered passkey.
 
 ### Flow
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/602e546331ac4e88a5958e5c78c8bc263c39ce61/apps/docs/public/img/guides/login-ui/passkey-login-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/public/img/guides/login-ui/passkey-login-flow.png)
 
 ### Create Session
 

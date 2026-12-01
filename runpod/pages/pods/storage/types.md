@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [pods/storage/types.mdx](https://github.com/runpod/docs/blob/b10f533206074bd5254e1ad1b2deb81d0de48ed9/pods/storage/types.mdx)
+> Pinned source for Runpod main: [pods/storage/types.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/pods/storage/types.mdx)
 > Canonical documentation: https://docs.runpod.io/pods/storage/types
 
 # Storage options
@@ -11,16 +11,16 @@ For a comparison of persistent storage across Pods, Serverless, and the Runpod S
 
 ## Comparison
 
-|                 | Container disk        | Volume disk                   | Network volume                                     | Global volume                                                               |
-| --------------- | --------------------- | ----------------------------- | -------------------------------------------------- | --------------------------------------------------------------------------- |
-| **Persistence** | Lost on stop/restart  | Retained until Pod deleted    | Retained independently                             | Retained independently                                                      |
-| **Mount path**  | System-managed        | `/workspace` (default)        | `/workspace` (replaces volume disk)                | `/workspace`, or `/workspace-global` when a network volume is also attached |
-| **Performance** | Fastest (local)       | Fast (local)                  | Variable (network)                                 | Variable (optimized for reads)                                              |
-| **Shareable**   | No                    | No                            | Yes (across Pods)                                  | Yes (across Pods in any data center)                                        |
-| **Resizable**   | Yes                   | Increase only                 | Yes                                                | Automatic (grows with stored data)                                          |
-| **Cost**        | $0.10/GB/month        | $0.10/GB/month (running)      | $0.07/GB/month (first 1 TB), $0.05/GB/month beyond | $0.09/GB/month + IOPS                                                       |
-|                 |                       | $0.20/GB/month (stopped)      |                                                    |                                                                             |
-| **Best for**    | OS, temp files, cache | Models, datasets, checkpoints | Shared data, portable storage                      | Model weights, read-heavy shared assets                                     |
+|                 | Container disk        | Volume disk                   | Network volume                                     | Global volume                                                                                                                    |
+| --------------- | --------------------- | ----------------------------- | -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| **Persistence** | Lost on stop/restart  | Retained until Pod deleted    | Retained independently                             | Retained independently                                                                                                           |
+| **Mount path**  | System-managed        | `/workspace` (default)        | `/workspace` (replaces volume disk)                | `/workspace`, or `/workspace-global` when a network volume is also attached                                                      |
+| **Performance** | Fastest (local)       | Fast (local)                  | Variable (network)                                 | Variable (optimized for reads)                                                                                                   |
+| **Shareable**   | No                    | No                            | Yes (across Pods)                                  | Yes (across Pods in any data center)                                                                                             |
+| **Resizable**   | Yes                   | Increase only                 | Yes                                                | Automatic (grows with stored data)                                                                                               |
+| **Cost**        | $0.10/GB/month        | $0.10/GB/month (running)      | $0.07/GB/month (first 1 TB), $0.05/GB/month beyond | First 100 GB free, then $0.09/GB/month, plus [request costs](https://docs.runpod.io/storage/globalvolume/overview#request-costs) |
+|                 |                       | $0.20/GB/month (stopped)      |                                                    |                                                                                                                                  |
+| **Best for**    | OS, temp files, cache | Models, datasets, checkpoints | Shared data, portable storage                      | Model weights, read-heavy shared assets                                                                                          |
 
 ## Container disk
 
@@ -61,7 +61,7 @@ Network volumes are available in two tiers:
 
 ## Global volume
 
-Global volumes provide elastic, region-independent storage that any Pod can mount, regardless of data center. Capacity grows with the data you store, so there is no capacity to provision upfront, and the volume persists when a Pod is stopped or deleted.
+Global volumes provide elastic, region-independent storage that any Pod can mount, regardless of data center. Capacity grows with the data you store, so there is no capacity to provision upfront, and the volume persists when a Pod is stopped or deleted. Your account gets its first 100 GB of global volume storage free.
 
 Global volumes are designed for data that many Pods read, such as model weights. You can also write to them, including large files such as checkpoints, but writes can be slower than on a network volume. Use a network volume instead when your workload needs fast writes, has multiple Pods writing to the same file at the same time, or depends on full POSIX file system behavior.
 

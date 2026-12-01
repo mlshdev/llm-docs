@@ -1,8 +1,8 @@
-# ZITADEL v4.20.6
+# ZITADEL v4.20.7
 
-> Documentation generated from the latest stable release of [zitadel/zitadel](https://github.com/zitadel/zitadel) and pinned to immutable source commit `602e546331ac4e88a5958e5c78c8bc263c39ce61`.
+> Documentation generated from the latest stable release of [zitadel/zitadel](https://github.com/zitadel/zitadel) and pinned to immutable source commit `2957e4fe80974d4098093d72e58eb5de90bd85fc`.
 
-- [Full documentation](llms-full.txt): Complete normalized corpus for ZITADEL v4.20.6.
+- [Full documentation](llms-full.txt): Complete normalized corpus for ZITADEL v4.20.7.
 - [Provenance manifest](manifest.json): Release, commit, document count, and generation notes.
 - Pages come from the Fumadocs content tree in apps/docs/content; underscore-prefixed partials are inlined into the pages that import them.
 - Interactive elements the site renders from JavaScript - framework pickers, benchmark charts, permission and PII tables, and React partials such as the quick start console walkthroughs - are omitted because they carry no static prose.

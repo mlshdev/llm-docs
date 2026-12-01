@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [host/disable-ssh-password-login.mdx](https://github.com/vast-ai/docs/blob/b0594c0dc62dd2305fdfc24e89104075db59ece5/host/disable-ssh-password-login.mdx)
+> Pinned source for Vast.ai main: [host/disable-ssh-password-login.mdx](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/host/disable-ssh-password-login.mdx)
 > Canonical documentation: https://docs.vast.ai/host/disable-ssh-password-login
 
 # Disable SSH Password Login

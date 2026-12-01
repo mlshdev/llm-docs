@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [get-started/agent-skills.mdx](https://github.com/runpod/docs/blob/b10f533206074bd5254e1ad1b2deb81d0de48ed9/get-started/agent-skills.mdx)
+> Pinned source for Runpod main: [get-started/agent-skills.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/get-started/agent-skills.mdx)
 > Canonical documentation: https://docs.runpod.io/get-started/agent-skills
 
 # Agent skills for AI coding tools
@@ -49,7 +49,7 @@ The plugin installs a router and a set of focused skills:
 | Skill                     | Description                                                                                                                                                                              |
 | ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **runpod**                | Router and entry point. Reads your task and hands it to the right skill.                                                                                                                 |
-| **runpod-mcp**            | Manages Pods, endpoints, templates, network volumes, registries, and billing through the Runpod MCP server.                                                                              |
+| **runpod-mcp**            | Manages Pods, endpoints, templates, network and global volumes, registries, and billing through the Runpod MCP server.                                                                   |
 | **runpodctl**             | Manages the same resources from the [Runpod CLI](https://docs.runpod.io/runpodctl/overview), plus Hub deployments, file transfers, SSH keys, and model caching.                          |
 | **flash**                 | Writes and deploys your own Python code to Runpod Serverless using the [runpod-flash](https://docs.runpod.io/flash/overview) SDK.                                                        |
 | **companion-clis**        | Uses supporting CLIs such as Hugging Face, Docker, and the AWS CLI when a task needs them.                                                                                               |

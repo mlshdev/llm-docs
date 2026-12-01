@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [accounts-billing/billing.mdx](https://github.com/runpod/docs/blob/b10f533206074bd5254e1ad1b2deb81d0de48ed9/accounts-billing/billing.mdx)
+> Pinned source for Runpod main: [accounts-billing/billing.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/accounts-billing/billing.mdx)
 > Canonical documentation: https://docs.runpod.io/accounts-billing/billing
 
 # Billing overview
@@ -97,13 +97,17 @@ Each Runpod product has its own pricing structure. See the detailed pricing page
 
 Storage is billed based on type and usage:
 
-| Storage type                  | Rate           | Billing frequency |
-| ----------------------------- | -------------- | ----------------- |
-| Container disk (running Pods) | $0.10/GB/month | Per second        |
-| Volume disk (running Pods)    | $0.10/GB/month | Per second        |
-| Volume disk (stopped Pods)    | $0.20/GB/month | Per second        |
-| Network volumes (under 1TB)   | $0.07/GB/month | Hourly            |
-| Network volumes (over 1TB)    | $0.05/GB/month | Hourly            |
+| Storage type                              | Rate           | Billing frequency |
+| ----------------------------------------- | -------------- | ----------------- |
+| Container disk (running Pods)             | $0.10/GB/month | Per second        |
+| Volume disk (running Pods)                | $0.10/GB/month | Per second        |
+| Volume disk (stopped Pods)                | $0.20/GB/month | Per second        |
+| Network volumes (under 1TB)               | $0.07/GB/month | Hourly            |
+| Network volumes (over 1TB)                | $0.05/GB/month | Hourly            |
+| Global volumes (first 100 GB per account) | Free           | Daily             |
+| Global volumes (over 100 GB)              | $0.09/GB/month | Daily             |
+
+Global volumes also charge for read and write requests, which the free 100 GB doesn't cover. See [Request costs](https://docs.runpod.io/storage/globalvolume/overview#request-costs).
 
 You are not charged for storage when the host machine is unavailable.
 

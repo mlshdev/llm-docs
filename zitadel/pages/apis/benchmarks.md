@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.6: [apps/docs/content/apis/benchmarks/index.mdx](https://github.com/zitadel/zitadel/blob/602e546331ac4e88a5958e5c78c8bc263c39ce61/apps/docs/content/apis/benchmarks/index.mdx)
+> Pinned source for ZITADEL v4.20.7: [apps/docs/content/apis/benchmarks/index.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/apis/benchmarks/index.mdx)
 > Canonical documentation: https://zitadel.com/docs/apis/benchmarks
 
 Benchmarks are crucial to understand if ZITADEL fulfills your expected workload and what resources it needs to do so.
@@ -93,7 +93,7 @@ Scaling no longer improves iterations / second, or some kind of critical error o
 
 This flowchart shows the procedure after running a test.
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/602e546331ac4e88a5958e5c78c8bc263c39ce61/apps/docs/public/img/benchmark/Flowchart.svg)
+![](https://raw.githubusercontent.com/zitadel/zitadel/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/public/img/benchmark/Flowchart.svg)
 
 ## Baseline
 

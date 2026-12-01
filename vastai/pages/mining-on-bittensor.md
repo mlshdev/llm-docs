@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [mining-on-bittensor.mdx](https://github.com/vast-ai/docs/blob/b0594c0dc62dd2305fdfc24e89104075db59ece5/mining-on-bittensor.mdx)
+> Pinned source for Vast.ai main: [mining-on-bittensor.mdx](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/mining-on-bittensor.mdx)
 > Canonical documentation: https://docs.vast.ai/mining-on-bittensor
 
 # Mining on Bittensor

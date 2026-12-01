@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.6: [apps/docs/content/guides/manage/customize/branding.mdx](https://github.com/zitadel/zitadel/blob/602e546331ac4e88a5958e5c78c8bc263c39ce61/apps/docs/content/guides/manage/customize/branding.mdx)
+> Pinned source for ZITADEL v4.20.7: [apps/docs/content/guides/manage/customize/branding.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/guides/manage/customize/branding.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/manage/customize/branding
 
 ZITADEL offers various customization options for your projects brand design. The branding can be configured on two different levels.
@@ -15,7 +15,7 @@ After this your settings will trigger in your system. The login and the emails w
 
 ## Settings
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/602e546331ac4e88a5958e5c78c8bc263c39ce61/apps/docs/public/img/console_private_labeling.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/public/img/console_private_labeling.png)
 
 ### Logo
 

@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.6: [apps/docs/content/self-hosting/manage/production.mdx](https://github.com/zitadel/zitadel/blob/602e546331ac4e88a5958e5c78c8bc263c39ce61/apps/docs/content/self-hosting/manage/production.mdx)
+> Pinned source for ZITADEL v4.20.7: [apps/docs/content/self-hosting/manage/production.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/self-hosting/manage/production.mdx)
 > Canonical documentation: https://zitadel.com/docs/self-hosting/manage/production
 
 As soon as you successfully deployed ZITADEL as a proof of concept using one of our [deployment guides](https://zitadel.com/docs/self-hosting/deploy/overview),

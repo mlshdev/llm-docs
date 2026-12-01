@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.6: [apps/docs/content/guides/integrate/service-accounts/client-credentials.mdx](https://github.com/zitadel/zitadel/blob/602e546331ac4e88a5958e5c78c8bc263c39ce61/apps/docs/content/guides/integrate/service-accounts/client-credentials.mdx)
+> Pinned source for ZITADEL v4.20.7: [apps/docs/content/guides/integrate/service-accounts/client-credentials.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/guides/integrate/service-accounts/client-credentials.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/service-accounts/client-credentials
 
 This guide demonstrates how developers can leverage Client Credential authentication to secure communication between [service accounts](https://zitadel.com/docs/guides/manage/console/users-overview#service-accounts) and client applications within ZITADEL.
@@ -21,7 +21,7 @@ In ZITADEL, the Client Credentials Flow can be used for this [non-interactive au
 > Make sure to copy in particular the ClientSecret. You won't be able to retrieve it again.
 > If you lose it, you will have to generate a new one.
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/602e546331ac4e88a5958e5c78c8bc263c39ce61/apps/docs/public/img/console_serviceaccounts_secret.gif)
+![](https://raw.githubusercontent.com/zitadel/zitadel/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/public/img/console_serviceaccounts_secret.gif)
 
 ### 2. Authenticating a service account and request a token
 
@@ -66,7 +66,7 @@ Per default a service account will get an opaque access token.
 If you want to get a JSON Web Token (JWT) as an access token for your user, you can change the token type in the general settings of your service account.
 To learn more about opaque and JWT tokens read our [Opaque Tokens in ZITADEL: Enhancing Application Security](https://zitadel.com/docs/concepts/knowledge/opaque-tokens) Guide
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/602e546331ac4e88a5958e5c78c8bc263c39ce61/apps/docs/public/img/console_service_account_tokentype.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/public/img/console_service_account_tokentype.png)
 
 ### 3. Include the access token in the authorization header
 

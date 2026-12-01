@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.6: [apps/docs/content/guides/integrate/login-ui/fork-and-deploy-login-app.mdx](https://github.com/zitadel/zitadel/blob/602e546331ac4e88a5958e5c78c8bc263c39ce61/apps/docs/content/guides/integrate/login-ui/fork-and-deploy-login-app.mdx)
+> Pinned source for ZITADEL v4.20.7: [apps/docs/content/guides/integrate/login-ui/fork-and-deploy-login-app.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/guides/integrate/login-ui/fork-and-deploy-login-app.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/login-ui/fork-and-deploy-login-app
 
 The ZITADEL Login UI is an MIT-licensed Next.js application maintained in the [ZITADEL monorepo](https://github.com/zitadel/zitadel). You can customize and deploy it independently, but your fork becomes an application that your team must build, test, secure, monitor, and update.

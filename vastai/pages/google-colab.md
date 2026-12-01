@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [google-colab.mdx](https://github.com/vast-ai/docs/blob/b0594c0dc62dd2305fdfc24e89104075db59ece5/google-colab.mdx)
+> Pinned source for Vast.ai main: [google-colab.mdx](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/google-colab.mdx)
 > Canonical documentation: https://docs.vast.ai/google-colab
 
 # Google Colab

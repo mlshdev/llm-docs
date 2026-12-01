@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/vllm/vllm-requests.mdx](https://github.com/runpod/docs/blob/b10f533206074bd5254e1ad1b2deb81d0de48ed9/serverless/vllm/vllm-requests.mdx)
+> Pinned source for Runpod main: [serverless/vllm/vllm-requests.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/serverless/vllm/vllm-requests.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/vllm/vllm-requests
 
 # Send requests to vLLM workers
@@ -44,7 +44,7 @@ Use for base models or when providing raw text without a chat template.
 }
 ```
 
-To apply the model's chat template to a prompt, add `"apply_chat_template": true`.
+The worker sends the prompt as-is to the `/v1/completions` route and doesn't apply the model's chat template. To use the chat template, send `messages` instead.
 
 ## Send requests
 

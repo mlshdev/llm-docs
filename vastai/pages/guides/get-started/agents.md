@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/get-started/agents.mdx](https://github.com/vast-ai/docs/blob/b0594c0dc62dd2305fdfc24e89104075db59ece5/guides/get-started/agents.mdx)
+> Pinned source for Vast.ai main: [guides/get-started/agents.mdx](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/guides/get-started/agents.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/get-started/agents
 
 # Using Vast.ai with Agents

@@ -1,9 +1,13 @@
-> Pinned source for Runpod main: [release-notes.mdx](https://github.com/runpod/docs/blob/b10f533206074bd5254e1ad1b2deb81d0de48ed9/release-notes.mdx)
+> Pinned source for Runpod main: [release-notes.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/release-notes.mdx)
 > Canonical documentation: https://docs.runpod.io/release-notes
 
 # Product updates
 
 New features, fixes, and improvements for the Runpod platform. Review setup, configuration, workflows, and usage guidance in the Runpod documentation.
+
+**November 18, 2026**
+
+\*\*\*\* [100 GB of free global volume storage](https://docs.runpod.io/storage/globalvolume/overview#storage-costs) Your account now gets its first 100 GB of global volume storage free. Storage above 100 GB costs $0.09 per GB per month. Requests are billed separately and aren't covered by the free 100 GB.
 
 **November 15, 2026**
 

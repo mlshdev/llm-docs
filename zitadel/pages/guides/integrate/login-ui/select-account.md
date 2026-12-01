@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.6: [apps/docs/content/guides/integrate/login-ui/select-account.mdx](https://github.com/zitadel/zitadel/blob/602e546331ac4e88a5958e5c78c8bc263c39ce61/apps/docs/content/guides/integrate/login-ui/select-account.mdx)
+> Pinned source for ZITADEL v4.20.7: [apps/docs/content/guides/integrate/login-ui/select-account.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/guides/integrate/login-ui/select-account.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/login-ui/select-account
 
 If you want to build your own select account/account picker, you have to cache the session IDs.

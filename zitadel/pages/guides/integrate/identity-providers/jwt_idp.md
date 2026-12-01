@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.6: [apps/docs/content/guides/integrate/identity-providers/jwt_idp.mdx](https://github.com/zitadel/zitadel/blob/602e546331ac4e88a5958e5c78c8bc263c39ce61/apps/docs/content/guides/integrate/identity-providers/jwt_idp.mdx)
+> Pinned source for ZITADEL v4.20.7: [apps/docs/content/guides/integrate/identity-providers/jwt_idp.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/guides/integrate/identity-providers/jwt_idp.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/identity-providers/jwt_idp
 
 ## In simple terms
@@ -9,7 +9,7 @@ authentication itself, but relies on the trustworthiness and validity of the pro
 
 ### Step-by-Step Process
 
-![JWT-idp flow steps](https://raw.githubusercontent.com/zitadel/zitadel/602e546331ac4e88a5958e5c78c8bc263c39ce61/apps/docs/public/img/guides/jwt_idp.png)
+![JWT-idp flow steps](https://raw.githubusercontent.com/zitadel/zitadel/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/public/img/guides/jwt_idp.png)
 
 1. User opens new application
 2. New app initiates an authorization code flow via ZITADEL

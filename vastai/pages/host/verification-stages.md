@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [host/verification-stages.mdx](https://github.com/vast-ai/docs/blob/b0594c0dc62dd2305fdfc24e89104075db59ece5/host/verification-stages.mdx)
+> Pinned source for Vast.ai main: [host/verification-stages.mdx](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/host/verification-stages.mdx)
 > Canonical documentation: https://docs.vast.ai/host/verification-stages
 
 # Verification Stages
@@ -111,6 +111,12 @@ Your machine must meet all of the following.
 > Renters connect directly to the machine over the WAN, so it needs a public
 > IPv4 address with the port range forwarded to it. Machines behind CGNAT or a
 > shared ISP IP cannot be used for hosting.
+
+> **Note**
+>
+> Networks drift out of these requirements without anything visibly breaking.
+> See [Check Network Health](https://docs.vast.ai/host/network-health) to check yours, and for a
+> security baseline for the network your machines sit on.
 
 #### Operating system
 

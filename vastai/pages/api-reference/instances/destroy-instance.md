@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#delete /api/v0/instances/{id}](https://github.com/vast-ai/docs/blob/b0594c0dc62dd2305fdfc24e89104075db59ece5/api-reference/openapi.yaml%23delete%20/api/v0/instances/%7Bid%7D)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#delete /api/v0/instances/{id}](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/api-reference/openapi.yaml%23delete%20/api/v0/instances/%7Bid%7D)
 > Canonical documentation: https://docs.vast.ai/api-reference/instances/destroy-instance
 
 # destroy instance

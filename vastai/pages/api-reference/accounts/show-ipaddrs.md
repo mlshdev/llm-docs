@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/users/{user_id}/ipaddrs](https://github.com/vast-ai/docs/blob/b0594c0dc62dd2305fdfc24e89104075db59ece5/api-reference/openapi.yaml%23get%20/api/v0/users/%7Buser_id%7D/ipaddrs)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/users/{user_id}/ipaddrs](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/api-reference/openapi.yaml%23get%20/api/v0/users/%7Buser_id%7D/ipaddrs)
 > Canonical documentation: https://docs.vast.ai/api-reference/accounts/show-ipaddrs
 
 # show ipaddrs

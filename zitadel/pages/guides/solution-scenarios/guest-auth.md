@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.6: [apps/docs/content/guides/solution-scenarios/guest-auth.mdx](https://github.com/zitadel/zitadel/blob/602e546331ac4e88a5958e5c78c8bc263c39ce61/apps/docs/content/guides/solution-scenarios/guest-auth.mdx)
+> Pinned source for ZITADEL v4.20.7: [apps/docs/content/guides/solution-scenarios/guest-auth.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/guides/solution-scenarios/guest-auth.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/solution-scenarios/guest-auth
 
 In certain scenarios, requiring users to create an account *before* they can interact with core features of your product often leads to increased drop-off rates. Whether it is an e-commerce platform requiring authentication to add items to a cart, or a SaaS application requesting an email before granting dashboard access, registration barriers can negatively impact user acquisition.

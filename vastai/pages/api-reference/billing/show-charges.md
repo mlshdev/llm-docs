@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/charges](https://github.com/vast-ai/docs/blob/b0594c0dc62dd2305fdfc24e89104075db59ece5/api-reference/openapi.yaml%23get%20/api/v0/charges)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/charges](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/api-reference/openapi.yaml%23get%20/api/v0/charges)
 > Canonical documentation: https://docs.vast.ai/api-reference/billing/show-charges
 
 # show charges

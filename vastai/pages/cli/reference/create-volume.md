@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [cli/reference/create-volume.mdx](https://github.com/vast-ai/docs/blob/b0594c0dc62dd2305fdfc24e89104075db59ece5/cli/reference/create-volume.mdx)
+> Pinned source for Vast.ai main: [cli/reference/create-volume.mdx](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/cli/reference/create-volume.mdx)
 > Canonical documentation: https://docs.vast.ai/cli/reference/create-volume
 
 # vastai create volume

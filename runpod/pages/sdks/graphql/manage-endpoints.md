@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdks/graphql/manage-endpoints.mdx](https://github.com/runpod/docs/blob/b10f533206074bd5254e1ad1b2deb81d0de48ed9/sdks/graphql/manage-endpoints.mdx)
+> Pinned source for Runpod main: [sdks/graphql/manage-endpoints.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/sdks/graphql/manage-endpoints.mdx)
 > Canonical documentation: https://docs.runpod.io/sdks/graphql/manage-endpoints
 
 # Manage endpoints
