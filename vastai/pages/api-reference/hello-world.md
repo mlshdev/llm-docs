@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/hello-world.mdx](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/api-reference/hello-world.mdx)
+> Pinned source for Vast.ai main: [api-reference/hello-world.mdx](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/api-reference/hello-world.mdx)
 > Canonical documentation: https://docs.vast.ai/api-reference/hello-world
 
 # API Hello World
@@ -32,19 +32,25 @@ Confirm your key works by listing your current instances. If you have none, this
 
 ```bash
 curl -s -H "Authorization: Bearer $VAST_API_KEY" \
-  "https://console.vast.ai/api/v0/instances/"
+  "https://console.vast.ai/api/v1/instances/"
 ```
 
 ```json
 {
+  "success": true,
+  "total_instances": 0,
+  "label_counts": {},
   "instances_found": 0,
-  "instances": []
+  "instances": [],
+  "next_token": null
 }
 ```
 
 > **Note**
 >
 > If you get a `401` or `403`, double-check your API key. If you already have instances, you'll see them listed here.
+
+The list is paginated, with at most 25 instances per page. When `next_token` is not `null`, pass it as the `after_token` query parameter to fetch the next page. See [show instances](https://docs.vast.ai/api-reference/instances/show-instances) for filtering and sorting.
 
 ## 3. Search for GPUs
 

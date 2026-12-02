@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [public-endpoints/models/seedance-2-5-t2v.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/public-endpoints/models/seedance-2-5-t2v.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/seedance-2-5-t2v.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/public-endpoints/models/seedance-2-5-t2v.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/seedance-2-5-t2v
 
 # Seedance 2.5 Text-to-Video

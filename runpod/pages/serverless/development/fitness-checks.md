@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/development/fitness-checks.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/serverless/development/fitness-checks.mdx)
+> Pinned source for Runpod main: [serverless/development/fitness-checks.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/serverless/development/fitness-checks.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/development/fitness-checks
 
 # Fitness checks and preflight checks

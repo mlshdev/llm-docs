@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/reference/api-keys.mdx](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/guides/reference/api-keys.mdx)
+> Pinned source for Vast.ai main: [guides/reference/api-keys.mdx](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/guides/reference/api-keys.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/reference/api-keys
 
 # Manage API keys
@@ -19,13 +19,13 @@ This page covers everything you need to create, use, scope, rotate, and revoke A
 
 2. Find the **API Keys** section and click **+New**.
 
-   ![New API key](https://raw.githubusercontent.com/vast-ai/docs/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/images/console-keys-6.webp)
+   ![New API key](https://raw.githubusercontent.com/vast-ai/docs/e78a2b9006f2d4d2f0b500677ea161578d064017/images/console-keys-6.webp)
 
 3. Give the key a descriptive name (e.g. `ci-deploy`, `local-dev`, `prod-scaler`). The name only helps you identify keys later; it isn't sent in requests.
 
 4. Select the permissions for this key. Defaults to full access; restrict for scoped keys (see below).
 
-   ![API key permissions](https://raw.githubusercontent.com/vast-ai/docs/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/images/console-keys-7.webp)
+   ![API key permissions](https://raw.githubusercontent.com/vast-ai/docs/e78a2b9006f2d4d2f0b500677ea161578d064017/images/console-keys-7.webp)
 
 5. Click **Create**. The new key is shown once. Copy it now.
 
@@ -66,7 +66,7 @@ Send the key as a Bearer token on every request:
 
 ```bash
 curl -H "Authorization: Bearer $VAST_API_KEY" \
-  https://console.vast.ai/api/v0/instances/
+  https://console.vast.ai/api/v1/instances/
 ```
 
 ## Scope a key

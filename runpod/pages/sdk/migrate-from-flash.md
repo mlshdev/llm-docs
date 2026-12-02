@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdk/migrate-from-flash.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/sdk/migrate-from-flash.mdx)
+> Pinned source for Runpod main: [sdk/migrate-from-flash.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/sdk/migrate-from-flash.mdx)
 > Canonical documentation: https://docs.runpod.io/sdk/migrate-from-flash
 
 # Migrate from Flash to the Runpod SDK

@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/serverless/logging.mdx](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/guides/serverless/logging.mdx)
+> Pinned source for Vast.ai main: [guides/serverless/logging.mdx](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/guides/serverless/logging.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/serverless/logging
 
 # Endpoint and Worker Logs
@@ -11,7 +11,7 @@ Endpoint and worker logs provide real-time visibility into the behavior of your 
 
 Endpoint logs are available under the **"All Workergroups"** tab in the Serverless endpoint, within the Vast console UI.
 
-![Endpoint Log](https://raw.githubusercontent.com/vast-ai/docs/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/images/endpoint-log.webp)
+![Endpoint Log](https://raw.githubusercontent.com/vast-ai/docs/e78a2b9006f2d4d2f0b500677ea161578d064017/images/endpoint-log.webp)
 
 These logs include low-level details about scaling decisions made by the serverless engine. They are useful for understanding how the system responds to traffic and workload changes, and include:
 
@@ -27,7 +27,7 @@ These logs include low-level details about scaling decisions made by the serverl
 
 Worker logs are accessible on a per-worker basis. To view worker logs, navigate to the serverless endpoint in question and click on this icon next to the worker.
 
-![Worker Log](https://raw.githubusercontent.com/vast-ai/docs/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/images/worker-log.webp)
+![Worker Log](https://raw.githubusercontent.com/vast-ai/docs/e78a2b9006f2d4d2f0b500677ea161578d064017/images/worker-log.webp)
 
 Worker logs provide detailed runtime output for individual workers, helping you debug model loading, request handling, container behavior, and other worker-specific events.
 

@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/7a1b6c9025084b893cbf325327879ec8c3158e3b/doc/ffmpeg-formats.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/a2c031c45024609d4f28c94a5dd6cd8fd6139221/doc/ffmpeg-formats.texi)
 
 # Description
 
@@ -595,6 +595,16 @@ This demuxer accepts the following option:
 - cenc\_decryption\_keys
   Dictionary of 16-byte key ID => 16-byte key, both in hex, to decrypt files encrypted using ISO Common Encryption
   (CENC/AES-128 CTR; ISO/IEC 23001-7).
+
+## dv
+
+When copying a DVCPRO50 recording whose second stereo pair starts late,
+set the input `probesize` and `analyzeduration` high enough to
+reach its first packet so that `-map` can select it.
+For raw DV output with all streams mapped from a seekable file, also use
+`-ss 0` before `-i` to return to the beginning after probing.
+To preserve the original embedded audio and slot layout in raw DV output,
+use `-map 0:v -c:v copy`.
 
 ## dvdvideo
 
@@ -3093,10 +3103,16 @@ versions audio is automatically packetized to 36000 byte (2000 sample) packets.
 
 DV (Digital Video) muxer.
 
-It accepts exactly one `dvvideo` video stream and at most two
-`pcm_s16` audio streams. More constraints are defined by the
-property of the video, which must correspond to a DV video supported
-profile, and on the framerate.
+It accepts exactly one `dvvideo` video stream and optional stereo
+`pcm_s16le` audio streams. The video profile determines the audio
+limit: one stereo pair for DV25, two for DVCPRO50, and four for DVCPRO HD.
+Audio must be 48 kHz except for 625/50 4:2:0, which also accepts 32 kHz
+and 44.1 kHz. Supplied PCM replaces any audio embedded in the video packets.
+
+When audio streams are supplied with 720p video, the first picture must
+carry DIF channels 0 and 1, and the pictures must alternate between the
+two channel pairs. With three or four stereo streams, the last audio from
+every stream requires both pictures of the final pair.
 
 ### Example
 

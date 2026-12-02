@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/troubleshooting.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/serverless/troubleshooting.mdx)
+> Pinned source for Runpod main: [serverless/troubleshooting.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/serverless/troubleshooting.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/troubleshooting
 
 # Troubleshooting
@@ -118,7 +118,7 @@ If logs aren't appearing in the console:
 1. **Check throttling**: Excessive logging triggers throttling. Reduce log verbosity.
 2. **Verify output streams**: Ensure you're writing to stdout/stderr, not just files.
 3. **Check worker status**: Logs only appear for successfully initialized workers.
-4. **Retention period**: Logs older than 90 days are automatically removed.
+4. **Retention period**: Logs older than 32 days are automatically removed.
 
 ### Log throttling
 

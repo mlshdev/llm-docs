@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [examples/migrations/runpod-to-vast.mdx](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/examples/migrations/runpod-to-vast.mdx)
+> Pinned source for Vast.ai main: [examples/migrations/runpod-to-vast.mdx](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/examples/migrations/runpod-to-vast.mdx)
 > Canonical documentation: https://docs.vast.ai/examples/migrations/runpod-to-vast
 
 # Migrate from Runpod to Vast.ai

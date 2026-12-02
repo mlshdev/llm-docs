@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/organization/remove-a-member-from-a-group.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/api-reference-v2/organization/remove-a-member-from-a-group.mdx)
+> Pinned source for Runpod main: [api-reference-v2/organization/remove-a-member-from-a-group.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/api-reference-v2/organization/remove-a-member-from-a-group.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/organization/remove-a-member-from-a-group
 
 # Remove A Member From A Group

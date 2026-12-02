@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/google-cloud.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/migrate/google-cloud.mdx)
+> Pinned source for Runpod main: [migrate/google-cloud.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/migrate/google-cloud.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/google-cloud
 
 # Migrate from Google Cloud to Runpod

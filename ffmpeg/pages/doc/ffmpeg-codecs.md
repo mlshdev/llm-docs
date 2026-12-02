@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/7a1b6c9025084b893cbf325327879ec8c3158e3b/doc/ffmpeg-codecs.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/a2c031c45024609d4f28c94a5dd6cd8fd6139221/doc/ffmpeg-codecs.texi)
 
 # Description
 
@@ -5306,8 +5306,20 @@ Possible values:
   Constant bitrate mode with frame drops
 
 - pts\_as\_dts *boolean*
-  Use PTS as DTS. This is a workaround since MediaCodec API doesn't provide
-  decoding timestamp. It is enabled automatically if B frame is 0.
+  Use PTS as DTS when `reorder_delay` is `auto`. It is enabled
+  automatically if B frame is 0.
+
+- reorder\_delay *integer*
+  Reorder delay in frames used to generate DTS, since MediaCodec API doesn't
+  provide decoding timestamp. A value below the real reorder depth makes DTS
+  non-monotonic, a larger value lowers every DTS by the excess frames.
+
+  - auto
+    Use the number of B frames, or 0 when `pts_as_dts` is enabled. This is
+    the default.
+  - skip
+    For codecs that support reordering, leave DTS unset. For codecs without
+    reordering, including AV1, DTS equals PTS regardless of this option.
 
 - operating\_rate *integer*
   The desired operating rate that the codec will need to operate at, zero for
@@ -5874,6 +5886,21 @@ The following options are available for `h264_nvenc` and
 - constrained-encoding *boolean*
   Enable constrained-frame encoding, making each slice in a constrained
   picture independent of the other slices. The default is 0.
+
+- reorder\_delay *integer*
+  Set the reorder delay in frames used to generate DTS, since NVENC does not
+  report decoding timestamps. This only affects the generated timestamps; the
+  number of B-frames is set by `bf`. A value below the real reorder
+  depth makes DTS non-monotonic, and a larger value lowers every DTS by the
+  excess frames. The range is from `-2` to `16`. The default is
+  `auto`.
+
+  - auto
+    Use the number of B-frames between two non-B-frames that the encoder is
+    configured with, which comes from `bf` or else from the preset. The
+    value is doubled when encoding MV-HEVC and limited to `16`.
+  - skip
+    Leave DTS unset.
 
 ### HEVC and AV1 options
 

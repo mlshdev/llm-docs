@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.7: [apps/docs/content/concepts/architecture/solution.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/concepts/architecture/solution.mdx)
+> Pinned source for ZITADEL v4.21.0: [apps/docs/content/concepts/architecture/solution.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/concepts/architecture/solution.mdx)
 > Canonical documentation: https://zitadel.com/docs/concepts/architecture/solution
 
 ## High Availability
@@ -35,7 +35,7 @@ Hence our reference design for Kubernetes is to have three application nodes and
 
 > If you are using a serverless offering like Google Cloud Run you can scale Zitadel from 0 to 1000 Pods without the need of deploying the node across multiple availability zones.
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/public/img/zitadel_cluster_architecture.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/zitadel_cluster_architecture.png)
 
 ### Multi Cluster / Region
 
@@ -45,7 +45,7 @@ To keep the data in sync across all clusters, we recommend using Postgres with r
 Make sure to read our [Production Guide](https://zitadel.com/docs/self-hosting/manage/production#prefer-postgre-sql) before you decide to use it.
 Consult the [Postgres documentation](https://www.postgresql.org/docs/current/high-availability.html) for more details.
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/public/img/zitadel_multicluster_architecture.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/zitadel_multicluster_architecture.png)
 
 ## Zero Downtime Updates
 

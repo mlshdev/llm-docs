@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.7: [apps/docs/content/guides/manage/production-checklist.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/guides/manage/production-checklist.mdx)
+> Pinned source for ZITADEL v4.21.0: [apps/docs/content/guides/manage/production-checklist.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/guides/manage/production-checklist.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/manage/production-checklist
 
 This checklist is specifically designed for teams deploying on **ZITADEL Cloud**.

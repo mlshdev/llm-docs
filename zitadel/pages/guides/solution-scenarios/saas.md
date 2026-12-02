@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.7: [apps/docs/content/guides/solution-scenarios/saas.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/guides/solution-scenarios/saas.mdx)
+> Pinned source for ZITADEL v4.21.0: [apps/docs/content/guides/solution-scenarios/saas.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/guides/solution-scenarios/saas.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/solution-scenarios/saas
 
 This is an example architecture for a typical SaaS product.
@@ -11,7 +11,7 @@ They have two environments, the development and the production environment.
 In this case Time uses authentication and authorizations from ZITADEL.
 This means that the users and also their authorizations will be managed within ZITADEL.
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/public/img/concepts/usecase/saas.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/concepts/usecase/saas.png)
 
 ## Organization
 

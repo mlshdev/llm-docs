@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.7: [apps/docs/content/concepts/features/external-user-grant.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/concepts/features/external-user-grant.mdx)
+> Pinned source for ZITADEL v4.21.0: [apps/docs/content/concepts/features/external-user-grant.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/concepts/features/external-user-grant.mdx)
 > Canonical documentation: https://zitadel.com/docs/concepts/features/external-user-grant
 
 > **Terminology update**
@@ -9,7 +9,7 @@ ZITADEL's external user role assignment is a feature that allows you to grant ac
 This is useful in scenarios where you want to collaborate with external users without needing them to be part of your organization.
 By using external user role assignments, you can streamline collaboration with external users while maintaining control over access to your projects within ZITADEL.
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/public/img/concepts/features/external-user-grant.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/concepts/features/external-user-grant.png)
 
 ## Where to store users
 

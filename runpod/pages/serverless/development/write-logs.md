@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/development/write-logs.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/serverless/development/write-logs.mdx)
+> Pinned source for Runpod main: [serverless/development/write-logs.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/serverless/development/write-logs.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/development/write-logs
 
 # Write logs
@@ -102,7 +102,7 @@ if __name__ == "__main__":
 
 ## Persistent log storage
 
-Endpoint logs are retained for 90 days, after which they are automatically removed. Worker logs are removed when a worker terminates. If you need to retain logs beyond these periods, you can write logs to a [network volume](https://docs.runpod.io/storage/network-volumes) or an external service like Elasticsearch or Datadog.
+Endpoint logs are retained for 32 days, after which they are automatically removed. Worker logs are removed when a worker terminates. If you need to retain logs beyond these periods, you can write logs to a [network volume](https://docs.runpod.io/storage/network-volumes) or an external service like Elasticsearch or Datadog.
 
 ### Writing logs to a network volume
 

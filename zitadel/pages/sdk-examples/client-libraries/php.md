@@ -1,7 +1,7 @@
-> Pinned source for ZITADEL v4.20.7: [apps/docs/content/sdk-examples/client-libraries/php.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/sdk-examples/client-libraries/php.mdx)
+> Pinned source for ZITADEL v4.21.0: [apps/docs/content/sdk-examples/client-libraries/php.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/sdk-examples/client-libraries/php.mdx)
 > Canonical documentation: https://zitadel.com/docs/sdk-examples/client-libraries/php
 
-![php logo](https://raw.githubusercontent.com/zitadel/zitadel/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/public/img/tech/php.svg)
+![php logo](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/tech/php.svg)
 
 This guide covers the official Zitadel Management API Client for PHP, which allows you to programmatically manage resources in your Zitadel instance.
 

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/aws.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/migrate/aws.mdx)
+> Pinned source for Runpod main: [migrate/aws.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/migrate/aws.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/aws
 
 # Migrate from AWS to Runpod
@@ -44,7 +44,7 @@ This guide is for teams that run GPU workloads on Amazon Web Services and want t
 | AWS CLI, boto3, AWS APIs                                     | [runpodctl](https://docs.runpod.io/runpodctl/overview), the [Runpod SDK](https://docs.runpod.io/sdk/overview), [REST API v2](https://docs.runpod.io/api-reference-v2/overview) | One API at `https://api.runpod.io/v2`.                                                                                                                                                         |
 | IAM users, roles, SigV4                                      | [API keys](https://docs.runpod.io/get-started/credentials) sent as a Bearer token                                                                                              | Keys can be scoped as All, Restricted, or Read Only.                                                                                                                                           |
 | AWS Organizations, IAM Identity Center                       | Teams and [organizations](https://docs.runpod.io/organizations/orgs-overview)                                                                                                  | Organizations are in beta and provisioned by Runpod. They have built-in roles (admin, billing, developer, contributor) and custom roles.                                                       |
-| CloudWatch Logs and metrics                                  | `runpodctl pod logs`, `runpodctl serverless logs`, endpoint metrics                                                                                                            | Serverless endpoint logs are kept for 90 days. Worker logs are removed when the worker terminates. To keep longer history, ship logs from your container to CloudWatch or another log service. |
+| CloudWatch Logs and metrics                                  | `runpodctl pod logs`, `runpodctl serverless logs`, endpoint metrics                                                                                                            | Serverless endpoint logs are kept for 32 days. Worker logs are removed when the worker terminates. To keep longer history, ship logs from your container to CloudWatch or another log service. |
 
 ## What's different
 

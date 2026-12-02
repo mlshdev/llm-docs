@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.7: [apps/docs/content/examples/login/nextjs-b2b.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/examples/login/nextjs-b2b.mdx)
+> Pinned source for ZITADEL v4.21.0: [apps/docs/content/examples/login/nextjs-b2b.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/examples/login/nextjs-b2b.mdx)
 > Canonical documentation: https://zitadel.com/docs/examples/login/nextjs-b2b
 
 # Next.js Web App with B2B Scenario
@@ -9,7 +9,7 @@ If you need more info on B2B use cases, consider reading our guide for the [B2B 
 
 > You can follow along with the template code in our [zitadel-nextjs-b2b](https://github.com/zitadel/zitadel-nextjs-b2b) repo.
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/public/img/nextjs-b2b/home.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/nextjs-b2b/home.png)
 
 ## What does it do?
 

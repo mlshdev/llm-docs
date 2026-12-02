@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.7: [apps/docs/content/self-hosting/manage/configure/configure.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/self-hosting/manage/configure/configure.mdx)
+> Pinned source for ZITADEL v4.21.0: [apps/docs/content/self-hosting/manage/configure/configure.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/self-hosting/manage/configure/configure.mdx)
 > Canonical documentation: https://zitadel.com/docs/self-hosting/manage/configure/configure
 
 This guide assumes you are familiar with [running ZITADEL using the least amount of configuration possible](https://zitadel.com/docs/self-hosting/deploy/overview).
@@ -622,6 +622,49 @@ Notifications:
   MaxAttempts: 3 # ZITADEL_NOTIFICATIONS_MAXATTEMPTS
   # Automatically cancel the notification if it cannot be handled within a specific time
   MaxTtl: 5m  # ZITADEL_NOTIFICATIONS_MAXTTL
+  # Rules are applied to the emails sent through a matching SMTP provider.
+  # They allow operators to restrict and tag emails of a provider they are responsible for,
+  # e.g. a default provider shared by multiple instances.
+  # The rules cannot be changed through the API. If multiple rules match, the first one is applied.
+  # The environment variable expects a JSON array.
+  # SMTPRules:
+  #   - Match:
+  #       # Every defined criterion must match. At least one criterion is required.
+  #       # Hosts of the SMTP provider. An entry without port matches any port.
+  #       # The host of a provider can be changed without entering its credentials again, and a server can be
+  #       # reachable by several names. To bind a rule to an account of the provider, match the Users.
+  #       Hosts:
+  #         - smtp.example.com
+  #       # Usernames of the SMTP authentication, e.g. the token of the provider. They identify the account
+  #       # of the provider, as opposed to the sender address, which can be changed in the provider config.
+  #       Users:
+  #         - token
+  #       # Domains of the sender address.
+  #       SenderDomains:
+  #         - example.com
+  #     # Removes HTML from custom message texts. Simple formatting (br, strong, b, em, i, u, p) is kept,
+  #     # all other elements like links, images or styles are removed, their text is kept.
+  #     RestrictCustomHTML: true
+  #     # Notifications to recipients of reserved domains (RFC 2606, RFC 6761) like example.com or .test
+  #     # are accepted, but not sent to the provider. The notification is marked as sent, but flagged as not delivered.
+  #     # The reserved domains include localhost, so do not enable it for a provider that delivers to a local mail sink.
+  #     SuppressReservedRecipientDomains: true
+  #     # Limits the emails an instance can send through the provider within a rolling time window.
+  #     # Notifications exceeding the limit are rejected, which is stated as event on the user or session.
+  #     # Emails which are not sent because of a reserved recipient domain are not counted.
+  #     # The emails are counted per provider by their sent events, up to Count events are read for every email.
+  #     # A provider which is removed and added again starts a new count.
+  #     # The limit is therefore meant for small numbers and for credentials the instance cannot use for a provider of its own.
+  #     Limit:
+  #       Count: 100
+  #       Window: 24h
+  #     # Headers are added to every email. The names are canonicalized (X-Instance-Id),
+  #     # the values can contain text and the placeholders {{.InstanceID}} and {{.OrgID}}.
+  #     # The names are case-insensitive, so define each of them only once.
+  #     # Of names which only differ in case in a config file, only one is used.
+  #     Headers:
+  #       X-Instance-ID: "{{.InstanceID}}"
+  SMTPRules: [] # ZITADEL_NOTIFICATIONS_SMTPRULES
 
 Executions:
   # The amount of workers processing the execution request events.

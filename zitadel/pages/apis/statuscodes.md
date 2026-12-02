@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.7: [apps/docs/content/apis/statuscodes.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/apis/statuscodes.mdx)
+> Pinned source for ZITADEL v4.21.0: [apps/docs/content/apis/statuscodes.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/apis/statuscodes.mdx)
 > Canonical documentation: https://zitadel.com/docs/apis/statuscodes
 
 | GRPC Number | GRPC Code            | HTTP Status Code | HTTP Status Text    | Description                                                                                                                                                                                                                 |

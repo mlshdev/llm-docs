@@ -1,6 +1,6 @@
 # Vast.ai main
 
-> Documentation generated from the latest `main` branch commit of [vast-ai/docs](https://github.com/vast-ai/docs) and pinned to immutable source commit `4cde047cdcedf9fe8612ea7cdc2c89b5188e756f`.
+> Documentation generated from the latest `main` branch commit of [vast-ai/docs](https://github.com/vast-ai/docs) and pinned to immutable source commit `e78a2b9006f2d4d2f0b500677ea161578d064017`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for Vast.ai main.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -421,7 +421,7 @@
 
 ## Overview
 
-- [API Hello World](pages/api-reference/hello-world.md): The Vast.ai REST API gives you programmatic control over GPU instances, useful for automation, CI/CD pipelines, or building your own tooling on top of Vast. (8236 bytes)
+- [API Hello World](pages/api-reference/hello-world.md): The Vast.ai REST API gives you programmatic control over GPU instances, useful for automation, CI/CD pipelines, or building your own tooling on top of Vast. (8594 bytes)
 - [API Reference](pages/api-reference/introduction.md): REST API for managing GPU instances, machines, templates, volumes, serverless endpoints, and billing on Vast.ai. (2559 bytes)
 - [Authentication](pages/api-reference/authentication.md): Every request to the Vast.ai API must include an API key. This page covers how to create keys, how to include them in requests, and key lifecycle details. (3089 bytes)
 - [Permissions](pages/api-reference/permissions.md): Every API key has a set of permissions that control which endpoints it can access. This page is the comprehensive reference for permission categories, how they map to API routes, and how to build custom scoped keys. (10739 bytes)

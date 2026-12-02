@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/users/{user_id}/machine-earnings](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/api-reference/openapi.yaml%23get%20/api/v0/users/%7Buser_id%7D/machine-earnings)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/users/{user_id}/machine-earnings](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/api-reference/openapi.yaml%23get%20/api/v0/users/%7Buser_id%7D/machine-earnings)
 > Canonical documentation: https://docs.vast.ai/api-reference/billing/show-earnings
 
 # show earnings

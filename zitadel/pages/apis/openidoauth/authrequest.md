@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.7: [apps/docs/content/apis/openidoauth/authrequest.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/apis/openidoauth/authrequest.mdx)
+> Pinned source for ZITADEL v4.21.0: [apps/docs/content/apis/openidoauth/authrequest.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/apis/openidoauth/authrequest.mdx)
 > Canonical documentation: https://zitadel.com/docs/apis/openidoauth/authrequest
 
 The OIDC Playground is for testing OpenID Authentication Requests, giving you more insight how OpenID Connect works and how you can customize ZITADEL behavior with different parameters.

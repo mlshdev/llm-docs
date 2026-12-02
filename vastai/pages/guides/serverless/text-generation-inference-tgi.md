@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/serverless/text-generation-inference-tgi.mdx](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/guides/serverless/text-generation-inference-tgi.mdx)
+> Pinned source for Vast.ai main: [guides/serverless/text-generation-inference-tgi.mdx](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/guides/serverless/text-generation-inference-tgi.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/serverless/text-generation-inference-tgi
 
 # Text Generation Inference (TGI)

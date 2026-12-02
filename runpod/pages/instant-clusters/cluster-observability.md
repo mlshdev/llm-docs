@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [instant-clusters/cluster-observability.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/instant-clusters/cluster-observability.mdx)
+> Pinned source for Runpod main: [instant-clusters/cluster-observability.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/instant-clusters/cluster-observability.mdx)
 > Canonical documentation: https://docs.runpod.io/instant-clusters/cluster-observability
 
 # Cluster observability

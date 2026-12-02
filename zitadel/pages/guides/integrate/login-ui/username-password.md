@@ -1,9 +1,9 @@
-> Pinned source for ZITADEL v4.20.7: [apps/docs/content/guides/integrate/login-ui/username-password.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/guides/integrate/login-ui/username-password.mdx)
+> Pinned source for ZITADEL v4.21.0: [apps/docs/content/guides/integrate/login-ui/username-password.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/guides/integrate/login-ui/username-password.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/login-ui/username-password
 
 ## Flow
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/public/img/guides/login-ui/username-password-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/guides/login-ui/username-password-flow.png)
 
 ## Register
 

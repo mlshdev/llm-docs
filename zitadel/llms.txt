@@ -1,8 +1,8 @@
-# ZITADEL v4.20.7
+# ZITADEL v4.21.0
 
-> Documentation generated from the latest stable release of [zitadel/zitadel](https://github.com/zitadel/zitadel) and pinned to immutable source commit `2957e4fe80974d4098093d72e58eb5de90bd85fc`.
+> Documentation generated from the latest stable release of [zitadel/zitadel](https://github.com/zitadel/zitadel) and pinned to immutable source commit `09bc53d6b7ff8008fa412aa785abde111fe775dd`.
 
-- [Full documentation](llms-full.txt): Complete normalized corpus for ZITADEL v4.20.7.
+- [Full documentation](llms-full.txt): Complete normalized corpus for ZITADEL v4.21.0.
 - [Provenance manifest](manifest.json): Release, commit, document count, and generation notes.
 - Pages come from the Fumadocs content tree in apps/docs/content; underscore-prefixed partials are inlined into the pages that import them.
 - Interactive elements the site renders from JavaScript - framework pickers, benchmark charts, permission and PII tables, and React partials such as the quick start console walkthroughs - are omitted because they carry no static prose.
@@ -216,7 +216,7 @@
 - [Users](pages/guides/manage/console/users-overview.md): ZITADEL supports authentication and authorization for different user types. We mainly differentiate between users (interactive) and Service Accounts (machine-to-machine). (9560 bytes)
 - [Behavior Customization](pages/guides/manage/customize/behavior.md): In this guide, you will create a ZITADEL action. After users register using an external identity provider, the action assigns them a role. (2049 bytes)
 - [Brand Customization](pages/guides/manage/customize/branding.md): ZITADEL offers various customization options for your projects brand design. The branding can be configured on two different levels. The settings on the instance level will set the default settings, which are triggered… (2867 bytes)
-- [SMS, SMTP and HTTP Provider for Notifications](pages/guides/manage/customize/notification-providers.md): ZITADEL can send messages to users via different notification providers, such as SMS, SMTP, or Webhook (HTTP Provider). While you can add multiple providers to different channels, messages will only be delivered via the… (6516 bytes)
+- [SMS, SMTP and HTTP Provider for Notifications](pages/guides/manage/customize/notification-providers.md): ZITADEL can send messages to users via different notification providers, such as SMS, SMTP, or Webhook (HTTP Provider). While you can add multiple providers to different channels, messages will only be delivered via the… (8512 bytes)
 - [Feature Restrictions](pages/guides/manage/customize/restrictions.md): New self-hosted and ZITADEL Cloud instances are unrestricted by default. Self-hosters can change this default using the DefaultInstance.Restrictions settings section. Users with the role IAM\OWNER can change the restric… (1483 bytes)
 - [Customized Texts](pages/guides/manage/customize/texts.md): You are able to customize the texts used from ZITADEL. This is possibly on the instance or organization level. (3053 bytes)
 - [User Metadata](pages/guides/manage/customize/user-metadata.md): This guide shows you how to request metadata from a user. ZITADEL offers multiple methods to retrieve metadata. Pick the one that works best for your solution. (9210 bytes)
@@ -324,7 +324,7 @@
 - [Caches](pages/self-hosting/manage/cache.md): ZITADEL supports the use of a caches to speed up the lookup of frequently needed objects. As opposed to HTTP caches which might reside between ZITADEL and end-user applications, the cache build into ZITADEL uses active… (13852 bytes)
 - [Mirror data from cockroach to postgres](pages/self-hosting/manage/cli/mirror.md): The mirror command allows you to do database to database migrations. This functionality is useful to copy data from one database to another. (10577 bytes)
 - [ZITADEL Command Line Interface](pages/self-hosting/manage/cli/overview.md): This documentation serves as your guide to interacting with Zitadel through the command line interface (CLI). The Zitadel CLI empowers you to manage various aspects of your Zitadel system efficiently from your terminal. (1799 bytes)
-- [Self-Hosted ZITADEL Configuration: Runtime Settings & Environment Variables](pages/self-hosting/manage/configure/configure.md): This guide assumes you are familiar with running ZITADEL using the least amount of configuration possible. (164872 bytes)
+- [Self-Hosted ZITADEL Configuration: Runtime Settings & Environment Variables](pages/self-hosting/manage/configure/configure.md): This guide assumes you are familiar with running ZITADEL using the least amount of configuration possible. (167792 bytes)
 - [Configure ZITADEL](pages/self-hosting/manage/configure.md): Detailed configuration options for ZITADEL. (135 bytes)
 - [External ZITADEL Access](pages/self-hosting/manage/custom-domain.md): Also, ZITADEL has the concept of virtual instances. It uses a requests Host header to determine which virtual instance to use. This is useful for multi-tenancy and resource sharing, for example in SaaS scenarios. For mo… (3016 bytes)
 - [Database](pages/self-hosting/manage/database.md): PostgreSQL is the default database for ZITADEL due to its reliability, robustness, and adherence to SQL standards. It is well-suited for handling the complex data requirements of an identity management system. (5940 bytes)

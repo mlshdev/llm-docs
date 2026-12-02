@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/vllm/vllm-requests.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/serverless/vllm/vllm-requests.mdx)
+> Pinned source for Runpod main: [serverless/vllm/vllm-requests.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/serverless/vllm/vllm-requests.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/vllm/vllm-requests
 
 # Send requests to vLLM workers

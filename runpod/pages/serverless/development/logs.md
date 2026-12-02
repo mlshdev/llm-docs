@@ -1,11 +1,11 @@
-> Pinned source for Runpod main: [serverless/development/logs.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/serverless/development/logs.mdx)
+> Pinned source for Runpod main: [serverless/development/logs.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/serverless/development/logs.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/development/logs
 
 # Monitor logs
 
 View and access logs for Serverless endpoints and workers. Review setup, configuration, deployment, and operations guidance for Runpod Serverless.
 
-![](https://raw.githubusercontent.com/runpod/docs/23178a5e7109214ccad678a7c38f247dff98aa5e/images/serverless-logs.png)
+![](https://raw.githubusercontent.com/runpod/docs/c6d8f2ead180b13ceba693e891541fb675469728/images/serverless-logs.png)
 
 Runpod provides comprehensive logging capabilities for Serverless endpoints and workers. You can view real-time and historical logs through the Runpod console to help you monitor, debug, and troubleshoot your applications.
 
@@ -15,7 +15,7 @@ To learn how to write structured logs from your handler functions, see [Write lo
 
 > **Note**
 >
-> Endpoint logs are retained for 90 days, after which they are automatically removed from the system. If you need to retain logs indefinitely, you can write them to a network volume or an external service.
+> Endpoint logs are retained for 32 days, after which they are automatically removed from the system. If you need to retain logs indefinitely, you can write them to a network volume or an external service.
 
 Endpoint logs are automatically collected from your worker instances and streamed to Runpod's centralized logging system. These logs include:
 
@@ -83,7 +83,7 @@ If logs are not appearing in the Logs tab:
 1. **Check log throttling**: Excessive logging may trigger throttling.
 2. **Verify output streams**: Ensure you're writing to stdout/stderr.
 3. **Check worker status**: Logs only appear for successfully initialized workers.
-4. **Review retention period**: Logs older than 90 days are automatically removed.
+4. **Review retention period**: Logs older than 32 days are automatically removed.
 
 ### Log throttling
 

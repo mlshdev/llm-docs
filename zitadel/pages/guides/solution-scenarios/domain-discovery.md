@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.20.7: [apps/docs/content/guides/solution-scenarios/domain-discovery.mdx](https://github.com/zitadel/zitadel/blob/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/content/guides/solution-scenarios/domain-discovery.mdx)
+> Pinned source for ZITADEL v4.21.0: [apps/docs/content/guides/solution-scenarios/domain-discovery.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/guides/solution-scenarios/domain-discovery.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/solution-scenarios/domain-discovery
 
 This guide should explain how domain discovery works and how to configure it in ZITADEL.
@@ -7,7 +7,7 @@ This guide should explain how domain discovery works and how to configure it in 
 
 Domain discovery is typically used in [B2B](https://zitadel.com/docs/guides/solution-scenarios/b2b) or [SaaS](https://zitadel.com/docs/guides/solution-scenarios/saas) scenarios where you have users from different organizations and you want to route them according to their login methods, which could be a user name or, depending on your settings, also an [email / phone number](https://zitadel.com/docs/guides/solution-scenarios/configurations#use-email-to-login).
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/2957e4fe80974d4098093d72e58eb5de90bd85fc/apps/docs/public/img/guides/solution-scenarios/domain-discovery.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/guides/solution-scenarios/domain-discovery.png)
 
 In the example there is a service provider with a ZITADEL instance running on a [Custom Domain](https://help.zitadel.com/customer-portal-instances#add-custom-domain) on `login.mycompany.com`.
 By default, all users login on the organization **CIAM** with their preferred social login provider.

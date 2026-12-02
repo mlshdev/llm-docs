@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/serverless/delete-a-serverless-endpoint.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/api-reference-v2/serverless/delete-a-serverless-endpoint.mdx)
+> Pinned source for Runpod main: [api-reference-v2/serverless/delete-a-serverless-endpoint.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/api-reference-v2/serverless/delete-a-serverless-endpoint.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/serverless/delete-a-serverless-endpoint
 
 # Delete A Serverless Endpoint

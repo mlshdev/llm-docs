@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [cli/reference/remove-team-role.mdx](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/cli/reference/remove-team-role.mdx)
+> Pinned source for Vast.ai main: [cli/reference/remove-team-role.mdx](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/cli/reference/remove-team-role.mdx)
 > Canonical documentation: https://docs.vast.ai/cli/reference/remove-team-role
 
 # vastai remove team-role

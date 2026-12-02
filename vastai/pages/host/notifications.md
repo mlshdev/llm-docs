@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [host/notifications.mdx](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/host/notifications.mdx)
+> Pinned source for Vast.ai main: [host/notifications.mdx](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/host/notifications.mdx)
 > Canonical documentation: https://docs.vast.ai/host/notifications
 
 # Host Notifications

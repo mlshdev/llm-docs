@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [community-solutions/overview.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/community-solutions/overview.mdx)
+> Pinned source for Runpod main: [community-solutions/overview.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/community-solutions/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/community-solutions/overview
 
 # Community solutions

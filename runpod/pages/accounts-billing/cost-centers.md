@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [accounts-billing/cost-centers.mdx](https://github.com/runpod/docs/blob/23178a5e7109214ccad678a7c38f247dff98aa5e/accounts-billing/cost-centers.mdx)
+> Pinned source for Runpod main: [accounts-billing/cost-centers.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/accounts-billing/cost-centers.mdx)
 > Canonical documentation: https://docs.runpod.io/accounts-billing/cost-centers
 
 # Cost centers

@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/tablegen.txt](https://github.com/FFmpeg/FFmpeg/blob/7a1b6c9025084b893cbf325327879ec8c3158e3b/doc/tablegen.txt)
+> Pinned source for FFmpeg master: [doc/tablegen.txt](https://github.com/FFmpeg/FFmpeg/blob/a2c031c45024609d4f28c94a5dd6cd8fd6139221/doc/tablegen.txt)
 
 Writing a table generator
 

@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/notification-types](https://github.com/vast-ai/docs/blob/4cde047cdcedf9fe8612ea7cdc2c89b5188e756f/api-reference/openapi.yaml%23get%20/api/v0/notification-types)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/notification-types](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/api-reference/openapi.yaml%23get%20/api/v0/notification-types)
 > Canonical documentation: https://docs.vast.ai/api-reference/notifications/list-notification-types
 
 # list notification types
