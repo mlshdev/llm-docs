@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/a2c031c45024609d4f28c94a5dd6cd8fd6139221/doc/ffmpeg-formats.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/58a29a16afdec9ac4d3ad4f35e3efc64029d6d6a/doc/ffmpeg-formats.texi)
 
 # Description
 
@@ -1478,6 +1478,14 @@ the tracks of the first program.
 Images with 2048 bytes per sector are detected automatically. Images that
 hold the raw sectors of 2064 bytes need the format to be forced with
 `-f sacd`, or a `formatprobesize` of at least 2M.
+
+### Options
+
+- area
+  Select the audio area to read: `all` (default), `multichannel` or
+  `stereo`. The tracks of the two areas can differ, so select
+  `stereo` to get chapters that match the stereo mix. Opening the input
+  fails if the disc does not have the selected area.
 
 ## sbg
 

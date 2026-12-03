@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/multithreading.txt](https://github.com/FFmpeg/FFmpeg/blob/a2c031c45024609d4f28c94a5dd6cd8fd6139221/doc/multithreading.txt)
+> Pinned source for FFmpeg master: [doc/multithreading.txt](https://github.com/FFmpeg/FFmpeg/blob/58a29a16afdec9ac4d3ad4f35e3efc64029d6d6a/doc/multithreading.txt)
 
 # FFmpeg multithreading methods
 

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/pods/trigger-a-pod-state-transition.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/api-reference-v2/pods/trigger-a-pod-state-transition.mdx)
+> Pinned source for Runpod main: [api-reference-v2/pods/trigger-a-pod-state-transition.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/api-reference-v2/pods/trigger-a-pod-state-transition.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/pods/trigger-a-pod-state-transition
 
 # Trigger A Pod State Transition
@@ -62,7 +62,7 @@ not valid for the pod's current status returns `409`.
                 - `items` (string)
               - `entrypoint` (array): Container ENTRYPOINT in exec form, overriding the image's own. Encoded into `args` field; supplying both is allowed only when they describe the same command. Send `[]` to clear, omit to leave unchanged.
                 - `items` (string)
-              - `disk` (integer; minimum: `1`): Container disk in GB (ephemeral, wiped on restart)
+              - `disk` (integer; minimum: `1`): Container disk in GB (ephemeral, wiped on restart). On CPU, bounded by the selected vCPU count times `maxContainerDiskGbPerVcpu` from `GET /v2/catalog/cpus`; a larger value is a 400.
               - `env` (object): Environment variables as key-value pairs
                 - `additional properties` (string)
               - `image` (string): Docker image reference
@@ -104,6 +104,10 @@ not valid for the pod's current status returns `409`.
                 - `global` (array; maximum items: `1`): At most one global volume, with no data center constraint. Combinable with `network` but not with `persistent` (rejected with 400): a persistent disk is dropped whenever a volume is attached. Same PATCH rules as `network`.
                   - `items` (object): Reference to a GlobalVolume. Usage-billed, so it has no size. On a pod, the volume can be mounted, moved, or unmounted after creation (see `UpdatePodMounts`).
                     - `volumeId` (required; string): ID of an existing GlobalVolume.
+                    - `path` (string): Mount path inside the container. Optional; a default is chosen for you when omitted.
+                - `external` (array; maximum items: `1`): At most one external volume, with no data center constraint. A pod mounts at most one global or external volume, so `external` cannot be combined with `global`; it is combinable with `network` but not with `persistent` (both rejected with 400). Same PATCH rules as `global`.
+                  - `items` (object): Reference to an ExternalVolume. On a pod, the volume can be mounted, moved, or unmounted after creation (see `UpdatePodMounts`).
+                    - `volumeId` (required; string): ID of an existing ExternalVolume.
                     - `path` (string): Mount path inside the container. Optional; a default is chosen for you when omitted.
           - `gpu`: Present for GPU pods; omitted from CPU pods.
             - allOf:

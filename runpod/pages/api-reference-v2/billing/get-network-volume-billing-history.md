@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/billing/get-network-volume-billing-history.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/api-reference-v2/billing/get-network-volume-billing-history.mdx)
+> Pinned source for Runpod main: [api-reference-v2/billing/get-network-volume-billing-history.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/api-reference-v2/billing/get-network-volume-billing-history.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/billing/get-network-volume-billing-history
 
 # Get Network Volume Billing History
@@ -9,7 +9,7 @@ Retrieve time-bucketed billing history for one or all Runpod network volumes, in
 
 **Get network volume billing history**
 
-Returns network volume billing history for the authenticated user, split into time buckets by startTime/endTime with bucketSize or by lastN recent buckets. Use networkVolumeId to filter to one volume; without it, records are emitted per volume per bucket. Each record includes standard storage, high-performance storage, and total amounts, while metadata reports the resolved query, distinct volume count, and totals across the returned records.
+Returns network volume billing history for the authenticated user, split into time buckets by startTime/endTime with bucketSize or by lastN recent buckets. Use networkVolumeId to filter to one volume; without it, records are emitted per volume per bucket. Each record includes standard storage, high-performance storage, and total amounts, plus the storage time and volume size billed, while metadata reports the resolved query, distinct volume count, and totals across the returned records.
 
 **Authentication:** `bearerAuth`
 
@@ -44,6 +44,8 @@ Returns network volume billing history for the authenticated user, split into ti
               - `highPerformanceAmount` (required; number; format: double): High-performance storage cost in USD for the bucket.
             - `variant 3` (object)
               - `networkVolumeId` (required; string): The network volume this record bills. When the networkVolumeId filter is set every record carries that id; otherwise one record is emitted per network volume per bucket.
+              - `timeBilledMs` (required; integer; format: int64; minimum: `0`): Storage time billed for the volume in the bucket, in milliseconds. Volumes are billed hourly, so this is a whole number of hours. While the size stays the same, GB-hours are diskSpaceBilledGb × timeBilledMs / 3,600,000.
+              - `diskSpaceBilledGb` (required; integer; minimum: `0`): Largest volume size billed in the bucket, in GB. A size, not usage: it does not grow with the length of the bucket.
       - `metadata` (required; object)
         - `query` (required)
           - allOf:
@@ -62,7 +64,7 @@ Returns network volume billing history for the authenticated user, split into ti
           - `totalAmount` (required; number; format: double): Total network volume cost in USD for the bucket, across standard and high-performance storage.
           - `standardAmount` (required; number; format: double): Standard storage cost in USD for the bucket.
           - `highPerformanceAmount` (required; number; format: double): High-performance storage cost in USD for the bucket.
-    - Example `networkVolumeBilling`: `{"records":[{"startTime":"2026-06-01T00:00:00Z","endTime":"2026-06-02T00:00:00Z","networkVolumeId":"2q9m7x4c","totalAmount":5.79,"standardAmount":0,"highPerformanceAmount":5.79}],"metadata":{"query":{"startTime":"2026-06-01T00:00:00Z","endTime":"2026-06-02T00:00:00Z","bucketSize":"day","networkVolumeId":"2q9m7x4c"},"recordCount":1,"totals":{"totalAmount":5.79,"standardAmount":0,"highPerformanceAmount":5.79},"uniqueNetworkVolumeCount":1}}`
+    - Example `networkVolumeBilling`: `{"records":[{"startTime":"2026-06-01T00:00:00Z","endTime":"2026-06-02T00:00:00Z","networkVolumeId":"2q9m7x4c","totalAmount":5.79,"standardAmount":0,"highPerformanceAmount":5.79,"timeBilledMs":86400000,"diskSpaceBilledGb":100}],"metadata":{"query":{"startTime":"2026-06-01T00:00:00Z","endTime":"2026-06-02T00:00:00Z","bucketSize":"day","networkVolumeId":"2q9m7x4c"},"recordCount":1,"totals":{"totalAmount":5.79,"standardAmount":0,"highPerformanceAmount":5.79},"uniqueNetworkVolumeCount":1}}`
 - `401`: Authentication failed because the bearer token is missing, malformed, expired, or invalid.
   - Media type: `application/problem+json`
     - Schema (object)

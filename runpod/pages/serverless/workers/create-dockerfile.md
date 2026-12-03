@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/workers/create-dockerfile.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/serverless/workers/create-dockerfile.mdx)
+> Pinned source for Runpod main: [serverless/workers/create-dockerfile.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/serverless/workers/create-dockerfile.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/workers/create-dockerfile
 
 # Create a Dockerfile

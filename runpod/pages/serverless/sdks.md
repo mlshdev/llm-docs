@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/sdks.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/serverless/sdks.mdx)
+> Pinned source for Runpod main: [serverless/sdks.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/serverless/sdks.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/sdks
 
 # Install the Runpod Serverless SDK
@@ -7,7 +7,7 @@ Install and configure the Serverless SDK for Python, JavaScript, or Go to intera
 
 ## Python
 
-The Python SDK requires Python 3.10 or higher. The same `runpod` package also includes the app SDK (formerly Flash) and the `rp` CLI. See the [Runpod SDK overview](https://docs.runpod.io/sdk/overview) for everything the package can do.
+The Python SDK requires Python 3.11 or higher. The same `runpod` package also includes the app SDK (formerly Flash) and the `rp` CLI. See the [Runpod SDK overview](https://docs.runpod.io/sdk/overview) for everything the package can do.
 
 ### Install
 

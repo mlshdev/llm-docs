@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/replicate.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/migrate/replicate.mdx)
+> Pinned source for Runpod main: [migrate/replicate.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/migrate/replicate.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/replicate
 
 # Migrate from Replicate to Runpod
@@ -87,7 +87,7 @@ This guide is for teams that call models on [Replicate](https://replicate.com/do
 - A [Runpod account](https://docs.runpod.io/accounts-billing/manage-accounts) with credits, and a [Runpod API key](https://docs.runpod.io/get-started/credentials#api-keys).
 - [Docker](https://docs.docker.com/get-started/get-docker/) if you plan to build worker images, and an account with a container registry such as Docker Hub.
 - An S3-compatible bucket if your models return files.
-- Python 3.10 to 3.14 for the Runpod SDK.
+- Python 3.11 to 3.14 for the Runpod SDK.
 - The source code for each Cog model you host (`cog.yaml`, `predict.py`, and weights).
 
 ## Step 1: Take inventory of what you run on Replicate

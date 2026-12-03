@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [tutorials/pods/run-your-first.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/tutorials/pods/run-your-first.mdx)
+> Pinned source for Runpod main: [tutorials/pods/run-your-first.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/tutorials/pods/run-your-first.mdx)
 > Canonical documentation: https://docs.runpod.io/tutorials/pods/run-your-first
 
 # Run LLMs in JupyterLab with transformers

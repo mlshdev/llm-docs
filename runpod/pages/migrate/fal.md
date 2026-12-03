@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/fal.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/migrate/fal.mdx)
+> Pinned source for Runpod main: [migrate/fal.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/migrate/fal.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/fal
 
 # Migrate from fal to Runpod
@@ -89,7 +89,7 @@ Going the other way, some things exist on Runpod that you may not have used on f
 - A [Runpod account](https://docs.runpod.io/accounts-billing/manage-accounts) with credits.
 - A [Runpod API key](https://docs.runpod.io/get-started/credentials).
 - Access to your fal account or team, with the `fal` CLI installed and logged in (`fal auth login`).
-- Python 3.10 to 3.14 for the Runpod SDK.
+- Python 3.11 to 3.14 for the Runpod SDK.
 - Docker, if you'll deploy a custom image.
 - An S3-compatible bucket, if your app returns files and you don't want to return base64.
 
@@ -152,7 +152,7 @@ Create an [API key](https://docs.runpod.io/get-started/credentials) in the conso
 # runpodctl: manage endpoints, templates, Pods, and volumes
 curl -fsSL https://cli.runpod.net | sudo bash
 
-# Runpod SDK and the rp CLI (Python 3.10 to 3.14)
+# Runpod SDK and the rp CLI (Python 3.11 to 3.14)
 pip install runpod
 
 # Log in once. Credentials are saved to ~/.runpod/config.toml

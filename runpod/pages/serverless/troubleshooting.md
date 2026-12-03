@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/troubleshooting.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/serverless/troubleshooting.mdx)
+> Pinned source for Runpod main: [serverless/troubleshooting.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/serverless/troubleshooting.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/troubleshooting
 
 # Troubleshooting
@@ -16,6 +16,12 @@ If your worker fails to start or initialize:
 3. **Check dependencies**: Verify all dependencies are installed in your [Docker image](https://docs.runpod.io/serverless/workers/create-dockerfile).
 4. **GPU compatibility**: Ensure your Docker image is compatible with the selected GPU type.
 5. **Input format**: Verify your [input format](https://docs.runpod.io/serverless/endpoints/send-requests) matches what your handler expects.
+
+### Worker stays initializing after the SDK install fails
+
+Starting with `runpod` 2.5.0, the Runpod Python SDK requires Python 3.11 or later. On a Python 3.10 image, an unpinned `pip install runpod` installs the last release that supports Python 3.10, so the worker still starts. If the image pins `runpod` 2.5.0 or later, for example `runpod>=2.5`, pip refuses the install. When that install runs in the worker's start command, the worker never starts and stays initializing. The pip error appears only in the worker logs.
+
+To fix this, base your worker image on Python 3.11 or later, for example `FROM python:3.11-slim`. Then rebuild and redeploy the image.
 
 ### Worker initializes but fails on requests
 

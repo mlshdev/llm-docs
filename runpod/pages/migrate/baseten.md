@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/baseten.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/migrate/baseten.mdx)
+> Pinned source for Runpod main: [migrate/baseten.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/migrate/baseten.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/baseten
 
 # Migrate from Baseten to Runpod
@@ -89,7 +89,7 @@ Going the other way, these Runpod features don't have a counterpart in the Baset
 - A [Runpod account](https://docs.runpod.io/accounts-billing/manage-accounts) with credits and an [API key](https://docs.runpod.io/get-started/credentials).
 - Access to your Baseten workspace, with the `baseten` CLI authenticated (`baseten auth login` or `BASETEN_API_KEY`).
 - [Docker](https://docs.docker.com/get-started/get-docker/) and a container registry account (for example Docker Hub), unless you migrate with the Runpod SDK only.
-- Python 3.10 to 3.14 for the Runpod SDK.
+- Python 3.11 to 3.14 for the Runpod SDK.
 - The source of each Truss (`config.yaml`, `model/`, `data/`, `packages/`). If you don't have it locally, Step 1 shows how to download it.
 
 ## Step 1: Take inventory of what you run on Baseten

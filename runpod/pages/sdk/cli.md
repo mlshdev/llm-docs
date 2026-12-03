@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdk/cli.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/sdk/cli.mdx)
+> Pinned source for Runpod main: [sdk/cli.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/sdk/cli.mdx)
 > Canonical documentation: https://docs.runpod.io/sdk/cli
 
 # rp CLI reference
@@ -127,7 +127,7 @@ This packages and deploys every app found in the current directory. To deploy an
 | -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
 | `--env`, `-e`              | Deploy to a specific environment. Defaults to the app's environment, which is `default` unless set in code.                                    |
 | `--exclude PACKAGES`       | Leave a comma-separated list of packages out of the artifact, for example `--exclude scipy,pandas`. They must then come from the worker image. |
-| `--python-version VERSION` | The worker Python version used to pick dependency wheels, from 3.10 to 3.14. Defaults to the Python running the CLI.                           |
+| `--python-version VERSION` | The worker Python version used to pick dependency wheels, from 3.11 to 3.14. Defaults to the Python running the CLI.                           |
 | `--build-only`             | Build the artifact without deploying it, and write `APP_NAME-artifact.tar.gz` to the current directory. This replaces `flash build`.           |
 
 To learn what goes into the artifact, including ignore rules and the size limit, see [Deploy an app](https://docs.runpod.io/sdk/apps/deploy).

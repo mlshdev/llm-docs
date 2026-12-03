@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/quickstart.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/serverless/quickstart.mdx)
+> Pinned source for Runpod main: [serverless/quickstart.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/serverless/quickstart.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/quickstart
 
 # Quickstart
@@ -12,7 +12,7 @@ Write a handler function, build a worker image, create an endpoint, and send you
 ## Requirements
 
 - You've [created a Runpod account](https://docs.runpod.io/accounts-billing/manage-accounts).
-- You've installed [Python 3.10 or higher](https://www.python.org/downloads/) and [Docker](https://docs.docker.com/get-started/get-docker/) on your local machine and configured them for your command line.
+- You've installed [Python 3.11 or higher](https://www.python.org/downloads/) and [Docker](https://docs.docker.com/get-started/get-docker/) on your local machine and configured them for your command line.
 
 ## Step 1: Create project files
 
@@ -122,7 +122,7 @@ Add the following content to `Dockerfile`:
 > New to Dockerfiles? Learn the fundamentals with our [introduction to containers](https://docs.runpod.io/tutorials/introduction/containers) tutorial series.
 
 ```dockerfile Dockerfile
-FROM python:3.10-slim
+FROM python:3.11-slim
 
 WORKDIR /
 
@@ -175,7 +175,7 @@ The system will redirect you to a dedicated detail page for your new endpoint.
 
 To test your endpoint, click the **Requests** tab in the endpoint detail page:
 
-![Runpod serverless endpoint details page](https://raw.githubusercontent.com/runpod/docs/c6d8f2ead180b13ceba693e891541fb675469728/images/8f34ba77-serverless-get-started-endpoint-details.png)
+![Runpod serverless endpoint details page](https://raw.githubusercontent.com/runpod/docs/8387a3b08e1e14be6679695aea02c607eee0744c/images/8f34ba77-serverless-get-started-endpoint-details.png)
 
 On the left you should see the default test request:
 

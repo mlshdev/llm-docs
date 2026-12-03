@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/google-cloud.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/migrate/google-cloud.mdx)
+> Pinned source for Runpod main: [migrate/google-cloud.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/migrate/google-cloud.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/google-cloud
 
 # Migrate from Google Cloud to Runpod
@@ -164,7 +164,7 @@ Create an API key on the [Credentials page](https://docs.runpod.io/get-started/c
 # runpodctl (or: brew install runpod/runpodctl/runpodctl)
 curl -fsSL https://cli.runpod.net | sudo bash
 
-# Runpod SDK for Python 3.10 to 3.14, which includes the rp CLI
+# Runpod SDK for Python 3.11 to 3.14, which includes the rp CLI
 pip install runpod
 
 # Store your API key in ~/.runpod/config.toml

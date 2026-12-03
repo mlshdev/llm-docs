@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/paperspace.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/migrate/paperspace.mdx)
+> Pinned source for Runpod main: [migrate/paperspace.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/migrate/paperspace.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/paperspace
 
 # Migrate from Paperspace and DigitalOcean GPU to Runpod
@@ -193,7 +193,7 @@ runpodctl doctor
 
 On macOS you can use `brew install runpod/runpodctl/runpodctl` instead.
 
-Install the Runpod SDK if you'll migrate Workflows, write Serverless handlers, or call endpoints from Python. It requires Python 3.10 to 3.14 and includes the `rp` CLI.
+Install the Runpod SDK if you'll migrate Workflows, write Serverless handlers, or call endpoints from Python. It requires Python 3.11 to 3.14 and includes the `rp` CLI.
 
 ```bash
 pip install runpod

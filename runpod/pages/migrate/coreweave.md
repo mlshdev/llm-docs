@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/coreweave.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/migrate/coreweave.mdx)
+> Pinned source for Runpod main: [migrate/coreweave.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/migrate/coreweave.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/coreweave
 
 # Migrate from CoreWeave to Runpod
@@ -166,7 +166,7 @@ export RUNPOD_API_KEY="YOUR_API_KEY"
 runpodctl doctor
 ```
 
-`runpodctl` manages Pods, endpoints, templates, and volumes. The `runpod` package (2.x, Python 3.10 to 3.14) includes the worker SDK, the endpoint client, and the `rp` CLI. `rp login` stores the key in `~/.runpod/config.toml` if you prefer not to export it.
+`runpodctl` manages Pods, endpoints, templates, and volumes. The `runpod` package (2.x, Python 3.11 to 3.14) includes the worker SDK, the endpoint client, and the `rp` CLI. `rp login` stores the key in `~/.runpod/config.toml` if you prefer not to export it.
 
 If you manage infrastructure as code, install the [Terraform provider](https://docs.runpod.io/integrations/terraform/overview). If you work with a coding agent, connect the [MCP server](https://docs.runpod.io/get-started/mcp-servers).
 

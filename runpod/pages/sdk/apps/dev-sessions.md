@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdk/apps/dev-sessions.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/sdk/apps/dev-sessions.mdx)
+> Pinned source for Runpod main: [sdk/apps/dev-sessions.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/sdk/apps/dev-sessions.mdx)
 > Canonical documentation: https://docs.runpod.io/sdk/apps/dev-sessions
 
 # Dev sessions
@@ -38,7 +38,7 @@ The command exits with an error if the entrypoint fails, so you can use it as a 
 
 ## Python version
 
-In a dev session, and for task calls from your machine, the SDK sends your function's source code to the worker. The worker runs the same Python version as your machine so that syntax and language behavior match. Your local interpreter must be one of the supported versions: 3.10, 3.11, 3.12, 3.13, or 3.14. An unsupported version fails with an error before anything is provisioned.
+In a dev session, and for task calls from your machine, the SDK sends your function's source code to the worker. The worker runs the same Python version as your machine so that syntax and language behavior match. Your local interpreter must be Python 3.11, 3.12, 3.13, or 3.14. An unsupported version fails with an error before anything is provisioned.
 
 ## Write code that works in a session
 

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [flash/execution-model.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/flash/execution-model.mdx)
+> Pinned source for Runpod main: [flash/execution-model.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/flash/execution-model.mdx)
 > Canonical documentation: https://docs.runpod.io/flash/execution-model
 
 # Execution model

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdk/configuration/best-practices.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/sdk/configuration/best-practices.mdx)
+> Pinned source for Runpod main: [sdk/configuration/best-practices.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/sdk/configuration/best-practices.mdx)
 > Canonical documentation: https://docs.runpod.io/sdk/configuration/best-practices
 
 # Configuration best practices

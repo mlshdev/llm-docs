@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/serverless/get-a-serverless-endpoint-build.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/api-reference-v2/serverless/get-a-serverless-endpoint-build.mdx)
+> Pinned source for Runpod main: [api-reference-v2/serverless/get-a-serverless-endpoint-build.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/api-reference-v2/serverless/get-a-serverless-endpoint-build.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/serverless/get-a-serverless-endpoint-build
 
 # Get A Serverless Endpoint Build
@@ -30,7 +30,7 @@ no need to page through `GET /v2/serverless/{id}/builds` to reach it.
     - Schema (object)
       - `id` (required; string)
       - `status` (required; string; enum: `PENDING`, `BUILDING`, `UPLOADING`, `TESTING`, `COMPLETED`, `FAILED`, `CANCELLED`, `TEST_FAILED`): GitHub build lifecycle state. `COMPLETED`, `FAILED`, `CANCELLED`, and `TEST_FAILED` are terminal; `PENDING`, `BUILDING`, `UPLOADING`, and `TESTING` are live.
-      - `commitHash` (nullable): Short hash of the commit that triggered the build.
+      - `commitHash` (nullable): Full SHA of the commit that triggered the build.
       - `commitMessage` (nullable)
       - `branch` (nullable): Git branch the commit was pushed to.
       - `commitDate` (format: date-time; nullable): When the triggering commit was authored.
@@ -38,7 +38,7 @@ no need to page through `GET /v2/serverless/{id}/builds` to reach it.
       - `startedAt` (format: date-time; nullable): When the build started. Null while the build is still pending.
       - `completedAt` (format: date-time; nullable): When the build reached a terminal state. Null while the build is live.
       - `error` (nullable): Failure detail for `FAILED` / `TEST_FAILED` builds; null otherwise.
-    - Example `build`: `{"id":"build_abc123","status":"COMPLETED","commitHash":"abc1234","commitMessage":"bump model","branch":"main","commitDate":"2026-06-01T12:00:00Z","imageName":"registry.runpod.net/repo:abc1234","startedAt":"2026-06-01T12:00:05Z","completedAt":"2026-06-01T12:04:31Z","error":null}`
+    - Example `build`: `{"id":"build_abc123","status":"COMPLETED","commitHash":"9f2c1ab4e7d03b5a6c8e1f20d4a9b7c3e5f60812","commitMessage":"bump model","branch":"main","commitDate":"2026-06-01T12:00:00Z","imageName":"registry.runpod.net/repo:abc1234","startedAt":"2026-06-01T12:00:05Z","completedAt":"2026-06-01T12:04:31Z","error":null}`
 - `401`: Authentication failed because the bearer token is missing, malformed, expired, or invalid.
   - Media type: `application/problem+json`
     - Schema (object)

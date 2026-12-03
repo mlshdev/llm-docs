@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/pricing.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/serverless/pricing.mdx)
+> Pinned source for Runpod main: [serverless/pricing.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/serverless/pricing.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/pricing
 
 # Pricing
@@ -29,21 +29,21 @@ Your total cost includes compute time and storage:
 | **Container disk** | Worker storage (5-min intervals) | \~$0.10/GB/month                                             |
 | **Network volume** | Shared persistent storage        | $0.07/GB/month (< 1TB), $0.05/GB/month (> 1TB)               |
 
-### Compute cost breakdown
+> **Tip**
+>
+> For high-volume workloads with significant storage needs, use [network volumes](https://docs.runpod.io/storage/network-volumes) to share data across workers and reduce per-worker storage costs.
+
+## Compute cost breakdown
 
 Workers incur charges during three phases:
 
-1. **Cold start**: From when the worker starts until your handler is ready, mostly your handler loading models into GPU memory. Pulling the container image and downloading [cached models](https://docs.runpod.io/serverless/endpoints/model-caching) normally happen while the worker is scaled down and are not billed. Minimize with [FlashBoot](https://docs.runpod.io/serverless/endpoints/endpoint-configurations#flashboot) or [model caching](https://docs.runpod.io/serverless/endpoints/model-caching).
+1. **Cold start**: The time from when a worker starts running until it picks up a job. Workers are billed during this time, including while the handler loads a model into GPU memory. Pulling the container image and downloading a model through [model caching](https://docs.runpod.io/serverless/endpoints/model-caching) normally happen before the worker starts running and are not billed. If your handler downloads a model during cold start, for example by pulling weights from Hugging Face at startup, that download time is billed. Minimize with [FlashBoot](https://docs.runpod.io/serverless/endpoints/endpoint-configurations#flashboot) or [model caching](https://docs.runpod.io/serverless/endpoints/model-caching).
 
 2. **Execution time**: Processing requests. Set [execution timeouts](https://docs.runpod.io/serverless/endpoints/endpoint-configurations#execution-timeout) to prevent runaway jobs.
 
 3. **Waiting (idle timeout)**: After its last job, a worker keeps running and waits for new requests for up to the idle timeout (default: 5 seconds) before it scales down. Configure in [endpoint settings](https://docs.runpod.io/serverless/endpoints/endpoint-configurations#idle-timeout).
 
 A worker that has scaled down, shown as **Idle** in the console, is not billed. See [worker lifecycle](https://docs.runpod.io/serverless/workers/overview#worker-lifecycle).
-
-> **Tip**
->
-> For high-volume workloads with significant storage needs, use [network volumes](https://docs.runpod.io/storage/network-volumes) to share data across workers and reduce per-worker storage costs.
 
 ## Account limits
 

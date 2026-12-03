@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/azure.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/migrate/azure.mdx)
+> Pinned source for Runpod main: [migrate/azure.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/migrate/azure.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/azure
 
 # Migrate from Azure to Runpod
@@ -96,7 +96,7 @@ This guide is for teams that run GPU workloads on Microsoft Azure and want to ru
 - An Azure account with permission to read the resources you plan to move, and the [Azure CLI](https://learn.microsoft.com/cli/azure/install-azure-cli) with the `ml` and `containerapp` extensions if you use those services.
 - A [Runpod account](https://console.runpod.io) with credits and an [API key](https://docs.runpod.io/get-started/credentials).
 - Docker, to rebuild or retag images for `linux/amd64`.
-- Python 3.10 or later if you use the Runpod SDK.
+- Python 3.11 or later if you use the Runpod SDK.
 - [Terraform](https://developer.hashicorp.com/terraform/install) 1.6 or later if you manage infrastructure as code.
 
 ## Step 1: Take inventory of what you run on Azure

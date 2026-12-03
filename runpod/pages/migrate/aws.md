@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/aws.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/migrate/aws.mdx)
+> Pinned source for Runpod main: [migrate/aws.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/migrate/aws.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/aws
 
 # Migrate from AWS to Runpod
@@ -182,7 +182,7 @@ Create an account, add credits, and [create an API key](https://docs.runpod.io/g
 # runpodctl
 curl -fsSL https://cli.runpod.net | sudo bash
 
-# Runpod SDK (Python 3.10 to 3.14), which includes the rp CLI
+# Runpod SDK (Python 3.11 to 3.14), which includes the rp CLI
 pip install runpod
 
 # Authenticate both

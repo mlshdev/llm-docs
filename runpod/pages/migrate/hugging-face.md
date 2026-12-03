@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/hugging-face.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/migrate/hugging-face.mdx)
+> Pinned source for Runpod main: [migrate/hugging-face.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/migrate/hugging-face.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/hugging-face
 
 # Migrate from Hugging Face Inference Endpoints to Runpod
@@ -94,7 +94,7 @@ In the other direction, moving gives you a few things to build on: a request que
 - A Hugging Face access token with read access to every gated or private repo you serve.
 - A [Runpod account](https://docs.runpod.io/accounts-billing/manage-accounts) with credits and a [Runpod API key](https://docs.runpod.io/get-started/credentials).
 - Docker, if you're moving a custom handler or a custom container.
-- Python 3.10 to 3.14, if you use the Runpod SDK.
+- Python 3.11 to 3.14, if you use the Runpod SDK.
 
 ## Step 1: Take inventory of what you run on Hugging Face
 

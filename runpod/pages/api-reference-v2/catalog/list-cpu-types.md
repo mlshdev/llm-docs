@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/catalog/list-cpu-types.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/api-reference-v2/catalog/list-cpu-types.mdx)
+> Pinned source for Runpod main: [api-reference-v2/catalog/list-cpu-types.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/api-reference-v2/catalog/list-cpu-types.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/catalog/list-cpu-types
 
 # List Cpu Types
@@ -37,6 +37,7 @@ Returns available CPU flavors. Availability is included only when requested with
             - `min` (required; integer)
             - `max` (required; integer)
           - `ramGbPerVcpu` (required; number; format: float): GB of RAM allocated per vCPU. Multiply by the chosen vCPU count (within `vcpu.min`..`vcpu.max`) to get the total RAM for an instance of this flavor. May be fractional.
+          - `maxContainerDiskGbPerVcpu` (required; integer): Largest container disk in GB allowed per vCPU. Multiply by the chosen vCPU count (within `vcpu.min`..`vcpu.max`) to get the biggest container disk this flavor accepts, and raise the vCPU count to raise that ceiling. An endpoint listing several CPU configurations is held to the smallest of those products. Applies to every CPU workload — pods and serverless endpoints alike — on create and on update. Attaching a network volume does not lift it; network volume capacity is separate from container disk.
           - `price` (required; object)
             - `securePerVcpu` (required; number; format: float): Price for secure pods per vCPU. Multiply by the chosen vCPU count (within `vcpu.min`..`vcpu.max`) to get the total price.
             - `serverlessPerVcpu` (required; number; format: float): Price for serverless per vCPU. Multiply by the chosen vCPU count (within `vcpu.min`..`vcpu.max`) to get the total price.
@@ -46,7 +47,7 @@ Returns available CPU flavors. Availability is included only when requested with
               - `id` (required; string): Data center identifier.
               - `name` (required; string): Human-readable data center name.
               - `availability` (required; string; enum: `NONE`, `LOW`, `MEDIUM`, `HIGH`): Catalog stock availability level.
-    - Example `cpus`: `{"cpus":[{"id":"cpu3c-2-4","name":"Compute-Optimized","group":"Gen 3","vcpu":{"min":2,"max":32},"ramGbPerVcpu":2.5,"price":{"securePerVcpu":0.04,"serverlessPerVcpu":0.03},"availability":"MEDIUM","dataCenters":[{"id":"US-KS-2","name":"US Kansas 2","availability":"MEDIUM"}]}]}`
+    - Example `cpus`: `{"cpus":[{"id":"cpu3c-2-4","name":"Compute-Optimized","group":"Gen 3","vcpu":{"min":2,"max":32},"ramGbPerVcpu":2.5,"maxContainerDiskGbPerVcpu":10,"price":{"securePerVcpu":0.04,"serverlessPerVcpu":0.03},"availability":"MEDIUM","dataCenters":[{"id":"US-KS-2","name":"US Kansas 2","availability":"MEDIUM"}]}]}`
 - `401`: Authentication failed because the bearer token is missing, malformed, expired, or invalid.
   - Media type: `application/problem+json`
     - Schema (object)

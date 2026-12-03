@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdk/migrate-from-flash.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/sdk/migrate-from-flash.mdx)
+> Pinned source for Runpod main: [sdk/migrate-from-flash.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/sdk/migrate-from-flash.mdx)
 > Canonical documentation: https://docs.runpod.io/sdk/migrate-from-flash
 
 # Migrate from Flash to the Runpod SDK
@@ -44,7 +44,7 @@ Stay on Flash for now if your project relies on a pattern that doesn't work the 
 ## Requirements
 
 - An existing Flash project.
-- [Python 3.10 to 3.14](https://www.python.org/downloads/).
+- [Python 3.11 to 3.14](https://www.python.org/downloads/).
 - The `runpod` package, version 2.0 or later.
 - A [Runpod account](https://docs.runpod.io/accounts-billing/manage-accounts) with a verified email address.
 
@@ -74,7 +74,7 @@ If you already logged in with `flash login`, your saved credentials still work a
 | `pip install runpod-flash`     | `pip install runpod` |
 | `uv tool install runpod-flash` | `uv add runpod`      |
 | `flash login`                  | `rp login`           |
-| Python 3.10 to 3.13            | Python 3.10 to 3.14  |
+| Python 3.10 to 3.13            | Python 3.11 to 3.14  |
 
 ## Step 2: Update your CLI commands
 
@@ -264,7 +264,7 @@ These differences don't raise errors, so check them before you deploy:
 - **One volume per endpoint.** Lists of volumes across datacenters aren't supported.
 - **Volumes keep billing.** Undeploying an app doesn't delete the network volumes it created. Delete them separately when you no longer need them.
 - **New ignore file.** `.flashignore` is replaced by `.runpodignore`, and deployments also follow your project's `.gitignore` files. `.env` files, keys, and credential files are always left out. See [Ignore rules](https://docs.runpod.io/sdk/apps/deploy#ignore-rules).
-- **Python version must match in dev sessions.** Dev sessions and tasks send your function from your local Python, so your local interpreter must be 3.10 to 3.14. See [Dev sessions](https://docs.runpod.io/sdk/apps/dev-sessions#python-version).
+- **Python version must match in dev sessions.** Dev sessions and tasks send your function from your local Python, so your local interpreter must be 3.11 to 3.14. See [Dev sessions](https://docs.runpod.io/sdk/apps/dev-sessions#python-version).
 
 ## Step 5: Test, then deploy
 

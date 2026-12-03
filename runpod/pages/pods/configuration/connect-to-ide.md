@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [pods/configuration/connect-to-ide.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/pods/configuration/connect-to-ide.mdx)
+> Pinned source for Runpod main: [pods/configuration/connect-to-ide.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/pods/configuration/connect-to-ide.mdx)
 > Canonical documentation: https://docs.runpod.io/pods/configuration/connect-to-ide
 
 # Connect to a Pod with VSCode or Cursor
@@ -60,6 +60,8 @@ Before you can connect to a Pod, you'll need an SSH key that is paired with your
 > export PUBLIC_KEY="<the value you cat out locally>"
 > echo "$PUBLIC_KEY" >> ~/.ssh/authorized_keys
 > ```
+>
+> **Org Pods only:** This workaround does not apply to org Pods. Runpod removes keys added manually to `authorized_keys`. Add your key to [account settings](https://console.runpod.io/user/credentials) instead. Keys sync to running Pods within a minute.
 
 ## Step 3: Deploy a Pod
 
@@ -99,7 +101,7 @@ Next, you'll configure SSH access to your Pod using the Remote-SSH extension. Th
 
 3) Under **Direct TCP Ports**, look for a line similar to:
 
-   ```
+   ```text
    TCP port ->  69.48.159.6:25634 -> :22
    ```
 
@@ -118,7 +120,7 @@ Next, you'll configure SSH access to your Pod using the Remote-SSH extension. Th
 
 5) Add the following to the SSH config file:
 
-   ```
+   ```text
    Host POD_NAME
        HostName POD_IP
        User root
@@ -134,7 +136,7 @@ Next, you'll configure SSH access to your Pod using the Remote-SSH extension. Th
 
    So, for the example Pod, the SSH config file will look like:
 
-   ```
+   ```text
    Host my-pod
        HostName 69.48.159.6
        User root

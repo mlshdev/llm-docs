@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdk/apps/build-app.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/sdk/apps/build-app.mdx)
+> Pinned source for Runpod main: [sdk/apps/build-app.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/sdk/apps/build-app.mdx)
 > Canonical documentation: https://docs.runpod.io/sdk/apps/build-app
 
 # Build an app
@@ -19,7 +19,7 @@ This tutorial builds a small Runpod SDK app one resource at a time. You'll creat
 ## Requirements
 
 - A [Runpod account](https://www.runpod.io/console/signup) with credits.
-- Python 3.10 to 3.14 on your machine.
+- Python 3.11 to 3.14 on your machine.
 - The `runpod` package, version 2.0 or later. Install or upgrade it with `pip install --upgrade runpod`.
 - Credentials saved with `rp login`. See [Authenticate](https://docs.runpod.io/sdk/overview#authenticate).
 

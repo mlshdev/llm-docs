@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/serverless/create-a-serverless-endpoint.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/api-reference-v2/serverless/create-a-serverless-endpoint.mdx)
+> Pinned source for Runpod main: [api-reference-v2/serverless/create-a-serverless-endpoint.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/api-reference-v2/serverless/create-a-serverless-endpoint.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/serverless/create-a-serverless-endpoint
 
 # Create A Serverless Endpoint
@@ -75,7 +75,7 @@ rejected.
               - `items` (string)
             - `entrypoint` (array): Container ENTRYPOINT in exec form, overriding the image's own. Encoded into `args` field; supplying both is allowed only when they describe the same command. Send `[]` to clear, omit to leave unchanged.
               - `items` (string)
-            - `disk` (integer; minimum: `1`): Container disk in GB (ephemeral, wiped on restart)
+            - `disk` (integer; minimum: `1`): Container disk in GB (ephemeral, wiped on restart). On CPU, bounded by the selected vCPU count times `maxContainerDiskGbPerVcpu` from `GET /v2/catalog/cpus`; a larger value is a 400.
             - `env` (object): Environment variables as key-value pairs
               - `additional properties` (string)
             - `image` (string): Docker image reference
@@ -129,6 +129,9 @@ rejected.
           - `global` (array; maximum items: `1`)
             - `items` (object): A volume mounted on every worker, always at `/runpod-volume`. Custom paths are not supported yet.
               - `volumeId` (required; string): ID of a NetworkVolume (under `network`) or GlobalVolume (under `global`).
+          - `external` (array; maximum items: `1`): At most one external volume. Same rules as `global`: present replaces, `[]` detaches, omitted leaves it, and it cannot be on the endpoint together with a network or global volume.
+            - `items` (object): A volume mounted on every worker, always at `/runpod-volume`. Custom paths are not supported yet.
+              - `volumeId` (required; string): ID of a NetworkVolume (under `network`) or GlobalVolume (under `global`).
         - `templateId` (string; minimum length: `1`): ID of a serverless template to base this endpoint on. The template is resolved at create time into the same container settings you could otherwise spread into this body (image, args, disk, ports, env, registry); explicit body fields override the template's, except `env`, which is merged per key with body values winning. The template's allowedCudaVersions seeds `gpu.allowedCudaVersions` when the body omits it — but only for a GPU create, since a CPU endpoint has no gpu block to seed into, and not when the body sets `gpu.minCudaVersion`, since seeding a set beside a floor would manufacture the mutual-exclusion 400 from a valid request. Its pod-specific startSsh/startJupyter flags are ignored. Later template edits do not affect the endpoint. The template may be one of your own or a public catalog template — see `GET /v2/catalog/templates` (unknown or inaccessible ID → 404) — and must be a serverless template (→ 422).
         - `timeout` (integer; default: `300000`)
         - `workers` (object)
@@ -160,7 +163,7 @@ rejected.
                 - `items` (string)
               - `entrypoint` (array): Container ENTRYPOINT in exec form, overriding the image's own. Encoded into `args` field; supplying both is allowed only when they describe the same command. Send `[]` to clear, omit to leave unchanged.
                 - `items` (string)
-              - `disk` (integer; minimum: `1`): Container disk in GB (ephemeral, wiped on restart)
+              - `disk` (integer; minimum: `1`): Container disk in GB (ephemeral, wiped on restart). On CPU, bounded by the selected vCPU count times `maxContainerDiskGbPerVcpu` from `GET /v2/catalog/cpus`; a larger value is a 400.
               - `env` (object): Environment variables as key-value pairs
                 - `additional properties` (string)
               - `image` (string): Docker image reference
@@ -245,13 +248,16 @@ rejected.
             - `global` (required; array)
               - `items` (object): A volume mounted on every worker, always at `/runpod-volume`. Custom paths are not supported yet.
                 - `volumeId` (required; string): ID of a NetworkVolume (under `network`) or GlobalVolume (under `global`).
+            - `external` (required; array)
+              - `items` (object): A volume mounted on every worker, always at `/runpod-volume`. Custom paths are not supported yet.
+                - `volumeId` (required; string): ID of a NetworkVolume (under `network`) or GlobalVolume (under `global`).
           - `timeout` (required; integer): Per-request execution timeout in milliseconds
           - `flashboot` (required; string; enum: `OFF`, `FLASHBOOT`, `PRIORITY_FLASHBOOT`): FlashBoot cold-start acceleration mode. - `OFF` — disabled - `FLASHBOOT` — enabled - `PRIORITY_FLASHBOOT` — enabled with priority capacity
           - `createdAt` (required; string; format: date-time)
           - `userId` (nullable): ID of the account the endpoint is stamped to. This is its creator, unless the endpoint was migrated from a team. Omitted when unknown.
           - `version` (nullable): The endpoint's current worker configuration version. To see whether a worker runs an older configuration, use its `isStale`: comparing versions directly can disagree on legacy endpoints (version 1). It changes on edits that roll out new workers (image, template, compute, volumes, CUDA versions, data centers) and not on scaling, worker count or timeout edits. Omitted when unknown.
-    - Example `endpoint`: `{"id":"4m7x2k9q","name":"image-generator","type":"QUEUE","requestUrls":{"run":"https://api.runpod.ai/v2/4m7x2k9q/run","runSync":"https://api.runpod.ai/v2/4m7x2k9q/runsync","status":"https://api.runpod.ai/v2/4m7x2k9q/status/{job_id}","stream":"https://api.runpod.ai/v2/4m7x2k9q/stream/{job_id}","cancel":"https://api.runpod.ai/v2/4m7x2k9q/cancel/{job_id}","retry":"https://api.runpod.ai/v2/4m7x2k9q/retry/{job_id}","purgeQueue":"https://api.runpod.ai/v2/4m7x2k9q/purge-queue","health":"https://api.runpod.ai/v2/4m7x2k9q/health"},"image":"runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404","args":"","disk":20,"ports":["8000/http"],"env":{"MODEL_NAME":"sdxl"},"registry":null,"gpu":{"pools":["ADA_24"],"count":1,"allowedCudaVersions":[],"minCudaVersion":null},"workers":{"min":0,"max":5,"idleTimeout":5,"initTimeout":null},"scaling":{"type":"QUEUE_DELAY","queueDelay":4},"dataCenterIds":["US-KS-2"],"networkVolumes":["2q9m7x4c"],"mounts":{"network":[{"volumeId":"2q9m7x4c"}],"global":[]},"timeout":300000,"flashboot":"OFF","createdAt":"2026-06-01T12:00:00Z"}`
-    - Example `cpuEndpoint`: `{"id":"7c3v1n8p","name":"cpu-inference","type":"QUEUE","requestUrls":{"run":"https://api.runpod.ai/v2/7c3v1n8p/run","runSync":"https://api.runpod.ai/v2/7c3v1n8p/runsync","status":"https://api.runpod.ai/v2/7c3v1n8p/status/{job_id}","stream":"https://api.runpod.ai/v2/7c3v1n8p/stream/{job_id}","cancel":"https://api.runpod.ai/v2/7c3v1n8p/cancel/{job_id}","retry":"https://api.runpod.ai/v2/7c3v1n8p/retry/{job_id}","purgeQueue":"https://api.runpod.ai/v2/7c3v1n8p/purge-queue","health":"https://api.runpod.ai/v2/7c3v1n8p/health"},"image":"python:3.11-slim","args":"","disk":20,"ports":[],"env":{},"registry":null,"cpu":[{"id":"cpu5c","vcpuCount":4,"memory":16},{"id":"cpu5g","vcpuCount":8,"memory":16}],"workers":{"min":0,"max":3,"idleTimeout":10,"initTimeout":null},"scaling":{"type":"QUEUE_DELAY","queueDelay":4},"dataCenterIds":[],"networkVolumes":[],"mounts":{"network":[],"global":[]},"timeout":300000,"flashboot":"OFF","createdAt":"2026-06-01T12:00:00Z"}`
+    - Example `endpoint`: `{"id":"4m7x2k9q","name":"image-generator","type":"QUEUE","requestUrls":{"run":"https://api.runpod.ai/v2/4m7x2k9q/run","runSync":"https://api.runpod.ai/v2/4m7x2k9q/runsync","status":"https://api.runpod.ai/v2/4m7x2k9q/status/{job_id}","stream":"https://api.runpod.ai/v2/4m7x2k9q/stream/{job_id}","cancel":"https://api.runpod.ai/v2/4m7x2k9q/cancel/{job_id}","retry":"https://api.runpod.ai/v2/4m7x2k9q/retry/{job_id}","purgeQueue":"https://api.runpod.ai/v2/4m7x2k9q/purge-queue","health":"https://api.runpod.ai/v2/4m7x2k9q/health"},"image":"runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404","args":"","disk":20,"ports":["8000/http"],"env":{"MODEL_NAME":"sdxl"},"registry":null,"gpu":{"pools":["ADA_24"],"count":1,"allowedCudaVersions":[],"minCudaVersion":null},"workers":{"min":0,"max":5,"idleTimeout":5,"initTimeout":null},"scaling":{"type":"QUEUE_DELAY","queueDelay":4},"dataCenterIds":["US-KS-2"],"networkVolumes":["2q9m7x4c"],"mounts":{"network":[{"volumeId":"2q9m7x4c"}],"global":[],"external":[]},"timeout":300000,"flashboot":"OFF","createdAt":"2026-06-01T12:00:00Z"}`
+    - Example `cpuEndpoint`: `{"id":"7c3v1n8p","name":"cpu-inference","type":"QUEUE","requestUrls":{"run":"https://api.runpod.ai/v2/7c3v1n8p/run","runSync":"https://api.runpod.ai/v2/7c3v1n8p/runsync","status":"https://api.runpod.ai/v2/7c3v1n8p/status/{job_id}","stream":"https://api.runpod.ai/v2/7c3v1n8p/stream/{job_id}","cancel":"https://api.runpod.ai/v2/7c3v1n8p/cancel/{job_id}","retry":"https://api.runpod.ai/v2/7c3v1n8p/retry/{job_id}","purgeQueue":"https://api.runpod.ai/v2/7c3v1n8p/purge-queue","health":"https://api.runpod.ai/v2/7c3v1n8p/health"},"image":"python:3.11-slim","args":"","disk":20,"ports":[],"env":{},"registry":null,"cpu":[{"id":"cpu5c","vcpuCount":4,"memory":16},{"id":"cpu5g","vcpuCount":8,"memory":16}],"workers":{"min":0,"max":3,"idleTimeout":10,"initTimeout":null},"scaling":{"type":"QUEUE_DELAY","queueDelay":4},"dataCenterIds":[],"networkVolumes":[],"mounts":{"network":[],"global":[],"external":[]},"timeout":300000,"flashboot":"OFF","createdAt":"2026-06-01T12:00:00Z"}`
 - `400`: The request could not be processed because it is malformed or conflicts with request rules.
   - Header `RateLimit` (string): Live quota state for the caller, per the IETF ratelimit-headers draft.
   - Header `RateLimit-Policy` (string): The quota policy behind `RateLimit`, per the IETF ratelimit-headers draft.

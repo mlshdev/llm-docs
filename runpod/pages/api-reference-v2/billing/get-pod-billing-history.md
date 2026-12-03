@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/billing/get-pod-billing-history.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/api-reference-v2/billing/get-pod-billing-history.mdx)
+> Pinned source for Runpod main: [api-reference-v2/billing/get-pod-billing-history.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/api-reference-v2/billing/get-pod-billing-history.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/billing/get-pod-billing-history
 
 # Get Pod Billing History
@@ -9,7 +9,7 @@ Retrieve time-bucketed billing details for one or all Runpod Pods, including GPU
 
 **Get pod billing history**
 
-Returns pod-only billing detail for the authenticated user, split into time buckets by startTime/endTime with bucketSize or by lastN recent buckets. Use podId to narrow the response to one GPU or CPU pod; without it, records are emitted per pod per bucket. Each record includes podId, GPU, CPU, disk, and total amounts, while metadata echoes the resolved query and totals across the pod records. Use listBilling when you need aggregate spend across every billable resource family.
+Returns pod-only billing detail for the authenticated user, split into time buckets by startTime/endTime with bucketSize or by lastN recent buckets. Use podId to narrow the response to one GPU or CPU pod; without it, records are emitted per pod per bucket; gpuTypeId narrows it to one GPU type. Each record includes podId, GPU, CPU, disk, and total amounts, plus the time and disk size billed, while metadata echoes the resolved query and totals across the pod records. Use listBilling when you need aggregate spend across every billable resource family.
 
 **Authentication:** `bearerAuth`
 
@@ -24,6 +24,8 @@ Returns pod-only billing detail for the authenticated user, split into time buck
   - Example: `30`
 - `podId` (query; string): Filter to a specific pod (GPU or CPU).
   - Example: `pod_abc123`
+- `gpuTypeId` (query; string): Filter to spend on one GPU type, as returned by GET /v2/catalog/gpus. CPU pods and CPU serverless workers have no GPU type, so their spend is left out when this is set.
+  - Example: `NVIDIA GeForce RTX 4090`
 
 **Responses**
 
@@ -45,6 +47,8 @@ Returns pod-only billing detail for the authenticated user, split into time buck
               - `diskAmount` (required; number; format: double): Pod disk cost in USD for the bucket.
             - `variant 3` (object)
               - `podId` (required; string): The pod this record bills. When the podId filter is set every record carries that id; otherwise one record is emitted per pod per bucket.
+              - `timeBilledMs` (required; integer; format: int64; minimum: `0`): Compute time billed for the pod in the bucket, in milliseconds.
+              - `diskSpaceBilledGb` (required; integer; minimum: `0`): Largest container disk size billed for the pod in the bucket, in GB; the pod volume is not included. A size, not usage: it does not grow with the length of the bucket.
       - `metadata` (required; object)
         - `query` (required)
           - allOf:
@@ -57,6 +61,7 @@ Returns pod-only billing detail for the authenticated user, split into time buck
                   - `bucketSize` (required; string; enum: `hour`, `day`, `week`, `month`, `year`; default: `day`): Length of each billing time bucket.
             - `variant 2` (object)
               - `podId` (nullable): The podId filter applied, if any.
+              - `gpuTypeId` (nullable): The gpuTypeId filter applied, if any.
         - `recordCount` (required; integer): Number of records returned (buckets times distinct pods).
         - `uniquePodCount` (required; integer): Number of distinct pods the records span.
         - `totals` (required; object): Pod cost components covering both GPU and CPU pods. Backs a record's amounts and the metadata totals.
@@ -64,7 +69,7 @@ Returns pod-only billing detail for the authenticated user, split into time buck
           - `gpuAmount` (required; number; format: double): GPU pod compute cost in USD for the bucket.
           - `cpuAmount` (required; number; format: double): CPU pod compute cost in USD for the bucket.
           - `diskAmount` (required; number; format: double): Pod disk cost in USD for the bucket.
-    - Example `podBilling`: `{"records":[{"startTime":"2026-06-01T00:00:00Z","endTime":"2026-06-02T00:00:00Z","podId":"7h9k2m4n6p","totalAmount":12.34,"gpuAmount":11.1,"cpuAmount":0,"diskAmount":1.24}],"metadata":{"query":{"startTime":"2026-06-01T00:00:00Z","endTime":"2026-06-02T00:00:00Z","bucketSize":"day","podId":"7h9k2m4n6p"},"recordCount":1,"totals":{"totalAmount":12.34,"gpuAmount":11.1,"cpuAmount":0,"diskAmount":1.24},"uniquePodCount":1}}`
+    - Example `podBilling`: `{"records":[{"startTime":"2026-06-01T00:00:00Z","endTime":"2026-06-02T00:00:00Z","podId":"7h9k2m4n6p","totalAmount":12.34,"gpuAmount":11.1,"cpuAmount":0,"diskAmount":1.24,"timeBilledMs":43200000,"diskSpaceBilledGb":50}],"metadata":{"query":{"startTime":"2026-06-01T00:00:00Z","endTime":"2026-06-02T00:00:00Z","bucketSize":"day","podId":"7h9k2m4n6p"},"recordCount":1,"totals":{"totalAmount":12.34,"gpuAmount":11.1,"cpuAmount":0,"diskAmount":1.24},"uniquePodCount":1}}`
 - `401`: Authentication failed because the bearer token is missing, malformed, expired, or invalid.
   - Media type: `application/problem+json`
     - Schema (object)

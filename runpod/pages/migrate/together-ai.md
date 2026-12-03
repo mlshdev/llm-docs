@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/together-ai.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/migrate/together-ai.mdx)
+> Pinned source for Runpod main: [migrate/together-ai.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/migrate/together-ai.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/together-ai
 
 # Migrate from Together AI to Runpod
@@ -174,7 +174,7 @@ Install `runpodctl` to create and manage resources from your terminal, and the R
 curl -fsSL https://cli.runpod.net | sudo bash
 runpodctl doctor
 
-# Runpod SDK 2.x for Python 3.10 to 3.14, which includes the rp CLI
+# Runpod SDK 2.x for Python 3.11 to 3.14, which includes the rp CLI
 pip install runpod
 ```
 

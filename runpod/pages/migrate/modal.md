@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/modal.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/migrate/modal.mdx)
+> Pinned source for Runpod main: [migrate/modal.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/migrate/modal.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/modal
 
 # Migrate from Modal to Runpod
@@ -94,7 +94,7 @@ Runpod has features without a Modal counterpart that affect how you design the p
 
 - A Modal workspace you can read with the `modal` CLI (`modal token info` shows the active token).
 - A [Runpod account](https://docs.runpod.io/accounts-billing/manage-accounts) with a funded balance.
-- Python 3.10 to 3.14 on your machine. Dev sessions and tasks run your code on the same Python version as your local interpreter.
+- Python 3.11 to 3.14 on your machine. Dev sessions and tasks run your code on the same Python version as your local interpreter.
 - Docker, only if you use the custom image path.
 - The AWS CLI, only if you copy data with the S3-compatible API.
 

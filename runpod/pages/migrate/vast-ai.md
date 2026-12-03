@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/vast-ai.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/migrate/vast-ai.mdx)
+> Pinned source for Runpod main: [migrate/vast-ai.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/migrate/vast-ai.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/vast-ai
 
 # Migrate from Vast.ai to Runpod
@@ -172,7 +172,7 @@ curl -fsSL https://cli.runpod.net | sudo bash      # or: brew install runpod/run
 export RUNPOD_API_KEY=YOUR_API_KEY
 runpodctl doctor
 
-# Python SDK 2.x (Python 3.10 to 3.14), which includes the rp CLI
+# Python SDK 2.x (Python 3.11 to 3.14), which includes the rp CLI
 pip install runpod
 rp login
 

@@ -1,9 +1,21 @@
-> Pinned source for Runpod main: [release-notes.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/release-notes.mdx)
+> Pinned source for Runpod main: [release-notes.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/release-notes.mdx)
 > Canonical documentation: https://docs.runpod.io/release-notes
 
 # Product updates
 
 New features, fixes, and improvements for the Runpod platform. Review setup, configuration, workflows, and usage guidance in the Runpod documentation.
+
+**December 3, 2026**
+
+\*\*\*\* [Runpod Python SDK requires Python 3.11](https://docs.runpod.io/serverless/sdks) `runpod` 2.5.0 drops support for Python 3.10, which reached end of life in October 2026. On Python 3.10, pip keeps installing the last release that supports it. If your image pins `runpod` 2.5.0 or later, the install fails, and a Serverless worker that installs the SDK at startup stays initializing. Move your worker images and local environments to Python 3.11 or later. See [Worker stays initializing after the SDK install fails](https://docs.runpod.io/serverless/troubleshooting#worker-stays-initializing-after-the-sdk-install-fails).
+
+**December 2, 2026**
+
+\*\*\*\* [External volumes (Beta)](https://docs.runpod.io/storage/external-volumes) You can now mount an S3-compatible bucket you already own on Pods and Serverless endpoints in any Secure Cloud data center, without copying your data or paying a Runpod storage fee. External volumes work with Amazon S3, Google Cloud Storage, and other S3-compatible providers, and are available to organizations on the Enterprise plan.
+
+**November 30, 2026**
+
+\*\*\*\* [SSH keys for org Pods sync from account settings](https://docs.runpod.io/pods/configuration/use-ssh) SSH keys on org Pods now come only from the keys saved in your account settings. Keys added any other way, including a `PUBLIC_KEY` environment variable, keys added manually to `authorized_keys`, or keys built into the image, are removed unless the same key is also saved in account settings. To keep SSH access, save your keys in account settings. Changes propagate to running Pods within a minute, without a restart. Personal and team Pods are not affected.
 
 **November 18, 2026**
 

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdk/quickstart.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/sdk/quickstart.mdx)
+> Pinned source for Runpod main: [sdk/quickstart.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/sdk/quickstart.mdx)
 > Canonical documentation: https://docs.runpod.io/sdk/quickstart
 
 # Get started with the Runpod SDK
@@ -10,7 +10,7 @@ This quickstart takes you from installing the Runpod SDK to running a function o
 ## Requirements
 
 - A [Runpod account](https://docs.runpod.io/accounts-billing/manage-accounts) with a verified email address.
-- [Python 3.10 to 3.14](https://www.python.org/downloads/).
+- [Python 3.11 to 3.14](https://www.python.org/downloads/).
 
 ## Step 1: Install the SDK
 

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/endpoints/endpoint-configurations.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/serverless/endpoints/endpoint-configurations.mdx)
+> Pinned source for Runpod main: [serverless/endpoints/endpoint-configurations.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/serverless/endpoints/endpoint-configurations.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/endpoints/endpoint-configurations
 
 # Endpoint settings
@@ -103,7 +103,9 @@ Once an endpoint has been scaled down this way, it stays at its reduced max work
 
 ### Initialization timeout
 
-Initialization timeout in the endpoint configuration sets how long, in seconds, a worker can take to initialize before Runpod stops it. The default is 420 seconds. Range: 60 to 14400 seconds. Workers are billed while they initialize. The timeout runs from when Runpod starts the worker until the worker first reports that it is ready. This includes pulling the image and downloading the model, so set a higher value for large images and models.
+Initialization timeout sets how long, in seconds, a worker can take to initialize before Runpod stops it. The default is 420 seconds. Range: 60 to 14400 seconds.
+
+The timeout starts when the worker moves to Running and ends when it reports ready. If your worker downloads a model during cold start, that download counts toward the timeout, so set a higher value for large models. For what's billed during cold start, see [Compute cost breakdown](https://docs.runpod.io/serverless/pricing#compute-cost-breakdown).
 
 With the REST API, set `workers.initTimeout` in seconds when you [create](https://docs.runpod.io/api-reference-v2/serverless/create-a-serverless-endpoint) or [update](https://docs.runpod.io/api-reference-v2/serverless/update-a-serverless-endpoint) an endpoint. Sending `null` on update clears the setting, and the worker falls back to `RUNPOD_INIT_TIMEOUT`, then 420 seconds.
 

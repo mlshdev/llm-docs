@@ -87,10 +87,10 @@
     "ffmpeg": {
       "tag": "master",
       "branch": "master",
-      "sourceCommit": "a2c031c45024609d4f28c94a5dd6cd8fd6139221",
-      "sourceCommittedAt": "2026-11-25T14:04:39Z",
-      "observedCommit": "a2c031c45024609d4f28c94a5dd6cd8fd6139221",
-      "documentationDigest": "a791075da534614c4af9f9daa0723feb0b10d5badb808bf5314f33aef81147b7"
+      "sourceCommit": "58a29a16afdec9ac4d3ad4f35e3efc64029d6d6a",
+      "sourceCommittedAt": "2026-12-01T21:02:29Z",
+      "observedCommit": "58a29a16afdec9ac4d3ad4f35e3efc64029d6d6a",
+      "documentationDigest": "bbaf4acb32c25b95db2ff156db7307e5fcbe44b3880424651d1dc325b7b55df1"
     },
     "yt-dlp": {
       "tag": "2026.11.23",
@@ -103,7 +103,7 @@
       "branch": "master",
       "sourceCommit": "de722ab1bc957fd2e648bc2404b9155db69c617f",
       "sourceCommittedAt": "2026-11-10T19:05:53Z",
-      "observedCommit": "21ec6283bd8708c3a8c732a6e3d2bcc232957bba",
+      "observedCommit": "44427d4a87d6d3d78170cc57b713df1766f08cba",
       "documentationDigest": "fadf4da8a949da4ad04cc1aadb2569b220025b22b61331ea2784ba649c737f20"
     },
     "bun": {
@@ -134,16 +134,16 @@
       "branch": "main",
       "sourceCommit": "e78a2b9006f2d4d2f0b500677ea161578d064017",
       "sourceCommittedAt": "2026-12-01T23:03:35Z",
-      "observedCommit": "e78a2b9006f2d4d2f0b500677ea161578d064017",
+      "observedCommit": "1ea3df9a4edc31a34db34ac4d4b25a4eaeea25a2",
       "documentationDigest": "4ca80fcda4991033de4bebf5270fdfa51498d4a8b1fe2756fb4dffeb99dcbce4"
     },
     "runpod": {
       "tag": "main",
       "branch": "main",
-      "sourceCommit": "c6d8f2ead180b13ceba693e891541fb675469728",
-      "sourceCommittedAt": "2026-12-01T20:42:07Z",
-      "observedCommit": "c6d8f2ead180b13ceba693e891541fb675469728",
-      "documentationDigest": "64e14ed68b1aa3d28cdfcc2fe666cadb0547616501bb7a67f2afaf19129df05e"
+      "sourceCommit": "8387a3b08e1e14be6679695aea02c607eee0744c",
+      "sourceCommittedAt": "2026-12-03T14:37:14Z",
+      "observedCommit": "8387a3b08e1e14be6679695aea02c607eee0744c",
+      "documentationDigest": "3840218c2a55b019a9a57834fd3f42bb15d39817a7d2314fc0d9f73dca0f2df2"
     },
     "discord-py-self": {
       "tag": "v2.1.0",

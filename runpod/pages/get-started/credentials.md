@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [get-started/credentials.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/get-started/credentials.mdx)
+> Pinned source for Runpod main: [get-started/credentials.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/get-started/credentials.mdx)
 > Canonical documentation: https://docs.runpod.io/get-started/credentials
 
 # Manage credentials

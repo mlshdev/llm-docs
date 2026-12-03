@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [community-solutions/comfyui-to-api/overview.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/community-solutions/comfyui-to-api/overview.mdx)
+> Pinned source for Runpod main: [community-solutions/comfyui-to-api/overview.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/community-solutions/comfyui-to-api/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/community-solutions/comfyui-to-api/overview
 
 # ComfyUI-to-API

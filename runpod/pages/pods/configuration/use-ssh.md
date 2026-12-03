@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [pods/configuration/use-ssh.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/pods/configuration/use-ssh.mdx)
+> Pinned source for Runpod main: [pods/configuration/use-ssh.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/pods/configuration/use-ssh.mdx)
 > Canonical documentation: https://docs.runpod.io/pods/configuration/use-ssh
 
 # Connect to a Pod with SSH
@@ -24,6 +24,10 @@ Before connecting, [add your SSH public key to the Credentials page](https://doc
 ### Override your public key for a specific Pod
 
 Runpod will attempt to automatically inject the public SSH keys added in your account settings for authentication when connecting using the [basic terminal method](#basic-ssh-with-key-authentication). If you prefer to use a different public key for a specific Pod, you can override the default by setting the `SSH_PUBLIC_KEY` [environment variable](https://docs.runpod.io/pods/templates/environment-variables) for that Pod.
+
+> **Warning**
+>
+> **Org Pods only:** SSH keys on org Pods are managed exclusively through [account settings](https://console.runpod.io/user/credentials). Runpod removes the `SSH_PUBLIC_KEY` environment variable, keys added manually to `authorized_keys`, and keys built into the image. Keys saved in account settings sync to running Pods within a minute.
 
 ## Basic SSH with key authentication
 
@@ -61,6 +65,10 @@ chmod 600 authorized_keys; \
 service ssh start; \
 sleep infinity'
 ```
+
+> **Note**
+>
+> **Org Pods only:** Runpod does not inject `$PUBLIC_KEY` and removes keys written directly to `authorized_keys`. Add your SSH key to [account settings](https://console.runpod.io/user/credentials) instead. Keys sync to running Pods within a minute.
 
 Once you're sure that the SSH daemon is running, you can connect to your Pod by following these steps:
 

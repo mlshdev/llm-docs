@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdk/overview.mdx](https://github.com/runpod/docs/blob/c6d8f2ead180b13ceba693e891541fb675469728/sdk/overview.mdx)
+> Pinned source for Runpod main: [sdk/overview.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/sdk/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/sdk/overview
 
 # Runpod Python SDK
@@ -42,7 +42,7 @@ Run the file with `rp flash dev main.py`. The `hello` function runs on a Runpod 
 
 ## Install
 
-The SDK requires Python 3.10 to 3.14, and the features on this page require `runpod` 2.0 or later.
+The SDK requires Python 3.11 to 3.14, and the features on this page require `runpod` 2.0 or later.
 
 ```bash
 pip install runpod
