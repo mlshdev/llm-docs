@@ -1,6 +1,6 @@
 # Vast.ai main
 
-> Documentation generated from the latest `main` branch commit of [vast-ai/docs](https://github.com/vast-ai/docs) and pinned to immutable source commit `e78a2b9006f2d4d2f0b500677ea161578d064017`.
+> Documentation generated from the latest `main` branch commit of [vast-ai/docs](https://github.com/vast-ai/docs) and pinned to immutable source commit `67ccc9bf1465cfcfd1cb34e0138699894820a844`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for Vast.ai main.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -142,7 +142,7 @@
 - [vastai show env-vars](pages/cli/reference/show-env-vars.md): Show user environment variables (868 bytes)
 - [vastai update env-var](pages/cli/reference/update-env-var.md): Update an existing user environment variable (961 bytes)
 - [vastai show user](pages/cli/reference/show-user.md): Get current user data (955 bytes)
-- [vastai set user](pages/cli/reference/set-user.md): Update user data from json file (1630 bytes)
+- [vastai set user](pages/cli/reference/set-user.md): Update user data from json file (1589 bytes)
 - [vastai create subaccount](pages/cli/reference/create-subaccount.md): Create a subaccount (1377 bytes)
 - [vastai show subaccounts](pages/cli/reference/show-subaccounts.md): Get current subaccounts (865 bytes)
 - [vastai show connections](pages/cli/reference/show-connections.md): Display user's cloud connections (792 bytes)

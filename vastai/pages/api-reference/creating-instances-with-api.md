@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/creating-instances-with-api.mdx](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/api-reference/creating-instances-with-api.mdx)
+> Pinned source for Vast.ai main: [api-reference/creating-instances-with-api.mdx](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/api-reference/creating-instances-with-api.mdx)
 > Canonical documentation: https://docs.vast.ai/api-reference/creating-instances-with-api
 
 # Creating Instances with the API

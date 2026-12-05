@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [runpodctl/overview.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/runpodctl/overview.mdx)
+> Pinned source for Runpod main: [runpodctl/overview.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/runpodctl/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/runpodctl/overview
 
 # Overview
@@ -272,14 +272,23 @@ Parsers should tolerate non-JSON error output from those commands.
 
 ### API environment variables
 
-| Variable             | Default                         | Description                                                                                                                                                            |
-| -------------------- | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `RUNPOD_API_KEY`     | —                               | API key. Also settable via `runpodctl doctor` or `~/.runpod/config.toml`.                                                                                              |
-| `RUNPOD_API_URL`     | `https://api.runpod.io/v2`      | REST control plane (config key `restApiUrl`).                                                                                                                          |
-| `RUNPOD_GRAPHQL_URL` | `https://api.runpod.io/graphql` | GraphQL control plane (config key `apiUrl`).                                                                                                                           |
-| `RUNPOD_INVOKE_URL`  | `https://api.runpod.ai/v2`      | Base URL for the Serverless invoke URLs reported by `serverless create/get/list/update` and the calls made by `serverless run/status/health` (config key `invokeUrl`). |
+| Variable                    | Default                         | Description                                                                                                                                                            |
+| --------------------------- | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `RUNPOD_API_KEY`            | —                               | API key. Also settable via `runpodctl doctor` or `~/.runpod/config.toml`.                                                                                              |
+| `RUNPOD_API_URL`            | `https://api.runpod.io/v2`      | REST control plane (config key `restApiUrl`).                                                                                                                          |
+| `RUNPOD_GRAPHQL_URL`        | `https://api.runpod.io/graphql` | GraphQL control plane (config key `apiUrl`).                                                                                                                           |
+| `RUNPOD_INVOKE_URL`         | `https://api.runpod.ai/v2`      | Base URL for the Serverless invoke URLs reported by `serverless create/get/list/update` and the calls made by `serverless run/status/health` (config key `invokeUrl`). |
+| `RUNPOD_ALLOW_INSECURE_API` | —                               | Set to `1` or `true` to send API requests to a non-loopback `http://` URL, the same as the global `--insecure` flag.                                                   |
 
 Invoke is a separate service from the control plane. Pointing `RUNPOD_API_URL` or `RUNPOD_GRAPHQL_URL` at a non-production host does not move the invoke URLs; override `RUNPOD_INVOKE_URL` explicitly when you need that.
+
+runpodctl sends your API key only over HTTPS or to a loopback host (`localhost`, `127.0.0.0/8`, or `::1`), such as a local development stack. If an API URL uses plain `http://` with any other host, the command fails before it connects, so the key never travels unencrypted. runpodctl also doesn't follow redirects on requests that carry the key. To allow a plain `http://` URL anyway, pass `--insecure` or set `RUNPOD_ALLOW_INSECURE_API=1`:
+
+```bash
+RUNPOD_GRAPHQL_URL=http://dev-api.example.com/graphql runpodctl model list --insecure
+```
+
+The same opt-in applies to the presigned upload URLs that `model add` receives, which must otherwise use HTTPS. Plain `http://` upload URLs are also accepted when `RUNPOD_GRAPHQL_URL` points at a loopback host.
 
 ## Shell completion
 

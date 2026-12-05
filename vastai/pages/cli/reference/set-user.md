@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [cli/reference/set-user.mdx](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/cli/reference/set-user.mdx)
+> Pinned source for Vast.ai main: [cli/reference/set-user.mdx](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/cli/reference/set-user.mdx)
 > Canonical documentation: https://docs.vast.ai/cli/reference/set-user
 
 # vastai set user
@@ -21,7 +21,6 @@ file path for params in json format
 
 | Field                       | Type   |
 | --------------------------- | ------ |
-| `ssh_key`                   | string |
 | `paypal_email`              | string |
 | `wise_email`                | string |
 | `email`                     | string |

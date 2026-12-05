@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [references/graphql-spec.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/references/graphql-spec.mdx)
+> Pinned source for Runpod main: [references/graphql-spec.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/references/graphql-spec.mdx)
 > Canonical documentation: https://docs.runpod.io/references/graphql-spec
 
 # GraphQL Spec

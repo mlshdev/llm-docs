@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdk/apps/deploy.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/sdk/apps/deploy.mdx)
+> Pinned source for Runpod main: [sdk/apps/deploy.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/sdk/apps/deploy.mdx)
 > Canonical documentation: https://docs.runpod.io/sdk/apps/deploy
 
 # Deploy an app
@@ -92,9 +92,37 @@ Because Runpod sets these credentials, your resources can't use some environment
 
 You can also call a deployed queue endpoint by ID with the [endpoint client](https://docs.runpod.io/sdk/overview#endpoint-client), or send HTTP requests to it directly. See [Send API requests](https://docs.runpod.io/serverless/endpoints/send-requests).
 
+## If a deployment fails
+
+A deployment that fails partway through doesn't leave your environment half updated. After it uploads the build, `rp flash deploy` saves the current settings of every endpoint it's about to update. If activating the build or deploying an endpoint fails after that, the command rolls back what it already changed and then stops:
+
+- It restores the environment's previous build.
+- It restores updated endpoints to their saved settings.
+- It deletes endpoints it created during this run.
+- If the run created the environment, it deletes the environment.
+
+The output names the step that failed and the error, for example:
+
+```text
+Error: Couldn't deploy 'transcribe': quota exceeded
+Best-effort rollback completed.
+```
+
+Pressing Ctrl-C during the deployment also rolls back. Let the rollback finish: pressing Ctrl-C again stops it, and the command lists what it restored before it stopped.
+
+Network volumes and global volumes that the run created aren't deleted, because they may hold data that other resources share. The output lists them under `New storage retained:`. Check them in the Runpod console and delete only the ones you don't use, because they keep incurring storage charges.
+
+A rollback can be incomplete if one of its steps fails or another deployment changed the environment in the meantime. The output then shows `Rollback incomplete:` and lists each endpoint or build it couldn't restore. Inspect the environment and fix any remaining endpoints, because their workers can still incur charges:
+
+```bash
+rp flash env get ENVIRONMENT_NAME --app APP_NAME
+```
+
 ## Update and remove a deployment
 
-To deploy new code, run `rp flash deploy` again with the same environment. To remove an environment's endpoints, run:
+To deploy new code, run `rp flash deploy` again with the same environment. If you removed a resource from your app, the command deletes its endpoint after the new deployment succeeds. If that deletion fails, the new deployment stays in place, and the error names the endpoint that wasn't removed.
+
+To remove an environment's endpoints, run:
 
 ```bash
 rp flash undeploy --env ENVIRONMENT_NAME

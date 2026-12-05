@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [runpodctl/reference/runpodctl-model.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/runpodctl/reference/runpodctl-model.mdx)
+> Pinned source for Runpod main: [runpodctl/reference/runpodctl-model.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/runpodctl/reference/runpodctl-model.mdx)
 > Canonical documentation: https://docs.runpod.io/runpodctl/reference/runpodctl-model
 
 # model
@@ -47,6 +47,28 @@ Add a model by uploading a local directory of model files:
 runpodctl model add --name my-model --model-path ./my-model-dir
 ```
 
+By default, runpodctl doesn't upload entries in `--model-path` that usually hold version-control data or credentials rather than model files:
+
+- `.git` directories.
+- Files named `.env`, `.env.*`, `.envrc`, `.git-credentials`, or `.netrc`.
+
+runpodctl also skips any symlink that points to one of these entries, and prints the number of skipped entries to standard error. To upload them anyway, add `--include-hidden`.
+
+runpodctl follows symlinks that point to files inside `--model-path` and uploads the files they point to. The command fails before it uploads anything if `--model-path` contains any of the following:
+
+- A symlink that resolves to a file outside `--model-path`.
+- A symlinked directory.
+- Another non-regular file, such as a named pipe.
+
+The one exception is the Hugging Face cache layout. When `--model-path` is a `models--ORG--NAME/snapshots/REVISION` directory, runpodctl accepts its links into the same repository's `blobs/` directory.
+
+Directories created by older `huggingface-cli download --local-dir` runs contain links into `~/.cache/huggingface`. To upload a directory like this, copy the real files and point `--model-path` at the copy:
+
+```bash
+cp -rL ./my-model-dir ./my-model-copy
+runpodctl model add --name my-model --model-path ./my-model-copy
+```
+
 To wait until the uploaded model is ready to deploy, add `--wait-for-hash`. To also delete the local files once the upload is confirmed, add `--delete-my-model-files-after-upload`:
 
 ```bash
@@ -73,6 +95,10 @@ Hugging Face model to mirror, in `owner/repo` format.
 **--model-path (type: string)**
 
 Local directory containing the model files to upload.
+
+**--include-hidden (type: bool)**
+
+Also upload `.git` directories and `.env`, `.env.*`, `.envrc`, `.git-credentials`, and `.netrc` files from `--model-path`, which are skipped by default.
 
 **--owner (type: string)**
 

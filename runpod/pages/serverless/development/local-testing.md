@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/development/local-testing.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/serverless/development/local-testing.mdx)
+> Pinned source for Runpod main: [serverless/development/local-testing.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/serverless/development/local-testing.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/development/local-testing
 
 # Local testing
@@ -73,17 +73,9 @@ curl -X POST http://localhost:8000/runsync \
 
 ## Testing concurrency
 
-To test how your handler performs under parallel execution, use the `--rp_api_concurrency` flag to set the number of concurrent workers.
+The local API server runs as a single process and handles every request on one event loop. To test how your handler behaves when several requests arrive at once, write it as an `async` function and send overlapping requests to the server. An async handler that awaits I/O works on overlapping requests at the same time, while a synchronous handler processes them one after another.
 
-This command starts your local server with 4 concurrent workers:
-
-```sh
-python main.py --rp_serve_api --rp_api_concurrency 4
-```
-
-> **Warning**
->
-> When using `--rp_api_concurrency` with a value greater than 1, your main file must be named `main.py` for proper FastAPI integration. If your file has a different name, rename it to `main.py` before running with multiple workers.
+The `--rp_api_concurrency` flag doesn't start more server processes. If you set it above 1, the server logs a warning and starts a single worker process.
 
 ### Testing concurrent requests
 
@@ -174,15 +166,15 @@ python handler.py --rp_serve_api --rp_api_host 0.0.0.0
 
 Here's a complete reference of all available flags for local testing:
 
-| Flag                   | Description                 | Default     | Example                        |
-| ---------------------- | --------------------------- | ----------- | ------------------------------ |
-| `--rp_serve_api`       | Starts the local API server | N/A         | `--rp_serve_api`               |
-| `--rp_api_port`        | Sets the server port        | 8000        | `--rp_api_port 8080`           |
-| `--rp_api_host`        | Sets the server hostname    | "localhost" | `--rp_api_host 0.0.0.0`        |
-| `--rp_api_concurrency` | Sets concurrent workers     | 1           | `--rp_api_concurrency 4`       |
-| `--rp_log_level`       | Controls log verbosity      | INFO        | `--rp_log_level DEBUG`         |
-| `--rp_debugger`        | Enables the debugger        | Disabled    | `--rp_debugger`                |
-| `--test_input`         | Provides test input as JSON | N/A         | `--test_input '{"input": {}}'` |
+| Flag                   | Description                                                                                    | Default     | Example                        |
+| ---------------------- | ---------------------------------------------------------------------------------------------- | ----------- | ------------------------------ |
+| `--rp_serve_api`       | Starts the local API server                                                                    | N/A         | `--rp_serve_api`               |
+| `--rp_api_port`        | Sets the server port                                                                           | 8000        | `--rp_api_port 8080`           |
+| `--rp_api_host`        | Sets the server hostname                                                                       | "localhost" | `--rp_api_host 0.0.0.0`        |
+| `--rp_api_concurrency` | Number of server processes. The server runs one process and logs a warning for values above 1. | 1           | `--rp_api_concurrency 1`       |
+| `--rp_log_level`       | Controls log verbosity                                                                         | INFO        | `--rp_log_level DEBUG`         |
+| `--rp_debugger`        | Enables the debugger                                                                           | Disabled    | `--rp_debugger`                |
+| `--test_input`         | Provides test input as JSON                                                                    | N/A         | `--test_input '{"input": {}}'` |
 
 ## Combined example
 
@@ -191,7 +183,6 @@ You can combine multiple flags to create a customized local testing environment:
 ```sh
 python handler.py --rp_serve_api \
     --rp_api_port 8080 \
-    --rp_api_concurrency 4 \
     --rp_log_level DEBUG \
     --rp_debugger
 ```
@@ -199,6 +190,5 @@ python handler.py --rp_serve_api \
 This command:
 
 - Starts the local API server on port 8080.
-- Uses 4 concurrent workers.
 - Sets the log level to `DEBUG` for maximum information.
 - Enables the debugger for troubleshooting.

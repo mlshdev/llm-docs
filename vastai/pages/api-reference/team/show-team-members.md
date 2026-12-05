@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/team/members](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/api-reference/openapi.yaml%23get%20/api/v0/team/members)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/team/members](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/api-reference/openapi.yaml%23get%20/api/v0/team/members)
 > Canonical documentation: https://docs.vast.ai/api-reference/team/show-team-members
 
 # show team members

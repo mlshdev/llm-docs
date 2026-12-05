@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/cost-centers/rename-a-cost-center.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/api-reference-v2/cost-centers/rename-a-cost-center.mdx)
+> Pinned source for Runpod main: [api-reference-v2/cost-centers/rename-a-cost-center.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/api-reference-v2/cost-centers/rename-a-cost-center.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/cost-centers/rename-a-cost-center
 
 # Rename A Cost Center

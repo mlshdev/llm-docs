@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/development/dual-mode-worker.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/serverless/development/dual-mode-worker.mdx)
+> Pinned source for Runpod main: [serverless/development/dual-mode-worker.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/serverless/development/dual-mode-worker.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/development/dual-mode-worker
 
 # Pod-first development

@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/users/cloud_integrations](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/api-reference/openapi.yaml%23get%20/api/v0/users/cloud_integrations)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/users/cloud_integrations](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/api-reference/openapi.yaml%23get%20/api/v0/users/cloud_integrations)
 > Canonical documentation: https://docs.vast.ai/api-reference/accounts/show-connections
 
 # show connections

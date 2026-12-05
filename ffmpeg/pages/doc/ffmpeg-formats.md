@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/58a29a16afdec9ac4d3ad4f35e3efc64029d6d6a/doc/ffmpeg-formats.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/1d47c3c6c9a47b7203fd9a31640255bb5ac8a5c5/doc/ffmpeg-formats.texi)
 
 # Description
 
@@ -5195,6 +5195,14 @@ The packet carrying it and the ones that follow are dropped, and their writes
 still return success.
 New extradata on the first packet is ignored.
 
+Opus granules count the coded samples of the packets.
+A gap between the timestamps of two packets of a link is therefore closed.
+A packet timestamp within 1 ms of that count can be taken as rounding.
+Such a timestamp follows the count, which can absorb a small
+`-output_ts_offset`.
+Samples trimmed in the middle of a link cannot be signalled, they are played.
+The muxer warns about those that side data trims.
+
 - -page\_duration *duration*
   Preferred page duration, in microseconds. The muxer will attempt to create
   pages that are approximately *duration* microseconds long. This allows the
@@ -5219,6 +5227,32 @@ A link the muxer starts itself on new stream metadata or extradata keeps the
 offset of the link before it.
 With an explicit offset it then reuses its serial number.
 With the default it does so when its headers and tags are unchanged.
+
+- -start\_preroll *duration*
+  Pre-roll kept before the start of a stream that begins mid-stream, as a stream
+  copy cut does.
+  Packets the decoder needs to converge are kept and trimmed, earlier ones are
+  dropped.
+  The start is where the input decoder presents its first sample: the packet
+  timestamp plus its start skip, or plus the input pre-skip without one.
+  An Opus start less than 1 ms from zero is taken as zero, as Matroska rounds
+  timestamps to the millisecond.
+  The default, written `-1us`, keeps the target of the codec: 400 ms for
+  Opus.
+  This gives a decoder started inside the stream more time to converge.
+  RFC 7845 recommends at least 80 ms.
+  A finite pre-roll does not guarantee bit-exact output.
+  The muxer warns when it can tell that a link starts with less pre-roll than
+  this option asks for.
+  Encoder priming can require more than this target.
+  With several streams, or after a flush before the start, the headers can
+  keep less.
+  They then play the samples their pre-skip cannot skip, never skipping
+  samples after the start.
+  Only Opus keeps a pre-roll of a set duration, of at most the 65535 samples its
+  pre-skip can hold.
+  Vorbis keeps all of it, which is played.
+  Other codecs drop it and play the part of the first packet before the start.
 
 ## pdv
 

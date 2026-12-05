@@ -6,21 +6,21 @@
   "title": "vmestimator",
   "homepage": "https://docs.victoriametrics.com/victoriametrics/vmestimator/",
   "repository": "VictoriaMetrics/vmestimator",
-  "tag": "v0.1.18",
-  "releaseId": 424390861,
-  "releasePublishedAt": "2026-10-26T15:43:01Z",
-  "sourceCommit": "0f135ada5a362e41d6144e4821950a13566bedac",
+  "tag": "v0.1.19",
+  "releaseId": 469513200,
+  "releasePublishedAt": "2026-12-04T17:51:03Z",
+  "sourceCommit": "6beb1e1df9163f9de6d4f5f01a29ba4d0ef694ea",
   "documentCount": 1,
   "indexComplete": true,
   "corpusVolumes": [
     {
       "name": "llms-full.txt",
-      "byteLength": 50513,
+      "byteLength": 54384,
       "documentCount": 1,
-      "sha256": "de8a96dfa101ecfdf07b47a095ac03e1bb50aaba9ff35ebf4c2401b5d7537d87"
+      "sha256": "4749b53ed40738202d66ab592551019426950ccfea9ef13d2ba9c661879472c6"
     }
   ],
-  "outputDigest": "c73ca96d5c272c97230d6d8c545d0d7f561d20dcc235a9a0316299a62ac2c062",
+  "outputDigest": "06ab66226a419b62086c6d35fd22d722195bab997f59bdfe1bb7e24db7356149",
   "notes": [
     "Pages follow the Hugo `menu.docs` navigation declared in docs/ at the immutable release tag.",
     "Fragments pulled in by `{{% content %}}` are inlined into the page that renders them and are not published separately.",

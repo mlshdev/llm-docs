@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#put /api/v0/instances/bid_price/{id}](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/api-reference/openapi.yaml%23put%20/api/v0/instances/bid_price/%7Bid%7D)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#put /api/v0/instances/bid_price/{id}](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/api-reference/openapi.yaml%23put%20/api/v0/instances/bid_price/%7Bid%7D)
 > Canonical documentation: https://docs.vast.ai/api-reference/instances/change-bid
 
 # change bid

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdk/cli.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/sdk/cli.mdx)
+> Pinned source for Runpod main: [sdk/cli.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/sdk/cli.mdx)
 > Canonical documentation: https://docs.runpod.io/sdk/cli
 
 # rp CLI reference
@@ -217,6 +217,18 @@ rp ssh POD_ID    # Open a terminal on a Pod
 ```
 
 `rp ssh add` generates a new key if you don't pass one. To use an existing key, pass `--key` or `--key-file`. Keys are stored in `~/.runpod/ssh/`.
+
+### Pod host keys
+
+The first time `rp ssh POD_ID`, `rp pod connect`, or `rp pod sync` connects to a Pod, the CLI saves the Pod's SSH host key in `~/.runpod/known_hosts`. Later connections to the same address must offer the same key, which protects you from a server impersonating the Pod. If the key changes, the CLI refuses to connect and reports that the host key doesn't match.
+
+A Pod's host key can change after you stop and start it or update it. If you expect the change, remove the saved key for the address that the error names, then reconnect to save the new key:
+
+```bash
+ssh-keygen -R "[POD_IP]:SSH_PORT" -f ~/.runpod/known_hosts
+```
+
+If the Pod didn't restart or change, someone may be intercepting the connection. Check before you remove the key. The CLI doesn't read or change your own `~/.ssh/known_hosts`.
 
 ## rp pod
 

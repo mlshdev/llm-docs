@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#post /api/v0/webhooks/{id}/rotate-secret](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/api-reference/openapi.yaml%23post%20/api/v0/webhooks/%7Bid%7D/rotate-secret)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#post /api/v0/webhooks/{id}/rotate-secret](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/api-reference/openapi.yaml%23post%20/api/v0/webhooks/%7Bid%7D/rotate-secret)
 > Canonical documentation: https://docs.vast.ai/api-reference/notifications/rotate-notification-webhook-secret
 
 # rotate notification webhook secret

@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/58a29a16afdec9ac4d3ad4f35e3efc64029d6d6a/doc/ffmpeg-codecs.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/1d47c3c6c9a47b7203fd9a31640255bb5ac8a5c5/doc/ffmpeg-codecs.texi)
 
 # Description
 
@@ -2929,6 +2929,11 @@ The following options are supported by the libshine wrapper. The
 - b (*-b*)
   Set bitrate expressed in bits/s for CBR. `shineenc` `-b` option
   is expressed in kilobits/s.
+
+- compression\_level (*-Q*)
+  Set the quality with shine 4.0 and later: `0` is the fast path without
+  the psychoacoustic model, `1` enables the model and is the default.
+  Ignored with shine 3.x.
 
 ## libtwolame
 

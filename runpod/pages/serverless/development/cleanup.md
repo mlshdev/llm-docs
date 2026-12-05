@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/development/cleanup.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/serverless/development/cleanup.mdx)
+> Pinned source for Runpod main: [serverless/development/cleanup.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/serverless/development/cleanup.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/development/cleanup
 
 # Clean up temporary files
@@ -23,8 +23,19 @@ When called without arguments, `clean()` targets a specific set of default direc
 - `output_objects/`
 - `job_files/`
 - `output.zip`
+- `jobs/JOB_ID/downloaded_files/` for every job, where `rp_download.download_files_from_urls()` saves the files it downloads.
 
-These are standard locations used by various SDK operations, and cleaning them ensures a fresh state for the next request.
+These are standard locations used by various SDK operations, and cleaning them ensures a fresh state for the next request. After it removes a job's `downloaded_files/` directory, `clean()` also removes that job's directory and the `jobs/` directory if they're empty. `clean()` doesn't touch other files and folders under `jobs/`.
+
+## Clean up a single job
+
+If your worker processes more than one job at a time, pass the job ID to remove only that job's downloads:
+
+```python
+clean(job_id=event["id"])
+```
+
+With `job_id`, `clean()` removes `jobs/JOB_ID/downloaded_files/` and any folders in `folder_list`. It leaves `input_objects/`, `output_objects/`, `job_files/`, and `output.zip` in place, because other jobs on the worker share them.
 
 ## Custom cleanup
 

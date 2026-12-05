@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/users/{user_id}/notification-prefs](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/api-reference/openapi.yaml%23get%20/api/v0/users/%7Buser_id%7D/notification-prefs)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/users/{user_id}/notification-prefs](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/api-reference/openapi.yaml%23get%20/api/v0/users/%7Buser_id%7D/notification-prefs)
 > Canonical documentation: https://docs.vast.ai/api-reference/notifications/get-notification-preferences
 
 # get notification preferences

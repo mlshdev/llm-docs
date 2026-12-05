@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [cli/reference/show-ssh-keys.mdx](https://github.com/vast-ai/docs/blob/e78a2b9006f2d4d2f0b500677ea161578d064017/cli/reference/show-ssh-keys.mdx)
+> Pinned source for Vast.ai main: [cli/reference/show-ssh-keys.mdx](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/cli/reference/show-ssh-keys.mdx)
 > Canonical documentation: https://docs.vast.ai/cli/reference/show-ssh-keys
 
 # vastai show ssh-keys

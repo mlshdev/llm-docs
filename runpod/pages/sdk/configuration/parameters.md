@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdk/configuration/parameters.mdx](https://github.com/runpod/docs/blob/8387a3b08e1e14be6679695aea02c607eee0744c/sdk/configuration/parameters.mdx)
+> Pinned source for Runpod main: [sdk/configuration/parameters.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/sdk/configuration/parameters.mdx)
 > Canonical documentation: https://docs.runpod.io/sdk/configuration/parameters
 
 # Resource parameters
@@ -107,7 +107,7 @@ The default is `(0, 3)`, so resources scale to zero when idle.
 
 ### idle\_timeout
 
-How many seconds a worker stays running after it finishes a request before it scales down. The default is 60.
+How many seconds a worker stays running after it finishes a request before it scales down. Set it to a whole number from 1 to 3600. The default is 60.
 
 ### scaler\_type and scaler\_value
 
