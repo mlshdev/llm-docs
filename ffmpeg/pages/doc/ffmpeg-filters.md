@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/1d47c3c6c9a47b7203fd9a31640255bb5ac8a5c5/doc/ffmpeg-filters.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/f22435f3c80cf18cccc30c493df0d05ca63ef28f/doc/ffmpeg-filters.texi)
 
 # Description
 

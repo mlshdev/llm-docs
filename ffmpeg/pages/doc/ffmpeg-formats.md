@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/1d47c3c6c9a47b7203fd9a31640255bb5ac8a5c5/doc/ffmpeg-formats.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/f22435f3c80cf18cccc30c493df0d05ca63ef28f/doc/ffmpeg-formats.texi)
 
 # Description
 
@@ -91,6 +91,9 @@ Possible values:
 - preroll
   Move the target of a seek back by the audio pre-roll, for a caller that
   decodes. The seek can then land on an earlier video keyframe.
+  In MP4 and MOV, it also lands on an earlier video key sample when the
+  recovery point of the one before the target comes after it, as with intra
+  refresh, for the codecs whose parser tracks recovery points.
 
 - seek2any *integer* (*input*)
   Allow seeking to non-keyframes on demuxer level when supported if set to 1.
@@ -5195,13 +5198,17 @@ The packet carrying it and the ones that follow are dropped, and their writes
 still return success.
 New extradata on the first packet is ignored.
 
-Opus granules count the coded samples of the packets.
+Opus and Vorbis granules count the coded samples of the packets.
 A gap between the timestamps of two packets of a link is therefore closed.
 A packet timestamp within 1 ms of that count can be taken as rounding.
 Such a timestamp follows the count, which can absorb a small
 `-output_ts_offset`.
 Samples trimmed in the middle of a link cannot be signalled, they are played.
 The muxer warns about those that side data trims.
+A last packet whose duration is more than 1 ms shorter than its coded samples
+trims the end of the link.
+A smaller difference is taken as rounding: an exact end trim needs discard
+padding side data.
 
 - -page\_duration *duration*
   Preferred page duration, in microseconds. The muxer will attempt to create
@@ -5251,7 +5258,13 @@ With the default it does so when its headers and tags are unchanged.
   samples after the start.
   Only Opus keeps a pre-roll of a set duration, of at most the 65535 samples its
   pre-skip can hold.
-  Vorbis keeps all of it, which is played.
+  Vorbis keeps the last packet before the start, on which its decoder primes,
+  and trims the start in the granule of the first audio page.
+  A link ending on that page, a primer and first packet too large for one page,
+  or a flush before the first presented packet play the samples before the start
+  instead, with a warning.
+  The granule only trims samples before timestamp zero: a start skip reaching
+  past it is played from there, with a warning.
   Other codecs drop it and play the part of the first packet before the start.
 
 ## pdv

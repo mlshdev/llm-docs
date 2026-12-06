@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-protocols.texi](https://github.com/FFmpeg/FFmpeg/blob/1d47c3c6c9a47b7203fd9a31640255bb5ac8a5c5/doc/ffmpeg-protocols.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-protocols.texi](https://github.com/FFmpeg/FFmpeg/blob/f22435f3c80cf18cccc30c493df0d05ca63ef28f/doc/ffmpeg-protocols.texi)
 
 # Description
 
@@ -1277,6 +1277,12 @@ Following syntax is required.
 ```text
 sftp://[user[:password]@]server[:port]/path/to/remote/resource.mpeg
 ```
+
+The URL path is percent-decoded once. For example, `My%20Movie.mkv`
+expands to `My Movie.mkv`. Encode literal percent signs as `%25`;
+for example, `My%2520Movie.mkv` expands to `My%20Movie.mkv`.
+Literal `+` characters remain unchanged. A path containing an encoded
+NUL byte (`%00`) is rejected.
 
 This protocol accepts the following options.
 
