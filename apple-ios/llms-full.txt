@@ -1,11 +1,11 @@
-# Apple iOS and iPadOS snapshot-e12937372d80: full documentation
+# Apple iOS and iPadOS snapshot-439cc9c12e2a: full documentation
 
 Source: https://developer.apple.com/ios/
-Catalog snapshot: e12937372d809295f7b3e9f54d37e5b8e8fd099872834bb44ba887b2c6a80e5e
-Content digest: 9e122c888650fe32af0c10538e0a6d0601ce47cfb10709fe7344c3285592ff22
-Captured at: 2026-11-30T00:59:41.184Z
+Catalog snapshot: 439cc9c12e2a788e778af172a13cd9f55c392fdb30c1e10231eb14d3231687cc
+Content digest: 3989e05a510ed3901f8f2f22b823aeeb7eac1bd9e513fb0670669f1db183edde
+Captured at: 2026-12-07T00:50:35.932Z
 
 This corpus is published as 2 retrieval-sized volumes. Read the volumes in order for the complete corpus.
 
-- [Volume 1](llms-full.001.txt): 3878 documents, 8384488 bytes, SHA-256 `e7369f90a85fd81e3a5b39ac5a7bb2f0abc2f84eba481260d80a78963a32166b`.
-- [Volume 2](llms-full.002.txt): 3454 documents, 7026146 bytes, SHA-256 `c7783c63f3d5b850fe207d8ccc389b504c1edbb4e548f552dbe85932da66f026`.
+- [Volume 1](llms-full.001.txt): 3878 documents, 8384488 bytes, SHA-256 `6364240c159ed4836ee23b7f75d3ed95afc4f50e6cad5d96e1d9d88e37ba1336`.
+- [Volume 2](llms-full.002.txt): 3454 documents, 7026861 bytes, SHA-256 `47ca8bbdd33aac0b8d6de92ec12bc3e39f8697363c5f0220f8b0860575e7b716`.

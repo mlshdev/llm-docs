@@ -1,9 +1,9 @@
-# Apple iOS and iPadOS snapshot-e12937372d80: full documentation
+# Apple iOS and iPadOS snapshot-439cc9c12e2a: full documentation
 
 Source: https://developer.apple.com/ios/
-Catalog snapshot: e12937372d809295f7b3e9f54d37e5b8e8fd099872834bb44ba887b2c6a80e5e
-Content digest: 9e122c888650fe32af0c10538e0a6d0601ce47cfb10709fe7344c3285592ff22
-Captured at: 2026-11-30T00:59:41.184Z
+Catalog snapshot: 439cc9c12e2a788e778af172a13cd9f55c392fdb30c1e10231eb14d3231687cc
+Content digest: 3989e05a510ed3901f8f2f22b823aeeb7eac1bd9e513fb0670669f1db183edde
+Captured at: 2026-12-07T00:50:35.932Z
 Volume 1
 
 # Document: Accessory Live Activities

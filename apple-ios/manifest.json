@@ -6,10 +6,10 @@
   "title": "Apple iOS and iPadOS",
   "homepage": "https://developer.apple.com/ios/",
   "catalog": "ios",
-  "tag": "snapshot-e12937372d80",
-  "snapshotDigest": "e12937372d809295f7b3e9f54d37e5b8e8fd099872834bb44ba887b2c6a80e5e",
-  "contentDigest": "9e122c888650fe32af0c10538e0a6d0601ce47cfb10709fe7344c3285592ff22",
-  "capturedAt": "2026-11-30T00:59:41.184Z",
+  "tag": "snapshot-439cc9c12e2a",
+  "snapshotDigest": "439cc9c12e2a788e778af172a13cd9f55c392fdb30c1e10231eb14d3231687cc",
+  "contentDigest": "3989e05a510ed3901f8f2f22b823aeeb7eac1bd9e513fb0670669f1db183edde",
+  "capturedAt": "2026-12-07T00:50:35.932Z",
   "documentCount": 7332,
   "indexComplete": false,
   "corpusVolumes": [
@@ -17,25 +17,25 @@
       "name": "llms-full.txt",
       "byteLength": 697,
       "documentCount": 0,
-      "sha256": "a879407aa72f26e3710a16e2fd10a1a3a4531db0f9bf954e11912fdedcf342cc"
+      "sha256": "71b97de880b84f1f9b30845c693177d6f772876cc1ccc228ccfa7c10d18e509c"
     },
     {
       "name": "llms-full.001.txt",
       "byteLength": 8384488,
       "documentCount": 3878,
-      "sha256": "e7369f90a85fd81e3a5b39ac5a7bb2f0abc2f84eba481260d80a78963a32166b"
+      "sha256": "6364240c159ed4836ee23b7f75d3ed95afc4f50e6cad5d96e1d9d88e37ba1336"
     },
     {
       "name": "llms-full.002.txt",
-      "byteLength": 7026146,
+      "byteLength": 7026861,
       "documentCount": 3454,
-      "sha256": "c7783c63f3d5b850fe207d8ccc389b504c1edbb4e548f552dbe85932da66f026"
+      "sha256": "47ca8bbdd33aac0b8d6de92ec12bc3e39f8697363c5f0220f8b0860575e7b716"
     }
   ],
-  "outputDigest": "6ddac25c345eaf96a428f51f0333795c91305f5046aaeb876262419ca8456cb3",
+  "outputDigest": "d52a92e2d6791bbdfb1fcf1982fc19be40015933d71e3423d2ec2cdf9744d418",
   "notes": [
     "Generated from Apple's public DocC endpoints: the framework index under /tutorials/data/index and the render JSON under /tutorials/data/documentation.",
-    "45 frameworks in this catalog, captured at 2026-11-30T00:59:41.184Z.",
+    "45 frameworks in this catalog, captured at 2026-12-07T00:50:35.932Z.",
     "Apple publishes continuously and exposes no release tag, so the pin is a digest of the catalog inventory plus a digest of every render payload this snapshot was converted from, rather than a source commit; a rebuild reproduces this snapshot only while Apple still serves those bytes.",
     "Weekly reconciliation rechecks the catalog inventory only. A prose-only edit that leaves the inventory unchanged is detected by an explicit full rebuild, not by the inexpensive weekly check.",
     "Documentation content remains Apple Inc.'s copyrighted material, redistributed here under the developer.apple.com terms of use recorded in LICENSE.upstream."

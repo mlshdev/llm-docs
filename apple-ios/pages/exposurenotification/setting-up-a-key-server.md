@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-e12937372d80; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/exposurenotification/setting-up-a-key-server
 
 # Setting Up a Key Server (Swift)

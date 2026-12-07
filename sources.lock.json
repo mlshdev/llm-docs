@@ -195,10 +195,10 @@
       "contentDigest": "ee20a4b01464caa985a09dd39085ff55a15f80d183a423cb1eff4c3be184c721"
     },
     "apple-ios": {
-      "tag": "snapshot-e12937372d80",
-      "snapshotDigest": "e12937372d809295f7b3e9f54d37e5b8e8fd099872834bb44ba887b2c6a80e5e",
-      "capturedAt": "2026-11-30T00:59:41.184Z",
-      "contentDigest": "9e122c888650fe32af0c10538e0a6d0601ce47cfb10709fe7344c3285592ff22"
+      "tag": "snapshot-439cc9c12e2a",
+      "snapshotDigest": "439cc9c12e2a788e778af172a13cd9f55c392fdb30c1e10231eb14d3231687cc",
+      "capturedAt": "2026-12-07T00:50:35.932Z",
+      "contentDigest": "3989e05a510ed3901f8f2f22b823aeeb7eac1bd9e513fb0670669f1db183edde"
     },
     "apple-macos": {
       "tag": "snapshot-8257b11be327",
@@ -207,10 +207,10 @@
       "contentDigest": "41edb3868bb6a657018aafb557356ddd3f56fdf018e3a85b9e0b68b3c5e76f1d"
     },
     "apple-watchos": {
-      "tag": "snapshot-a77e67da8d8e",
-      "snapshotDigest": "a77e67da8d8e6a14c754d35a4c8f15d7ee5701d913f5bc2aaec9d3995559645b",
-      "capturedAt": "2026-11-22T23:58:10.730Z",
-      "contentDigest": "d2c5b349e76394b73cdb40a7a19306f3b00bedf048ceb8671ef4a6aca536eafd"
+      "tag": "snapshot-5f92c53b717b",
+      "snapshotDigest": "5f92c53b717b72e6999621dce579adf5d5c04dcffe04842346fca0d7e2950376",
+      "capturedAt": "2026-12-07T00:50:36.038Z",
+      "contentDigest": "b451603caa8385777d092034b84179b1908b07fe12a06425868c44f0c95ca454"
     },
     "apple-frameworks": {
       "tag": "snapshot-2d7a1d789740",

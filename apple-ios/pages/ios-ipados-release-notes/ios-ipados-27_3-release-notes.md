@@ -1,7 +1,7 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-e12937372d80; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27_3-release-notes
 
-# iOS & iPadOS 27.3 Beta 2 Release Notes
+# iOS & iPadOS 27.3 Beta 3 Release Notes
 
 **Kind:** Article
 
@@ -11,7 +11,7 @@ Update your apps to use new features, and test your apps against API changes.
 
 ## Overview
 
-The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad running iOS & iPadOS 27.3 beta 2. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](https://developer.apple.com/documentation/Xcode-Release-Notes/xcode-27_3-release-notes).
+The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad running iOS & iPadOS 27.3 beta 3. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](https://developer.apple.com/documentation/Xcode-Release-Notes/xcode-27_3-release-notes).
 
 <a id="App-Intents"></a>
 
@@ -23,11 +23,11 @@ The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad r
 
 - The Video schema domain is now available for apps to integrate with Siri AI on tvOS, iOS, macOS, and visionOS. (189805051)
 
-<a id="Known-Issues"></a>
+<a id="Resolved-Issues"></a>
 
-#### Known Issues
+#### Resolved Issues
 
-- If you define `authenticationPolicy` on an `AppEntity` or `AppEntity` property that requires unlock, Siri AI might not request an unlock before it displays these entities. (190573761)
+- Fixed: If you define `authenticationPolicy` on an `AppEntity` or `AppEntity` property that requires unlock, Siri AI might not request an unlock before it displays these entities. (190573761)
 
 <a id="Apple-Video-Podcasts-in-the-TV-App"></a>
 
@@ -92,6 +92,18 @@ The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad r
 #### Known Issues
 
 - Siri AI on HomeView might not be set up properly when paired with an iPhone or iPad running the iOS or iPadOS 27.3 beta. (192952891)
+- Testing the Siri AI Developer Preview requires iOS, iPadOS, macOS, or visionOS 27.3 or later, on a device that supports Apple Intelligence, in a region where Apple Intelligence and Siri AI are available. On a device that meets these requirements, the Developer Preview is available for your app when you do either of the following:
+
+  - Build your app with Xcode, sign it with a development profile, and run it on the device.
+  - Distribute your app to internal testers in TestFlight.
+
+  If you distribute your app to external testers in TestFlight or publish it on the App Store, the Developer Preview functionality is unavailable for your app. In those cases, Siri AI understands only actions and content that fit system-defined app schema domains.
+
+  > **Important**
+
+  > During the Siri AI Developer Preview, the App Intents API and Siri functionality might change.
+
+  For more information, see [Siri AI Developer Preview](https://developer.apple.com/documentation/appintents/siri-ai-developer-preview). (193355863)
 
 <a id="StoreKit"></a>
 
@@ -130,16 +142,6 @@ The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad r
 #### Resolved Issues
 
 - In apps built with the iOS 26 SDK, `ScrollEdgeEffectStyle.soft` renders a fully transparent edge above a `safeAreaBar(edge:)` when run on iOS 27. In iOS 27.3 and later, these apps get the iOS 27 soft edge effect. (188312290)
-
-<a id="SwiftUI"></a>
-
-### SwiftUI
-
-<a id="Resolved-Issues"></a>
-
-#### Resolved Issues
-
-- In apps built with the iOS 26 SDK,`ScrollEdgeEffectStyle.soft` rendered a fully transparent edge above a `safeAreaBar(edge:)` when running on iOS 27.  In iOS 27.3 and later, these apps get the iOS 27 soft edge effect. (188312290)
 
 ## See Also
 

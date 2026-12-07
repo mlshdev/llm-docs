@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple watchOS snapshot-a77e67da8d8e; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple watchOS snapshot-5f92c53b717b; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/watchos-release-notes/watchos-6_2_5-release-notes
 
 # watchOS 6.2.5 Release Notes
