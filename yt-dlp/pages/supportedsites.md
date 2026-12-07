@@ -1,4 +1,4 @@
-> Pinned source for yt-dlp 2026.11.23: [supportedsites.md](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/supportedsites.md)
+> Pinned source for yt-dlp 2026.12.06: [supportedsites.md](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/supportedsites.md)
 
 # Supported sites
 
@@ -367,6 +367,7 @@ The only reliable way to check if a site is supported is to try it.
 - **dzen.ru:channel**
 - **EbaumsWorld**
 - **Ebay**
+- **ebay:live**
 - **egghead:course**: egghead.io course
 - **egghead:lesson**: egghead.io lesson
 - **eggs:artist**
@@ -1322,6 +1323,7 @@ The only reliable way to check if a site is supported is to try it.
 - **StreamCZ**
 - **StreetVoice**
 - **Stripchat**
+- **Studyflix**
 - **stv:player**
 - **stvr**: Slovak Television and Radio (formerly RTVS)
 - **Subsplash**
@@ -1625,7 +1627,7 @@ The only reliable way to check if a site is supported is to try it.
 - **WeverseMediaTab**: [*weverse*](#supported-sites "netrc machine")
 - **WeverseMoment**: [*weverse*](#supported-sites "netrc machine")
 - **WeVidi**
-- **whowatch**: (**Currently broken**)
+- **whowatch**: ふわっち
 - **Whyp**
 - **wikimedia.org**
 - **Wimbledon**

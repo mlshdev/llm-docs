@@ -87,23 +87,23 @@
     "ffmpeg": {
       "tag": "master",
       "branch": "master",
-      "sourceCommit": "f22435f3c80cf18cccc30c493df0d05ca63ef28f",
-      "sourceCommittedAt": "2026-11-26T18:05:55Z",
-      "observedCommit": "f22435f3c80cf18cccc30c493df0d05ca63ef28f",
-      "documentationDigest": "906705ba861b7e3b93a47cbd3884fb62d06215844ce3a83512c765b28388dad2"
+      "sourceCommit": "20ecb7c5bf8e00165e8248580325802a4a7a7466",
+      "sourceCommittedAt": "2026-11-30T09:27:47Z",
+      "observedCommit": "20ecb7c5bf8e00165e8248580325802a4a7a7466",
+      "documentationDigest": "5d9a726a481699886256b0acd719a06095f961d50546bd8b49c6614892b46649"
     },
     "yt-dlp": {
-      "tag": "2026.11.23",
-      "releaseId": 456135755,
-      "releasePublishedAt": "2026-11-23T23:49:56Z",
-      "sourceCommit": "6f73a8d1664a58cdef8c25f01ffb5ab9cf730408"
+      "tag": "2026.12.06",
+      "releaseId": 470792064,
+      "releasePublishedAt": "2026-12-06T01:09:05Z",
+      "sourceCommit": "8e2116f51251506f0f041f089695a375b528ed4b"
     },
     "searxng": {
       "tag": "master",
       "branch": "master",
       "sourceCommit": "de722ab1bc957fd2e648bc2404b9155db69c617f",
       "sourceCommittedAt": "2026-11-10T19:05:53Z",
-      "observedCommit": "e734a72f5e87de5ab424006fb40b745c93dc9bbe",
+      "observedCommit": "41017942909eb759cf3f0ed820d7b8001582ef0a",
       "documentationDigest": "fadf4da8a949da4ad04cc1aadb2569b220025b22b61331ea2784ba649c737f20"
     },
     "bun": {

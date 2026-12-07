@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/f22435f3c80cf18cccc30c493df0d05ca63ef28f/doc/ffmpeg-filters.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/20ecb7c5bf8e00165e8248580325802a4a7a7466/doc/ffmpeg-filters.texi)
 
 # Description
 
@@ -3863,6 +3863,16 @@ Keep only the first 1000 samples:
 ```text
 ffmpeg -i INPUT -af atrim=end_sample=1000
 ```
+
+The read-only AVOption `duration_end_pts` reports the exclusive
+cutoff established by `duration`, in samples. It returns
+`AV_NOPTS_VALUE` until a representable duration cutoff is established.
+
+### Commands
+
+The `end_pts` command replaces the timestamp end boundary, including
+one initialized with `end`. Other end constraints, such as
+`duration`, continue to apply.
 
 ## axcorrelate
 
@@ -25323,6 +25333,16 @@ Keep only the first second:
 ```text
 ffmpeg -i INPUT -vf trim=duration=1
 ```
+
+The read-only AVOption `duration_end_pts` reports the exclusive
+cutoff established by `duration`, in input-link ticks. It returns
+`AV_NOPTS_VALUE` until a representable duration cutoff is established.
+
+### Commands
+
+The `end_pts` command replaces the timestamp end boundary, including
+one initialized with `end`. Other end constraints, such as
+`duration`, continue to apply.
 
 ## unpremultiply
 

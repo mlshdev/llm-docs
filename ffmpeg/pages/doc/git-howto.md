@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/git-howto.texi](https://github.com/FFmpeg/FFmpeg/blob/f22435f3c80cf18cccc30c493df0d05ca63ef28f/doc/git-howto.texi)
+> Pinned source for FFmpeg master: [doc/git-howto.texi](https://github.com/FFmpeg/FFmpeg/blob/20ecb7c5bf8e00165e8248580325802a4a7a7466/doc/git-howto.texi)
 
 # Introduction
 

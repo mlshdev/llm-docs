@@ -1,14 +1,14 @@
-# yt-dlp 2026.11.23: full documentation
+# yt-dlp 2026.12.06: full documentation
 
 Source repository: https://github.com/yt-dlp/yt-dlp
-Release tag: 2026.11.23
-Source commit: 6f73a8d1664a58cdef8c25f01ffb5ab9cf730408
+Release tag: 2026.12.06
+Source commit: 8e2116f51251506f0f041f089695a375b528ed4b
 
 # Document: INSTALLATION
 
 Source path: README.md
-Pinned source: https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/README.md
-Canonical documentation: https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/README.md
+Pinned source: https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/README.md
+Canonical documentation: https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/README.md
 Description: ![Release version](#installation "Installation") ![Python Version](https://github.com/yt-dlp/yt-dlp/blob/master/pyproject.toml "Python Version") ![PyPI](https://pypi.org/project/yt-dlp "PyPI") ![Discord](https://discord…
 
 <div align="center">
@@ -19,12 +19,12 @@ Description: ![Release version](#installation "Installation") ![Python Version](
 [![Python Version](https://img.shields.io/python/required-version-toml?tomlFilePath=https%3A%2F%2Fraw.githubusercontent.com%2Fyt-dlp%2Fyt-dlp%2Frefs%2Fheads%2Fmaster%2Fpyproject.toml\&style=for-the-badge)](https://github.com/yt-dlp/yt-dlp/blob/master/pyproject.toml "Python Version")
 [![PyPI](https://img.shields.io/badge/-PyPI-blue.svg?logo=pypi\&labelColor=555555\&style=for-the-badge)](https://pypi.org/project/yt-dlp "PyPI")
 [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?\&logo=discord\&logoColor=white\&style=for-the-badge)](https://discord.gg/H5MNcFW63r "Discord")
-[![License: Unlicense](https://img.shields.io/badge/-Unlicense-red.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/LICENSE "License")
+[![License: Unlicense](https://img.shields.io/badge/-Unlicense-red.svg?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/LICENSE "License")
 [![Commits](https://img.shields.io/github/commit-activity/m/yt-dlp/yt-dlp?label=commits\&style=for-the-badge)](https://github.com/yt-dlp/yt-dlp/commits "Commit History")
 
 </div>
 
-yt-dlp is a feature-rich command-line audio/video downloader with support for [thousands of sites](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/supportedsites.md). The project is a fork of [youtube-dl](https://github.com/ytdl-org/youtube-dl) based on the now inactive [youtube-dlc](https://github.com/blackjack4494/yt-dlc).
+yt-dlp is a feature-rich command-line audio/video downloader with support for [thousands of sites](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/supportedsites.md). The project is a fork of [youtube-dl](https://github.com/ytdl-org/youtube-dl) based on the now inactive [youtube-dlc](https://github.com/blackjack4494/yt-dlc).
 
 - [INSTALLATION](#installation)
   - [Detailed instructions](https://github.com/yt-dlp/yt-dlp/wiki/Installation)
@@ -72,9 +72,9 @@ yt-dlp is a feature-rich command-line audio/video downloader with support for [t
   - [New features](#new-features)
   - [Differences in default behavior](#differences-in-default-behavior)
   - [Deprecated options](#deprecated-options)
-- [CONTRIBUTING](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/CONTRIBUTING.md#contributing-to-yt-dlp)
-  - [Opening an Issue](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/CONTRIBUTING.md#opening-an-issue)
-  - [Developer Instructions](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/CONTRIBUTING.md#developer-instructions)
+- [CONTRIBUTING](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/CONTRIBUTING.md#contributing-to-yt-dlp)
+  - [Opening an Issue](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/CONTRIBUTING.md#opening-an-issue)
+  - [Developer Instructions](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/CONTRIBUTING.md#developer-instructions)
 - [WIKI](https://github.com/yt-dlp/yt-dlp/wiki)
   - [FAQ](https://github.com/yt-dlp/yt-dlp/wiki/FAQ)
 
@@ -141,15 +141,15 @@ gpg --verify SHA2-512SUMS.sig SHA2-512SUMS
 
 #### Licensing
 
-While yt-dlp is licensed under the [Unlicense](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/LICENSE), many of the release files contain code from other projects with different licenses.
+While yt-dlp is licensed under the [Unlicense](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/LICENSE), many of the release files contain code from other projects with different licenses.
 
 Most notably, the PyInstaller-bundled executables include GPLv3+ licensed code, and as such the combined work is licensed under [GPLv3+](https://www.gnu.org/licenses/gpl-3.0.html).
 
 The zipimport Unix executable (`yt-dlp`) and release tarball (`yt-dlp.tar.gz`) contain [ISC](https://github.com/meriyah/meriyah/blob/main/LICENSE.md) licensed code from [`meriyah`](https://github.com/meriyah/meriyah) and [MIT](https://github.com/davidbonnet/astring/blob/main/LICENSE) licensed code from [`astring`](https://github.com/davidbonnet/astring).
 
-See [THIRD\_PARTY\_LICENSES.txt](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/THIRD_PARTY_LICENSES.txt) for more details.
+See [THIRD\_PARTY\_LICENSES.txt](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/THIRD_PARTY_LICENSES.txt) for more details.
 
-The git repository, the PyPI source distribution and the PyPI built distribution (wheel) only contain code licensed under the [Unlicense](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/LICENSE).
+The git repository, the PyPI source distribution and the PyPI built distribution (wheel) only contain code licensed under the [Unlicense](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/LICENSE).
 
 **Note**: The manpages, shell completion (autocomplete) files etc. are available inside the [source tarball](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.tar.gz)
 
@@ -292,7 +292,7 @@ Note: See their `--help` for more info.
 
 ### Forking the project
 
-If you fork the project on GitHub, you can run your fork's [build workflow](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/.github/workflows/build.yml) to automatically build the selected version(s) as artifacts. Alternatively, you can run the [release workflow](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/.github/workflows/release.yml) or enable the [nightly workflow](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/.github/workflows/release-nightly.yml) to create full (pre-)releases.
+If you fork the project on GitHub, you can run your fork's [build workflow](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/.github/workflows/build.yml) to automatically build the selected version(s) as artifacts. Alternatively, you can run the [release workflow](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/.github/workflows/release.yml) or enable the [nightly workflow](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/.github/workflows/release-nightly.yml) to create full (pre-)releases.
 
 # USAGE AND OPTIONS
 
@@ -403,7 +403,8 @@ Tip: Use `CTRL`+`F` (or `Command`+`F`)  to search by keywords
                                 (default)
 --live-from-start               Download livestreams from the start.
                                 Currently experimental and only supported
-                                for YouTube, Twitch, TVer, and mellow-fan
+                                for YouTube, Twitch, TVer, mellow-fan, and
+                                WhoWatch
 --no-live-from-start            Download livestreams from the current time
                                 (default)
 --wait-for-video MIN[-MAX]      Wait for scheduled streams to become
@@ -1915,12 +1916,12 @@ The following extractors use this feature:
 
 - `lang`: Prefer translated metadata (`title`, `description` etc) of this language code (case-sensitive). By default, the video primary language metadata is preferred, with a fallback to `en` translated. See [youtube/\_base.py](https://github.com/yt-dlp/yt-dlp/blob/415b4c9f955b1a0391204bd24a7132590e7b3bdb/yt_dlp/extractor/youtube/_base.py#L402-L409) for the list of supported content language codes
 - `skip`: One or more of `hls`, `dash` or `translated_subs` to skip extraction of the m3u8 manifests, dash manifests and [auto-translated subtitles](https://github.com/yt-dlp/yt-dlp/issues/4090#issuecomment-1158102032) respectively
-- `player_client`: Clients to extract video data from. The currently available clients are `web`, `web_safari`, `web_embedded`, `web_music`, `web_creator`, `mweb`, `ios`, `ios_producer`, `visionos`, `android`, `android_vr`, `tv`, `tv_downgraded`, `tv_samsung`, and `tv_simply`. By default, `tv_samsung,visionos,web` is used. If no JavaScript runtime/engine is available, then `web` and `tv_samsung` are omitted. If logged-in cookies are passed to yt-dlp, then `tv_samsung,web_embedded,web` is used for free accounts and `web_creator,tv_samsung,web` is used for premium accounts. The `web_music` client is added for `music.youtube.com` URLs when logged-in cookies are used. The `web_embedded` client is added for age-restricted videos but only successfully works around the age-restriction sometimes (e.g. if the video is embeddable). The `web_embedded` or `ios_producer` clients may be added as fallbacks if `android_vr` or `visionos` is unable to access a video. The `web_creator` client is added for age-restricted videos if account age-verification is required. Some clients, such as `web_creator` and `web_music`, require a `po_token` for their formats to be downloadable. Some clients, such as `web_creator`, will only work with authentication. Not all clients support authentication via cookies. You can use `default` for the default clients, or you can use `all` for all clients (not recommended). You can prefix a client with `-` to exclude it, e.g. `youtube:player_client=default,-web`
+- `player_client`: Clients to extract video data from. The currently available clients are `web`, `web_safari`, `web_embedded`, `web_music`, `web_creator`, `mweb`, `ios`, `ios_producer`, `visionos`, `android`, `android_vr`, `tv`, `tv_downgraded`, `tv_samsung`, and `tv_simply`. By default, `tv_samsung,visionos` is used. If no JavaScript runtime/engine is available, then `tv_samsung` is omitted. If logged-in cookies are passed to yt-dlp, then `tv_downgraded,web` is used for free accounts and premium accounts. The `web_music` client is added for `music.youtube.com` URLs when logged-in cookies are used. The `web_embedded` client is added for age-restricted videos but only successfully works around the age-restriction sometimes (e.g. if the video is embeddable). The `web_embedded` or `ios_producer` clients may be added as fallbacks if `android_vr` or `visionos` is unable to access a video. The `web_creator` client is added for age-restricted videos if account age-verification is required. Some clients, such as `web_creator` and `web_music`, require a `po_token` for their formats to be downloadable. Some clients, such as `web_creator`, will only work with authentication. Not all clients support authentication via cookies. You can use `default` for the default clients, or you can use `all` for all clients (not recommended). You can prefix a client with `-` to exclude it, e.g. `youtube:player_client=default,-web`
 - `player_skip`: Skip some network requests that are generally needed for robust extraction. One or more of `configs` (skip client configs), `webpage` (skip initial webpage), `js` (skip js player), `initial_data` (skip initial data/next ep request). While these options can help reduce the number of requests needed or avoid some rate-limiting, they could cause issues such as missing formats or metadata.  See [#860](https://github.com/yt-dlp/yt-dlp/pull/860) and [#12826](https://github.com/yt-dlp/yt-dlp/issues/12826) for more details
 - `webpage_skip`: Skip extraction of embedded webpage data. One or both of `player_response`, `initial_data`. These options are for testing purposes and don't skip any network requests. Neither is skipped by default; however, if a `player_js_version` value other than `actual` is used, then `webpage_skip=player_response` is implied
 - `webpage_client`: Client to use for the video webpage request. One of `web` (default) or `web_safari`
 - `player_params`: YouTube player parameters to use for player requests. Will overwrite any default ones set by yt-dlp.
-- `player_js_variant`: The player javascript variant to use for n/sig deciphering. The known variants are: `main`, `tcc`, `tce`, `es5`, `es6`, `es6_tcc`, `es6_tce`, `tv`, `tv_es6`, `phone`, `house`. The default is `tv`, and the others are for debugging purposes. You can use `actual` to go with what is prescribed by the site
+- `player_js_variant`: The player javascript variant to use for n/sig deciphering. The known variants are: `main`, `tcc`, `tce`, `tcl`, `es6`, `es6_tcc`, `es6_tce`, `es6_tcl`, `tv`, `tv_tcc`, `tv_tce`, `tv_tcl`, `tv_es6`, `tv_es6_tcc`, `tv_es6_tce`, `tv_es6_tcl`, `phone`, `phone_tcc`, `phone_tce`, `phone_tcl`, `plasma_es6`, `plasma_es6_tcc`, `plasma_es6_tce`, `plasma_es6_tcl`, `embed`, `embed_tcc`, `embed_tce`, `embed_tcl`, `embed_es6`, `embed_es6_tcc`, `embed_es6_tce`, `embed_es6_tcl`, `house`. The default value is `recommended`, which uses yt-dlp's "smart substitution" logic. You can use `actual` to go with what is prescribed by the site. The specific variant values are available for debugging purposes only
 - `player_js_version`: The player javascript version to use for n/sig deciphering, in the format of `signature_timestamp@hash` (e.g. `20348@0004de42`). The default is to use what is prescribed by the site, and can be selected with `actual`. Using any other value will imply `webpage_skip=player_response`
 - `comment_sort`: `top` or `new` (default) - choose comment sorting mode (on YouTube's side)
 - `max_comments`: Limit the amount of comments to gather. Comma-separated list of integers representing `max-comments,max-parents,max-replies,max-replies-per-thread,max-depth`. Default is `all,all,all,all,all`
@@ -2159,7 +2160,7 @@ with YoutubeDL() as ydl:
     ydl.download(URLS)
 ```
 
-Most likely, you'll want to use various options. For a list of options available, have a look at [`yt_dlp/YoutubeDL.py`](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/yt_dlp/YoutubeDL.py#L183) or `help(yt_dlp.YoutubeDL)` in a Python shell. If you are already familiar with the CLI, you can use [`devscripts/cli_to_api.py`](https://github.com/yt-dlp/yt-dlp/blob/master/devscripts/cli_to_api.py) to translate any CLI switches to `YoutubeDL` params.
+Most likely, you'll want to use various options. For a list of options available, have a look at [`yt_dlp/YoutubeDL.py`](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/yt_dlp/YoutubeDL.py#L183) or `help(yt_dlp.YoutubeDL)` in a Python shell. If you are already familiar with the CLI, you can use [`devscripts/cli_to_api.py`](https://github.com/yt-dlp/yt-dlp/blob/master/devscripts/cli_to_api.py) to translate any CLI switches to `YoutubeDL` params.
 
 **Tip**: If you are porting your code from youtube-dl to yt-dlp, one important point to look out for is that we do not guarantee the return value of `YoutubeDL.extract_info` to be json serializable, or even be a dictionary. It will be dictionary-like, but if you want to ensure it is a serializable dictionary, pass it through `YoutubeDL.sanitize_info` as shown in the [example below](#extracting-information)
 
@@ -2366,7 +2367,7 @@ with yt_dlp.YoutubeDL(ydl_opts) as ydl:
 
 - **Multi-threaded fragment downloads**: Download multiple fragments of m3u8/mpd videos in parallel. Use `--concurrent-fragments` (`-N`) option to set the number of threads used
 
-- **New and fixed extractors**: Many new extractors have been added and a lot of existing ones have been fixed. See the [changelog](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/Changelog.md) or the [list of supported sites](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/supportedsites.md)
+- **New and fixed extractors**: Many new extractors have been added and a lot of existing ones have been fixed. See the [changelog](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/Changelog.md) or the [list of supported sites](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/supportedsites.md)
 
 - **New MSOs**: Philo, Spectrum, SlingTV, Cablevision, RCN etc.
 
@@ -2388,7 +2389,7 @@ with yt_dlp.YoutubeDL(ydl_opts) as ydl:
 
 - **Automated builds**: [Nightly/master builds](#update) can be used with `--update-to nightly` and `--update-to master`
 
-See [changelog](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/Changelog.md) or [commits](https://github.com/yt-dlp/yt-dlp/commits) for the full list of changes
+See [changelog](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/Changelog.md) or [commits](https://github.com/yt-dlp/yt-dlp/commits) for the full list of changes
 
 Features marked with a **\*** have been back-ported to youtube-dl
 
@@ -2604,7 +2605,7 @@ These aliases have been removed and may be reused. Please update your scripts an
 
 # CONTRIBUTING
 
-See [CONTRIBUTING.md](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/CONTRIBUTING.md#contributing-to-yt-dlp) for instructions on [Opening an Issue](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/CONTRIBUTING.md#opening-an-issue) and [Contributing code to the project](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/CONTRIBUTING.md#developer-instructions)
+See [CONTRIBUTING.md](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/CONTRIBUTING.md#contributing-to-yt-dlp) for instructions on [Opening an Issue](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/CONTRIBUTING.md#opening-an-issue) and [Contributing code to the project](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/CONTRIBUTING.md#developer-instructions)
 
 # WIKI
 
@@ -2614,8 +2615,8 @@ See the [Wiki](https://github.com/yt-dlp/yt-dlp/wiki) for more information
 # Document: CONTRIBUTING TO YT-DLP
 
 Source path: CONTRIBUTING.md
-Pinned source: https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/CONTRIBUTING.md
-Canonical documentation: https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/CONTRIBUTING.md
+Pinned source: https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/CONTRIBUTING.md
+Canonical documentation: https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/CONTRIBUTING.md
 Description: This project strictly forbids the usage of LLMs, agents, or any other AI tools for any kind of contribution.
 
 # CONTRIBUTING TO YT-DLP
@@ -2649,7 +2650,7 @@ Description: This project strictly forbids the usage of LLMs, agents, or any oth
     - [Trailing parentheses](#trailing-parentheses)
     - [Use convenience conversion and parsing functions](#use-convenience-conversion-and-parsing-functions)
   - [My pull request is labeled pending-fixes](#my-pull-request-is-labeled-pending-fixes)
-- [EMBEDDING YT-DLP](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/README.md#embedding-yt-dlp)
+- [EMBEDDING YT-DLP](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/README.md#embedding-yt-dlp)
 
 # NO AI / NO LLM POLICY
 
@@ -2756,11 +2757,11 @@ Additionally, it is also helpful to see if the issue has already been documented
 
 ### Why are existing options not enough?
 
-Before requesting a new feature, please have a quick peek at [the list of supported options](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/README.md#usage-and-options). Many feature requests are for features that actually exist already! Please, absolutely do show off your work in the issue report and detail how the existing similar options do *not* solve your problem.
+Before requesting a new feature, please have a quick peek at [the list of supported options](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/README.md#usage-and-options). Many feature requests are for features that actually exist already! Please, absolutely do show off your work in the issue report and detail how the existing similar options do *not* solve your problem.
 
 ### Have you read and understood the changes, between youtube-dl and yt-dlp
 
-There are many changes between youtube-dl and yt-dlp [(changes to default behavior)](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/README.md#differences-in-default-behavior), and some of the options available have a different behaviour in yt-dlp, or have been removed all together [(list of changes to options)](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/README.md#deprecated-options). Make sure you have read and understand the differences in the options and how this may impact your downloads before opening an issue.
+There are many changes between youtube-dl and yt-dlp [(changes to default behavior)](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/README.md#differences-in-default-behavior), and some of the options available have a different behaviour in yt-dlp, or have been removed all together [(list of changes to options)](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/README.md#deprecated-options). Make sure you have read and understand the differences in the options and how this may impact your downloads before opening an issue.
 
 ### Is there enough context in your bug report?
 
@@ -2802,7 +2803,7 @@ We follow [youtube-dl's policy](https://github.com/ytdl-org/youtube-dl#can-you-a
 
 # DEVELOPER INSTRUCTIONS
 
-Most users do not need to build yt-dlp and can [download the builds](https://github.com/yt-dlp/yt-dlp/releases), get them via [the other installation methods](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/README.md#installation) or directly run it using `python -m yt_dlp`.
+Most users do not need to build yt-dlp and can [download the builds](https://github.com/yt-dlp/yt-dlp/releases), get them via [the other installation methods](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/README.md#installation) or directly run it using `python -m yt_dlp`.
 
 `yt-dlp` uses [`hatch`](https://hatch.pypa.io) as a project management tool.
 You can easily install it using [`pipx`](https://pipx.pypa.io) via `pipx install hatch`, or else via `pip` or your package manager of choice. Make sure you are using at least version `1.10.0`, otherwise some functionality might not work as expected.
@@ -2850,7 +2851,7 @@ $ ruff check .
 $ autopep8 --diff .
 ```
 
-If you want to create a build of yt-dlp yourself, you can follow the instructions [here](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/README.md#compile).
+If you want to create a build of yt-dlp yourself, you can follow the instructions [here](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/README.md#compile).
 
 ## Adding new feature or making overarching changes
 
@@ -2925,13 +2926,13 @@ After you have ensured this site is distributing its content legally, you can fo
            }
    ```
 
-5. Add an import in [`yt_dlp/extractor/_extractors.py`](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/yt_dlp/extractor/_extractors.py). Note that the class name must end with `IE`. Also note that when adding a parenthesized import group, the last import in the group must have a trailing comma in order for this formatting to be respected by our code formatter.
+5. Add an import in [`yt_dlp/extractor/_extractors.py`](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/yt_dlp/extractor/_extractors.py). Note that the class name must end with `IE`. Also note that when adding a parenthesized import group, the last import in the group must have a trailing comma in order for this formatting to be respected by our code formatter.
 
 6. Run `hatch test YourExtractor`. This *may fail* at first, but you can continually re-run it until you're done. Upon failure, it will output the missing fields and/or correct values which you can copy. If you decide to add more than one test, the tests will then be named `YourExtractor`, `YourExtractor_1`, `YourExtractor_2`, etc. Note that tests with an `only_matching` key in the test's dict are not included in the count. You can also run all the tests in one go with `YourExtractor_all`
 
 7. Make sure you have at least one test for your extractor. Even if all videos covered by the extractor are expected to be inaccessible for automated testing, tests should still be added with a `skip` parameter indicating why the particular test is disabled from running.
 
-8. Have a look at [`yt_dlp/extractor/common.py`](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/yt_dlp/extractor/common.py) for possible helper methods and a [detailed description of what your extractor should and may return](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/yt_dlp/extractor/common.py#L119-L440). Add tests and code for as many as you want.
+8. Have a look at [`yt_dlp/extractor/common.py`](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/yt_dlp/extractor/common.py) for possible helper methods and a [detailed description of what your extractor should and may return](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/yt_dlp/extractor/common.py#L119-L440). Add tests and code for as many as you want.
 
 9. Make sure your code follows [yt-dlp coding conventions](#yt-dlp-coding-conventions), passes [ruff](https://docs.astral.sh/ruff/tutorial/#getting-started) code checks and is properly formatted:
 
@@ -2973,7 +2974,7 @@ Extractors are very fragile by nature since they depend on the layout of the sou
 
 ### Mandatory and optional metafields
 
-For extraction to work yt-dlp relies on metadata your extractor extracts and provides to yt-dlp expressed by an [information dictionary](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/yt_dlp/extractor/common.py#L119-L440) or simply *info dict*. Only the following meta fields in the *info dict* are considered mandatory for a successful extraction process by yt-dlp:
+For extraction to work yt-dlp relies on metadata your extractor extracts and provides to yt-dlp expressed by an [information dictionary](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/yt_dlp/extractor/common.py#L119-L440) or simply *info dict*. Only the following meta fields in the *info dict* are considered mandatory for a successful extraction process by yt-dlp:
 
 - `id` (media identifier)
 - `url` (media download URL) or `formats`
@@ -2984,7 +2985,7 @@ For pornographic sites, appropriate `age_limit` must also be returned.
 
 The extractor is allowed to return the info dict without url or formats in some special cases if it allows the user to extract useful information with `--ignore-no-formats-error` - e.g. when the video is a live stream that has not started yet.
 
-[Any field](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/yt_dlp/extractor/common.py#219-L426) apart from the aforementioned ones are considered **optional**. That means that extraction should be **tolerant** to situations when sources for these fields can potentially be unavailable (even if they are always available at the moment) and **future-proof** in order not to break the extraction of general purpose mandatory fields.
+[Any field](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/yt_dlp/extractor/common.py#219-L426) apart from the aforementioned ones are considered **optional**. That means that extraction should be **tolerant** to situations when sources for these fields can potentially be unavailable (even if they are always available at the moment) and **future-proof** in order not to break the extraction of general purpose mandatory fields.
 
 #### Example
 
@@ -3437,21 +3438,21 @@ The `pending-fixes` label is added when there are changes requested to a PR. Whe
 
 # EMBEDDING YT-DLP
 
-See [README.md#embedding-yt-dlp](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/README.md#embedding-yt-dlp) for instructions on how to embed yt-dlp in another Python program
+See [README.md#embedding-yt-dlp](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/README.md#embedding-yt-dlp) for instructions on how to embed yt-dlp in another Python program
 
 
 # Document: Maintainers
 
 Source path: Maintainers.md
-Pinned source: https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/Maintainers.md
-Canonical documentation: https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/Maintainers.md
+Pinned source: https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/Maintainers.md
+Canonical documentation: https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/Maintainers.md
 Description: This file lists the maintainers of yt-dlp and their major contributions. See the Changelog for more details.
 
 # Maintainers
 
-This file lists the maintainers of yt-dlp and their major contributions. See the [Changelog](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/Changelog.md) for more details.
+This file lists the maintainers of yt-dlp and their major contributions. See the [Changelog](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/Changelog.md) for more details.
 
-You can also find lists of all [contributors of yt-dlp](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/CONTRIBUTORS) and [authors of youtube-dl](https://github.com/ytdl-org/youtube-dl/blob/master/AUTHORS)
+You can also find lists of all [contributors of yt-dlp](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/CONTRIBUTORS) and [authors of youtube-dl](https://github.com/ytdl-org/youtube-dl/blob/master/AUTHORS)
 
 ## Core Maintainers
 
@@ -3543,11 +3544,83 @@ Triage Maintainers are frequent contributors who can manage issues and pull requ
 # Document: Changelog
 
 Source path: Changelog.md
-Pinned source: https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/Changelog.md
-Canonical documentation: https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/Changelog.md
+Pinned source: https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/Changelog.md
+Canonical documentation: https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/Changelog.md
 Description: Adds support for HTTPS proxies and persistent connections (keep-alive)
 
 # Changelog
+
+### 2026.12.06
+
+#### Core changes
+
+- **utils**
+  - [Deprecate `encodeArgument`](https://github.com/yt-dlp/yt-dlp/commit/7b9efbd9a908c2fb4ea983bc5ebb69bcde9c3f35) ([#17621](https://github.com/yt-dlp/yt-dlp/issues/17621)) by [doe1080](https://github.com/doe1080)
+  - [Deprecate `long_to_bytes` and `bytes_to_long`](https://github.com/yt-dlp/yt-dlp/commit/c07411aa7533f96c5d7a31aeb16d92fdfc91022d) ([#17630](https://github.com/yt-dlp/yt-dlp/issues/17630)) by [doe1080](https://github.com/doe1080)
+  - `LenientJSONDecoder`: [Fix error reporting](https://github.com/yt-dlp/yt-dlp/commit/e59e80adb4ed1662b182d81858b734e19fe22918) ([#17840](https://github.com/yt-dlp/yt-dlp/issues/17840)) by [doe1080](https://github.com/doe1080)
+  - `PagedList`: [Fix empty slices](https://github.com/yt-dlp/yt-dlp/commit/573de1547027bf2d432729b7152032a4fd804537) ([#17843](https://github.com/yt-dlp/yt-dlp/issues/17843)) by [doe1080](https://github.com/doe1080)
+  - `fix_xml_ampersands`: [Fix numeric character references](https://github.com/yt-dlp/yt-dlp/commit/38a11b23d70dd6fdf20a25f358e2fa89d0fc601e) ([#17842](https://github.com/yt-dlp/yt-dlp/issues/17842)) by [doe1080](https://github.com/doe1080)
+  - `js_to_json`: [Fix line comment removal](https://github.com/yt-dlp/yt-dlp/commit/0e4dc0b04154d989a81845c4fb77b4eff7bf5c14) ([#17845](https://github.com/yt-dlp/yt-dlp/issues/17845)) by [doe1080](https://github.com/doe1080)
+  - `random_user_agent`: [Bump version range 151-157 => 152-158](https://github.com/yt-dlp/yt-dlp/commit/91171a9d1a749875078cfa20a68be790604da0f7) ([#18100](https://github.com/yt-dlp/yt-dlp/issues/18100)) by [dlp-bot](https://github.com/dlp-bot)
+  - `remove_dot_segments`: [Fix missing leading slashes](https://github.com/yt-dlp/yt-dlp/commit/da452a569fb3d04091468d920f9b9e68512e0373) ([#17937](https://github.com/yt-dlp/yt-dlp/issues/17937)) by [doe1080](https://github.com/doe1080)
+  - `smuggle_url`: [Prevent input data mutation](https://github.com/yt-dlp/yt-dlp/commit/6bc92c0366a06c0b87f05348155243be7a0e2207) ([#17851](https://github.com/yt-dlp/yt-dlp/issues/17851)) by [doe1080](https://github.com/doe1080)
+  - `unified_timestamp`: [Fix AM/PM and timezone parsing](https://github.com/yt-dlp/yt-dlp/commit/72a28cf0ef9e4d7a73af4baaa8c33fce63f6c3a5) ([#17854](https://github.com/yt-dlp/yt-dlp/issues/17854)) by [doe1080](https://github.com/doe1080)
+  - `xpath_element`: [Fix empty XPath list errors](https://github.com/yt-dlp/yt-dlp/commit/0dfab12e758d0b5a72f781b0def3870b6eb90d89) ([#17841](https://github.com/yt-dlp/yt-dlp/issues/17841)) by [doe1080](https://github.com/doe1080)
+
+#### Extractor changes
+
+- [Calculate aspect ratio for DASH formats using SAR](https://github.com/yt-dlp/yt-dlp/commit/5f19e76f436b515675957dcbf2dd66409e745fa3) ([#17868](https://github.com/yt-dlp/yt-dlp/issues/17868)) by [doe1080](https://github.com/doe1080)
+- [Consider byte ranges when deduplicating formats](https://github.com/yt-dlp/yt-dlp/commit/cb97503d9222e4328f2dfd86e2bca1cb1d31c185) ([#17923](https://github.com/yt-dlp/yt-dlp/issues/17923)) by [doe1080](https://github.com/doe1080)
+- [Fix parsing of ISM timestamp and duration](https://github.com/yt-dlp/yt-dlp/commit/3a80322239eca1951de7d1aa39c507f8fbbaadaf) ([#17862](https://github.com/yt-dlp/yt-dlp/issues/17862)) by [doe1080](https://github.com/doe1080)
+- [Pass HTTP headers when checking formats](https://github.com/yt-dlp/yt-dlp/commit/356d300e44da7dbb3b5616cc5811103da71ac74b) ([#17858](https://github.com/yt-dlp/yt-dlp/issues/17858)) by [doe1080](https://github.com/doe1080)
+- **ebay**: live: [Add extractor](https://github.com/yt-dlp/yt-dlp/commit/80f64ae73acab71cfdc967e4b9c8cfe682abb394) ([#15932](https://github.com/yt-dlp/yt-dlp/issues/15932)) by [doe1080](https://github.com/doe1080)
+- **facebook**
+  - [Fix description extraction when logged-in](https://github.com/yt-dlp/yt-dlp/commit/d284ba0275e4b21f1989bccc154f24cefe662497) ([#18130](https://github.com/yt-dlp/yt-dlp/issues/18130)) by [benitko](https://github.com/benitko)
+  - [Support browser impersonation](https://github.com/yt-dlp/yt-dlp/commit/a27c7d406f6f1fb97a5940c078e06dda0367c539) ([#18170](https://github.com/yt-dlp/yt-dlp/issues/18170)) by [bashonly](https://github.com/bashonly)
+- **mgtv**: [Support share URLs](https://github.com/yt-dlp/yt-dlp/commit/a09bdc57e3f0768240c4475192d1559a52285edd) ([#17224](https://github.com/yt-dlp/yt-dlp/issues/17224)) by [InvalidUsernameException](https://github.com/InvalidUsernameException)
+- **niconico**: [Extract `heatmap`](https://github.com/yt-dlp/yt-dlp/commit/7cc9b9b5426bd979450dee120a0b7a8a8b39027f) ([#17512](https://github.com/yt-dlp/yt-dlp/issues/17512)) by [doe1080](https://github.com/doe1080)
+- **rutube**: [Surface error messages given by the site](https://github.com/yt-dlp/yt-dlp/commit/22d4842c0ff5ea1a7a686d7f3467626cdb6f648d) ([#17579](https://github.com/yt-dlp/yt-dlp/issues/17579)) by [InvalidUsernameException](https://github.com/InvalidUsernameException)
+- **screenrec**: [Fix m3u8 formats extraction](https://github.com/yt-dlp/yt-dlp/commit/7986d4ab8bc6437cad03d20c86013c9c9dc7514b) ([#18132](https://github.com/yt-dlp/yt-dlp/issues/18132)) by [LillieH1000](https://github.com/LillieH1000)
+- **servus**: [Fix DASH formats extraction](https://github.com/yt-dlp/yt-dlp/commit/cf8ce41aae220a49bb23194afb7785059a1aa523) ([#18190](https://github.com/yt-dlp/yt-dlp/issues/18190)) by [bashonly](https://github.com/bashonly)
+- **studyflix**: [Add extractor](https://github.com/yt-dlp/yt-dlp/commit/185c7ac6edf98a09afddb66a2a5f6bc4bf87cb9a) ([#17867](https://github.com/yt-dlp/yt-dlp/issues/17867)) by [LillieH1000](https://github.com/LillieH1000)
+- **whowatch**: [Rework extractor](https://github.com/yt-dlp/yt-dlp/commit/99629786d9e4dc7d7ebc77e9ec46d2a86b06864e) ([#17217](https://github.com/yt-dlp/yt-dlp/issues/17217)) by [doe1080](https://github.com/doe1080)
+- **youtube**
+  - [Add another `web_embedded` fallback](https://github.com/yt-dlp/yt-dlp/commit/29fd6035d06894671b0335471468703578763c31) ([#18188](https://github.com/yt-dlp/yt-dlp/issues/18188)) by [bashonly](https://github.com/bashonly)
+  - [Adjust default player clients](https://github.com/yt-dlp/yt-dlp/commit/7912b5ffb83f2ec6781f7945c295edd493522224) ([#18187](https://github.com/yt-dlp/yt-dlp/issues/18187)) by [bashonly](https://github.com/bashonly)
+  - [Rework player JS handling](https://github.com/yt-dlp/yt-dlp/commit/129be0853796361af82ee5ac3f8b4d8e4905a99f) ([#18135](https://github.com/yt-dlp/yt-dlp/issues/18135)) by [bashonly](https://github.com/bashonly)
+  - [Update ejs to 0.9.0](https://github.com/yt-dlp/yt-dlp/commit/01e25cf591c18dc7561f16eec44debdd7fb85348) ([#18193](https://github.com/yt-dlp/yt-dlp/issues/18193)) by [ashton045](https://github.com/ashton045), [bashonly](https://github.com/bashonly), [dlp-bot](https://github.com/dlp-bot), [Grub4K](https://github.com/Grub4K)
+  - tab: [Support show and course lockups](https://github.com/yt-dlp/yt-dlp/commit/dd60cf8fa3843279fb0286ffdadd60a8da78ffea) ([#18192](https://github.com/yt-dlp/yt-dlp/issues/18192)) by [awss1i](https://github.com/awss1i)
+- **zdf**: channel: [Fix extraction for certain shows](https://github.com/yt-dlp/yt-dlp/commit/92976737e2cbc7a18438c269e2a497815bf95cf6) ([#17963](https://github.com/yt-dlp/yt-dlp/issues/17963)) by [InvalidUsernameException](https://github.com/InvalidUsernameException)
+
+#### Postprocessor changes
+
+- **ffmpeg**: [Fix `ffprobe` debug label](https://github.com/yt-dlp/yt-dlp/commit/e53630e9d01d039537faadea6d40efe357330adc) ([#17783](https://github.com/yt-dlp/yt-dlp/issues/17783)) by [doe1080](https://github.com/doe1080) (With fixes in [f1e037e](https://github.com/yt-dlp/yt-dlp/commit/f1e037e988d331c9f8cef2c895d53cec542063df) by [bashonly](https://github.com/bashonly))
+
+#### Networking changes
+
+- **Request Handler**
+  - urllib
+    - [Avoid buffer copies when checking EOF](https://github.com/yt-dlp/yt-dlp/commit/971d8790d0001091ff10f65c575074073d837fa7) ([#17824](https://github.com/yt-dlp/yt-dlp/issues/17824)) by [doe1080](https://github.com/doe1080)
+    - [Close file responses after `read(-1)`](https://github.com/yt-dlp/yt-dlp/commit/6f132dc1cedc22e6349cfb42442b727f3f9a3148) ([#17827](https://github.com/yt-dlp/yt-dlp/issues/17827)) by [doe1080](https://github.com/doe1080)
+    - [Preserve reasons in compressed responses](https://github.com/yt-dlp/yt-dlp/commit/a93088192c70b7c3238d2c7a5f7d786d85aebe59) ([#17828](https://github.com/yt-dlp/yt-dlp/issues/17828)) by [doe1080](https://github.com/doe1080)
+    - [Remove `Authorization` header on HTTP redirect](https://github.com/yt-dlp/yt-dlp/commit/74783ff0fa868813bbecce7f9ba6e1c964e4ca8d) ([#18175](https://github.com/yt-dlp/yt-dlp/issues/18175)) by [bashonly](https://github.com/bashonly) (With fixes in [6ec0efa](https://github.com/yt-dlp/yt-dlp/commit/6ec0efa13776281ec417469a220a102d0dc8d529))
+    - [Remove `Proxy-Authorization` header on HTTP redirect](https://github.com/yt-dlp/yt-dlp/commit/2cae166fe498a2eddf93ce2b363cc171f40612ea) ([#18179](https://github.com/yt-dlp/yt-dlp/issues/18179)) by [bashonly](https://github.com/bashonly)
+    - [Simplify connection setup](https://github.com/yt-dlp/yt-dlp/commit/c94b12cfca51865df354335706c0db0a7983e2c9) ([#17816](https://github.com/yt-dlp/yt-dlp/issues/17816)) by [doe1080](https://github.com/doe1080)
+  - websockets: [Fix connection context handling](https://github.com/yt-dlp/yt-dlp/commit/f78716ab9804086ea2c24af78f898ed04c63e4e8) ([#17793](https://github.com/yt-dlp/yt-dlp/issues/17793)) by [doe1080](https://github.com/doe1080)
+
+#### Misc. changes
+
+- **build**
+  - [Downgrade PyInstaller to 6.22.0 for win32](https://github.com/yt-dlp/yt-dlp/commit/d305c58e7209b36465811551ee2fa0c5ff9ca669) ([#18158](https://github.com/yt-dlp/yt-dlp/issues/18158)) by [bashonly](https://github.com/bashonly)
+  - [Update 12 dependencies](https://github.com/yt-dlp/yt-dlp/commit/01e0f23ea7176349d62845f32a6e06a8974bfa27) ([#18099](https://github.com/yt-dlp/yt-dlp/issues/18099)) by [dlp-bot](https://github.com/dlp-bot)
+- **ci**
+  - [Bump zizmorcore/zizmor-action v0.8.1 => v0.9.2](https://github.com/yt-dlp/yt-dlp/commit/3345986010358b98f4f702db4ee530aa5d2fd9dc) ([#18098](https://github.com/yt-dlp/yt-dlp/issues/18098)) by [dlp-bot](https://github.com/dlp-bot)
+  - [Cleanup](https://github.com/yt-dlp/yt-dlp/commit/5c5fdc15fae8003466ec2e863474f098b8b68b9d) ([#18155](https://github.com/yt-dlp/yt-dlp/issues/18155)) by [bashonly](https://github.com/bashonly)
+  - [Remove CodeQL](https://github.com/yt-dlp/yt-dlp/commit/7793ef4fa16aa8b8e895f5319eabe3be53e1a6bc) ([#18105](https://github.com/yt-dlp/yt-dlp/issues/18105)) by [bashonly](https://github.com/bashonly)
+- **cleanup**
+  - [Deprecate `compat_etree_fromstring`](https://github.com/yt-dlp/yt-dlp/commit/9370822e3be8bbc60961722f1e75a3781095eca4) ([#17625](https://github.com/yt-dlp/yt-dlp/issues/17625)) by [doe1080](https://github.com/doe1080)
+  - [Simplify exception reraising](https://github.com/yt-dlp/yt-dlp/commit/3b969ea45e84a929b81bb1ffaf5f553016af155e) ([#17810](https://github.com/yt-dlp/yt-dlp/issues/17810)) by [doe1080](https://github.com/doe1080)
+- **docs**: [Add a security policy](https://github.com/yt-dlp/yt-dlp/commit/d72808cbcc05abf36a4090c07b5bcbc1e7eaae4e) ([#18145](https://github.com/yt-dlp/yt-dlp/issues/18145)) by [bashonly](https://github.com/bashonly)
 
 ### 2026.11.23
 
@@ -10333,14 +10406,14 @@ Description: Adds support for HTTPS proxies and persistent connections (keep-ali
 
 ### 2021.01.05
 
-- **Format Sort:** Added `--format-sort` (`-S`), `--format-sort-force` (`--S-force`) - See [Sorting Formats](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/README.md#sorting-formats) for details
-- **Format Selection:** See [Format Selection](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/README.md#format-selection) for details
+- **Format Sort:** Added `--format-sort` (`-S`), `--format-sort-force` (`--S-force`) - See [Sorting Formats](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/README.md#sorting-formats) for details
+- **Format Selection:** See [Format Selection](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/README.md#format-selection) for details
   - New format selectors: `best*`, `worst*`, `bestvideo*`, `bestaudio*`, `worstvideo*`, `worstaudio*`
   - Changed video format sorting to show video only files and video+audio files together
   - Added `--video-multistreams`, `--no-video-multistreams`, `--audio-multistreams`, `--no-audio-multistreams`
   - Added `b`,`w`,`v`,`a` as alias for `best`, `worst`, `video` and `audio` respectively
-- Shortcut Options: Added `--write-link`, `--write-url-link`, `--write-webloc-link`, `--write-desktop-link` by [h-h-h-h](https://github.com/h-h-h-h) - See [Internet Shortcut Options](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/README.md#internet-shortcut-options) for details
-- **Sponskrub integration:** Added `--sponskrub`, `--sponskrub-cut`, `--sponskrub-force`, `--sponskrub-location`, `--sponskrub-args` - See [SponSkrub Options](https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/README.md#sponskrub-sponsorblock-options) for details
+- Shortcut Options: Added `--write-link`, `--write-url-link`, `--write-webloc-link`, `--write-desktop-link` by [h-h-h-h](https://github.com/h-h-h-h) - See [Internet Shortcut Options](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/README.md#internet-shortcut-options) for details
+- **Sponskrub integration:** Added `--sponskrub`, `--sponskrub-cut`, `--sponskrub-force`, `--sponskrub-location`, `--sponskrub-args` - See [SponSkrub Options](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/README.md#sponskrub-sponsorblock-options) for details
 - Added `--force-download-archive` (`--force-write-archive`) by [h-h-h-h](https://github.com/h-h-h-h)
 - Added `--list-formats-as-table`,  `--list-formats-old`
 - **Negative Options:** Makes it possible to negate most boolean options by adding a `no-` to the switch. Usefull when you want to reverse an option that is defined in a config file
@@ -10490,8 +10563,8 @@ Description: Adds support for HTTPS proxies and persistent connections (keep-ali
 # Document: Supported sites
 
 Source path: supportedsites.md
-Pinned source: https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/supportedsites.md
-Canonical documentation: https://github.com/yt-dlp/yt-dlp/blob/6f73a8d1664a58cdef8c25f01ffb5ab9cf730408/supportedsites.md
+Pinned source: https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/supportedsites.md
+Canonical documentation: https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/supportedsites.md
 Description: Below is a list of all extractors that are currently included with yt-dlp. If a site is not listed here, it might still be supported by yt-dlp's embed extraction or generic extractor. Not all sites listed here are guara…
 
 # Supported sites
@@ -10861,6 +10934,7 @@ The only reliable way to check if a site is supported is to try it.
 - **dzen.ru:channel**
 - **EbaumsWorld**
 - **Ebay**
+- **ebay:live**
 - **egghead:course**: egghead.io course
 - **egghead:lesson**: egghead.io lesson
 - **eggs:artist**
@@ -11816,6 +11890,7 @@ The only reliable way to check if a site is supported is to try it.
 - **StreamCZ**
 - **StreetVoice**
 - **Stripchat**
+- **Studyflix**
 - **stv:player**
 - **stvr**: Slovak Television and Radio (formerly RTVS)
 - **Subsplash**
@@ -12119,7 +12194,7 @@ The only reliable way to check if a site is supported is to try it.
 - **WeverseMediaTab**: [*weverse*](#supported-sites "netrc machine")
 - **WeverseMoment**: [*weverse*](#supported-sites "netrc machine")
 - **WeVidi**
-- **whowatch**: (**Currently broken**)
+- **whowatch**: ふわっち
 - **Whyp**
 - **wikimedia.org**
 - **Wimbledon**
