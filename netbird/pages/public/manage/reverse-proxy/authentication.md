@@ -1,10 +1,10 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/reverse-proxy/authentication.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/reverse-proxy/authentication.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/reverse-proxy/authentication.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/reverse-proxy/authentication.mdx)
 
 # Reverse Proxy Authentication and Access Restrictions
 
 NetBird Reverse Proxy supports multiple authentication methods and connection-level access restrictions to control who can access your exposed services. You can enable one or more methods on each service, leave a service completely public, or choose a different authentication action for an individual HTTP target path. Authentication and access restrictions are configured when creating or editing a service.
 
-![Authentication tab showing all available authentication methods](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/authentication/reverse-proxy-add-service-auth.png)
+![Authentication tab showing all available authentication methods](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/authentication/reverse-proxy-add-service-auth.png)
 
 ## Authentication methods
 
@@ -27,7 +27,7 @@ NetBird-Only Access restricts the service to peers running inside your own NetBi
 >
 > NetBird supplies authorized peers with private DNS records pointing service hostnames to the proxy's NetBird address. Browsers using a separate DNS-over-HTTPS resolver can receive the public address instead and display `403 Forbidden`, even while the device is connected. See [403 Forbidden with NetBird-Only Access](https://docs.netbird.io/manage/reverse-proxy/troubleshooting#issue-5-403-forbidden-with-net-bird-only-access) for DNS checks and browser settings.
 
-![NetBird-Only Access configuration modal with access group selection](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/authentication/auth-netbird-only-modal.png)
+![NetBird-Only Access configuration modal with access group selection](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/authentication/auth-netbird-only-modal.png)
 
 **How it works:**
 
@@ -90,7 +90,7 @@ SSO authentication requires users to authenticate through your identity provider
 
 You can optionally restrict access to specific **distribution groups** from your IdP. When groups are configured, only users who belong to at least one of the selected groups are allowed through after authenticating.
 
-![SSO configuration modal with group selection](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/authentication/auth-sso-modal.png)
+![SSO configuration modal with group selection](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/authentication/auth-sso-modal.png)
 
 **Key details:**
 
@@ -163,7 +163,7 @@ When no authentication method is enabled, clients do not need proxy credentials.
 >
 > When you save a service with neither authentication nor access restrictions configured, the dashboard displays **No Protection Configured** and asks you to confirm public access. Configuring access restrictions suppresses this confirmation even when authentication is disabled.
 
-![Service row showing No Auth and No Rules](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/authentication/auth-no-auth-warning.png)
+![Service row showing No Auth and No Rules](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/authentication/auth-no-auth-warning.png)
 
 **Best for:** Public-facing websites, APIs that handle their own authentication internally, or services that are intentionally open to the internet.
 
@@ -177,7 +177,7 @@ HTTP targets can override the service authentication behavior for their matching
 | **Bypass authentication**      | Skip SSO, password, PIN, and header authentication for requests routed to this target. Service-level access restrictions still apply. |
 | **Block access**               | Return `403` for requests routed to this target without contacting its backend.                                                       |
 
-![Edit Target modal with Optional Settings expanded, showing the Access dropdown and its three options: Use service authentication, Bypass authentication, and Block access](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/authentication/target-access-setting.png)
+![Edit Target modal with Optional Settings expanded, showing the Access dropdown and its three options: Use service authentication, Bypass authentication, and Block access](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/authentication/target-access-setting.png)
 
 For example, a service can require SSO on its `/` target, use **Bypass authentication** for `/public/`, and use **Block access** for `/admin/`. Target selection uses the longest matching, case-sensitive literal prefix. It does not support glob patterns or regular expressions. See [Path-based routing](https://docs.netbird.io/manage/reverse-proxy#path-based-routing) for matching examples and forwarding behavior.
 
@@ -185,7 +185,7 @@ The action only controls reverse proxy authentication for the selected target. *
 
 Targets that override the default are marked in target lists. Hover the access indicator to see its action.
 
-![Services list with a service expanded to show its three targets: / with no indicator, /public/ with an open-lock indicator whose tooltip reads Bypass authentication, and /admin/ with a red shield indicator for Block access](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/authentication/target-access-badges.png)
+![Services list with a service expanded to show its three targets: / with no indicator, /public/ with an open-lock indicator whose tooltip reads Bypass authentication, and /admin/ with a red shield indicator for Block access](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/authentication/target-access-badges.png)
 
 ### When to use per-target access actions
 
@@ -244,7 +244,7 @@ Access restrictions are evaluated **before** authentication. If a connection is 
 
 These restrictions also apply to targets set to **Bypass authentication**. A target action cannot relax a service-level CIDR, country, or CrowdSec denial.
 
-![Authentication tab showing all available authentication methods](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/authentication/access-restrictions-geo-ip.png)
+![Authentication tab showing all available authentication methods](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/authentication/access-restrictions-geo-ip.png)
 
 ### IP CIDR restrictions
 
@@ -342,7 +342,7 @@ Authentication and access control are configured in separate tabs of the service
 - **Authentication** tab (HTTP services only): NetBird-Only Access, SSO, password, PIN, and header authentication
 - **Access Control** tab (all service modes): IP CIDR and country restrictions
 
-![Authentication tab showing all available authentication methods](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/reverse-proxy-auth-modal.png)
+![Authentication tab showing all available authentication methods](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/reverse-proxy-auth-modal.png)
 
 ### Setting up NetBird-Only Access (private services)
 

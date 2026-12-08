@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/peers/mdm-deployment/intune-netbird-integration.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/peers/mdm-deployment/intune-netbird-integration.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/peers/mdm-deployment/intune-netbird-integration.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/peers/mdm-deployment/intune-netbird-integration.mdx)
 
 # Deploying NetBird with Intune
 
@@ -41,7 +41,7 @@ Let's create a policy that enables the `Development` team to access the `Servers
 - Set the source group to `Development` (or the appropriate team group synchronized from Entra ID) and the destination group to `Servers`
 - Configure the protocol and port settings based on required access patterns (e.g., TCP 22 for SSH access to servers)
 
-![Create Access Control Policy](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-01.png)
+![Create Access Control Policy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-01.png)
 
 Provide a descriptive name for the policy, such as "Dev Team Server Access" that indicates its purpose, and click `Save` to create and activate the policy.
 
@@ -74,13 +74,13 @@ Using the Win32 method requires you to convert either NetBird's `.exe` or `.msi`
 
 - In the `App type` dropdown, select `Windows app (Win32)` and click `Select`
 
-![Win32 app](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-14.png)
+![Win32 app](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-14.png)
 
 - On the `Add App` screen, click `Select app package file` and browse to the location of the NetBird `.intunewin` file you created earlier
 
 - Select the `.intunewin` file and click `OK`
 
-![Upload NetBird Intunewin](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-15.png)
+![Upload NetBird Intunewin](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-15.png)
 
 - On the `App information` tab, configure NetBird with the following values:
 
@@ -102,7 +102,7 @@ Using the Win32 method requires you to convert either NetBird's `.exe` or `.msi`
 
 You can leave the rest of the fields empty.
 
-![NetBird Configuration](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-16.png)
+![NetBird Configuration](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-16.png)
 
 - Click `Next` to advance to the `Program` tab. Use the following commands in the install and uninstall fields:
 
@@ -116,7 +116,7 @@ You can leave the rest of the fields empty.
 
 For this example, leave the rest of the configuration unchanged. Note that you can change the install behavior and users' ability to uninstall NetBird if required.
 
-![Program tab](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-17.png)
+![Program tab](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-17.png)
 
 - Click `Next` to advance to the `Requirements` tab. Here you can specify the architecture and minimum OS version required for installing NetBird. For instance:
 
@@ -124,7 +124,7 @@ For this example, leave the rest of the configuration unchanged. Note that you c
 
 - **Minimum operating system:** Windows 10 22H2
 
-![Requirements tab](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-18.png)
+![Requirements tab](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-18.png)
 
 - Click `Next` to advance to the `Detection rules` tab. Intune lets you choose between **using a custom detection script** or **manually configuring detection rules**. Select the latter and configure it as follows:
 
@@ -140,7 +140,7 @@ For this example, leave the rest of the configuration unchanged. Note that you c
 
 Click `OK` when ready.
 
-![Detection Rules tab](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-19.png)
+![Detection Rules tab](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-19.png)
 
 For examples on registry-based detection rules, refer to [Intune documentation](https://learn.microsoft.com/en-us/intune/intune-service/apps/apps-win32-add#step-4-detection-rules)
 
@@ -150,11 +150,11 @@ For examples on registry-based detection rules, refer to [Intune documentation](
 
 - On the `Assignments` tab, under `Required`, click `+ Add group`
 
-![Add Groups to NetBird App](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-20.png)
+![Add Groups to NetBird App](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-20.png)
 
 - Select the appropriate group that contains your users (like the `Development` group synchronized from Entra ID) and click `Select`
 
-![Assign Groups](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-09.png)
+![Assign Groups](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-09.png)
 
 - To continue, click `Next`. Review your configuration in the `Review + create` tab, then click `Create` to add NetBird to your Intune app catalog.
 
@@ -172,12 +172,12 @@ As a simpler alternative to the Win32 method described previously, you can deplo
 
 - In the `App type` dropdown, select `Line-of-business app` and click `Select`
 
-![LOB app](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-05.png)
+![LOB app](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-05.png)
 
 - On the `Add App` screen, click `Select app package file` and browse to the location of the NetBird MSI file you downloaded earlier
 - Select the NetBird MSI installer and click `OK`
 
-![Upload NetBird MSI](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-06.png)
+![Upload NetBird MSI](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-06.png)
 
 Click `Next` to configure NetBird with the following details:
 
@@ -193,15 +193,15 @@ Click `Next` to configure NetBird with the following details:
 
 You can leave the rest of the fields empty.
 
-![NetBird Configuration](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-07.png)
+![NetBird Configuration](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-07.png)
 
 When ready, click `Next` to proceed to the `Assignments` tab. Under `Required`, click `+ Add group`
 
-![Add Groups to NetBird App](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-08.png)
+![Add Groups to NetBird App](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-08.png)
 
 - Select the appropriate group that contains your users (like the `Development` group synchronized from Entra ID) and click `Select`
 
-![Assign Groups](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-09.png)
+![Assign Groups](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/intune-netbird-integration/intune-09.png)
 
 - To continue, click `Next`. Review your configuration in the `Review + create` tab, then click `Create` to add NetBird to your Intune app catalog.
 

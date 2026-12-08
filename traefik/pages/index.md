@@ -1,8 +1,8 @@
-> Pinned source for Traefik Proxy v3.8.0: [docs/content/index.md](https://github.com/traefik/traefik/blob/644b1f19cf031ec079cca10fad0c86e5ab7181b7/docs/content/index.md)
+> Pinned source for Traefik Proxy v3.8.1: [docs/content/index.md](https://github.com/traefik/traefik/blob/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/index.md)
 
 # What is Traefik?
 
-![Architecture](https://raw.githubusercontent.com/traefik/traefik/644b1f19cf031ec079cca10fad0c86e5ab7181b7/docs/content/assets/img/traefik-architecture.png)
+![Architecture](https://raw.githubusercontent.com/traefik/traefik/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/assets/img/traefik-architecture.png)
 
 Traefik is an [open-source](https://github.com/traefik/traefik) Application Proxy and the core of the Traefik Hub Runtime Platform.
 

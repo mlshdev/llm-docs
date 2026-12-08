@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [storage/globalvolume/globalvolume-pods.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/storage/globalvolume/globalvolume-pods.mdx)
+> Pinned source for Runpod main: [storage/globalvolume/globalvolume-pods.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/storage/globalvolume/globalvolume-pods.mdx)
 > Canonical documentation: https://docs.runpod.io/storage/globalvolume/globalvolume-pods
 
 # Global volumes for Pods
@@ -22,7 +22,7 @@ You can attach a global volume when deploying a new Pod using either of the foll
   5. Select your volume from the list. Global volumes appear first with a **Global** badge, followed by network volumes labeled with their data center. To create a new global volume here instead, click **+ Create volume**.
   6. Click **Deploy Pod**.
 
-A Pod supports one global volume and one network volume at a time. Once a global volume is attached, other global volumes no longer appear in the list.
+A Pod supports up to four network volumes, all in the Pod's data center, and one global volume at a time. Once a global volume is attached, other global volumes no longer appear in the list.
 
 ## Mount paths
 
@@ -40,7 +40,7 @@ ls /workspace-global
 
 ## Limitations
 
-- **One volume of each type per Pod:** Each Pod supports a maximum of one global volume and one network volume at a time.
+- **One global volume per Pod:** Each Pod supports a maximum of one global volume at a time, alongside up to four network volumes.
 
 For more limitations that apply to Pods, see [Global volumes: limitations](https://docs.runpod.io/storage/globalvolume/overview#limitations).
 

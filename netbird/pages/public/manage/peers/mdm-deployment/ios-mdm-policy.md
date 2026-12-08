@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/peers/mdm-deployment/ios-mdm-policy.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/peers/mdm-deployment/ios-mdm-policy.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/peers/mdm-deployment/ios-mdm-policy.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/peers/mdm-deployment/ios-mdm-policy.mdx)
 
 # Enforce NetBird Settings on iOS
 
@@ -49,25 +49,27 @@ iOS delivers the configuration to the NetBird app. The tunnel, though, runs in a
 
 > **Warning**
 >
-> **On tvOS, only the app is enforced, not the tunnel.** The hand-off described above relies on a shared app group, which does not work between the tvOS app and its extension, so the tvOS tunnel runs without the policy. Keys that lock or hide controls behave as described below; the keys the client applies to the connection (`managementURL`, `preSharedKey`, `rosenpassEnabled`, `rosenpassPermissive`, `blockInbound`, `wireguardPort`, `lazyConnection`) do not reach the tunnel on tvOS yet.
+> **On tvOS, only the app is enforced, not the tunnel.** The hand-off described above relies on a shared app group, which does not work between the tvOS app and its extension, so the tvOS tunnel runs without the policy. Keys that lock or hide controls behave as described below; the keys the client applies to the connection (`managementURL`, `preSharedKey`, `rosenpassEnabled`, `rosenpassPermissive`, `blockInbound`, `wireguardPort`, `lazyConnection`, `disableIPv6`, `forceRelay`) do not reach the tunnel on tvOS yet.
 
 ## What each key does in the app
 
-| Key                                       | Effect in the iOS and tvOS app                                                                                               |
-| ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| `managementURL`                           | Hides **Settings → Connection** and the server step of onboarding. The profile-creation sheet shows and uses the pinned URL. |
-| `preSharedKey`                            | The key row reads *Configured* and is locked: no Save, no Remove. The value itself never reaches the app's interface.        |
-| `rosenpassEnabled`, `rosenpassPermissive` | Locks its own switch and shows the pinned value.                                                                             |
-| `disableClientRoutes`                     | Hides the exit-node selector. The resource list explains why, instead of listing resources.                                  |
-| `disableAutoConnect`                      | VPN On Demand becomes read-only.                                                                                             |
-| `disableProfiles`                         | Hides the Profiles section: no creating, switching, or removing profiles.                                                    |
-| `disableNetworks`                         | Removes the Resources tab.                                                                                                   |
-| `disableAdvancedView`                     | Hides Advanced (on tvOS, the whole section).                                                                                 |
-| `disableUpdateSettings`                   | Read-only mode: nothing is hidden, and every configuration control is locked.                                                |
+| Key                                       | Effect in the iOS and tvOS app                                                                                                                                                 |
+| ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `managementURL`                           | Hides **Settings → Connection** and the server step of onboarding. The profile-creation sheet shows and uses the pinned URL.                                                   |
+| `preSharedKey`                            | The key row reads *Configured* and is locked: no Save, no Remove. The value itself never reaches the app's interface.                                                          |
+| `rosenpassEnabled`, `rosenpassPermissive` | Locks its own switch and shows the pinned value.                                                                                                                               |
+| `disableIPv6`                             | Locks the **Disable IPv6** switch and shows the pinned value.                                                                                                                  |
+| `forceRelay`                              | Locks the **Force relay connection** switch. On iOS it shows the pinned value; on tvOS it shows the device's own setting, because the tvOS tunnel does not receive the policy. |
+| `disableClientRoutes`                     | Hides the exit-node selector. The resource list explains why, instead of listing resources.                                                                                    |
+| `disableAutoConnect`                      | VPN On Demand becomes read-only.                                                                                                                                               |
+| `disableProfiles`                         | Hides the Profiles section: no creating, switching, or removing profiles.                                                                                                      |
+| `disableNetworks`                         | Removes the Resources tab.                                                                                                                                                     |
+| `disableAdvancedView`                     | Hides Advanced (on tvOS, the whole section).                                                                                                                                   |
+| `disableUpdateSettings`                   | Read-only mode: nothing is hidden, and every configuration control is locked.                                                                                                  |
 
-A second group of keys has no control to lock, because the client applies them straight to the connection: `blockInbound`, `wireguardPort`, `lazyConnection`, `allowRemoteJobs`, and `debugBundleUploadURL` (when a remote job produces a bundle). On iOS they are enforced all the same, with nothing on screen to mark: a device whose policy sets `allowRemoteJobs: false`, for example, refuses remote jobs. On tvOS none of them reach the tunnel, for the reason in the warning above.
+A second group of keys has no control to lock, because the client applies them straight to the connection: `blockInbound`, `wireguardPort`, `lazyConnection`, `disableDNS`, `disableFirewall`, `disableIPv6Discovery`, `dnsRouteInterval`, `natExternalIPs`, `allowRemoteJobs`, and `debugBundleUploadURL` (when a remote job produces a bundle). On iOS they are enforced all the same, with nothing on screen to mark: a device whose policy sets `allowRemoteJobs: false`, for example, refuses remote jobs. On tvOS none of them reach the tunnel, for the reason in the warning above.
 
-The remaining keys do not apply to iOS and are ignored, so they are safe in a payload shared with desktop devices: `allowServerSSH` (there is no SSH server on iOS), `disableServerRoutes` (an iOS device does not route for other peers), `disableAutostart` (desktop app only), `disableMetricsCollection`, `enableLocalMetrics` and `localMetricsAddress` (the local endpoint is not reachable on iOS), and `splitTunnelMode` and `splitTunnelApps`.
+The remaining keys do not apply to iOS and are ignored, so they are safe in a payload shared with desktop devices: `allowServerSSH` (there is no SSH server on iOS), `allowServerVNC` and `disableVNCApproval` (nor a VNC server), `disableServerRoutes` and `blockLANAccess` (an iOS device does not route for other peers), `mtu` and `interfaceName` (the app sets the tunnel's MTU and iOS names the interface), `networkMonitor` (iOS reports network changes to the app itself), `extraIFaceBlackList` (iOS does not filter connection candidates by interface name), `disableAutostart`, `keepConnectedOnQuit`, `disableNotifications`, `defaultLanguage`, `defaultViewMode`, and `defaultTheme` (desktop app only), the [SSH server keys](https://docs.netbird.io/client/mdm-integration#ssh-server-keys) (no SSH server either), `disableMetricsCollection`, `enableLocalMetrics` and `localMetricsAddress` (the local endpoint is not reachable on iOS), and `splitTunnelMode` and `splitTunnelApps`.
 
 ## Verifying on a device
 

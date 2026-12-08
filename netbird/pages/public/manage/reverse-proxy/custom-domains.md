@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/reverse-proxy/custom-domains.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/reverse-proxy/custom-domains.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/reverse-proxy/custom-domains.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/reverse-proxy/custom-domains.mdx)
 
 # Custom Domains
 
@@ -56,7 +56,7 @@ Follow these steps to add a custom domain to your account:
 
 NetBird stores new domain names in lowercase and converts internationalized names to ASCII (punycode). A trailing dot is removed. Equivalent spellings, such as `App.Example.com.` and `app.example.com`, refer to the same registration. Invalid names and wildcard registrations such as `*.example.com` are rejected; enter the domain without the wildcard prefix.
 
-![Add Domain modal showing domain name and proxy cluster fields](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/custom-domains/custom-domains-add.png)
+![Add Domain modal showing domain name and proxy cluster fields](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/custom-domains/custom-domains-add.png)
 
 After saving, the domain appears in your list with a **Pending Verification** status. You must complete CNAME verification before you can use the domain with a service.
 
@@ -136,11 +136,11 @@ Empty output from the parent queries alone does not rule out CAA restrictions at
 
 After creating the DNS record, return to the **Networking** > **Reverse Proxy** > **Custom Domains** page and click **Verify Domain** next to the domain.
 
-![Domain verification modal showing CNAME record details](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/custom-domains/custom-domains-verification.png)
+![Domain verification modal showing CNAME record details](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/custom-domains/custom-domains-verification.png)
 
 Confirm that the dialog reflects the CNAME record you added to your DNS provider and click **Start Verification**.
 
-![Start Verification Dialog](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/custom-domains/custom-domains-start-verification.png)
+![Start Verification Dialog](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/custom-domains/custom-domains-start-verification.png)
 
 NetBird performs a CNAME lookup on `validation.<your-domain>` and checks that the resulting hostname matches the proxy cluster selected for the registration. The wildcard CNAME normally answers this lookup. Once verification succeeds, the domain status changes to **Active** and it becomes available in the domain selector when creating or editing services.
 

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/overview.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/api-reference-v2/overview.mdx)
+> Pinned source for Runpod main: [api-reference-v2/overview.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/api-reference-v2/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/overview
 
 # API v2
@@ -27,13 +27,14 @@ The Runpod REST API v2 provides programmatic access to all Runpod compute resour
 - **Serverless**: Deploy and scale containerized applications with autoscaling and job monitoring.
 - **Templates**: Save and reuse Pod and endpoint configurations.
 - **Network volumes**: Create persistent storage attachable to multiple resources.
+- **Global volumes**: Create storage that isn't tied to a data center and mounts into Pods and Serverless workers in any data center.
 - **Container registry auth**: Connect to private Docker registries.
-- **Catalog**: Browse available GPU types, CPU types, and data centers.
+- **Catalog**: Browse GPU types and their prices, CPU types, data centers, public templates, Hub repos, and skills.
 - **Billing**: Access usage metrics and billing information.
 
 ## Authentication
 
-All requests require a [Runpod API key](https://docs.runpod.io/get-started/credentials) in the request headers. The API uses standard HTTP methods and returns JSON responses.
+Every request except the [sign-up requests](https://docs.runpod.io/api-reference-v2/signup/start-an-authentication-attempt) and the OpenAPI schema download below needs a [Runpod API key](https://docs.runpod.io/get-started/credentials), sent in the `Authorization` header as `Bearer RUNPOD_API_KEY`. The API uses standard HTTP methods and returns JSON responses.
 
 ## Rate limits
 

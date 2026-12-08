@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/for-partners/msp-portal.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/for-partners/msp-portal.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/for-partners/msp-portal.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/for-partners/msp-portal.mdx)
 
 # NetBird MSP Portal for Managed Service Providers
 
@@ -9,13 +9,13 @@ configure network settings, billing, and control network access for each tenant 
 An MSP account is a standard NetBird account with the added 'Tenants' section, allowing for the management of customer networks.
 With an MSP account, you can also manage your own internal network, just like with a regular NetBird account.
 
-![tenants](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/for-partners/msp-portal/tenants.png)
+![tenants](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/for-partners/msp-portal/tenants.png)
 
 The MSP Portal is designed to help you efficiently manage multiple tenant networks, providing a seamless experience for
 switching between tenants and your MSP account. You can do so without the need to log in and out of different accounts
 or inconvenient customer-specific URLs.
 
-![tenant-switch](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/for-partners/msp-portal/tenant-switch.png)
+![tenant-switch](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/for-partners/msp-portal/tenant-switch.png)
 
 > **Note**
 >
@@ -43,12 +43,12 @@ Open **Tenants** and click **Add Tenant** to add a new tenant account.
 
 1. Provide the tenant's name and domain:
 
-![add-new-tenant-name-domain](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/for-partners/msp-portal/add-new-tenant-name-domain.png)
+![add-new-tenant-name-domain](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/for-partners/msp-portal/add-new-tenant-name-domain.png)
 
 2. Define who can access the tenant account by selecting the user groups of your account and the applicable [user role](https://docs.netbird.io/manage/team/user-roles) when they switch to the tenant. Only users from the selected groups will
    be able to switch to and manage the tenant account.
 
-![add-new-tenant-permissions](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/for-partners/msp-portal/add-new-tenant-permissions.png)
+![add-new-tenant-permissions](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/for-partners/msp-portal/add-new-tenant-permissions.png)
 
 > **Note**
 >
@@ -61,7 +61,7 @@ Open **Tenants** and click **Add Tenant** to add a new tenant account.
 3. To ensure that you have rights to manage the tenant, you need to verify the ownership of the tenant domain by adding
    a TXT DNS record to the tenant's domain:
 
-![add-new-tenant-verify-domain](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/for-partners/msp-portal/add-new-tenant-verify-domain.png)
+![add-new-tenant-verify-domain](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/for-partners/msp-portal/add-new-tenant-verify-domain.png)
 
 4. Once the domain is verified, select a plan for the tenant. Each tenant can subscribe to either a [Team or Business plan](https://netbird.io/pricing).
 
@@ -73,11 +73,11 @@ The current account owner will be prompted to grant this access the next time th
 
 1. Press the "Request Access" button if the account already exists:
 
-![tenant-already-exists](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/for-partners/msp-portal/tenant-already-exists.png)
+![tenant-already-exists](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/for-partners/msp-portal/tenant-already-exists.png)
 
 2. Ask the account owner to log in to the dashboard and press "Grant Access"
 
-![tenant-grant-or-deny](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/for-partners/msp-portal/tenant-grant-or-deny.png)
+![tenant-grant-or-deny](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/for-partners/msp-portal/tenant-grant-or-deny.png)
 
 > **Note**
 >
@@ -103,7 +103,7 @@ Your user will have the 'Admin' role within the tenant account, granting you ful
 Note that your user will not appear in the 'Users' section of the tenant account, as user management is handled
 through the MSP account. However, your user will be visible in the Audit Log, labeled as 'External.'
 
-![audit-log](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/for-partners/msp-portal/tenant-audit-log.png)
+![audit-log](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/for-partners/msp-portal/tenant-audit-log.png)
 
 ## Tenant Usage, Billing and Subscription Management
 

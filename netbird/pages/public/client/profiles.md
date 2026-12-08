@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/client/profiles.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/client/profiles.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/client/profiles.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/client/profiles.mdx)
 
 # Switching Between NetBird Accounts with Profiles
 
@@ -8,7 +8,7 @@ Only one profile is active at a time, and switching takes just a click.
 This feature also allows you to switch between self-hosted and cloud-hosted NetBird accounts seamlessly without needing
 to juggle multiple config files.
 
-![Profile selector in the NetBird desktop app](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/client/profiles/profiles.png)
+![Profile selector in the NetBird desktop app](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/client/profiles/profiles.png)
 
 ## NetBird Profiles GUI Quickstart
 
@@ -28,7 +28,7 @@ Open **Settings → Profiles** to:
 - **Delete** any inactive profile. Active and default profiles cannot be removed.
 - Recognize profiles by their assigned Work, Home, Default, or other type icon.
 
-![Profiles settings in the NetBird desktop app](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/client/profiles/profiles-edit.png)
+![Profiles settings in the NetBird desktop app](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/client/profiles/profiles-edit.png)
 
 ## What Is a Profile?
 

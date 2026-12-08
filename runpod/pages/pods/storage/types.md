@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [pods/storage/types.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/pods/storage/types.mdx)
+> Pinned source for Runpod main: [pods/storage/types.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/pods/storage/types.mdx)
 > Canonical documentation: https://docs.runpod.io/pods/storage/types
 
 # Storage options
@@ -57,7 +57,7 @@ Network volumes are available in two tiers:
 
 > **Note**
 >
-> Network volumes must be attached during Pod creation and cannot be detached later. When attached, the network volume replaces the volume disk at `/workspace`.
+> You can attach a network volume when you create a Pod, or mount or unmount one later with `mounts` in [Update a Pod](https://docs.runpod.io/api-reference-v2/pods/update-a-pod). When attached, the network volume replaces the volume disk at `/workspace`.
 
 ## Global volume
 
@@ -69,7 +69,7 @@ Global volumes are designed for data that many Pods read, such as model weights.
 
 > **Note**
 >
-> A Pod supports one global volume and one network volume at a time. When both are attached at their default mount paths, the global volume mounts at `/workspace-global` and the network volume mounts at `/workspace`.
+> A Pod supports one global volume and up to four network volumes at a time. When a global volume and a network volume are both attached at their default mount paths, the global volume mounts at `/workspace-global` and the network volume mounts at `/workspace`.
 
 ## Modify storage capacity
 

@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/get-started/install/truenas.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/get-started/install/truenas.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/get-started/install/truenas.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/get-started/install/truenas.mdx)
 
 # Install NetBird on TrueNAS
 
@@ -12,11 +12,11 @@ NetBird can now be installed on TrueNAS via [TrueNAS Apps](https://apps.truenas.
 
 1. In TrueNAS, go to **Apps** and search for **NetBird**. If it doesn't appear, refresh the catalog (e.g., **Discover Apps** or the catalog refresh option in your TrueNAS version).
 
-![Refresh TrueNAS catalog and search for NetBird](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/get-started/truenas/truenas-refresh-catalog.png)
+![Refresh TrueNAS catalog and search for NetBird](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/get-started/truenas/truenas-refresh-catalog.png)
 
 2. Click **Install** and configure the app as described below. Most defaults are fine; the main fields you need to set are **Hostname** and **Setup Key**.
 
-![Install NetBird app on TrueNAS](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/get-started/truenas/truenas-install-netbird.png)
+![Install NetBird app on TrueNAS](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/get-started/truenas/truenas-install-netbird.png)
 
 3. After installation, confirm the app is **Running** in the Apps list.
 4. Open your [NetBird dashboard](https://app.netbird.io/) and go to **Peers** → **Servers**. You should see your TrueNAS peer listed. Rename it (e.g., "TrueNAS" or "NAS") if you like for easier identification.
@@ -25,7 +25,7 @@ NetBird can now be installed on TrueNAS via [TrueNAS Apps](https://apps.truenas.
 
 When you install the NetBird app, TrueNAS shows an **Edit Netbird Client** form. Use this as a guide:
 
-![NetBird client configuration form with Setup Key](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/get-started/truenas/truenas-config-setupkey.png)
+![NetBird client configuration form with Setup Key](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/get-started/truenas/truenas-config-setupkey.png)
 
 **Netbird Client Configuration**
 

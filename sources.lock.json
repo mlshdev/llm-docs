@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "projects": {
     "traefik": {
-      "tag": "v3.8.0",
-      "releaseId": 455553478,
-      "releasePublishedAt": "2026-11-23T14:41:37Z",
-      "sourceCommit": "644b1f19cf031ec079cca10fad0c86e5ab7181b7"
+      "tag": "v3.8.1",
+      "releaseId": 471956997,
+      "releasePublishedAt": "2026-12-07T07:47:04Z",
+      "sourceCommit": "7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b"
     },
     "netbird": {
-      "tag": "v0.84.0",
-      "releaseId": 460699551,
-      "releasePublishedAt": "2026-11-27T14:26:23Z",
-      "sourceCommit": "22eac80ddcb056b2c4738309240bda2711bafd98",
-      "docsCommit": "687df76a2ecb2c825e4726f53f78fb54a131f77c"
+      "tag": "v0.85.0",
+      "releaseId": 472795388,
+      "releasePublishedAt": "2026-12-07T19:39:20Z",
+      "sourceCommit": "1cbd780bbed539a0e8bd2f62b201110f9f81ba8c",
+      "docsCommit": "5cc034de4ba41fd83324c94e3d42432dc77c715e"
     },
     "podman": {
       "tag": "v6.2.1",
@@ -87,10 +87,10 @@
     "ffmpeg": {
       "tag": "master",
       "branch": "master",
-      "sourceCommit": "20ecb7c5bf8e00165e8248580325802a4a7a7466",
-      "sourceCommittedAt": "2026-11-30T09:27:47Z",
-      "observedCommit": "20ecb7c5bf8e00165e8248580325802a4a7a7466",
-      "documentationDigest": "5d9a726a481699886256b0acd719a06095f961d50546bd8b49c6614892b46649"
+      "sourceCommit": "2b5f17425f8ab0b5672526491bf1d5a6801d37f0",
+      "sourceCommittedAt": "2026-12-08T00:31:50Z",
+      "observedCommit": "2b5f17425f8ab0b5672526491bf1d5a6801d37f0",
+      "documentationDigest": "474a6de8a39b6585f8f0eb519867af05607e3161b5a5c0e375af4d75ea82bbbb"
     },
     "yt-dlp": {
       "tag": "2026.12.06",
@@ -140,10 +140,10 @@
     "runpod": {
       "tag": "main",
       "branch": "main",
-      "sourceCommit": "81e3600dd3ef709b4205e99e8605d0d3bddea0e4",
-      "sourceCommittedAt": "2026-12-03T21:14:37Z",
-      "observedCommit": "81e3600dd3ef709b4205e99e8605d0d3bddea0e4",
-      "documentationDigest": "3736aeb77373d9a1de8cc7efac2f3c497237edca1eca54ba2c3b79f8afa34946"
+      "sourceCommit": "6080a679b0568200bbc47c1c8b25e265bf40004e",
+      "sourceCommittedAt": "2026-12-07T22:58:02Z",
+      "observedCommit": "6080a679b0568200bbc47c1c8b25e265bf40004e",
+      "documentationDigest": "fe487ac656d67c1895eeff0b476e7f5cfb285e768d1ac9e99333fe04742e6e05"
     },
     "discord-py-self": {
       "tag": "v2.1.0",

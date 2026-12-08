@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/client/post-quantum-cryptography.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/client/post-quantum-cryptography.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/client/post-quantum-cryptography.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/client/post-quantum-cryptography.mdx)
 
 # Enable Quantum-Resistance
 
@@ -40,6 +40,28 @@ that automatically rotates and applies WireGuard pre-shared keys to every point-
 1. Open the NetBird desktop app.
 2. Go to **Settings → Security**.
 3. Toggle **Enable Quantum-Resistance**.
+
+### Enabling in the iOS and Android apps
+
+1. Open the NetBird app.
+2. Tap **Settings**, then **Advanced**.
+3. Under **Rosenpass**, turn on **Enable Rosenpass**.
+
+To let this device keep connecting to peers that do not run Rosenpass, also turn on the permissive mode switch
+below it (**Permissive mode** on iOS, **Enable Rosenpass permissive mode.** on Android). See [Enable permissive mode](#enable-permissive-mode).
+
+> **Note**
+>
+> If **Advanced** is missing, or the Rosenpass switches are greyed out, your organization manages these settings
+> with MDM.
+
+### Enabling on many devices with MDM
+
+Rosenpass is a per-device setting. The NetBird dashboard has no account-wide switch for it. To turn it on across a
+fleet, set the [`rosenpassEnabled`](https://docs.netbird.io/client/mdm-integration#rosenpassEnabled) MDM policy key to `true`, and
+[`rosenpassPermissive`](https://docs.netbird.io/client/mdm-integration#rosenpassPermissive) to `true` while some peers still run without
+Rosenpass. The client applies both keys on Windows, macOS, iOS, and Android, and locks the switches so users cannot
+change them. See [MDM Integration](https://docs.netbird.io/client/mdm-integration) for how to deliver a policy on each platform.
 
 ### Enabling via the CLI
 

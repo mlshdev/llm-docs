@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/use-cases/kubernetes/routing-peers-and-kubernetes.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/use-cases/kubernetes/routing-peers-and-kubernetes.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/use-cases/kubernetes/routing-peers-and-kubernetes.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/use-cases/kubernetes/routing-peers-and-kubernetes.mdx)
 
 # Deploy routing peers to a Kubernetes cluster
 
@@ -35,7 +35,7 @@ suit your needs.
 
 See the screenshot below for reference:
 
-![k8s-create-setup-key](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/use-cases/routing-peers-and-kubernetes/k8s-create-setup-key.png)
+![k8s-create-setup-key](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/use-cases/routing-peers-and-kubernetes/k8s-create-setup-key.png)
 
 With your setup key created, note it down for the next steps.
 
@@ -50,11 +50,11 @@ Set the distribution group to `hetzner-servers`. This group is used to distribut
 
 See the screenshot below for reference:
 
-![k8s-add-network-route](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/use-cases/routing-peers-and-kubernetes/k8s-add-network-route.png)
+![k8s-add-network-route](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/use-cases/routing-peers-and-kubernetes/k8s-add-network-route.png)
 
 Click on Name & Description to give your route a name and description. Then click on `Add Route` to save your changes.
 
-![k8s-name-network-route](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/use-cases/routing-peers-and-kubernetes/k8s-name-network-route.png)
+![k8s-name-network-route](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/use-cases/routing-peers-and-kubernetes/k8s-name-network-route.png)
 
 ### Step 3: Create an access control policy
 
@@ -63,11 +63,11 @@ Navigate to Access Control Policies in the NetBird management dashboard and clic
 Set the source group to `hetzner-servers` and the destination group to `kubernetes-routers`. This configuration allows
 the Hetzner servers to access the kubernetes pods.
 
-![k8s-add-access-control-policy](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/use-cases/routing-peers-and-kubernetes/k8s-add-access-control-policy.png)
+![k8s-add-access-control-policy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/use-cases/routing-peers-and-kubernetes/k8s-add-access-control-policy.png)
 
 Click on Name & Description to give your policy a name and description. Then click on `Add Policy` to save your changes.
 
-![k8s-name-access-control-policy](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/use-cases/routing-peers-and-kubernetes/k8s-name-access-control-policy.png)
+![k8s-name-access-control-policy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/use-cases/routing-peers-and-kubernetes/k8s-name-access-control-policy.png)
 
 ### Step 4: Deploy the NetBird client
 
@@ -110,11 +110,11 @@ spec:
                 - SYS_ADMIN
           livenessProbe:
             exec:
-              command: ["netbird", "status", "--check", "live"]
+              command: ["netbird", "status", "--check", "ready"]
             initialDelaySeconds: 5
-            periodSeconds: 10
+            periodSeconds: 30
             timeoutSeconds: 5
-            failureThreshold: 3
+            failureThreshold: 5
           readinessProbe:
             exec:
               command: ["netbird", "status", "--check", "ready"]
@@ -132,9 +132,10 @@ spec:
 
 The health probes use `netbird status --check` to verify the client state:
 
-- **live**: checks that the daemon process is responsive
 - **ready**: checks that the client is not in an authentication-required state (NeedsLogin, LoginFailed, SessionExpired)
 - **startup**: checks that management and signal are connected, and that at least one relay server is available if any are configured
+
+The liveness probe uses `ready`. If management removes an ephemeral peer after 10 minutes offline, this check fails, and the container restarts and registers again as a new peer with its setup key, as long as the key has not expired. With [peer approval](https://docs.netbird.io/manage/peers/approve-peers) on, approve the new peer. Because of this, deleting the peer in the dashboard doesn't remove it for good: revoke the setup key or delete the Deployment instead. Don't use `startup` for liveness: unlike `ready`, it fails while management is unreachable, so a management outage would restart the container.
 
 Edit your deployment.yml file, incorporating the setup key into the relevant sections.
 
@@ -196,7 +197,7 @@ kubectl logs -l app=netbird
 
 You can also verify that the client is connected to the NetBird management dashboard by checking the dashboard.
 
-![NetBird client pod shown as connected in the dashboard](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/use-cases/routing-peers-and-kubernetes/k8s-netbird-client-connected.png)
+![NetBird client pod shown as connected in the dashboard](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/use-cases/routing-peers-and-kubernetes/k8s-netbird-client-connected.png)
 
 ## Conclusion
 

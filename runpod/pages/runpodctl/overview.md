@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [runpodctl/overview.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/runpodctl/overview.mdx)
+> Pinned source for Runpod main: [runpodctl/overview.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/runpodctl/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/runpodctl/overview
 
 # Overview
@@ -15,7 +15,7 @@ After installing and configuring `runpodctl`, you can start managing resources i
 runpodctl doctor                    # First time setup (API key + SSH)
 runpodctl gpu list                  # See available GPUs
 runpodctl template search pytorch   # Find a template
-runpodctl pod create --template-id runpod-torch-v21 --gpu-id "NVIDIA RTX 4090"
+runpodctl pod create --template-id runpod-torch-v21 --gpu-id "NVIDIA GeForce RTX 4090"
 runpodctl pod list                  # List your Pods
 ```
 
@@ -137,6 +137,12 @@ This installs `runpodctl` globally on your system, so you can run commands from 
 
 Before you can use `runpodctl` locally, you must configure it with an [API key](https://docs.runpod.io/get-started/credentials).
 
+If you've already logged in with [`rp login`](https://docs.runpod.io/sdk/cli#rp-login) or `flash login`, you can skip this step. Those commands save your API key to `~/.runpod/config.toml`, the same file `runpodctl` reads its configuration from, so `runpodctl` uses that key automatically. Keys saved to a named profile with `rp login --profile` aren't read.
+
+> **Note**
+>
+> The API key fallback requires runpodctl v3.1.0 or later. Run `runpodctl version` to check. To update, see [Install runpodctl](https://docs.runpod.io/runpodctl/install-runpodctl).
+
 The easiest way to set up your API key and SSH configuration is with the `doctor` command:
 
 ```bash
@@ -156,6 +162,12 @@ After running the command, you should see a confirmation message similar to this
 ```text
 saved apiKey into config file: /Users/runpod/.runpod/config.toml
 ```
+
+When more than one API key is available, `runpodctl` uses the first one it finds in this order:
+
+1. The `RUNPOD_API_KEY` environment variable.
+2. The key saved with `runpodctl config` or `runpodctl doctor`.
+3. The key saved by `rp login` or `flash login`.
 
 ### Step 3: Verify installation
 

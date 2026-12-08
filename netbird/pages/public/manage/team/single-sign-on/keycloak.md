@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/team/single-sign-on/keycloak.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/team/single-sign-on/keycloak.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/team/single-sign-on/keycloak.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/team/single-sign-on/keycloak.mdx)
 
 # Keycloak on NetBird Cloud
 
@@ -16,7 +16,7 @@ You can use Keycloak as your Identity Provider with NetBird, but it will require
 
 3. Click Next. Under Capability config, turn on Client authentication, leave Authorization off, and select only Standard flow under Authentication flow:
 
-![Keycloak Capability config with Client authentication on and only Standard flow selected](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/team/single-sign-on/keycloak-idp/3-new-client-capability.png)
+![Keycloak Capability config with Client authentication on and only Standard flow selected](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/team/single-sign-on/keycloak-idp/3-new-client-capability.png)
 
 4. Click Next and fill the following fields:
 
@@ -24,13 +24,13 @@ You can use Keycloak as your Identity Provider with NetBird, but it will require
 
    Web origins: `+`
 
-![Keycloak login settings with the NetBird callback as valid redirect URI and web origins set to plus](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/team/single-sign-on/keycloak-idp/4-new-client-callback.png)
+![Keycloak login settings with the NetBird callback as valid redirect URI and web origins set to plus](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/team/single-sign-on/keycloak-idp/4-new-client-callback.png)
 
 5. Click Save.
 
 6. Next we need to retrieve the secret for the client, you can get that in the Credentials tab for the client:
 
-![Keycloak client Credentials tab showing the client secret](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/team/single-sign-on/keycloak-idp/5-new-client-credentials.png)
+![Keycloak client Credentials tab showing the client secret](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/team/single-sign-on/keycloak-idp/5-new-client-credentials.png)
 
 7. Then, share the following information with the NetBird support team at <support@netbird.io>:
 

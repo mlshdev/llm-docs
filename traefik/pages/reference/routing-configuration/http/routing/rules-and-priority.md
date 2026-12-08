@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.0: [docs/content/reference/routing-configuration/http/routing/rules-and-priority.md](https://github.com/traefik/traefik/blob/644b1f19cf031ec079cca10fad0c86e5ab7181b7/docs/content/reference/routing-configuration/http/routing/rules-and-priority.md)
+> Pinned source for Traefik Proxy v3.8.1: [docs/content/reference/routing-configuration/http/routing/rules-and-priority.md](https://github.com/traefik/traefik/blob/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/reference/routing-configuration/http/routing/rules-and-priority.md)
 
 An HTTP router is in charge of connecting incoming requests to the services that can handle them. Traefik allows you to define your matching rules and [prioritize](#priority-calculation) the routes.
 

@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.0: [docs/content/reference/install-configuration/entrypoints.md](https://github.com/traefik/traefik/blob/644b1f19cf031ec079cca10fad0c86e5ab7181b7/docs/content/reference/install-configuration/entrypoints.md)
+> Pinned source for Traefik Proxy v3.8.1: [docs/content/reference/install-configuration/entrypoints.md](https://github.com/traefik/traefik/blob/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/reference/install-configuration/entrypoints.md)
 
 Listening for Incoming Connections/Requests
 
@@ -381,6 +381,20 @@ By default, Traefik do not reject requests with path containing certain encoded 
 
 You can configure Traefik to trust the forwarded headers information (`X-Forwarded-*`).
 
+> **RFC 7239 `Forwarded` header**
+> The `forwardedHeaders` options apply only to the `X-Forwarded-*` headers.
+> Traefik does not process the RFC 7239 `Forwarded` header: it passes the header from the client to the backend unchanged, whether the client is trusted or not.
+> If your backends read the `Forwarded` header, remove it from untrusted requests with a [Headers](https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/headers) middleware:
+>
+> ```yaml
+> http:
+>   middlewares:
+>     remove-forwarded:
+>       headers:
+>         customRequestHeaders:
+>           Forwarded: ""
+> ```
+>
 > **`forwardedHeaders.trustedIPs`**
 > Trusting Forwarded Headers from specific IPs.
 >

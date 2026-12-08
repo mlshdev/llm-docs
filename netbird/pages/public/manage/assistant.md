@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/assistant.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/assistant.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/assistant.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/assistant.mdx)
 
 # Ask and Build with the NetBird Assistant
 
@@ -18,7 +18,7 @@ One example carries through the whole page: giving the `Backend` group access to
 
 Click **Assistant** in the dashboard header. The chat opens in a panel beside the page you are on.
 
-![The NetBird dashboard with the Assistant panel open on the right, showing a greeting and four example prompts](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/assistant/assistant-panel.png)
+![The NetBird dashboard with the Assistant panel open on the right, showing a greeting and four example prompts](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/assistant/assistant-panel.png)
 
 Type a question, or start from one of the examples:
 
@@ -50,7 +50,7 @@ List pages, such as the Peers table or Access Control, and Control Center provid
 
 With context, you can ask without naming things. On a peer's page, "is this one online?" or "what can it reach?" is about that peer.
 
-![A peer page with the assistant panel open and the rest of the screen dimmed, highlighting the context chip above the message box that names the peer](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/assistant/assistant-context-chip.png)
+![A peer page with the assistant panel open and the rest of the screen dimmed, highlighting the context chip above the message box that names the peer](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/assistant/assistant-context-chip.png)
 
 The context follows you: open another page and the chip changes to match. Click the **x** on the chip to remove the context when your question is about something else.
 
@@ -79,7 +79,7 @@ The new policy opens nothing else: no SSH on port `22`, no other port on that ho
 
 Policies the assistant drafts carry only the protocol and ports the service needs, so the first policy you deploy is already the least-privilege one.
 
-![Control Center in Draft Mode beside the assistant panel, showing the Backend group connected through a policy on TCP port 5432 to the orders-db resource inside the Staging network](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/assistant/assistant-draft-on-canvas.png)
+![Control Center in Draft Mode beside the assistant panel, showing the Backend group connected through a policy on TCP port 5432 to the orders-db resource inside the Staging network](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/assistant/assistant-draft-on-canvas.png)
 
 The assistant also tells you what is still missing before the access works: here, the new `Backend` group has no members, and the `Staging` network needs a routing peer to reach the database.
 
@@ -105,7 +105,7 @@ The assistant reads your policies and groups and answers in the chat: which poli
 
 It can also show the answer on the live [Control Center](https://docs.netbird.io/manage/control-center) view, focused on the user, group, or peer you asked about. If it does not open the view on its own, ask for it: "show me that in Control Center".
 
-![The assistant answering who can reach the orders database, with the live Control Center view beside it showing the Backend group connected to orders-db through the Backend to Orders DB policy on TCP port 5432](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/assistant/assistant-check-access.png)
+![The assistant answering who can reach the orders database, with the live Control Center view beside it showing the Backend group connected to orders-db through the Backend to Orders DB policy on TCP port 5432](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/assistant/assistant-check-access.png)
 
 A report that something is broken gets a different treatment. For "this user reports a problem accessing the orders database, can you check?", the assistant checks the likely causes, such as:
 
@@ -135,7 +135,7 @@ Security questions fall into three groups, and each is answered from a different
 
 The assistant reads the record, answers from the rows it found, and can open the matching log page so you can see them yourself. For our example, "Who created the policy Backend to Orders DB, and has anyone changed it since?" returns who created the policy and when, and that the audit log shows no changes since.
 
-![The assistant answering who created the Backend to Orders DB policy, with the creator and date from the audit log and a note that nothing has changed since](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/assistant/assistant-audit-answer.png)
+![The assistant answering who created the Backend to Orders DB policy, with the creator and date from the audit log and a note that nothing has changed since](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/assistant/assistant-audit-answer.png)
 
 A broader question like "What changed in my account this week?" comes back as a table, with the changes worth a second look called out: a policy that was added or widened, something deleted, a role changed, a setup key or access token created.
 

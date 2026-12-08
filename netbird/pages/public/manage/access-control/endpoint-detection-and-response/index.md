@@ -1,8 +1,8 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/access-control/endpoint-detection-and-response/index.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/access-control/endpoint-detection-and-response/index.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/access-control/endpoint-detection-and-response/index.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/access-control/endpoint-detection-and-response/index.mdx)
 
 # Integrate NetBird with MDM & EDR Platforms
 
-![Endpoint Detection and Response](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/access-control/endpoint-detection-and-response/edr-integrations.png)
+![Endpoint Detection and Response](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/endpoint-detection-and-response/edr-integrations.png)
 
 ## What is EDR and MDM?
 
@@ -44,6 +44,14 @@ NetBird integrates with the following EDR and MDM platforms:
 - [Huntress](https://docs.netbird.io/manage/access-control/endpoint-detection-and-response/huntress-edr)
 - [Microsoft Intune](https://docs.netbird.io/manage/access-control/endpoint-detection-and-response/intune-mdm)
 - [SentinelOne Singularity](https://docs.netbird.io/manage/access-control/endpoint-detection-and-response/sentinelone-edr)
+
+## Devices Without a Recent Check-In
+
+By default, NetBird approves a peer only while the platform reports its device with a recent check-in. A device that was switched
+off for a long time, such as a laptop after a vacation, loses network access until its agent checks in again. To keep
+such devices connected while the agent catches up, set a grace period:
+
+- [Grace Period for Devices Without a Recent Check-In](https://docs.netbird.io/manage/access-control/endpoint-detection-and-response/grace-period)
 
 ## Managing Exceptions
 

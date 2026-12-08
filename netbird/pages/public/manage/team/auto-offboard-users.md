@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/team/auto-offboard-users.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/team/auto-offboard-users.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/team/auto-offboard-users.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/team/auto-offboard-users.mdx)
 
 # Automatically Offboard Team Members from NetBird
 
@@ -30,7 +30,7 @@ For the Entra ID API integration used in this example, wait for the next synchro
 
 Manual sync in NetBird is only available for the API-based integrations, Google Workspace and Microsoft Entra ID via API. SCIM-based integrations send changes from the IdP on the provider's provisioning schedule. For example, [Entra ID (SCIM)](https://docs.netbird.io/manage/team/idp-sync/microsoft-entra-id-scim-sync#start-provisioning) normally runs approximately every 40 minutes after the initial sync. To request an earlier update, use your IdP's on-demand provisioning option if it provides one. Confirm that the user has been removed in NetBird before treating offboarding as complete.
 
-![NetBird Integrations Force Sync](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/team/auto-offboard-users/ogiiUeT.png)
+![NetBird Integrations Force Sync](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/team/auto-offboard-users/ogiiUeT.png)
 
 Now, go to NetBird's `Users` dashboard to verify that the user is no longer listed.
 

@@ -1,10 +1,10 @@
-> Pinned source for Traefik Proxy v3.8.0: [docs/content/reference/install-configuration/api-dashboard.md](https://github.com/traefik/traefik/blob/644b1f19cf031ec079cca10fad0c86e5ab7181b7/docs/content/reference/install-configuration/api-dashboard.md)
+> Pinned source for Traefik Proxy v3.8.1: [docs/content/reference/install-configuration/api-dashboard.md](https://github.com/traefik/traefik/blob/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/reference/install-configuration/api-dashboard.md)
 
 Traefik exposes a number of information through API endpoints, such as the configuration of your routers, services, middlewares, etc.
 
 The dashboard, which is the central place that displays the current active routes handled by Traefik, fetches the data from this API.
 
-![Dashboard - Providers](https://raw.githubusercontent.com/traefik/traefik/644b1f19cf031ec079cca10fad0c86e5ab7181b7/docs/content/assets/img/webui-dashboard.png)
+![Dashboard - Providers](https://raw.githubusercontent.com/traefik/traefik/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/assets/img/webui-dashboard.png)
 *The dashboard in action*
 
 ## Security

@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/get-started/cli.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/get-started/cli.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/get-started/cli.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/get-started/cli.mdx)
 
 # NetBird Client command line interface (CLI)
 
@@ -178,6 +178,7 @@ The command will check if the peer is logged in and connect to the management se
       --external-ip-map strings             Sets external IPs maps between local addresses and interfaces. You can specify a comma-separated list with a single IP and IP/IP or IP/Interface Name. An empty string "" clears the previous configuration. E.g. --external-ip-map 12.34.56.78/10.0.0.1 or --external-ip-map 12.34.56.200,12.34.56.78/10.0.0.1,12.34.56.80/eth1 or --external-ip-map ""
       --extra-dns-labels strings            Sets DNS labels. You can specify a comma-separated list of up to 32 labels. An empty string "" clears the previous configuration. E.g. --extra-dns-labels vpc1 or --extra-dns-labels vpc1,mgmt1 or --extra-dns-labels ""
       --extra-iface-blacklist strings       Extra list of default interfaces to ignore for listening
+      --force-relay                         Force relay. If enabled, the client never tries a direct connection and always connects to peers through a relay. NB_FORCE_RELAY in the daemon environment overrides it.
   -F, --foreground-mode                     Start service in foreground. Use --config to override the default profile file location
   -n, --hostname string                     Sets a custom hostname for the device
       --interface-name string               WireGuard interface name (default "wt0")
@@ -758,7 +759,7 @@ netbird ssh -R 8080:localhost:3000 user@100.119.230.104
     --enable-ssh-remote-port-forwarding
   ```
 
-![netbird ssh dashboard](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/ssh/ssh-dashboard.png)
+![netbird ssh dashboard](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/ssh/ssh-dashboard.png)
 
 ### expose
 

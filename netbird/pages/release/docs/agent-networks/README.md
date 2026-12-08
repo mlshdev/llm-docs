@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [docs/agent-networks/README.md](https://github.com/netbirdio/netbird/blob/22eac80ddcb056b2c4738309240bda2711bafd98/docs/agent-networks/README.md)
+> Pinned source for NetBird v0.85.0: [docs/agent-networks/README.md](https://github.com/netbirdio/netbird/blob/1cbd780bbed539a0e8bd2f62b201110f9f81ba8c/docs/agent-networks/README.md)
 
 # Agent Networks — architecture documentation
 
@@ -10,10 +10,10 @@ every LLM request.
 
 ## What to read first
 
-1. **[00-overview.md](https://github.com/netbirdio/netbird/blob/22eac80ddcb056b2c4738309240bda2711bafd98/docs/agent-networks/00-overview.md)** — the single entry point. Feature
+1. **[00-overview.md](https://github.com/netbirdio/netbird/blob/1cbd780bbed539a0e8bd2f62b201110f9f81ba8c/docs/agent-networks/00-overview.md)** — the single entry point. Feature
    scope, the module map, and the cross-cutting topics worth keeping in
    mind, with links to every per-module guide.
-2. **[01-end-to-end-flows.md](https://github.com/netbirdio/netbird/blob/22eac80ddcb056b2c4738309240bda2711bafd98/docs/agent-networks/01-end-to-end-flows.md)** — three
+2. **[01-end-to-end-flows.md](https://github.com/netbirdio/netbird/blob/1cbd780bbed539a0e8bd2f62b201110f9f81ba8c/docs/agent-networks/01-end-to-end-flows.md)** — three
    high-level mermaid diagrams: config-to-runtime synth/delivery,
    per-request lifecycle through the LLM chain, and the budget-rule
    feedback loop.
@@ -64,5 +64,5 @@ scan:
 - **Cross-references** — upstream/downstream module links + the
   end-to-end flow + the overview.
 
-See [00-overview.md](https://github.com/netbirdio/netbird/blob/22eac80ddcb056b2c4738309240bda2711bafd98/docs/agent-networks/00-overview.md) for the module map and the
+See [00-overview.md](https://github.com/netbirdio/netbird/blob/1cbd780bbed539a0e8bd2f62b201110f9f81ba8c/docs/agent-networks/00-overview.md) for the module map and the
 cross-cutting topics.

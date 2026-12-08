@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.0: [docs/content/deprecation/releases.md](https://github.com/traefik/traefik/blob/644b1f19cf031ec079cca10fad0c86e5ab7181b7/docs/content/deprecation/releases.md)
+> Pinned source for Traefik Proxy v3.8.1: [docs/content/deprecation/releases.md](https://github.com/traefik/traefik/blob/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/deprecation/releases.md)
 
 # Releases
 
@@ -8,7 +8,8 @@ Below is a non-exhaustive list of versions and their maintenance status:
 
 | Version | Release Date | Active Support     | Security Support   |
 | ------- | ------------ | ------------------ | ------------------ |
-| 3.7     | May 05, 2026 | Yes                | Yes                |
+| 3.8     | Nov 23, 2026 | Yes                | Yes                |
+| 3.7     | May 05, 2026 | Ended Nov 23, 2026 | Yes                |
 | 3.6     | Nov 07, 2025 | Ended May 07, 2026 | Ended Aug 16, 2026 |
 | 3.5     | Jul 23, 2025 | Ended Nov 07, 2025 | No                 |
 | 3.4     | May 05, 2025 | Ended Jul 23, 2025 | No                 |

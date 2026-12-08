@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [docs/agent-networks/modules/40-dashboard.md](https://github.com/netbirdio/netbird/blob/22eac80ddcb056b2c4738309240bda2711bafd98/docs/agent-networks/modules/40-dashboard.md)
+> Pinned source for NetBird v0.85.0: [docs/agent-networks/modules/40-dashboard.md](https://github.com/netbirdio/netbird/blob/1cbd780bbed539a0e8bd2f62b201110f9f81ba8c/docs/agent-networks/modules/40-dashboard.md)
 
 # dashboard — UI for agent-networks
 
@@ -223,8 +223,8 @@ Every list view reaches management through SWR over `/api/agent-network/*`. The 
 
 ## Cross-references
 
-- Upstream API contracts: [shared/api](https://github.com/netbirdio/netbird/blob/22eac80ddcb056b2c4738309240bda2711bafd98/docs/agent-networks/modules/10-shared-api.md)
-- Backend persistence: [management/store](https://github.com/netbirdio/netbird/blob/22eac80ddcb056b2c4738309240bda2711bafd98/docs/agent-networks/modules/20-management-store.md)
-- Backend handler wiring: [management/handlers + wiring](https://github.com/netbirdio/netbird/blob/22eac80ddcb056b2c4738309240bda2711bafd98/docs/agent-networks/modules/22-management-handlers-wiring.md)
-- End-to-end flow narrative: [../01-end-to-end-flows.md](https://github.com/netbirdio/netbird/blob/22eac80ddcb056b2c4738309240bda2711bafd98/docs/agent-networks/01-end-to-end-flows.md)
-- Top-level overview: [../00-overview.md](https://github.com/netbirdio/netbird/blob/22eac80ddcb056b2c4738309240bda2711bafd98/docs/agent-networks/00-overview.md)
+- Upstream API contracts: [shared/api](https://github.com/netbirdio/netbird/blob/1cbd780bbed539a0e8bd2f62b201110f9f81ba8c/docs/agent-networks/modules/10-shared-api.md)
+- Backend persistence: [management/store](https://github.com/netbirdio/netbird/blob/1cbd780bbed539a0e8bd2f62b201110f9f81ba8c/docs/agent-networks/modules/20-management-store.md)
+- Backend handler wiring: [management/handlers + wiring](https://github.com/netbirdio/netbird/blob/1cbd780bbed539a0e8bd2f62b201110f9f81ba8c/docs/agent-networks/modules/22-management-handlers-wiring.md)
+- End-to-end flow narrative: [../01-end-to-end-flows.md](https://github.com/netbirdio/netbird/blob/1cbd780bbed539a0e8bd2f62b201110f9f81ba8c/docs/agent-networks/01-end-to-end-flows.md)
+- Top-level overview: [../00-overview.md](https://github.com/netbirdio/netbird/blob/1cbd780bbed539a0e8bd2f62b201110f9f81ba8c/docs/agent-networks/00-overview.md)

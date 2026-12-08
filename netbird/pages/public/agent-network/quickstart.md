@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/agent-network/quickstart.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/agent-network/quickstart.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/agent-network/quickstart.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/agent-network/quickstart.mdx)
 
 # NetBird Agent Network Quickstart
 
@@ -134,7 +134,7 @@ and protected by a peer-to-peer encrypted WireGuard tunnel.
 2. Click **Add Peer** and download the NetBird client app for your device.
 3. Run the client app, click "Connect", and log in with your NetBird account when prompted
 
-![agent network connect](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/agent-network/quickstart/agent-network-connect-device.png)
+![agent network connect](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/quickstart/agent-network-connect-device.png)
 
 You should now see your device in the peers list in the NetBird dashboard.
 
@@ -159,7 +159,7 @@ The key never lives on the client.
 
 See [Providers](https://docs.netbird.io/agent-network/providers) for more details.
 
-![agent network add provider](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/agent-network/quickstart/agent-network-add-provider.png)
+![agent network add provider](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/quickstart/agent-network-add-provider.png)
 
 > **Note**
 >
@@ -170,7 +170,7 @@ See [Providers](https://docs.netbird.io/agent-network/providers) for more detail
 
 You should now see your agent network endpoint above the **Providers** table.
 
-![agent network endpoint](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/agent-network/quickstart/agent-network-endpoint.png)
+![agent network endpoint](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/quickstart/agent-network-endpoint.png)
 
 ## Configure Your Agent
 
@@ -184,7 +184,7 @@ injects the upstream provider key server-side.
 3. Copy the snippet and apply it. Claude Code reads `~/.claude/settings.json` and Codex
    reads `~/.codex/config.toml`.
 
-![NetBird Configure Your Agent modal showing Claude Code configuration](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/agent-network/integrations/agent-network-configure-agent-claude-code.png)
+![NetBird Configure Your Agent modal showing Claude Code configuration](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/integrations/agent-network-configure-agent-claude-code.png)
 
 ## Create a Policy
 
@@ -203,7 +203,7 @@ starter policy for the **Users** group. Skip to the test request below.
 5. *(Optional)* Set **token / budget limits** and attach **guardrails**.
 6. Save the policy.
 
-![agent network add policy](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/agent-network/overview/agent-network-llm-policy.png)
+![agent network add policy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/overview/agent-network-llm-policy.png)
 
 With the policy in place, the agent you configured above can now reach the provider.
 Run it as usual, or send a quick test request, using a model your provider allows:
@@ -220,4 +220,4 @@ curl https://<your-endpoint>/v1/messages \
 Open **Usage & Logs** to confirm the request was
 recorded with the caller identity, model, tokens, and cost.
 
-![agent network usage & logs](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/agent-network/quickstart/agent-network-usage-and-logs.png)
+![agent network usage & logs](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/quickstart/agent-network-usage-and-logs.png)

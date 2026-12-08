@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [flash/apps/deploy-apps.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/flash/apps/deploy-apps.mdx)
+> Pinned source for Runpod main: [flash/apps/deploy-apps.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/flash/apps/deploy-apps.mdx)
 > Canonical documentation: https://docs.runpod.io/flash/apps/deploy-apps
 
 # Deploy Flash apps to Runpod

@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/reverse-proxy/bring-your-own-proxy.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/reverse-proxy/bring-your-own-proxy.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/reverse-proxy/bring-your-own-proxy.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/reverse-proxy/bring-your-own-proxy.mdx)
 
 # Bring Your Own Proxy
 
@@ -93,13 +93,13 @@ Navigate to **Networking** > **Reverse Proxy** > **Clusters** in the NetBird das
 
 Click **Setup Self-Hosted Cluster** to open the wizard.
 
-![Clusters page in the dashboard with the Setup Self-Hosted Cluster button](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/byop/byop-self-hosted-proxies-empty.png)
+![Clusters page in the dashboard with the Setup Self-Hosted Cluster button](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/byop/byop-self-hosted-proxies-empty.png)
 
 ### Step 2: Choose your domain
 
 In the **Domain** tab, enter the domain that this proxy cluster will be reachable on, e.g., `proxy.company.com`. This becomes the proxy's `NB_PROXY_DOMAIN` and the suffix of every public service URL hosted on it (`{subdomain}.proxy.company.com`).
 
-![Setup Cluster modal showing the Domain tab with the requirements callout](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/byop/byop-setup-modal-domain.png)
+![Setup Cluster modal showing the Domain tab with the requirements callout](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/byop/byop-setup-modal-domain.png)
 
 The wizard reminds you of the host requirements — public IP, Docker, ports 80 and 443 free. Click **Continue** to move to the DNS step.
 
@@ -118,7 +118,7 @@ The wildcard CNAME sends every service hostname (`{subdomain}.proxy.company.com`
 >
 > With the default `tls-alpn-01` challenge, configure the load balancer for TCP passthrough on port 443 so the original TLS handshake, including SNI and the `acme-tls/1` ALPN protocol, reaches the NetBird proxy. Terminating TLS at the load balancer prevents the proxy from answering that challenge. For other certificate modes, see [TLS configuration](#tls-configuration).
 
-![Setup Cluster modal showing the DNS Records tab](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/byop/byop-setup-modal-dns.png)
+![Setup Cluster modal showing the DNS Records tab](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/byop/byop-setup-modal-dns.png)
 
 > **Note**
 >
@@ -130,7 +130,7 @@ Click **Continue** to move to the install step.
 
 Switching to the **Run the Proxy** tab automatically generates a one-time, account-scoped proxy token and embeds it into a ready-to-run `docker run` command:
 
-![Setup Cluster modal showing the Run the Proxy tab with the generated docker run command](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/byop/byop-setup-modal-install.png)
+![Setup Cluster modal showing the Run the Proxy tab with the generated docker run command](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/byop/byop-setup-modal-install.png)
 
 ```shell
 docker run -d \
@@ -178,7 +178,7 @@ Click **Finish Setup** to close the wizard.
 
 Back on the **Clusters** page, the new account cluster appears once the proxy registers, with a count of connected proxies and an **Online** badge. A non-zero connected count means at least one replica is alive and exchanging mappings with management.
 
-![Clusters page showing a connected account cluster with one proxy](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/byop/byop-self-hosted-proxies-connected.png)
+![Clusters page showing a connected account cluster with one proxy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/byop/byop-self-hosted-proxies-connected.png)
 
 The health probe binds to `localhost:8080` inside the proxy container by default. To reach it from the Docker host, run a temporary curl container that [shares the proxy container's network stack](https://docs.docker.com/engine/network/#container-networks). Replace `<proxy-container>` with the proxy's name or ID from `docker ps`:
 
@@ -257,7 +257,7 @@ A BYOP cluster whose proxy runs embedded as a NetBird peer (`netbird proxy` mode
 
 With a **Proxy Cluster** target (or **Direct Upstream** enabled on a peer/resource target), the service is still reachable only over the NetBird tunnel and still gated by group membership, but the proxy reaches the upstream directly via its host network stack — no WireGuard peer is required between the proxy and the backend:
 
-![Diagram of a NetBird-Only service with Direct Upstream: the device tunnels to the proxy cluster, the management service checks group membership, and the proxy reaches the backend service directly over the host network stack with no WireGuard peer](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/byop/netbird-only-direct-upstream-diagram.png)
+![Diagram of a NetBird-Only service with Direct Upstream: the device tunnels to the proxy cluster, the management service checks group membership, and the proxy reaches the backend service directly over the host network stack with no WireGuard peer](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/byop/netbird-only-direct-upstream-diagram.png)
 
 NetBird Cloud's shared clusters do not currently advertise `Private`. Running your own BYOP cluster is the supported way to enable private services for an account on Cloud. For self-hosted, the same applies — the proxy must be running with the flag set.
 
@@ -269,7 +269,7 @@ When the selected base domain does *not* advertise the `Private` capability:
 
 A **Private** badge in the cluster row's Features column means at least one active proxy reports private-mode support. It does not confirm that every replica supports it; see [High availability](#high-availability) below.
 
-![Clusters page row showing the Private feature badge in the Features column](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/reverse-proxy/byop/byop-clusters-private-feature.png)
+![Clusters page row showing the Private feature badge in the Features column](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/byop/byop-clusters-private-feature.png)
 
 ## High availability
 

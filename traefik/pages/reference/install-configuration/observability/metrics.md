@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.0: [docs/content/reference/install-configuration/observability/metrics.md](https://github.com/traefik/traefik/blob/644b1f19cf031ec079cca10fad0c86e5ab7181b7/docs/content/reference/install-configuration/observability/metrics.md)
+> Pinned source for Traefik Proxy v3.8.1: [docs/content/reference/install-configuration/observability/metrics.md](https://github.com/traefik/traefik/blob/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/reference/install-configuration/observability/metrics.md)
 
 # Metrics
 
@@ -387,7 +387,7 @@ metrics:
 \|----------------------------|-------|--------------------------|--------------------------------------------------------------------|
 \| <a id="opt-prefix-config-reload-total"></a>`{prefix}.config.reload.total` | Count |     | The total count of configuration reloads. |
 \| <a id="opt-prefix-config-reload-lastSuccessTimestamp"></a>`{prefix}.config.reload.lastSuccessTimestamp` | Gauge |          | The timestamp of the last configuration reload success.            |
-\| <a id="opt-prefix-open-connections"></a>`{prefix}.open.connections` | Gauge | `entrypoint`, `protocol` | The current count of open connections, by entrypoint and protocol. |
+\| <a id="opt-prefix-open-connections"></a>`{prefix}.open.connections` | Gauge |                          | The current count of open connections, over all the entrypoints. |
 \| <a id="opt-prefix-tls-certs-notAfterTimestamp"></a>`{prefix}.tls.certs.notAfterTimestamp` | Gauge |    | The expiration date of certificates.   |
 
 > **{prefix} Default Value**

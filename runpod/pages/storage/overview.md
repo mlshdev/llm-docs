@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [storage/overview.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/storage/overview.mdx)
+> Pinned source for Runpod main: [storage/overview.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/storage/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/storage/overview
 
 # Storage overview
@@ -35,11 +35,11 @@ Pods and Serverless workers also include temporary disks that are tied to the re
 
 ## Where volumes mount
 
-| Compute                  | Mount path                                                                                                                                     | Limits                                                                       |
-| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| **Pods**                 | Network volumes mount at `/workspace`. Global volumes mount at `/workspace`, or at `/workspace-global` when a network volume is also attached. | One network volume and one global volume per Pod.                            |
-| **Serverless endpoints** | Both volume types mount at `/runpod-volume`.                                                                                                   | An endpoint can attach network volumes or one global volume, not both.       |
-| **Runpod SDK apps**      | Set with the `mounts` parameter. Queue and API resources mount one volume at `/runpod-volume`.                                                 | Tasks can mount one network volume and one global volume at different paths. |
+| Compute                  | Mount path                                                                                                                                                                                                                                      | Limits                                                                                   |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| **Pods**                 | Network volumes mount at `/workspace` by default, and the console mounts each additional one at a numbered path such as `/workspace-2`. Global volumes mount at `/workspace`, or at `/workspace-global` when a network volume is also attached. | Up to four network volumes, all in the Pod's data center, and one global volume per Pod. |
+| **Serverless endpoints** | Both volume types mount at `/runpod-volume`.                                                                                                                                                                                                    | An endpoint can attach network volumes or one global volume, not both.                   |
+| **Runpod SDK apps**      | Set with the `mounts` parameter. Queue and API resources mount one volume at `/runpod-volume`.                                                                                                                                                  | Tasks can mount one network volume and one global volume at different paths.             |
 
 ## Next steps
 

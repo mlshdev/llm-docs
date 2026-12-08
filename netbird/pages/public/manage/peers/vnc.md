@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/peers/vnc.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/peers/vnc.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/peers/vnc.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/peers/vnc.mdx)
 
 # VNC Access
 
@@ -78,7 +78,7 @@ On Windows, run the same commands from an elevated prompt without `sudo`. To tur
 3. Choose how to connect, then click **Connect**.
 4. If connection approval is on, the person signed in on the peer sees a prompt and has to accept it. See [Connection approval](#connection-approval).
 
-![vnc-remote-access](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/vnc/vnc-remote-access.png)
+![vnc-remote-access](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/vnc/vnc-remote-access.png)
 
 The **VNC** button sits next to **SSH** and **RDP** under **Remote Access**. It is disabled, and a tooltip explains why, when:
 
@@ -87,7 +87,7 @@ The **VNC** button sits next to **SSH** and **RDP** under **Remote Access**. It 
 
 The button stays enabled when NetBird's VNC server is not available on the peer's operating system or is not enabled on the peer. The connection screen then offers the **External** option for a VNC server you run yourself.
 
-![vnc-connect-modal](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/vnc/vnc-connect-modal.png)
+![vnc-connect-modal](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/vnc/vnc-connect-modal.png)
 
 The connection screen has these options:
 
@@ -109,17 +109,17 @@ The connection screen has these options:
 | **User** field    | Not used                                     | Required                                                                                  |
 | Several viewers   | They share the screen                        | They share one desktop per user                                                           |
 
-![vnc-connect-modal-new-desktop](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/vnc/vnc-connect-modal-new-desktop.png)
+![vnc-connect-modal-new-desktop](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/vnc/vnc-connect-modal-new-desktop.png)
 
 **Current screen** is the right choice when you want to help someone or look at what they see. **New desktop** lets you work on a Linux or FreeBSD machine without disturbing whoever is using its screen. The desktop closes a few minutes after the last viewer leaves.
 
-![vnc-session-new-desktop](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/vnc/vnc-session-new-desktop.png)
+![vnc-session-new-desktop](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/vnc/vnc-session-new-desktop.png)
 
 ### Text console
 
 On a Linux or FreeBSD peer that has no graphical session, such as a server, **Current screen** shows the text console instead of failing. You see whatever is on the machine's console, such as the login prompt or a shell, with nothing extra installed on the peer. The text console is captured by the NetBird service inside the running system, so it needs the operating system and NetBird to be up. It does not show the BIOS or early boot, and it does not replace out-of-band management such as iLO.
 
-![vnc-session-text-console](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/vnc/vnc-session-text-console.png)
+![vnc-session-text-console](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/vnc/vnc-session-text-console.png)
 
 |                    | Linux                                                                                                  | FreeBSD                                           |
 | ------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------- |
@@ -133,7 +133,7 @@ NetBird switches to the text console on its own when it finds no graphical sessi
 
 By default, the person signed in on the peer has to approve every connection. The NetBird UI on the peer opens a small window titled **Allow VNC Connection?**.
 
-![vnc-approval-window](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/vnc/vnc-approval-window.png)
+![vnc-approval-window](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/vnc/vnc-approval-window.png)
 
 It shows who is asking:
 
@@ -167,7 +167,7 @@ To accept connections without asking, for example on an unattended machine, star
 
 Move the pointer to the top edge of the window to show the toolbar. Drag its handle to move it.
 
-![vnc-session-toolbar](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/vnc/vnc-session-toolbar.png)
+![vnc-session-toolbar](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/vnc/vnc-session-toolbar.png)
 
 | Control           | What it does                                                                                                                                              |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -234,17 +234,17 @@ macOS only lets an app capture the screen and send keyboard and mouse input afte
 
 The first time someone connects, macOS asks for these on the Mac's own screen, so the person sitting at the Mac has to respond. For **Screen Recording**, the prompt says "NetBird" would like to record this computer's screen and audio, and offers **Open System Settings** and **Deny**.
 
-![macos-screen-recording-prompt](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/vnc/macos-screen-recording-prompt.png)
+![macos-screen-recording-prompt](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/vnc/macos-screen-recording-prompt.png)
 
 The **Accessibility** prompt says "NetBird" would like to control this computer using accessibility features, with the same two buttons.
 
-![macos-accessibility-prompt](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/vnc/macos-accessibility-prompt.png)
+![macos-accessibility-prompt](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/vnc/macos-accessibility-prompt.png)
 
 NetBird asks for Accessibility again every few seconds until it is granted, and if macOS cannot show the prompt, NetBird opens **System Settings → Privacy & Security → Accessibility** for the user.
 
 Until **Screen Recording** is granted, the viewer connects but shows only the desktop picture and the menu bar. There is no Dock and there are no windows. If you see this, the permission is missing.
 
-![macos-without-screen-recording](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/vnc/macos-without-screen-recording.png)
+![macos-without-screen-recording](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/vnc/macos-without-screen-recording.png)
 
 To grant the permissions without waiting for the prompt, do this on the Mac:
 
@@ -253,19 +253,19 @@ To grant the permissions without waiting for the prompt, do this on the Mac:
 3. Open **Accessibility** and turn on **NetBird**.
 4. If macOS says "NetBird" may not be able to record the contents of your screen until it is quit, choose **Later**. The permission takes effect right away, so an open viewer does not have to reconnect.
 
-![macos-quit-and-reopen](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/vnc/macos-quit-and-reopen.png)
+![macos-quit-and-reopen](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/vnc/macos-quit-and-reopen.png)
 
 Before you turn the switch on, the **Screen Recording** list shows **NetBird** with its switch off. Afterwards the switch is green.
 
-![macos-screen-recording-pane-off](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/vnc/macos-screen-recording-pane-off.png)
+![macos-screen-recording-pane-off](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/vnc/macos-screen-recording-pane-off.png)
 
-![macos-screen-recording-pane-on](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/vnc/macos-screen-recording-pane-on.png)
+![macos-screen-recording-pane-on](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/vnc/macos-screen-recording-pane-on.png)
 
 The **Accessibility** list works the same way. **NetBird** appears with its switch off, you turn it on, and the change takes effect right away. macOS does not ask for a password or a restart for either permission here.
 
-![macos-accessibility-pane-off](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/vnc/macos-accessibility-pane-off.png)
+![macos-accessibility-pane-off](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/vnc/macos-accessibility-pane-off.png)
 
-![macos-accessibility-pane-on](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/vnc/macos-accessibility-pane-on.png)
+![macos-accessibility-pane-on](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/vnc/macos-accessibility-pane-on.png)
 
 Do this before you need to reach an unattended Mac, because nobody is there to approve the prompts. If a permission is removed later, NetBird asks for it again at the next connection.
 

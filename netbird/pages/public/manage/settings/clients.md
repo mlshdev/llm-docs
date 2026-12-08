@@ -1,10 +1,10 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/settings/clients.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/settings/clients.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/settings/clients.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/settings/clients.mdx)
 
 # Client Settings
 
 The `Clients` tab under **[Settings](https://app.netbird.io/settings)** holds account-wide settings that control how NetBird clients behave. Changing these settings requires a role with permission to update settings, such as `Owner` or `Admin`. Roles with read-only access to settings can view the tab, but the controls are disabled.
 
-![Client settings tab showing Automatic Updates, Expose Services from CLI, and Lazy Connections](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/settings/client-settings-tab.png)
+![Client settings tab showing Automatic Updates, Expose Services from CLI, and Lazy Connections](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/settings/client-settings-tab.png)
 
 ## Automatic Updates
 
@@ -32,7 +32,7 @@ Two machines in one account can register with the same hostname, for example sim
 
 The suffix gives each peer its own DNS name, but it also hides that two machines share a hostname. If you want such a registration to fail loudly instead, enable the `Reject Hostname Collisions` toggle under `Unique Peer Hostnames` in the `Clients` tab of [Settings](https://app.netbird.io/settings). The setting applies to the whole account and is off by default.
 
-![Unique Peer Hostnames section of the Clients settings tab, with the Reject Hostname Collisions toggle switched off](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/settings/unique-peer-hostnames.png)
+![Unique Peer Hostnames section of the Clients settings tab, with the Reject Hostname Collisions toggle switched off](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/settings/unique-peer-hostnames.png)
 
 Whether the toggle is on or off, two hostnames collide when they produce the same DNS name. To build the DNS name, NetBird takes the part of the hostname before the first dot, lowercases it, replaces each run of characters that are not valid in DNS with a single `-` (non-ASCII characters are first converted to punycode), and then keeps the first 59 characters of the result, so hostnames that differ only after that point get the same DNS name and collide. So `Laptop` and `laptop` collide, so do `my_laptop` and `my-laptop`, and so do `web.prod` and `web.staging`, which both become `web`.
 

@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/peers/browser-client.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/peers/browser-client.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/peers/browser-client.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/peers/browser-client.mdx)
 
 # Browser Client - Web-based Remote Access
 
@@ -39,7 +39,7 @@ The easiest way to connect is directly from the Peers dashboard:
 2. Find the peer you want to access
 3. In the **Remote Access** section, click the **SSH** or **RDP** button
 
-![peer-list-view](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/browser-client/peer-list-view.png)
+![peer-list-view](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/browser-client/peer-list-view.png)
 
 ### SSH Connection
 
@@ -52,13 +52,13 @@ When connecting via SSH:
 >
 > Before connecting via SSH, make sure that SSH Access is enabled both on the target peer and in the NetBird Dashboard. Learn more about [enabling SSH access](https://docs.netbird.io/manage/peers/ssh).
 
-![ssh-credentials-modal](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/browser-client/ssh-credentials-modal.png)
+![ssh-credentials-modal](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/browser-client/ssh-credentials-modal.png)
 
 3. Adjust the SSH username in the credentials modal if required
 4. Click **Connect**
 5. A terminal window will open in your browser with your SSH session
 
-![ssh-terminal-connected](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/browser-client/ssh-terminal-connected.png)
+![ssh-terminal-connected](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/browser-client/ssh-terminal-connected.png)
 
 ### RDP Connection
 
@@ -67,7 +67,7 @@ For RDP access:
 1. Click the **RDP** button for your target machine
 2. A new window will open with a credentials modal - enter your RDP server credentials:
 
-![rdp-credentials-modal](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/browser-client/rdp-credentials-modal.png)
+![rdp-credentials-modal](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/browser-client/rdp-credentials-modal.png)
 
 - **Username**: Your username (can include domain: `DOMAIN\username`)
 - **Password**: Your password for the RDP server
@@ -75,7 +75,7 @@ For RDP access:
 3. Click **Connect**
 4. In the same window, a certificate warning dialog will appear - review the certificate details
 
-![rdp-certificate-modal](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/browser-client/rdp-certificate-modal.png)
+![rdp-certificate-modal](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/browser-client/rdp-certificate-modal.png)
 
 > **Note**
 >
@@ -84,7 +84,7 @@ For RDP access:
 5. Click **Accept and Continue** to proceed with the connection
 6. The remote desktop will load in the window
 
-![rdp-connected-session](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/browser-client/rdp-connected-session.png)
+![rdp-connected-session](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/browser-client/rdp-connected-session.png)
 
 ### VNC Connection
 

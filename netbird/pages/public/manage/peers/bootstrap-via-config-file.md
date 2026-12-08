@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/peers/bootstrap-via-config-file.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/peers/bootstrap-via-config-file.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/peers/bootstrap-via-config-file.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/peers/bootstrap-via-config-file.mdx)
 
 # Bootstrap peers via config file
 
@@ -58,7 +58,7 @@ Notable fields:
 - `ManagementURL` and `AdminURL` — only needed when you point at a self-hosted deployment. The cloud defaults are `https://api.netbird.io:443` and `https://app.netbird.io:443`. `Scheme` and `Host` are enough; the client rewrites the object with the remaining URL fields on first start.
 - `WgIface` — WireGuard interface name (defaults to `wt0`).
 - `IFaceBlackList` — interfaces the client should ignore when listening for connections.
-- `BlockInbound`, `BlockLANAccess`, `RosenpassEnabled` — feature toggles that mirror the [`netbird up` flags](https://docs.netbird.io/get-started/cli#up).
+- `BlockInbound`, `BlockLANAccess`, `RosenpassEnabled`, `ForceRelay` — feature toggles that mirror the [`netbird up` flags](https://docs.netbird.io/get-started/cli#up).
 - `PrivateKey` — **leave empty.** The daemon generates a unique WireGuard private key on first start. Each peer must end up with its own key, so never ship a populated `PrivateKey` in a base image.
 - `PreSharedKey` — **optional.** WireGuard pre-shared keys are not auto-generated. Only set this if your deployment requires PSK authentication; otherwise leave it empty or pass `--preshared-key` at runtime.
 
@@ -190,7 +190,7 @@ For workloads where peers come and go — containers, autoscaling groups, short-
 netbird status --check startup && echo "registered" || echo "not registered yet"
 ```
 
-The Kubernetes example in [Deploy routing peers to a Kubernetes cluster](https://docs.netbird.io/use-cases/kubernetes/routing-peers-and-kubernetes#step-4-deploy-the-net-bird-client) wires all three checks into liveness, readiness, and startup probes — a good template for any container-based deployment.
+The Kubernetes example in [Deploy routing peers to a Kubernetes cluster](https://docs.netbird.io/use-cases/kubernetes/routing-peers-and-kubernetes#step-4-deploy-the-net-bird-client) uses `ready` for its liveness and readiness probes and `startup` for its startup probe.
 
 ### Parseable output
 

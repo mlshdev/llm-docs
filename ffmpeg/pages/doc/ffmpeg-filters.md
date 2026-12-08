@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/20ecb7c5bf8e00165e8248580325802a4a7a7466/doc/ffmpeg-filters.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/2b5f17425f8ab0b5672526491bf1d5a6801d37f0/doc/ffmpeg-filters.texi)
 
 # Description
 
@@ -11753,7 +11753,9 @@ Deinterlace the input video using D3D12 hardware-accelerated video processing.
 
 This filter uses the DirectX 12 Video Processor to perform deinterlacing on
 GPU, supporting both simple bob and driver-defined advanced (motion-adaptive)
-algorithms. It requires the input to be in `d3d12` hardware pixel format.
+algorithms. It requires `d3d12` hardware frames backed by NV12, P010 or P012.
+The first frame's color properties must map to a DXGI color space
+supported by the video processor.
 
 The filter automatically queries the hardware for the required number of
 temporal reference frames (if needed) and manages a frame queue to supply them.

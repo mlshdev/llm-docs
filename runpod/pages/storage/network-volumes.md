@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [storage/network-volumes.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/storage/network-volumes.mdx)
+> Pinned source for Runpod main: [storage/network-volumes.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/storage/network-volumes.mdx)
 > Canonical documentation: https://docs.runpod.io/storage/network-volumes
 
 # Network volumes
@@ -101,7 +101,7 @@ Network volumes replace the Pod's default volume disk, typically mounted at `/wo
 3. Select a GPU type (available options depend on volume location).
 4. Configure template and other settings, then click **Deploy On-Demand**.
 
-Network volumes must be attached during Pod deployment. They cannot be attached or detached later without deleting the Pod.
+You can also mount or unmount a network volume on an existing Pod with `mounts` in [Update a Pod](https://docs.runpod.io/api-reference-v2/pods/update-a-pod).
 
 ## Network volumes for Instant Clusters
 

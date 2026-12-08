@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [runpodctl/reference/runpodctl-datacenter.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/runpodctl/reference/runpodctl-datacenter.mdx)
+> Pinned source for Runpod main: [runpodctl/reference/runpodctl-datacenter.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/runpodctl/reference/runpodctl-datacenter.mdx)
 > Canonical documentation: https://docs.runpod.io/runpodctl/reference/runpodctl-datacenter
 
 # datacenter
@@ -37,7 +37,7 @@ runpodctl datacenter list
     "gpuAvailability": [
       {
         "displayName": "RTX 4090",
-        "gpuId": "NVIDIA GeForce RTX 4090",
+        "gpuTypeId": "NVIDIA GeForce RTX 4090",
         "stockStatus": "High"
       }
     ],
@@ -49,7 +49,7 @@ runpodctl datacenter list
     "gpuAvailability": [
       {
         "displayName": "A100 PCIe",
-        "gpuId": "NVIDIA A100 80GB PCIe",
+        "gpuTypeId": "NVIDIA A100 80GB PCIe",
         "stockStatus": "High"
       }
     ],
@@ -71,7 +71,7 @@ When creating network volumes or specifying preferred datacenters for Pods, use 
 runpodctl network-volume create --name "my-volume" --size 100 --data-center-id "US-GA-1"
 
 # Create a Pod with preferred datacenter
-runpodctl pod create --template-id runpod-torch-v21 --gpu-id "NVIDIA RTX 4090" --data-center-ids "US-GA-1"
+runpodctl pod create --template-id runpod-torch-v21 --gpu-id "NVIDIA GeForce RTX 4090" --data-center-ids "US-GA-1"
 ```
 
 ## Related commands

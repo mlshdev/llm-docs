@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/team/single-sign-on/jumpcloud.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/team/single-sign-on/jumpcloud.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/team/single-sign-on/jumpcloud.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/team/single-sign-on/jumpcloud.mdx)
 
 # JumpCloud on NetBird Cloud
 
@@ -14,13 +14,13 @@ You can use JumpCloud as your Identity Provider with NetBird, but it will requir
 
 3. Enable Manage Single Sign-On (SSO), select Configure SSO with OIDC and click Next
 
-![The JumpCloud custom application dialog with Configure SSO with OIDC selected](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/team/single-sign-on/jumpcloud-idp/jumpcloud-sso.png)
+![The JumpCloud custom application dialog with Configure SSO with OIDC selected](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/team/single-sign-on/jumpcloud-idp/jumpcloud-sso.png)
 
 4. Add NetBird as Display Label and click Next. Optionally, you can enter a Description, adjust the User Portal Image and choose to hide or Show in User Portal.
 
 5. Review the application setting and click Configure Application to proceed
 
-![The JumpCloud application review screen before configuring the application](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/team/single-sign-on/jumpcloud-idp/jumpcloud-sso-config.png)
+![The JumpCloud application review screen before configuring the application](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/team/single-sign-on/jumpcloud-idp/jumpcloud-sso-config.png)
 
 6. On the New Application screen, go to the SSO tab and under Endpoint Configuration set the following values:
 

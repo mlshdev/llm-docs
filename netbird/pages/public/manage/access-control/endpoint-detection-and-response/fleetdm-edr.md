@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/access-control/endpoint-detection-and-response/fleetdm-edr.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/access-control/endpoint-detection-and-response/fleetdm-edr.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/access-control/endpoint-detection-and-response/fleetdm-edr.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/access-control/endpoint-detection-and-response/fleetdm-edr.mdx)
 
 # Restrict Network Access with FleetDM
 
@@ -69,11 +69,15 @@ Before you start creating and configuring a FleetDM integration, ensure that you
   - **Disk Encryption**: Requires disk encryption (FileVault on macOS, BitLocker on Windows) to be enabled on the device.
   - **Online Status**: Requires the host to be online and recently seen by Fleet.
 
-- Configure the **FleetDM Sync Window** (default is 24 hours). This setting determines which devices NetBird will consider for network access based on their recent activity in FleetDM. Only devices that have been active and reporting to Fleet within this time window will be synchronized. These devices must then also meet the configured compliance criteria to gain network access.
+- Configure the **FleetDM Sync Window** (default and minimum is 24 hours). This setting determines which devices NetBird will consider for network access based on their recent activity in FleetDM. Only devices that have been active and reporting to Fleet within this time window will be synchronized. These devices must then also meet the configured compliance criteria to gain network access.
 
 > **Note**
 >
 > For example, if the sync window is set to 24 hours and a device hasn't synced with FleetDM for 27 hours, it will be blocked from the network even if it was previously marked as compliant.
+> With a [grace period](https://docs.netbird.io/manage/access-control/endpoint-detection-and-response/grace-period) set, a peer that was offline during that time keeps network access for a set time after it connects again, while the device checks in with FleetDM. This applies only if the device hasn't used its grace period during this absence, for example through another peer on the same device.
+
+- Optional. Turn on **Grace Period** to keep a peer connected for a set time when its device comes back after a long
+  absence, while the device checks in with FleetDM again. See [Grace Period for Devices Without a Recent Check-In](https://docs.netbird.io/manage/access-control/endpoint-detection-and-response/grace-period).
 
 - Click **Connect** to complete the integration setup
 
@@ -83,9 +87,9 @@ Before you start creating and configuring a FleetDM integration, ensure that you
 
 > **Note**
 >
-> NetBird matches FleetDM hosts to peers using the **hardware UUID** of the device (the `uuid` that osquery reports in `system_info`), and uses the **hardware serial number** for peers that report no UUID. A peer that reports a UUID is not matched by serial, so it needs a FleetDM host with the same UUID.
+> NetBird matches FleetDM hosts to peers by the **hardware UUID** of the device (the `uuid` that osquery reports in `system_info`) first. It uses the **hardware serial number** instead when the peer reports no UUID, when no FleetDM host has the peer's UUID, or when several hosts share it, such as cloned virtual machines.
 > NetBird clients from v0.84.0 report the UUID on Linux (when the client runs as root), Windows, and macOS. Older clients and devices with a placeholder UUID from the firmware report only the serial number. Android clients report the serial number, or the `ANDROID_ID` when the serial is not readable. iOS clients report neither, so they never match a FleetDM host.
-> Each device needs a unique hardware UUID, and a unique serial number when it is matched by serial.
+> Each device needs a unique hardware UUID or, when it is matched by serial, a unique serial number.
 
 ## Finding FleetDM Policy IDs
 

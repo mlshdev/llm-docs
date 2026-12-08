@@ -6,22 +6,22 @@
   "title": "NetBird",
   "homepage": "https://docs.netbird.io/",
   "repository": "netbirdio/netbird",
-  "tag": "v0.84.0",
-  "releaseId": 460699551,
-  "releasePublishedAt": "2026-11-27T14:26:23Z",
-  "sourceCommit": "22eac80ddcb056b2c4738309240bda2711bafd98",
-  "docsCommit": "687df76a2ecb2c825e4726f53f78fb54a131f77c",
-  "documentCount": 370,
+  "tag": "v0.85.0",
+  "releaseId": 472795388,
+  "releasePublishedAt": "2026-12-07T19:39:20Z",
+  "sourceCommit": "1cbd780bbed539a0e8bd2f62b201110f9f81ba8c",
+  "docsCommit": "5cc034de4ba41fd83324c94e3d42432dc77c715e",
+  "documentCount": 374,
   "indexComplete": true,
   "corpusVolumes": [
     {
       "name": "llms-full.txt",
-      "byteLength": 5232752,
-      "documentCount": 370,
-      "sha256": "663999fbd765b86e8e8a6df3ac9092eff029e364d624164631e155f9f18d4d29"
+      "byteLength": 5326283,
+      "documentCount": 374,
+      "sha256": "168dd019622a1340470dcc057a51eb37482c725f087cb60572b5e0601a7d3c64"
     }
   ],
-  "outputDigest": "d29c1b08a99bfea36c39094ed5dc0a4a9420ba5eef40eb3c530a1d4a1d75fa43",
+  "outputDigest": "033f7f9ac7cbac52022ae402c736544d4d03195a8f1d5ed85420071af4b34067",
   "quarantined": [
     {
       "sourcePath": "src/pages/manage/access-control/index.mdx",
@@ -37,7 +37,7 @@
     }
   ],
   "notes": [
-    "Public docs are pinned to netbirdio/docs commit 687df76a2ecb2c825e4726f53f78fb54a131f77c; its commit message matches v0.84.0 and it changes generated API resource pages.",
+    "Public docs are pinned to netbirdio/docs commit 5cc034de4ba41fd83324c94e3d42432dc77c715e; its commit message matches v0.85.0 and it changes generated API resource pages.",
     "NetBird does not tag its public docs repository; non-API pages are an evergreen snapshot at that exact commit, not a formally versioned manual.",
     "Release-tagged technical architecture documents are included separately from the public documentation snapshot."
   ]

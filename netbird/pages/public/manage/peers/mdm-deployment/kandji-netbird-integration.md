@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/peers/mdm-deployment/kandji-netbird-integration.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/peers/mdm-deployment/kandji-netbird-integration.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/peers/mdm-deployment/kandji-netbird-integration.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/peers/mdm-deployment/kandji-netbird-integration.mdx)
 
 # Deploying NetBird with Kandji MDM
 
@@ -30,7 +30,7 @@ For instance, let's suppose you want to create a policy that allows the `Support
 - Set the source group to `Support` and the destination group to `Servers`.
 - Choose the appropriate protocol and port settings (e.g., TCP 22).
 
-![Creating a new access policy for the Support team](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/support-team-policy.png)
+![Creating a new access policy for the Support team](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/support-team-policy.png)
 
 Give the policy a descriptive name (e.g., Support team remote access) and click `Save` to create the policy.
 
@@ -40,13 +40,13 @@ Now that you've configured NetBird, let's shift the focus to Kandji MDM integrat
 
 Navigate to `Library` and click `Add new`. Then, find and select `Custom Apps` and click `Add & Configure` to deploy a new [Custom App](https://www.support.kandji.io/support/solutions/articles/72000559807-deploying-custom-apps).
 
-![Creating a new Custom App in Kandji](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/kandji-netbird-integration/netbird-kandji-04.png)
+![Creating a new Custom App in Kandji](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/kandji-netbird-integration/netbird-kandji-04.png)
 
 Give the Custom App a descriptive name (e.g., NetBird\_vX.XX\_Support\_Team, where X.XX is the current version of NetBird being deployed). Scroll down to **Install Details**, where you'll see different options.
 
 Select `Installer Package` to install NetBird using the official macOS package. Using a package ensures you're installing the exact same version on all devices. This example uses the Apple Silicon package that you can download [here](https://pkgs.netbird.io/macos/arm64). Drag the file to the `Installer Package` field box to upload it to Kandji MDM.
 
-![Creating a new Custom App in Kandji](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/kandji-netbird-integration/netbird-kandji-05.png)
+![Creating a new Custom App in Kandji](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/kandji-netbird-integration/netbird-kandji-05.png)
 
 Next, click on `Add Preinstall Script` and paste the following code:
 
@@ -140,7 +140,7 @@ For instance, you can [create tags](https://www.support.kandji.io/support/soluti
 
 To create a tag in Kandji MDM, go to `DEVICES`, click on the hamburger menu at the top right, and select `Manage tags`:
 
-![Manage Tags in Kandji](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/kandji-netbird-integration/netbird-kandji-06.png)
+![Manage Tags in Kandji](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/kandji-netbird-integration/netbird-kandji-06.png)
 
 A new pop-up window will appear; click `+ Add tag`, enter a name for the tag (e.g., `Support`), and click `Save`.
 
@@ -148,19 +148,19 @@ Navigate to `BLUEPRINTS` > `New Blueprint` > `New Assignment Map`, then click `S
 
 You'll see a list of apps from the library on the left, including the recently created NetBird custom app. To implement the deployment logic, hover over the `+` sign and click it to add a new conditional block. This block will determine which devices receive the NetBird installation based on specific criteria.
 
-![Add new Block to the Blueprint](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/kandji-netbird-integration/netbird-kandji-10.png)
+![Add new Block to the Blueprint](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/kandji-netbird-integration/netbird-kandji-10.png)
 
 Next, click the pencil icon to edit the rules.
 
-![Add Logic to the Blueprint](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/kandji-netbird-integration/netbird-kandji-11.png)
+![Add Logic to the Blueprint](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/kandji-netbird-integration/netbird-kandji-11.png)
 
 In the **Assignment Rules** window, configure the conditions for NetBird installation. Use the `Support` tag to trigger the deployment, ensuring NetBird is installed only on devices assigned to the support team. Press `Confirm` to continue.
 
-![Using Tags to target the support team](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/kandji-netbird-integration/netbird-kandji-12.png)
+![Using Tags to target the support team](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/kandji-netbird-integration/netbird-kandji-12.png)
 
 Back to the visual Blueprint builder, locate the NetBird custom app and drag it into the newly created conditional block. This action associates the NetBird installation with the specified deployment criteria for the support team.
 
-![Add NetBird custom app to Blueprint logic](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/kandji-netbird-integration/netbird-kandji-13.png)
+![Add NetBird custom app to Blueprint logic](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/kandji-netbird-integration/netbird-kandji-13.png)
 
 Click `Save` to update the Blueprint with the new logic. This action also assigns the Blueprint to the NetBird custom app, finalizing the deployment pipeline configuration.
 
@@ -170,7 +170,7 @@ Kandji checks devices every 15 minutes by default, so any device tagged with `Su
 
 To verify the deployment pipeline, navigate to `DEVICES` in Kandji, select an enrolled device, and click `Edit device details` > `Edit tags`. Assign the `Support` tag to trigger the NetBird installation.
 
-![Verifying Blueprint logic](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/kandji-netbird-integration/netbird-kandji-15.png)
+![Verifying Blueprint logic](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/kandji-netbird-integration/netbird-kandji-15.png)
 
 You can also confirm the process in NetBird. Log in to a NetBird account with administrative privileges, navigate to `Peers`, and look for the new device.
 

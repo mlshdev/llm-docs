@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [storage/globalvolume/globalvolume-serverless.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/storage/globalvolume/globalvolume-serverless.mdx)
+> Pinned source for Runpod main: [storage/globalvolume/globalvolume-serverless.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/storage/globalvolume/globalvolume-serverless.mdx)
 > Canonical documentation: https://docs.runpod.io/storage/globalvolume/globalvolume-serverless
 
 # Global volumes for Serverless
@@ -26,7 +26,7 @@ You can select a global volume during endpoint creation only when you deploy fro
 
 For these options, create the endpoint first, then [attach the volume to the existing endpoint](#attach-to-an-existing-endpoint).
 
-Flash doesn't support global volumes yet. To attach storage to a Flash endpoint, use a [network volume](https://docs.runpod.io/flash/configuration/storage).
+In the [Runpod Python SDK](https://docs.runpod.io/sdk/configuration/storage), attach a global volume with `runpod.GlobalVolume`. The older `runpod-flash` package doesn't support global volumes. To attach storage to an endpoint built with it, use a [network volume](https://docs.runpod.io/flash/configuration/storage).
 
 > **Note**
 >

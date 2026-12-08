@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/team/approve-users.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/team/approve-users.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/team/approve-users.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/team/approve-users.mdx)
 
 # Approve users
 
@@ -16,7 +16,7 @@ In the dashboard, go to **Settings → Authentication** and enable or disable `U
 - **Enabled**: Require manual approval for new users joining via domain matching. Users will be blocked until approved. Learn how to approve or reject users in the section [below](#approve-or-reject-user).
 - **Disabled**: Manual approval for new users is not required. Users joining via domain matching will be automatically added to the organization.
 
-![The User Approval Required toggle on the Authentication tab of Settings](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/team/approve-users/netbird-authentication-settings-approval.png)
+![The User Approval Required toggle on the Authentication tab of Settings](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/team/approve-users/netbird-authentication-settings-approval.png)
 
 ## Approve or reject user
 
@@ -24,7 +24,7 @@ To approve a user, open [Users](https://app.netbird.io/team/users) from the top 
 
 While they wait, the user sees a **Waiting for Approval** screen that names the account owner's email address, partly hidden, when NetBird can look it up. Otherwise it just asks them to contact the account owner. Any admin can approve them, not only the owner. Once approved, the user clicks **Refresh** on that screen to join the account.
 
-![Approve and Reject buttons on a pending user row in the Users table](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/team/approve-users/netbird-user-approval.png)
+![Approve and Reject buttons on a pending user row in the Users table](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/team/approve-users/netbird-user-approval.png)
 
 Pending users have the `Pending` status in the `Users` table. When several people are waiting, the `Pending Approval` button above the table filters it down to just those users, and carries a badge with the number outstanding. The button only appears while at least one user is waiting.
 

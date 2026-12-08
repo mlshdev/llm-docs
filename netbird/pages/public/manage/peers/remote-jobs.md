@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/peers/remote-jobs.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/peers/remote-jobs.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/peers/remote-jobs.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/peers/remote-jobs.mdx)
 
 # Remote Jobs
 
@@ -82,7 +82,7 @@ On success, the job returns an **upload key** that can be used to retrieve the d
    - Toggle **Anonymize Log Data** to strip sensitive information
 6. Click **Create Debug Bundle**
 
-![create debug bundle modal](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/remote-jobs/debug-bundle.png)
+![create debug bundle modal](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/remote-jobs/debug-bundle.png)
 
 > **Note**
 >
@@ -98,7 +98,7 @@ The **Remote Jobs** tab on the peer detail page shows all jobs for that peer, so
 - **Parameters** - Hover to view the full parameter configuration
 - **Output** - On success, the result (e.g., upload key with copy button). On failure, the error reason.
 
-![remote job history table](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/remote-jobs/remote-job-history.png)
+![remote job history table](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/remote-jobs/remote-job-history.png)
 
 ## Using the API
 

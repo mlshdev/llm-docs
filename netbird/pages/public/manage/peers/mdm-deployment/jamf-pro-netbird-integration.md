@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/peers/mdm-deployment/jamf-pro-netbird-integration.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/peers/mdm-deployment/jamf-pro-netbird-integration.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/peers/mdm-deployment/jamf-pro-netbird-integration.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/peers/mdm-deployment/jamf-pro-netbird-integration.mdx)
 
 # Deploying NetBird's with Jamf Pro
 
@@ -40,7 +40,7 @@ For this tutorial, we'll create a policy that allows the `Support` team to acces
 - Set the source group to `Support` and the destination group to `Servers`.
 - Configure the appropriate protocol and port settings (e.g., TCP 22 for SSH access).
 
-![Access control policy for the support team](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/support-team-policy.png)
+![Access control policy for the support team](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/support-team-policy.png)
 
 Give the policy a descriptive name (e.g., "Support team remote access") and click `Save` to create the policy.
 
@@ -70,7 +70,7 @@ In the `Options` tab:
 
 Click `Save` to finish. If you see the message "Availability pending", click `Refresh` to update the package status.
 
-![Uploading NetBird package](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/jamf-pro-netbird-integration/netbird-jamf-03.png)
+![Uploading NetBird package](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/jamf-pro-netbird-integration/netbird-jamf-03.png)
 
 ### Creating a Policy for NetBird
 
@@ -88,17 +88,17 @@ In the **Trigger** options, check the following boxes:
 
 These trigger selections ensure NetBird is installed promptly and remains current on all managed devices. Leave the remaining options as default.
 
-![Jamf Pro policies, general section](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/jamf-pro-netbird-integration/netbird-jamf-04.png)
+![Jamf Pro policies, general section](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/jamf-pro-netbird-integration/netbird-jamf-04.png)
 
 In the `Packages` section, click `Configure` and add the corresponding NetBird package:
 
-![Jamf Pro policies, packages section](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/jamf-pro-netbird-integration/netbird-jamf-05.png)
+![Jamf Pro policies, packages section](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/jamf-pro-netbird-integration/netbird-jamf-05.png)
 
 Accept the default values for **Distribution Point** and **Action**.
 
 In the `Scope` tab, specify the target computers (all computers, specific computers or groups, etc.). For simplicity in this example, use `All Computers`.
 
-![Jamf Pro policies, target computers](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/jamf-pro-netbird-integration/netbird-jamf-07.png)
+![Jamf Pro policies, target computers](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/jamf-pro-netbird-integration/netbird-jamf-07.png)
 
 Optionally, use the `User Interaction` tab to enter messages that inform users before and after installation. Click `Save` to finish.
 
@@ -127,7 +127,7 @@ After setting up NetBird deployment policy in Jamf Pro, it's crucial to verify t
 - In the device details, go to the `Management` tab and locate the `Policies` section.
 - Look for the NetBird policy in the list of applied policies.
 
-![Jamf Pro, confirming NetBird is installed](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/mdm-deployment/jamf-pro-netbird-integration/netbird-jamf-10.png)
+![Jamf Pro, confirming NetBird is installed](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/mdm-deployment/jamf-pro-netbird-integration/netbird-jamf-10.png)
 
 If you see the NetBird policy listed, that would indicate that NetBird has been successfully installed on the device.
 

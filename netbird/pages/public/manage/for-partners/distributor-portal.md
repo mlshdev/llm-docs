@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/for-partners/distributor-portal.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/for-partners/distributor-portal.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/for-partners/distributor-portal.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/for-partners/distributor-portal.mdx)
 
 # NetBird Distributor Portal for Distributors
 
@@ -18,7 +18,7 @@ Distributor account
     └── Tenants (the customer's end customers)
 ```
 
-![distributor customers overview](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/for-partners/distributor-portal/distributor-customers-overview.png)
+![distributor customers overview](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/for-partners/distributor-portal/distributor-customers-overview.png)
 
 The Distributor Portal is focused on **commercial enablement** — onboarding customers, assigning plans, and
 consolidating billing. Day-to-day network operations inside each customer account are performed by the customer
@@ -50,7 +50,7 @@ new customer accounts, assign plans, and manage existing customers.
 
 In the 'Customers' section of your dashboard, click the **Add Customer** button to create a new customer account.
 
-![add new customer modal](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/for-partners/distributor-portal/add-new-customer-modal.png)
+![add new customer modal](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/for-partners/distributor-portal/add-new-customer-modal.png)
 
 Provide the following details:
 
@@ -96,11 +96,11 @@ If a NetBird account already exists for the customer's domain, the customer is a
 as a **Pending invitation** rather than an active customer. The plan and tenants columns stay empty and the
 Edit button remains disabled until the customer responds.
 
-![customer pending invitation](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/for-partners/distributor-portal/customer-pending-invitation.png)
+![customer pending invitation](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/for-partners/distributor-portal/customer-pending-invitation.png)
 
 When the account owner next logs in to their NetBird dashboard, they will see this dialog:
 
-![distributor access request grant or deny](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/for-partners/distributor-portal/distributor-grant-or-deny-access.png)
+![distributor access request grant or deny](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/for-partners/distributor-portal/distributor-grant-or-deny-access.png)
 
 From there the account owner can:
 

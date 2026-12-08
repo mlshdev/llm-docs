@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [release-notes.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/release-notes.mdx)
+> Pinned source for Runpod main: [release-notes.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/release-notes.mdx)
 > Canonical documentation: https://docs.runpod.io/release-notes
 
 # Product updates
@@ -15,6 +15,7 @@ New features, fixes, and improvements for the Runpod platform. Review setup, con
 
 **November 30, 2026**
 
+\*\*\*\* [More reliable Pod migrations](https://docs.runpod.io/pods/troubleshooting/pod-migration) Migrations to a machine in a different data center are now more reliable. Interrupted transfers resume where they left off instead of starting over, and large volumes transfer without running out of temporary disk space.
 \*\*\*\* [SSH keys for org Pods sync from account settings](https://docs.runpod.io/pods/configuration/use-ssh) SSH keys on org Pods now come only from the keys saved in your account settings. Keys added any other way, including a `PUBLIC_KEY` environment variable, keys added manually to `authorized_keys`, or keys built into the image, are removed unless the same key is also saved in account settings. To keep SSH access, save your keys in account settings. Changes propagate to running Pods within a minute, without a restart. Personal and team Pods are not affected.
 
 **November 18, 2026**

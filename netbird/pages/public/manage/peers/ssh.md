@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/peers/ssh.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/peers/ssh.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/peers/ssh.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/peers/ssh.mdx)
 
 # SSH Access
 
@@ -77,15 +77,16 @@ On the machine you want to access via SSH, enable the NetBird SSH server.
 >
 > On a machine where you do not have those rights, which is the normal case for a
 > managed workstation, you cannot enable the SSH server yourself: an administrator
-> has to run the command. For the SSH server itself there is also
-> [`allowServerSSH`](https://docs.netbird.io/client/mdm-integration#allowServerSSH), which the client
-> applies from MDM policy and so needs nothing from you; root login and SSH
-> authentication have no policy key and must be set on the machine. A switch already in its safe
+> has to run the command. An administrator can also set them through MDM policy, which
+> the client applies with nothing needed from you:
+> [`allowServerSSH`](https://docs.netbird.io/client/mdm-integration#allowServerSSH) for the SSH server,
+> [`enableSSHRoot`](https://docs.netbird.io/client/mdm-integration#enableSSHRoot) for root login and
+> [`disableSSHAuth`](https://docs.netbird.io/client/mdm-integration#disableSSHAuth) for SSH authentication. A switch already in its safe
 > state stays operable: you can turn the SSH server off, turn root login off, or
 > re-enable SSH authentication without privileges. Only the change that could hand out
 > a shell needs them.
 
-![SSH server settings in the NetBird desktop app](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/ssh/ssh-client.png)
+![SSH server settings in the NetBird desktop app](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/ssh/ssh-client.png)
 
 **Using the CLI:**
 
@@ -139,7 +140,7 @@ Create an ACL policy to allow SSH access:
 
 4. Save the policy
 
-![netbird ssh access policy](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/ssh/ssh-access-policy.png)
+![netbird ssh access policy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/ssh/ssh-access-policy.png)
 
 ## Using NetBird SSH
 
@@ -327,7 +328,7 @@ When creating or editing an SSH policy in the Dashboard:
    - Add multiple local users per group as needed (e.g., `ashley`, `root`)
 7. Enable the policy and click **Continue**
 
-![netbird ssh fine grained access policy](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/peers/ssh/ssh-fine-grained-access-policy.png)
+![netbird ssh fine grained access policy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/ssh/ssh-fine-grained-access-policy.png)
 
 **Example configuration:**
 

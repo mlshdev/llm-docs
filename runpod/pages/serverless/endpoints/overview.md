@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/endpoints/overview.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/serverless/endpoints/overview.mdx)
+> Pinned source for Runpod main: [serverless/endpoints/overview.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/serverless/endpoints/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/endpoints/overview
 
 # Overview

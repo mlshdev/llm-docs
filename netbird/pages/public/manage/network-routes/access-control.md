@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/network-routes/access-control.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/network-routes/access-control.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/network-routes/access-control.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/network-routes/access-control.mdx)
 
 # Configuring Routes with Access Control
 
@@ -35,17 +35,17 @@ In this example, we create a route with the following settings (see [Key Concept
 - **Distribution Groups:** `devs`
 - **Access Control Groups:** `servers`
 
-![Network route configuration with access control](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/network-routes/access-control/network-route-acl.png)
+![Network route configuration with access control](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/network-routes/access-control/network-route-acl.png)
 
 Click **Continue** to proceed.
 
-![Network route group settings](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/network-routes/access-control/network-route-acl-group-settings.png)
+![Network route group settings](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/network-routes/access-control/network-route-acl-group-settings.png)
 
 Complete the configuration and click **Add Route** to save.
 
 Because you assigned an access control group, you will be prompted to create a policy:
 
-![Policy creation prompt](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/network-routes/access-control/network-route-acl-prompt.png)
+![Policy creation prompt](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/network-routes/access-control/network-route-acl-prompt.png)
 
 Click **Create Policy** to continue.
 
@@ -64,7 +64,7 @@ In this example, we create a policy with:
 - **Source Groups:** `devs`
 - **Destination Groups:** `servers`
 
-![Create access control policy](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/network-routes/access-control/network-acl-create-policy.png)
+![Create access control policy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/network-routes/access-control/network-acl-create-policy.png)
 
 You can create new groups by typing a name in the source or destination input fields.
 

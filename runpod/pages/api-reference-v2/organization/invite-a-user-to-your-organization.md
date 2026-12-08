@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/organization/invite-a-user-to-your-organization.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/api-reference-v2/organization/invite-a-user-to-your-organization.mdx)
+> Pinned source for Runpod main: [api-reference-v2/organization/invite-a-user-to-your-organization.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/api-reference-v2/organization/invite-a-user-to-your-organization.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/organization/invite-a-user-to-your-organization
 
 # Invite A User To Your Organization

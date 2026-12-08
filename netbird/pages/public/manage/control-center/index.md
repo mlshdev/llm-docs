@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/control-center/index.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/control-center/index.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/control-center/index.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/control-center/index.mdx)
 
 # Visualize Remote Access with Control Center
 
@@ -26,7 +26,7 @@ Control Center is a topological view in the NetBird dashboard that visualizes wh
 
 Use this to understand what a specific machine can reach.
 
-![Control Center Peer View](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/control-center/control-center-peer-view.png)
+![Control Center Peer View](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/control-center/control-center-peer-view.png)
 
 - Click the peer node, then search or choose another peer from the dropdown to switch focus.
 - The graph shows the peer's access control policy nodes and the reachable resources.
@@ -36,7 +36,7 @@ Use this to understand what a specific machine can reach.
 
 Use this view to see what resources a specific user can access.
 
-![Control Center User View](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/control-center/control-center-user-view.png)
+![Control Center User View](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/control-center/control-center-user-view.png)
 
 - Click the user node, then search or choose another user from the dropdown to switch focus.
 - The graph shows the users peers, access control policy nodes and the reachable resources.
@@ -47,7 +47,7 @@ Use this view to see what resources a specific user can access.
 
 Use this to validate team-level access.
 
-![Control Center Groups View](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/control-center/control-center-groups-view.png)
+![Control Center Groups View](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/control-center/control-center-groups-view.png)
 
 - Click a group node, then search or choose from the dropdown to switch groups.
 - The layout shows which resources that group can reach and via which policies.
@@ -61,7 +61,7 @@ Common checks:
 
 Use this to see who can access resources in your routed [networks](https://docs.netbird.io/manage/networks).
 
-![Control Center Network View](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/control-center/control-center-network-view.png)
+![Control Center Network View](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/control-center/control-center-network-view.png)
 
 - Toggle **All Networks** or select a specific network.
 - The network node shows its resources. Connecting lines display the port allowed by the policy and which groups have access.
@@ -75,11 +75,11 @@ When [Agent Network](https://docs.netbird.io/agent-network) is enabled for your 
 
 When the graph gets busy, focus a single node to see only what is connected to it. Right-click a node and choose **Focus**, or press `F` and then select the node.
 
-![The right-click menu on a policy node with the Focus option highlighted](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/control-center/control-center-focus-context-menu.png)
+![The right-click menu on a policy node with the Focus option highlighted](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/control-center/control-center-focus-context-menu.png)
 
 Everything unrelated dims, leaving only the focused node and its connections highlighted. A "Focusing on" pill at the top of the canvas shows what is in focus; close it to return to the full view.
 
-![Focus Mode active on a group node, with unrelated nodes dimmed and the Focusing on pill shown at the top of the canvas](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/control-center/control-center-focus-active.png)
+![Focus Mode active on a group node, with unrelated nodes dimmed and the Focusing on pill shown at the top of the canvas](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/control-center/control-center-focus-active.png)
 
 ## Edit Nodes
 

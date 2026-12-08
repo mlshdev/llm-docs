@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/ipa/resources/peers.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/ipa/resources/peers.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/ipa/resources/peers.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/ipa/resources/peers.mdx)
 
 ## List all Peers   (GET /api/peers)
 
@@ -234,7 +234,9 @@ echo $response;
       "disable_firewall": false,
       "block_lan_access": false,
       "block_inbound": false,
-      "lazy_connection_enabled": false
+      "lazy_connection_enabled": false,
+      "pq_mlkem_enabled": false,
+      "pq_mlkem_strict": false
     },
     "accessible_peers_count": 5
   }
@@ -303,7 +305,9 @@ echo $response;
       "disable_firewall": "boolean",
       "block_lan_access": "boolean",
       "block_inbound": "boolean",
-      "lazy_connection_enabled": "boolean"
+      "lazy_connection_enabled": "boolean",
+      "pq_mlkem_enabled": "boolean",
+      "pq_mlkem_strict": "boolean"
     },
     "accessible_peers_count": "integer"
   }
@@ -537,7 +541,9 @@ echo $response;
     "disable_firewall": false,
     "block_lan_access": false,
     "block_inbound": false,
-    "lazy_connection_enabled": false
+    "lazy_connection_enabled": false,
+    "pq_mlkem_enabled": false,
+    "pq_mlkem_strict": false
   }
 }
 ```
@@ -603,7 +609,9 @@ echo $response;
     "disable_firewall": "boolean",
     "block_lan_access": "boolean",
     "block_inbound": "boolean",
-    "lazy_connection_enabled": "boolean"
+    "lazy_connection_enabled": "boolean",
+    "pq_mlkem_enabled": "boolean",
+    "pq_mlkem_strict": "boolean"
   }
 }
 ```
@@ -926,7 +934,9 @@ echo $response;
     "disable_firewall": false,
     "block_lan_access": false,
     "block_inbound": false,
-    "lazy_connection_enabled": false
+    "lazy_connection_enabled": false,
+    "pq_mlkem_enabled": false,
+    "pq_mlkem_strict": false
   }
 }
 ```
@@ -992,7 +1002,9 @@ echo $response;
     "disable_firewall": "boolean",
     "block_lan_access": "boolean",
     "block_inbound": "boolean",
-    "lazy_connection_enabled": "boolean"
+    "lazy_connection_enabled": "boolean",
+    "pq_mlkem_enabled": "boolean",
+    "pq_mlkem_strict": "boolean"
   }
 }
 ```

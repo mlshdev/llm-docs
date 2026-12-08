@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.0: [docs/content/reference/routing-configuration/kubernetes/crd/http/traefikservice.md](https://github.com/traefik/traefik/blob/644b1f19cf031ec079cca10fad0c86e5ab7181b7/docs/content/reference/routing-configuration/kubernetes/crd/http/traefikservice.md)
+> Pinned source for Traefik Proxy v3.8.1: [docs/content/reference/routing-configuration/kubernetes/crd/http/traefikservice.md](https://github.com/traefik/traefik/blob/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/reference/routing-configuration/kubernetes/crd/http/traefikservice.md)
 
 A `TraefikService` is a custom resource that sits on top of the Kubernetes Services. It enables advanced load-balancing features such as a [Weighted Round Robin](#weighted-round-robin) load balancing, a [Highest Random Weight](#highest-random-weight) load balancing, a [Mirroring](#mirroring), or a [Failover](#failover) between your Kubernetes Services.
 
@@ -401,6 +401,11 @@ Please note that by default the whole request is buffered in memory while it is 
 See the `maxBodySize` option in the example below for how to modify this behavior,
 or the `streamBody` option to stream the body to the mirrors instead of buffering it.
 
+> **Unlimited request body size by default**
+> With the default `maxBodySize` of `-1`, the whole body of each mirrored request is buffered in memory with no size limit.
+> Set `maxBodySize` to limit the size of the buffered body, or set `mirrorBody` to false to mirror requests without their body.
+> Traefik logs a warning when a mirroring service buffers the request body without a limit.
+
 ### Configuration Example
 
 **IngressRoute**
@@ -541,6 +546,11 @@ The failover service forwards all requests to a fallback service when the main s
 
 > **on Heathcheck Status**
 > HealthCheck on a Failover service can be defined currently only with the [File provider](https://doc.traefik.io/traefik/v3.8/reference/install-configuration/providers/others/file).
+> **Unlimited request body size by default**
+> To replay the request to the fallback service, the request body is buffered in memory.
+> With the default `errors.maxRequestBodyBytes` of `-1`, there is no size limit.
+> Set `errors.maxRequestBodyBytes` to limit the size of the buffered body.
+> Traefik logs a warning when a failover service buffers the request body without a limit.
 
 ### Configuration Examples
 
@@ -682,4 +692,4 @@ The exhaustive list of the service options is described in the [`Service`](https
 | <a id="opt-service"></a>`service`                                               | Main service to forward requests to. Provides the same options as a [`Service`](https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/kubernetes/crd/http/service).                                               |         | Yes      |
 | <a id="opt-fallback"></a>`fallback`                                             | Fallback service to use when the main service returns matching error status codes. Provides the same options as a [`Service`](https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/kubernetes/crd/http/service). |         | Yes      |
 | <a id="opt-errors-status"></a>`errors.status`                                   | List of HTTP status code ranges for which the fallback service should be used.<br />Each entry can be a single code (e.g. `"429"`) or a range (e.g. `"500-503"`).                                                               |         | No       |
-| <a id="opt-errors-maxRequestBodyBytes"></a>`errors.`<br />`maxRequestBodyBytes` | Maximum size allowed for the body of the request.<br />If the body is larger, the request is not replayed to the fallback service.<br />-1 means unlimited size.                                                                | -1      | No       |
+| <a id="opt-errors-maxRequestBodyBytes"></a>`errors.`<br />`maxRequestBodyBytes` | Maximum size allowed for the body of the request.<br />If the body is larger, the request receives a `413 Request Entity Too Large` response.<br />-1 means unlimited size.                                                     | -1      | No       |

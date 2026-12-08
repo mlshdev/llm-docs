@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.0: [docs/content/reference/routing-configuration/http/tls/tls-certificates.md](https://github.com/traefik/traefik/blob/644b1f19cf031ec079cca10fad0c86e5ab7181b7/docs/content/reference/routing-configuration/http/tls/tls-certificates.md)
+> Pinned source for Traefik Proxy v3.8.1: [docs/content/reference/routing-configuration/http/tls/tls-certificates.md](https://github.com/traefik/traefik/blob/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/reference/routing-configuration/http/tls/tls-certificates.md)
 
 > **Info**
 > When a router has to handle HTTPS traffic, it should be specified with a `tls` field of the router definition.

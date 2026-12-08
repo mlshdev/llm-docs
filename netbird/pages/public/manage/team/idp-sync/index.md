@@ -1,8 +1,8 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/team/idp-sync/index.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/team/idp-sync/index.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/team/idp-sync/index.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/team/idp-sync/index.mdx)
 
 # Provision Users and Groups From Your Identity Provider
 
-![The Identity Provider Sync tab showing a card for each supported provider](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/team/idp-sync/supported-identity-providers.png)
+![The Identity Provider Sync tab showing a card for each supported provider](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/team/idp-sync/supported-identity-providers.png)
 
 Managing private network access in a business environment is a critical yet often cumbersome task.
 As companies grow and evolve, the manual process of granting access for new employees and revoking it for
@@ -72,4 +72,4 @@ IdP-Sync manages users and group membership:
 
 If your provider is not in the table, it can still work as long as it speaks SCIM. Set it up with `Connect Generic SCIM`, which is the same path the Keycloak and IIJ ID guides follow. Configuration details vary between providers, so contact us at <support@netbird.io> if you get stuck on yours.
 
-![The Generic SCIM setup dialog in the NetBird dashboard](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/team/idp-sync/generic-scim.png)
+![The Generic SCIM setup dialog in the NetBird dashboard](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/team/idp-sync/generic-scim.png)

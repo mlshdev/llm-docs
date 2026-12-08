@@ -1,11 +1,11 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/agent-network/policies/limits.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/agent-network/policies/limits.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/agent-network/policies/limits.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/agent-network/policies/limits.mdx)
 
 # Token & Budget Limits
 
 Limits cap how much a policy's callers can consume. They come in two halves,
 each enforceable per user and per group over a fixed time window.
 
-![agent network token and budget limits on a policy](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/agent-network/policies/agent-network-policy-limits.png)
+![agent network token and budget limits on a policy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/policies/agent-network-policy-limits.png)
 
 To enable limits, open the policy's **Limits** tab when creating or editing a policy, turn
 on the token and/or budget limit, and set the per-user and per-group caps and window.

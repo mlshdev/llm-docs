@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/agent-network/index.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/agent-network/index.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/agent-network/index.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/agent-network/index.mdx)
 
 # What is NetBird Agent Network?
 
@@ -21,7 +21,7 @@ The NetBird Control Center below captures it in essence: the agents on the left 
 databases, servers, and LLM APIs on the right, only where the policies in the middle
 allow it.
 
-![agent network](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/agent-network/overview/agent-network-control-center-v2.png)
+![agent network](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/overview/agent-network-control-center-v2.png)
 
 ## Two Use Cases
 
@@ -39,7 +39,7 @@ real identity from your identity provider like Okta, Microsoft Entra ID, Google,
 and others. That lets you apply per-identity policies, token and cost limits, model guardrails, and
 full audit logs to outbound LLM traffic.
 
-![agent network llm policy](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/agent-network/overview/agent-network-llm-policy.png)
+![agent network llm policy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/overview/agent-network-llm-policy.png)
 
 ### Agentic Access to Internal Resources and Local Models
 
@@ -51,7 +51,7 @@ NetBird’s overlay network traverses firewalls and works across datacenters and
 configuring security groups, or changing network topology. Each agent connects with its own identity, and access policies
 define exactly which resources it can reach, just like any other NetBird peer in the network.
 
-![agent network llm policy](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/agent-network/overview/agent-network-internal-resources-policy.png)
+![agent network llm policy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/overview/agent-network-internal-resources-policy.png)
 
 ## How NetBird Fits in Your Enterprise IT Stack
 

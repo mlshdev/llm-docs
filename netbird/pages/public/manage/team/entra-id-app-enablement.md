@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/team/entra-id-app-enablement.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/team/entra-id-app-enablement.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/team/entra-id-app-enablement.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/team/entra-id-app-enablement.mdx)
 
 # Enable NetBird for Microsoft Entra ID
 
@@ -23,7 +23,7 @@ This guide explains how to grant tenant-wide admin consent to the NetBird enterp
 You can reach the same blade from the [Azure portal](https://portal.azure.com) under
 **Microsoft Entra ID** → **Enterprise applications**.
 
-![Find NetBird in Enterprise Applications](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/team/entra-id-app-enablement/enterprise-applications.png)
+![Find NetBird in Enterprise Applications](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/team/entra-id-app-enablement/enterprise-applications.png)
 
 ## Step 2: Grant Admin Consent
 
@@ -31,7 +31,7 @@ You can reach the same blade from the [Azure portal](https://portal.azure.com) u
 2. Review the requested permissions carefully, then click **Grant admin consent for `<your tenant name>`**
 3. Confirm the consent prompt
 
-![Grant admin consent for NetBird](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/team/entra-id-app-enablement/grant-admin-consent.png)
+![Grant admin consent for NetBird](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/team/entra-id-app-enablement/grant-admin-consent.png)
 
 > **Note**
 >

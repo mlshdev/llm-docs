@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/settings/multi-factor-authentication.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/settings/multi-factor-authentication.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/settings/multi-factor-authentication.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/settings/multi-factor-authentication.mdx)
 
 # Multi-Factor Authentication (MFA)
 
@@ -30,7 +30,7 @@ After enabling, you can `Logout` and log back in to see the MFA prompt.
 - If a user is not part of the account and MFA is enabled, the first-time `Sign Up` will not require MFA. \
   &#x20;Only subsequent logins will require MFA.
 
-![MFA Settings](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/settings/mfa/mfa-settings.png)
+![MFA Settings](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/settings/mfa/mfa-settings.png)
 
 ### Remember Browser for MFA
 
@@ -48,7 +48,7 @@ Click on a specific user to see their MFA status.
 - `Active` - MFA is enabled and user **has completed** the MFA setup.
 - `Not Enrolled` - MFA is enabled but user **has not completed** the MFA setup yet.
 
-![MFA Status](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/settings/mfa/mfa-not-enrolled.png)
+![MFA Status](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/settings/mfa/mfa-not-enrolled.png)
 
 ## Recovery Codes
 
@@ -87,7 +87,7 @@ A recovery code gets you signed in, but it doesn't replace your authenticator ap
 
 This removes the user's MFA setup. At their next login, they scan a new QR code with their authenticator app and receive a new recovery code.
 
-![User details page in the NetBird Dashboard with the Reset MFA button](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/settings/mfa/mfa-reset-mfa.png)
+![User details page in the NetBird Dashboard with the Reset MFA button](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/settings/mfa/mfa-reset-mfa.png)
 
 > **Note**
 >

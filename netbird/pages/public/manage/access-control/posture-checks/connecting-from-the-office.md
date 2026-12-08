@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/access-control/posture-checks/connecting-from-the-office.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/access-control/posture-checks/connecting-from-the-office.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/access-control/posture-checks/connecting-from-the-office.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/access-control/posture-checks/connecting-from-the-office.mdx)
 
 # Connecting from the office
 
@@ -20,7 +20,7 @@ Three things to create, in order:
 
 Navigate to `Networking` > `Access Control` > `Posture Checks` in the NetBird dashboard and click `Add Posture Check`. Select `Peer Network Range`.
 
-![Selecting the Peer Network Range posture check in the NetBird dashboard](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/access-control/posture-checks/connecting-from-the-office/posture-check-new-block-network-range.png)
+![Selecting the Peer Network Range posture check in the NetBird dashboard](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/posture-checks/connecting-from-the-office/posture-check-new-block-network-range.png)
 
 Select the `Block` action, then click `Add Network Range` and enter the office subnet `192.168.1.0/24`.
 
@@ -28,7 +28,7 @@ Select the `Block` action, then click `Add Network Range` and enter the office s
 >
 > If you have several sites to exclude, add one network range per site to the same posture check.
 
-![Peer Network Range posture check with the Block action and the office subnet 192.168.1.0/24](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/access-control/posture-checks/connecting-from-the-office/posture-check-block-network-range.png)
+![Peer Network Range posture check with the Block action and the office subnet 192.168.1.0/24](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/posture-checks/connecting-from-the-office/posture-check-block-network-range.png)
 
 Click `Save`, then `Continue`, and name the check "Exclude office subnet".
 
@@ -48,7 +48,7 @@ Navigate to `Networking` > `Access Control` > `Policies` and click `Add Policy`.
 
 Click `Browse Checks`, select `Exclude office subnet`, and click `Add Posture Checks`.
 
-![An access policy with the Exclude office subnet posture check attached](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/access-control/posture-checks/connecting-from-the-office/policy-with-network-posturecheck-added.png)
+![An access policy with the Exclude office subnet posture check attached](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/posture-checks/connecting-from-the-office/policy-with-network-posturecheck-added.png)
 
 Name the policy "Office network access" and save it. Peers in `route-users` now receive the office route only while they are outside `192.168.1.0/24`.
 

@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.0: [docs/content/reference/routing-configuration/kubernetes/crd/tcp/middlewaretcp.md](https://github.com/traefik/traefik/blob/644b1f19cf031ec079cca10fad0c86e5ab7181b7/docs/content/reference/routing-configuration/kubernetes/crd/tcp/middlewaretcp.md)
+> Pinned source for Traefik Proxy v3.8.1: [docs/content/reference/routing-configuration/kubernetes/crd/tcp/middlewaretcp.md](https://github.com/traefik/traefik/blob/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/reference/routing-configuration/kubernetes/crd/tcp/middlewaretcp.md)
 
 `MiddlewareTCP` is the CRD implementation of a [Traefik TCP middleware](https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/tcp/middlewares/overview).
 

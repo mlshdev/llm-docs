@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/manage/team/single-sign-on/auth0.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/manage/team/single-sign-on/auth0.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/team/single-sign-on/auth0.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/team/single-sign-on/auth0.mdx)
 
 # Auth0 on NetBird Cloud
 
@@ -25,13 +25,13 @@ You can use Auth0 as your Identity Provider with NetBird, but it will require so
 - **Allowed Logout URLs**: `https://app.netbird.io`
 - **Allowed Web Origins**: `https://app.netbird.io`
 
-![The Auth0 Application URIs section filled in with the NetBird login, callback, logout, and web origin URLs](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/team/single-sign-on/auth0-idp/application-configure.png)
+![The Auth0 Application URIs section filled in with the NetBird login, callback, logout, and web origin URLs](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/team/single-sign-on/auth0-idp/application-configure.png)
 
 5. Record the **Client ID** and **Client Secret** that Auth0 generates for your application.
 
 6. Retrieve Application's **Domain** from the **Basic Information** tab
 
-![The Auth0 Basic Information tab showing the application Domain](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/team/single-sign-on/auth0-idp/application-domain.png)
+![The Auth0 Basic Information tab showing the application Domain](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/team/single-sign-on/auth0-idp/application-domain.png)
 
 7. Share the following with our team. Please use a secure method for sharing the sensitive parts of this information:
    1. Application's **Domain**,

@@ -4,8 +4,8 @@
 
 ## Projects
 
-- [Traefik Proxy v3.8.0](traefik/llms.txt): [full corpus](traefik/llms-full.txt), [manifest](traefik/manifest.json)
-- [NetBird v0.84.0](netbird/llms.txt): [full corpus](netbird/llms-full.txt), [manifest](netbird/manifest.json)
+- [Traefik Proxy v3.8.1](traefik/llms.txt): [full corpus](traefik/llms-full.txt), [manifest](traefik/manifest.json)
+- [NetBird v0.85.0](netbird/llms.txt): [full corpus](netbird/llms-full.txt), [manifest](netbird/manifest.json)
 - [Podman v6.2.1](podman/llms.txt): [full corpus](podman/llms-full.txt), [manifest](podman/manifest.json)
 - [Docker main](docker/llms.txt): [full corpus](docker/llms-full.txt), [manifest](docker/manifest.json)
 - [Apple container 1.7.1](container/llms.txt): [full corpus](container/llms-full.txt), [manifest](container/manifest.json)

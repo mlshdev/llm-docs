@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/ipa/resources/accounts.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/ipa/resources/accounts.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/ipa/resources/accounts.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/ipa/resources/accounts.mdx)
 
 ## List all Accounts   (GET /api/accounts)
 
@@ -200,6 +200,7 @@ echo $response;
       "auto_update_always": false,
       "metrics_push_enabled": false,
       "peer_hostname_collision_rejected": false,
+      "pq_mlkem_mode": "permissive",
       "agent_network_only": false,
       "dashboard_features": {
         "agent_network": true
@@ -264,6 +265,7 @@ echo $response;
       "auto_update_always": "boolean",
       "metrics_push_enabled": "boolean",
       "peer_hostname_collision_rejected": "boolean",
+      "pq_mlkem_mode": "string",
       "agent_network_only": "boolean",
       "dashboard_features": {
         "agent_network": "boolean"
@@ -567,6 +569,10 @@ Enables or disables client metrics push for all peers in the account
 
 When enabled, registering or renaming a peer to a hostname already used by another peer in the account fails instead of receiving an IP-based suffix. Applies to ephemeral peers as well.
 
+**pq\_mlkem\_mode (type: string; optional; values: off, permissive, strict)**
+
+Minimum ML-KEM post-quantum mode for peers that support it. A peer runs the stricter of this mode and its local setting, so "off" leaves the local setting in charge and never turns ML-KEM off on a peer. "strict" blocks traffic to a peer until the ML-KEM key is established; embedded proxy peers run at most "permissive". Omitted on update, the current mode is kept.
+
 **agent\_network\_only (type: boolean; optional)**
 
 Limits the dashboard to the Agent Network surface for this account. Set for accounts created via netbird.ai signups and can be disabled later. Enabling this requires dashboard\_features.agent\_network to be true in the same request.
@@ -656,6 +662,7 @@ curl -X PUT https://api.netbird.io/api/accounts/{accountId} \
     "auto_update_always": false,
     "metrics_push_enabled": false,
     "peer_hostname_collision_rejected": false,
+    "pq_mlkem_mode": "permissive",
     "agent_network_only": false,
     "dashboard_features": {
       "agent_network": true
@@ -716,6 +723,7 @@ let data = JSON.stringify({
     "auto_update_always": false,
     "metrics_push_enabled": false,
     "peer_hostname_collision_rejected": false,
+    "pq_mlkem_mode": "permissive",
     "agent_network_only": false,
     "dashboard_features": {
       "agent_network": true
@@ -798,6 +806,7 @@ payload = json.dumps({
     "auto_update_always": false,
     "metrics_push_enabled": false,
     "peer_hostname_collision_rejected": false,
+    "pq_mlkem_mode": "permissive",
     "agent_network_only": false,
     "dashboard_features": {
       "agent_network": true
@@ -880,6 +889,7 @@ func main() {
     "auto_update_always": false,
     "metrics_push_enabled": false,
     "peer_hostname_collision_rejected": false,
+    "pq_mlkem_mode": "permissive",
     "agent_network_only": false,
     "dashboard_features": {
       "agent_network": true
@@ -981,6 +991,7 @@ request.body = JSON.dump({
     "auto_update_always": false,
     "metrics_push_enabled": false,
     "peer_hostname_collision_rejected": false,
+    "pq_mlkem_mode": "permissive",
     "agent_network_only": false,
     "dashboard_features": {
       "agent_network": true
@@ -1045,6 +1056,7 @@ RequestBody body = RequestBody.create(mediaType, '{
     "auto_update_always": false,
     "metrics_push_enabled": false,
     "peer_hostname_collision_rejected": false,
+    "pq_mlkem_mode": "permissive",
     "agent_network_only": false,
     "dashboard_features": {
       "agent_network": true
@@ -1125,6 +1137,7 @@ curl_setopt_array($curl, array(
     "auto_update_always": false,
     "metrics_push_enabled": false,
     "peer_hostname_collision_rejected": false,
+    "pq_mlkem_mode": "permissive",
     "agent_network_only": false,
     "dashboard_features": {
       "agent_network": true
@@ -1200,6 +1213,7 @@ echo $response;
     "auto_update_always": false,
     "metrics_push_enabled": false,
     "peer_hostname_collision_rejected": false,
+    "pq_mlkem_mode": "permissive",
     "agent_network_only": false,
     "dashboard_features": {
       "agent_network": true
@@ -1262,6 +1276,7 @@ echo $response;
     "auto_update_always": "boolean",
     "metrics_push_enabled": "boolean",
     "peer_hostname_collision_rejected": "boolean",
+    "pq_mlkem_mode": "string",
     "agent_network_only": "boolean",
     "dashboard_features": {
       "agent_network": "boolean"

@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.84.0: [netbirdio/docs@687df76a2ecb2c825e4726f53f78fb54a131f77c:src/pages/use-cases/remote-access/exit-nodes.mdx](https://github.com/netbirdio/docs/blob/687df76a2ecb2c825e4726f53f78fb54a131f77c/src/pages/use-cases/remote-access/exit-nodes.mdx)
+> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/use-cases/remote-access/exit-nodes.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/use-cases/remote-access/exit-nodes.mdx)
 
 # Configuring Exit Nodes for Internet Traffic
 
@@ -74,17 +74,17 @@ Navigate to the NetBird dashboard and open **Peers** (exit nodes are typically u
 
 Choose the peer that will serve as your exit node.
 
-![Routing peer selection](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/network-routes/use-cases/exit-nodes/netbird-peers-routing-peer.png)
+![Routing peer selection](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/network-routes/use-cases/exit-nodes/netbird-peers-routing-peer.png)
 
 ### 3. Configure the Exit Node
 
 Click **Add Exit Node**. In the dialog, assign one or more distribution groups to specify which peers should use this exit node.
 
-![Add exit node dialog](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/network-routes/use-cases/exit-nodes/netbird-peers-add-exit-node.png)
+![Add exit node dialog](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/network-routes/use-cases/exit-nodes/netbird-peers-add-exit-node.png)
 
 To make the exit node available without automatic activation, disable **Auto Apply**. Users can then enable it manually.
 
-![Auto Apply option](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/network-routes/use-cases/exit-nodes/exit-node-auto-apply.png)
+![Auto Apply option](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/network-routes/use-cases/exit-nodes/exit-node-auto-apply.png)
 
 Click **Add Exit Node** to complete the configuration. Masquerading is enabled by default.
 
@@ -116,7 +116,7 @@ In **Network Routing** → **Routes**, click **Add Peer** in the exit node's **H
 
 Adding the regions as two separate exit nodes does not work, and fails in a way that is easy to miss. Metrics and nearest-peer selection only apply between routing peers of the same exit node. Separate exit nodes instead appear on each device as independent choices in its exit node selector, and with [Auto Apply](#exit-node-selection-and-auto-apply) enabled (the default) the client activates exactly one: whichever exit node's name sorts first alphabetically. Metrics and latency play no part in that choice. If the activated exit node's routing peer goes offline, the device keeps it selected and loses internet access entirely, even while another exit node's routing peer is online and connected. One exit node with multiple routing peers gives you selection and failover; separate exit nodes give you neither.
 
-![One exit node with two routing peers at equal metrics, distributed to the remote-workers group](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/network-routes/use-cases/exit-nodes/regional-exit-nodes-equal-metrics.png)
+![One exit node with two routing peers at equal metrics, distributed to the remote-workers group](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/network-routes/use-cases/exit-nodes/regional-exit-nodes-equal-metrics.png)
 
 The finished state: one exit node, both regional routing peers under it with the same metric, and the distribution group on each.
 
@@ -124,7 +124,7 @@ The finished state: one exit node, both regional routing peers under it with the
 
 Use a dedicated distribution group for the devices that should full-tunnel rather than the built-in All group, and keep the access policy one-directional from that group to the routing peers. Every device in the distribution group sends all of its internet traffic through whichever exit node it selects.
 
-![Access control policy with the remote-workers group as source and the exit-nodes group as destination, one-directional](https://raw.githubusercontent.com/netbirdio/docs/687df76a2ecb2c825e4726f53f78fb54a131f77c/public/docs-static/img/manage/network-routes/use-cases/exit-nodes/regional-exit-nodes-access-policy.png)
+![Access control policy with the remote-workers group as source and the exit-nodes group as destination, one-directional](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/network-routes/use-cases/exit-nodes/regional-exit-nodes-access-policy.png)
 
 The policy that makes the exit nodes reachable: the distribution group as the source, the routing peers' group as the destination, one direction only.
 

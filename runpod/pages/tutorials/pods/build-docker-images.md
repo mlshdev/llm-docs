@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [tutorials/pods/build-docker-images.mdx](https://github.com/runpod/docs/blob/81e3600dd3ef709b4205e99e8605d0d3bddea0e4/tutorials/pods/build-docker-images.mdx)
+> Pinned source for Runpod main: [tutorials/pods/build-docker-images.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/tutorials/pods/build-docker-images.mdx)
 > Canonical documentation: https://docs.runpod.io/tutorials/pods/build-docker-images
 
 # Build Docker images on Runpod with Bazel

@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg.texi](https://github.com/FFmpeg/FFmpeg/blob/20ecb7c5bf8e00165e8248580325802a4a7a7466/doc/ffmpeg.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg.texi](https://github.com/FFmpeg/FFmpeg/blob/2b5f17425f8ab0b5672526491bf1d5a6801d37f0/doc/ffmpeg.texi)
 
 # Synopsis
 
@@ -2699,6 +2699,14 @@ by name, or it can create a new device as if
 `-init_hw_device` *type*:*hwaccel\_device*
 were called immediately before.
 
+- -hwaccel\_output\_format\[:*stream\_specifier*] *format* (*input,per-stream*)
+  Request a pixel format for frames produced by hardware-accelerated decoding.
+  Specify this option before the corresponding `-i`. For example,
+  `-hwaccel cuda -hwaccel_output_format cuda -i input.mp4` keeps the
+  decoded frames on the CUDA device for filters or encoders that accept CUDA
+  frames. Specifying a software pixel format requests a download to system
+  memory in that format. The device must support the requested transfer format.
+
 - -hwaccels
   List all hardware acceleration components enabled in this build of ffmpeg.
   Actual runtime availability depends on the hardware and its suitable driver
@@ -3228,6 +3236,9 @@ on input or output - that would change if transcoding was happening.
 
 - -tag\[:*stream\_specifier*] *codec\_tag* (*input/output,per-stream*)
   Force a tag/fourcc for matching streams.
+  DASH can use the segment muxer's default tag even when an output tag is
+  forced, including in strict mode. For example, in normal mode DASH can
+  write `.mp3` for MP3 even with `-tag:a mp4a`.
 
 - -timecode *hh*:*mm*:*ss*SEP*ff*
   Specify Timecode for writing. *SEP* is ':' for non drop timecode and ';'
