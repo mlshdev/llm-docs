@@ -43,10 +43,10 @@
       "documentationDigest": "76476316122882b99a3aec367017aed2c9cb3548148ef953abf9b995fb792d9b"
     },
     "grafana": {
-      "tag": "v13.3.2",
-      "releaseId": 457138299,
-      "releasePublishedAt": "2026-11-24T17:58:42Z",
-      "sourceCommit": "b8e90ef2a99c8629339e7233a7a813456d87c075"
+      "tag": "v13.4.0",
+      "releaseId": 473940594,
+      "releasePublishedAt": "2026-12-08T15:30:18Z",
+      "sourceCommit": "4382f47d9e675888cc1d547a3c6dd559b255a358"
     },
     "victoriametrics": {
       "tag": "v1.157.0",
@@ -87,10 +87,10 @@
     "ffmpeg": {
       "tag": "master",
       "branch": "master",
-      "sourceCommit": "2b5f17425f8ab0b5672526491bf1d5a6801d37f0",
-      "sourceCommittedAt": "2026-12-08T00:31:50Z",
-      "observedCommit": "2b5f17425f8ab0b5672526491bf1d5a6801d37f0",
-      "documentationDigest": "474a6de8a39b6585f8f0eb519867af05607e3161b5a5c0e375af4d75ea82bbbb"
+      "sourceCommit": "e9abcb89f6b9742694020a1bc3fecc6c22f59ba1",
+      "sourceCommittedAt": "2026-12-09T03:14:38Z",
+      "observedCommit": "e9abcb89f6b9742694020a1bc3fecc6c22f59ba1",
+      "documentationDigest": "f1ebccee5aad3a93316b9f83322b88b8245b45ef07b19f48a6470e10c1fa5418"
     },
     "yt-dlp": {
       "tag": "2026.12.06",
@@ -140,10 +140,10 @@
     "runpod": {
       "tag": "main",
       "branch": "main",
-      "sourceCommit": "6080a679b0568200bbc47c1c8b25e265bf40004e",
-      "sourceCommittedAt": "2026-12-07T22:58:02Z",
-      "observedCommit": "6080a679b0568200bbc47c1c8b25e265bf40004e",
-      "documentationDigest": "fe487ac656d67c1895eeff0b476e7f5cfb285e768d1ac9e99333fe04742e6e05"
+      "sourceCommit": "26c3cd1cfa140abf25be88c24be9eac964d78558",
+      "sourceCommittedAt": "2026-12-09T00:47:25Z",
+      "observedCommit": "26c3cd1cfa140abf25be88c24be9eac964d78558",
+      "documentationDigest": "d18f709a303ae95fb42c7b90509956fd341d514adbd311d35e4f494e6159d7c8"
     },
     "discord-py-self": {
       "tag": "v2.1.0",

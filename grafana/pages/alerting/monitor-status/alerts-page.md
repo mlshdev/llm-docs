@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/monitor-status/alerts-page.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/monitor-status/alerts-page.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/monitor-status/alerts-page.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/monitor-status/alerts-page.md)
 
 > **Public preview**
 >
@@ -29,7 +29,7 @@ To see alerts in the Alerts page, you need both of the following permissions:
 
 The page queries the alert state history data source directly, so it can't display any alerts without the `datasources:query` permission for that data source. This applies even when you can read the alert rules and view them in the **Alert rules** page.
 
-For more information about alerting permissions, refer to [Configure role-based access control](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-rbac/). To find out which data source records alert state history in your Grafana instance, refer to [Configure alert state history](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-alert-state-history/).
+For more information about alerting permissions, refer to [Configure role-based access control](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-rbac/). To find out which data source records alert state history in your Grafana instance, refer to [Configure alert state history](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-alert-state-history/).
 
 ## Filter alerts in the Alerts page
 

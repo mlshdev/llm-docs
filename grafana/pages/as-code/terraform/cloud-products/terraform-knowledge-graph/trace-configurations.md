@@ -1,8 +1,12 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/terraform/terraform-knowledge-graph/trace-configurations.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/terraform/terraform-knowledge-graph/trace-configurations.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/terraform/cloud-products/terraform-knowledge-graph/trace-configurations.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/terraform/cloud-products/terraform-knowledge-graph/trace-configurations.md)
 
 # Configure trace correlation using Terraform
 
 Trace configurations in [Knowledge Graph](https://grafana.com/docs/grafana-cloud/knowledge-graph/) allow you to define how trace data is queried and correlated with entities. You can specify data sources, entity matching rules, and label mappings for distributed tracing.
+
+> **Note**
+>
+> The Grafana Terraform provider is updated frequently. For the latest provider version and the complete reference for every resource and data source, refer to the [Grafana provider in the Terraform Registry](https://registry.terraform.io/providers/grafana/grafana/latest/docs).
 
 For information about configuring trace correlation in the Knowledge Graph UI, refer to [Configure traces correlation](https://grafana.com/docs/grafana-cloud/knowledge-graph/configure/traces-correlation/).
 
@@ -280,6 +284,6 @@ After applying the Terraform configuration, verify that:
 ## Related documentation
 
 - [Configure traces correlation in Knowledge Graph](https://grafana.com/docs/grafana-cloud/knowledge-graph/configure/traces-correlation/)
-- [Get started with Terraform for Knowledge Graph](https://grafana.com/docs/grafana/v13.3/as-code/terraform/terraform-knowledge-graph/getting-started/)
+- [Get started with Terraform for Knowledge Graph](https://grafana.com/docs/grafana/v13.4/as-code/terraform/cloud-products/terraform-knowledge-graph/getting-started/)
 - [Tempo documentation](https://grafana.com/docs/tempo/latest/)
 - [OpenTelemetry semantic conventions](https://opentelemetry.io/docs/specs/semconv/)

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/set-up/configure-rbac/silence-access/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/set-up/configure-rbac/silence-access/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/set-up/configure-rbac/silence-access/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/set-up/configure-rbac/silence-access/index.md)
 
 # Configure silence access
 
@@ -7,7 +7,7 @@ This article describes how Grafana Alerting controls access to silences and how 
 Before you begin, ensure you have:
 
 - Admin access to the Grafana organization
-- Familiarity with [Grafana RBAC](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-rbac/) and [fixed roles](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-rbac/access-roles/)
+- Familiarity with [Grafana RBAC](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-rbac/) and [fixed roles](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-rbac/access-roles/)
 
 ## Silence types
 
@@ -122,6 +122,6 @@ Keep the following in mind when configuring silence access.
 
 ## Next steps
 
-- [Configure silences](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/create-silence/) — create, edit, and expire silences
-- [Manage access using roles](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-rbac/access-roles/) — full reference for fixed and custom roles
-- [Manage access using folders](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-rbac/access-folders/) — folder-based access for alert rules and silences
+- [Configure silences](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/create-silence/) — create, edit, and expire silences
+- [Manage access using roles](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-rbac/access-roles/) — full reference for fixed and custom roles
+- [Manage access using folders](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-rbac/access-folders/) — folder-based access for alert rules and silences

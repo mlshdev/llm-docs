@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/folder.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/folder.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/folder.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/folder.md)
 
 # Folder HTTP API
 
@@ -6,19 +6,19 @@
 >
 > Available in Grafana 12.0 and later.
 >
-> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 >
 > **This document may not contain the latest version of the API. For the most up-to-date list of available endpoints, refer to [folder.grafana.app/v1](https://play.grafana.org/swagger?api=folder.grafana.app-v1) in Swagger.**
 
 ## Requirements
 
-If you're running Grafana Enterprise or Grafana Cloud, some endpoints require specific permissions. For more information, refer to [Role-based access control permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/custom-role-actions-scopes/).
+If you're running Grafana Enterprise or Grafana Cloud, some endpoints require specific permissions. For more information, refer to [Role-based access control permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/custom-role-actions-scopes/).
 
 ## Endpoints
 
 **Base path:** `/apis/folder.grafana.app/v1/namespaces/{namespace}/`
 
-Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 | Method | Summary                                   | Path            |
 | ------ | ----------------------------------------- | --------------- |
@@ -36,7 +36,7 @@ Returns all folders that the authenticated user has permission to view within th
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Query parameters**:
 
@@ -156,7 +156,7 @@ Will return the folder given the folder `uid`.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{uid}`: The unique identifier of the folder. This is the `metadata.name` field in the folder response.
 
 **Required permissions**:
@@ -217,7 +217,7 @@ Creates a new folder.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Required permissions**:
 
@@ -255,7 +255,7 @@ Authorization: Bearer <SERVICE_ACCOUNT_TOKEN>
 
 JSON body schema:
 
-- **metadata.name** – The Grafana [unique identifier](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/#name-name). If you do not want to provide this, set metadata.generateName to the prefix you would like for the `uid`.
+- **metadata.name** – The Grafana [unique identifier](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/#name-name). If you do not want to provide this, set metadata.generateName to the prefix you would like for the `uid`.
 - **metadata.annotations.grafana.app/folder** - Optional field, the unique identifier of the parent folder under which the folder should be created. Requires nested folders to be enabled.
 - **spec.title** – The title of the folder.
 
@@ -301,7 +301,7 @@ Updates an existing folder identified by `uid`.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{uid}`: The unique identifier of the folder. This is the `metadata.name` field in the folder response.
 
 **Required permissions**:
@@ -337,7 +337,7 @@ Authorization: Bearer <SERVICE_ACCOUNT_TOKEN>
 
 JSON body schema:
 
-- **metadata.name** – The [unique identifier](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/#name-name) of the folder.
+- **metadata.name** – The [unique identifier](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/#name-name) of the folder.
 - **metadata.annotations.grafana.app/folder** - Optional field, the unique identifier of the parent folder under which the folder should be - update this to move the folder under a different parent folder. Requires nested folders to be enabled.
 - **spec.title** – The title of the folder.
 
@@ -385,7 +385,7 @@ If the folder contains subfolders, dashboards, variables, library panels, alert 
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{uid}`: The unique identifier of the folder. This is the `metadata.name` field in the folder response.
 
 **Required permissions**:

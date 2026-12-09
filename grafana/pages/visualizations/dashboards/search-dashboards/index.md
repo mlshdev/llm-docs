@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/search-dashboards/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/search-dashboards/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/search-dashboards/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/search-dashboards/index.md)
 
 # Search dashboards and folders
 
@@ -56,13 +56,13 @@ Complete the following steps to enable the `panelTitleSearch` feature toggle.
 
 **Before you begin:**
 
-- If you are running Grafana Enterprise with RBAC, enable [service accounts](https://grafana.com/docs/grafana/v13.3/administration/service-accounts/).
+- If you are running Grafana Enterprise with RBAC, enable [service accounts](https://grafana.com/docs/grafana/v13.4/administration/service-accounts/).
 
 **To enable the panelTitleSearch feature toggle:**
 
-1. Open the Grafana [configuration file](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#configuration-file-location).
+1. Open the Grafana [configuration file](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#configuration-file-location).
 
-2. Locate the [feature\_toggles](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#feature_toggles) section.
+2. Locate the [feature\_toggles](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#feature_toggles) section.
 
 3. Add the following parameter to the `feature_toggles` section:
 

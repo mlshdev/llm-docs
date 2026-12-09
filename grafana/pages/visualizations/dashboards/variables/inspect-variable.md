@@ -1,8 +1,8 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/variables/inspect-variable.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/variables/inspect-variable.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/variables/inspect-variable.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/variables/inspect-variable.md)
 
 # Manage and inspect variables
 
-In the **Variables** section of the sidebar, you can [add](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/add-template-variables/) variables and manage existing variables. You can also inspect variables to identify any dependencies between them.
+In the **Variables** section of the sidebar, you can [add](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/add-template-variables/) variables and manage existing variables. You can also inspect variables to identify any dependencies between them.
 
 ![Variables section of the dashboard options in the sidebar](https://grafana.com/media/docs/grafana/dashboards/screenshot-manage-variables-v13.2.png)
 

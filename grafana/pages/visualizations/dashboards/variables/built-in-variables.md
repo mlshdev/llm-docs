@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/variables/built-in-variables.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/variables/built-in-variables.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/variables/built-in-variables.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/variables/built-in-variables.md)
 
 # Built-in variables
 
@@ -79,7 +79,7 @@ Currently only supported for Prometheus and Loki data sources. This variable rep
 
 ## `$__rate_interval`
 
-Currently only supported for Prometheus data sources. Use the `$__rate_interval` variable in the rate function. Refer to [Prometheus query variables](https://grafana.com/docs/grafana/v13.3/datasources/prometheus/template-variables/#use-__rate_interval) for details.
+Currently only supported for Prometheus data sources. Use the `$__rate_interval` variable in the rate function. Refer to [Prometheus query variables](https://grafana.com/docs/grafana/v13.4/datasources/prometheus/template-variables/#use-__rate_interval) for details.
 
 ## `$__rate_interval_ms`
 
@@ -110,7 +110,7 @@ The following table lists common paths and their values in the dark theme:
 
 The semantic colors `primary`, `secondary`, `info`, `success`, `warning`, and `error` each have the shades `main`, `shade`, `text`, `border`, `transparent`, `borderTransparent`, and `contrastText`. For example, `${__theme.colors.warning.border}`.
 
-The following HTML in a [text visualization](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/visualizations/text/) shows a status badge in the theme's success colors:
+The following HTML in a [text visualization](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/visualizations/text/) shows a status badge in the theme's success colors:
 
 ```html
 <span

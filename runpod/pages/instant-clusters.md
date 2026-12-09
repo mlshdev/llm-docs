@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [instant-clusters.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/instant-clusters.mdx)
+> Pinned source for Runpod main: [instant-clusters.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/instant-clusters.mdx)
 > Canonical documentation: https://docs.runpod.io/instant-clusters
 
 # Overview
@@ -89,4 +89,4 @@ Custom pricing is available for enterprise workloads. [Contact our sales team](h
 
 > **Note**
 >
-> All accounts have a default spending limit. To deploy larger clusters, contact <help@runpod.io>.
+> Instant Clusters require the $250 [usage tier](https://docs.runpod.io/accounts-billing/usage-tiers) or higher. The $250 usage tier allows up to 2 nodes per cluster and the $750 usage tier allows up to 6. All accounts also have a default spending limit. To deploy larger clusters, contact <help@runpod.io>.

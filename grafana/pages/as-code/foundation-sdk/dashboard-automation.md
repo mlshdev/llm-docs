@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/foundation-sdk/dashboard-automation.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/foundation-sdk/dashboard-automation.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/foundation-sdk/dashboard-automation.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/foundation-sdk/dashboard-automation.md)
 
 # Automate dashboard provisioning with CI/CD
 
@@ -27,7 +27,7 @@ By the end, you'll be able to provision your dashboard as code, and every change
 
 ## 1. Generate the dashboard JSON
 
-Before deploying a dashboard, [define it as code using the Grafana Foundation SDK](https://grafana.com/docs/grafana/v13.3/as-code/foundation-sdk/#create-a-dashboard/).
+Before deploying a dashboard, [define it as code using the Grafana Foundation SDK](https://grafana.com/docs/grafana/v13.4/as-code/foundation-sdk/#create-a-dashboard/).
 
 Since Grafana exposes a Kubernetes resource compatible API, you need to make some changes to the code to output the dashboard JSON in the appropriate format.
 
@@ -131,7 +131,7 @@ console.log(`Dashboard JSON:\n${}`);
 
 ## 2. Automate deployment with GitHub Actions
 
-Next, set up GitHub Actions to automate the deployment of a Grafana dashboard using the Foundation SDK and the [`gcx` CLI tool](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/) to:
+Next, set up GitHub Actions to automate the deployment of a Grafana dashboard using the Foundation SDK and the [`gcx` CLI tool](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/) to:
 
 - Extract the dashboard name from `dashboard.json`
 - Check if the dashboard already exists within our Grafana instance

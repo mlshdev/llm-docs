@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [public-endpoints/models/seedance-2-5-i2v.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/public-endpoints/models/seedance-2-5-i2v.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/seedance-2-5-i2v.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/public-endpoints/models/seedance-2-5-i2v.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/seedance-2-5-i2v
 
 # Seedance 2.5 Image-to-Video

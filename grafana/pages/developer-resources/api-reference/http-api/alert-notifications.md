@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/alert-notifications.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/alert-notifications.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/alert-notifications.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/alert-notifications.md)
 
 # Alert notifications HTTP API
 
@@ -6,9 +6,9 @@
 >
 > Available in Grafana 13.0 and later.
 >
-> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 >
-> The legacy [Alerting Provisioning HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/api-legacy/alerting_provisioning/) is still available. Together with the [Alert rules HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/alert-rules/), this API partially replaces it. Refer to [Migrate from the legacy Alerting Provisioning API](#migrate-from-the-legacy-alerting-provisioning-api) to learn how both APIs match.
+> The legacy [Alerting Provisioning HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/alerting_provisioning/) is still available. Together with the [Alert rules HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/alert-rules/), this API partially replaces it. Refer to [Migrate from the legacy Alerting Provisioning API](#migrate-from-the-legacy-alerting-provisioning-api) to learn how both APIs match.
 >
 > **This document may not contain the latest version of the API. For the most up-to-date list of available endpoints, refer to [notifications.alerting.grafana.app/v1beta1](https://play.grafana.org/swagger?api=notifications.alerting.grafana.app-v1beta1) in Swagger.**
 >
@@ -23,13 +23,13 @@ Grafana also serves `v0alpha1` for backward compatibility; use `v1beta1` for new
 Before you begin, ensure you have the following:
 
 - **Grafana Alerting enabled:** Grafana Alerting must be enabled on your instance.
-- **API authentication:** Authenticate with a service account token or basic authentication (OSS and Enterprise). Refer to [HTTP API authentication](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/authentication/).
+- **API authentication:** Authenticate with a service account token or basic authentication (OSS and Enterprise). Refer to [HTTP API authentication](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/authentication/).
 
 ## Requirements
 
 By default, users with the **Viewer** basic role can read notification resources, and users with the **Editor** or **Admin** basic role can create, update, and delete them (updating the singleton `Config` resource requires the **Admin** role).
 
-If you're running Grafana Enterprise or Grafana Cloud and want to configure granular role-based access control (RBAC) permissions, including per-resource roles, scopes, and provenance permissions for `grafana.com/provenance`, refer to [Configure RBAC for Grafana Alerting](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-rbac/).
+If you're running Grafana Enterprise or Grafana Cloud and want to configure granular role-based access control (RBAC) permissions, including per-resource roles, scopes, and provenance permissions for `grafana.com/provenance`, refer to [Configure RBAC for Grafana Alerting](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-rbac/).
 
 ## Receivers (contact points)
 
@@ -49,7 +49,7 @@ The following table lists the main endpoints for `Receiver` resources. For `PATC
 
 **Base path:** `/apis/notifications.alerting.grafana.app/v1beta1/namespaces/{namespace}/`
 
-Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 | Method | Summary                                                         | Path                     |
 | ------ | --------------------------------------------------------------- | ------------------------ |
@@ -69,7 +69,7 @@ Lists all `Receiver` resources in the namespace that you have permission to read
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -93,7 +93,7 @@ Retrieves a `Receiver` resource by `metadata.name`.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the receiver.
 
 ##### Example request
@@ -118,7 +118,7 @@ Creates a contact point with all of its notifier integrations.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -198,7 +198,7 @@ Replaces an existing `Receiver` resource. Include `metadata.resourceVersion` fro
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the receiver.
 
 ##### Example request
@@ -248,7 +248,7 @@ Deletes a `Receiver` resource by `metadata.name`.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the receiver.
 
 ##### Example request
@@ -273,7 +273,7 @@ Sends a test alert notification through one integration. Pass an existing receiv
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: Receiver `metadata.name`, or `-` for an unsaved receiver.
 
 ##### Example request
@@ -316,7 +316,7 @@ Content-Type: application/json
 
 {
   "status": "success",
-  "duration": 124
+  "duration": "124ms"
 }
 ```
 
@@ -328,7 +328,7 @@ Returns the notifier integration `type` values, versions, and `settings` field d
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -382,7 +382,7 @@ Lists the default routing tree (`user-defined`) and any named routing trees in t
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -404,7 +404,7 @@ Retrieves a `RoutingTree` resource by `metadata.name` (use `user-defined` or `de
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: `user-defined` (or `default`) for the default tree, or the `metadata.name` of a named routing tree.
 
 ##### Example request
@@ -427,7 +427,7 @@ Creates an additional named `RoutingTree` resource that alert rules can target w
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -465,7 +465,7 @@ Replaces the default routing tree (`user-defined`) or a named routing tree. Retr
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: `user-defined` (or `default`) for the default tree, or the `metadata.name` of a named routing tree.
 
 ##### Example request
@@ -522,7 +522,7 @@ Resets the default routing tree (`user-defined`) to the instance defaults, or de
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: `user-defined` (or `default`) for the default tree, or the `metadata.name` of a named routing tree.
 
 ##### Example request
@@ -575,7 +575,7 @@ Lists all `TemplateGroup` resources in the namespace.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -597,7 +597,7 @@ Retrieves a `TemplateGroup` resource by `metadata.name`.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the template group.
 
 ##### Example request
@@ -620,7 +620,7 @@ Creates a `TemplateGroup` resource.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -656,7 +656,7 @@ Replaces an existing `TemplateGroup` resource. Include `metadata.resourceVersion
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the template group.
 
 ##### Example request
@@ -694,7 +694,7 @@ Deletes a `TemplateGroup` resource by `metadata.name`.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the template group.
 
 ##### Example request
@@ -746,7 +746,7 @@ Lists all `TimeInterval` resources in the namespace.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -768,7 +768,7 @@ Retrieves a `TimeInterval` resource by `metadata.name`.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the time interval.
 
 ##### Example request
@@ -791,7 +791,7 @@ Creates a `TimeInterval` resource.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -831,7 +831,7 @@ Replaces an existing `TimeInterval` resource. Include `metadata.resourceVersion`
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the time interval.
 
 ##### Example request
@@ -873,7 +873,7 @@ Deletes a `TimeInterval` resource by `metadata.name`.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the time interval.
 
 ##### Example request
@@ -926,7 +926,7 @@ Lists all `InhibitionRule` resources in the namespace.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -948,7 +948,7 @@ Retrieves an `InhibitionRule` resource by `metadata.name`.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the inhibition rule.
 
 ##### Example request
@@ -971,7 +971,7 @@ Creates an `InhibitionRule` resource.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -1019,7 +1019,7 @@ Replaces an existing `InhibitionRule` resource. Include `metadata.resourceVersio
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the inhibition rule.
 
 ##### Example request
@@ -1069,7 +1069,7 @@ Deletes an `InhibitionRule` resource by `metadata.name`.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the inhibition rule.
 
 ##### Example request
@@ -1119,7 +1119,7 @@ Retrieves the organization's `Config` singleton, including current sync status i
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -1141,7 +1141,7 @@ Updates `spec.externalAlertmanagerSync.datasourceUid` on the `default` `Config` 
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -1172,7 +1172,7 @@ The response returns `200 OK` with the updated `Config` singleton object.
 
 ### Details
 
-Updating `spec.externalAlertmanagerSync.datasourceUid` requires the `alertingSyncExternalAlertmanager` feature toggle to be enabled and the `unified_alerting.external_alertmanager_uid` setting in `grafana.ini` to be unset (when set in `grafana.ini`, the operator override takes precedence and API writes are rejected).
+Updating `spec.externalAlertmanagerSync.datasourceUid` requires the `alerting.syncExternalAlertmanager` feature toggle to be enabled and the `unified_alerting.external_alertmanager_uid` setting in `grafana.ini` to be unset (when set in `grafana.ini`, the operator override takes precedence and API writes are rejected).
 
 ## Status codes
 
@@ -1289,7 +1289,7 @@ You can't create or delete the configuration with `POST` or `DELETE`. These requ
 
 ## Migrate from the legacy Alerting Provisioning API
 
-Together with the [Alert rules HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/alert-rules/), this API partially replaces the legacy [Alerting Provisioning HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/api-legacy/alerting_provisioning/). Specifically, this API replaces the contact points, notification policies, template groups, and mute timings CRUD endpoints, and adds support for staged Alertmanager configurations, named routing trees, inhibition rules, and receiver testing.
+Together with the [Alert rules HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/alert-rules/), this API partially replaces the legacy [Alerting Provisioning HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/alerting_provisioning/). Specifically, this API replaces the contact points, notification policies, template groups, and mute timings CRUD endpoints, and adds support for staged Alertmanager configurations, named routing trees, inhibition rules, and receiver testing.
 
 The following table shows how the legacy notification endpoints map to `notifications.alerting.grafana.app/v1beta1`:
 
@@ -1320,13 +1320,13 @@ When you migrate, consider the following differences:
 - **Staged Alertmanager configurations:** Unlike the legacy provisioning endpoints, this API returns and manages resources from staged Alertmanager configurations (such as imported Alertmanager configurations).
 - **Routing trees:** The root notification policy is the `user-defined` `RoutingTree` resource (with `default` accepted as an alias), and you can also manage separate named routing trees.
 - **Provenance:** Instead of sending the `X-Disable-Provenance` request header, set `metadata.annotations["grafana.com/provenance"]` to `"api"` when you want a resource locked from UI edits.
-- **Alert rules:** Alert rules and recording rules are managed through the [Alert rules HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/alert-rules/).
+- **Alert rules:** Alert rules and recording rules are managed through the [Alert rules HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/alert-rules/).
 
 ## Related resources
 
 Use the following resources to keep working with Grafana Alerting APIs:
 
-- **Alert rules HTTP API:** Refer to [Alert rules HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/alert-rules/).
-- **Alert enrichment HTTP API:** Refer to [Alert enrichment HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/alert-enrichment/).
-- **Configure notifications:** Refer to [Configure notifications](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/).
-- **API structure:** Refer to [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- **Alert rules HTTP API:** Refer to [Alert rules HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/alert-rules/).
+- **Alert enrichment HTTP API:** Refer to [Alert enrichment HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/alert-enrichment/).
+- **Configure notifications:** Refer to [Configure notifications](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/).
+- **API structure:** Refer to [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/alerting-rules/rule-sequences.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/alerting-rules/rule-sequences.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/alerting-rules/rule-sequences.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/alerting-rules/rule-sequences.md)
 
 > **Public preview**
 >
@@ -16,8 +16,8 @@ Before you create a sequence, ensure you have the following:
 
 - **Grafana version:** Use Grafana Cloud or Grafana OSS or Enterprise 13.1 or later.
 - **Rules:** Create at least one Grafana-managed recording rule and any dependent recording rules or alert rules. Place all the rules in the same folder.
-- **Recording rule storage:** Ensure your recording rules write to a Prometheus-compatible data source. In Grafana Cloud, rules without an explicit target write to your managed Prometheus data source by default. In self-managed Grafana, configure a target data source or a default target. For details, refer to [Create Grafana-managed recording rules](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/create-recording-rules/create-grafana-managed-recording-rules/).
-- **API access:** Use an authenticated account with permission to manage alert rules in the folder. For authentication options, refer to [Authentication options for the HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/authentication/).
+- **Recording rule storage:** Ensure your recording rules write to a Prometheus-compatible data source. In Grafana Cloud, rules without an explicit target write to your managed Prometheus data source by default. In self-managed Grafana, configure a target data source or a default target. For details, refer to [Create Grafana-managed recording rules](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/create-recording-rules/create-grafana-managed-recording-rules/).
+- **API access:** Use an authenticated account with permission to manage alert rules in the folder. For authentication options, refer to [Authentication options for the HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/authentication/).
 
 ## Understand evaluation order
 
@@ -65,7 +65,7 @@ Send a `POST` request to `/apis/rules.alerting.grafana.app/v0alpha1/namespaces/{
 
 Replace the placeholders with the following values:
 
-- **`<NAMESPACE>`:** Use your Grafana instance's namespace in both the request path and body. For namespace formats, refer to [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/#namespace-namespace).
+- **`<NAMESPACE>`:** Use your Grafana instance's namespace in both the request path and body. For namespace formats, refer to [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/#namespace-namespace).
 - **`<FOLDER_UID>`:** Use the UID of the folder that contains all referenced rules.
 - **`<REQUEST_RATE_RULE_UID>`:** Use the UID of the recording rule that calculates the request rate.
 - **`<ERROR_RATIO_RULE_UID>`:** Use the UID of the recording rule that queries the request-rate metric and calculates the error ratio.
@@ -106,5 +106,5 @@ When you create or update a sequence, follow these constraints:
 
 For more information about recording rules and evaluation behavior, refer to the following resources:
 
-- [Create Grafana-managed recording rules](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/create-recording-rules/create-grafana-managed-recording-rules/)
-- [How rules are evaluated within a group](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rule-evaluation/evaluation-within-a-group/)
+- [Create Grafana-managed recording rules](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/create-recording-rules/create-grafana-managed-recording-rules/)
+- [How rules are evaluated within a group](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rule-evaluation/evaluation-within-a-group/)

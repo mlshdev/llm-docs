@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [storage/globalvolume/overview.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/storage/globalvolume/overview.mdx)
+> Pinned source for Runpod main: [storage/globalvolume/overview.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/storage/globalvolume/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/storage/globalvolume/overview
 
 # Overview
@@ -74,7 +74,7 @@ Global volume charges are calculated once a day. Because requests are billed eve
 
 ### Inactive accounts on the $0 usage tier
 
-If you're on the $0 usage tier and your account has no paid usage for 180 days, we email you and permanently delete your global volumes 30 days later. We send reminders 7 days and 1 day before the deletion date.
+If you're on the $0 [usage tier](https://docs.runpod.io/accounts-billing/usage-tiers) and your account has no paid usage for 180 days, Runpod emails you and permanently deletes your global volumes 30 days later. Runpod sends reminders 7 days and 1 day before the deletion date.
 
 Paid usage means charges that draw down your account balance. Adding funds, logging in, and usage covered by free credits don't count. Any paid usage before the deletion date cancels the deletion.
 
@@ -95,6 +95,7 @@ Workloads that write frequently or loop over large directory listings can accumu
 
 Global volumes use object-backed storage, not a fully POSIX compliant file system. Review the following before using global volumes in production.
 
+- **Admin-only creation on team accounts:** On a team account, only members with the [Admin role](https://docs.runpod.io/teams/roles-and-permissions) can create global volumes. Members with any other team role can't create one, even when they can access other team resources. Organizations control global volume creation through [roles](https://docs.runpod.io/organizations/org-roles) and [custom roles](https://docs.runpod.io/organizations/org-custom-roles) instead.
 - **Limited POSIX semantics:** Global volumes do not support file locking, atomic rename, or hard links. Applications that depend on POSIX behavior may fail or produce unexpected results.
 - **No permission bits:** Global volumes cannot set file permission bits. This may produce warnings when downloading models from sources such as Hugging Face. It also means templates that install a Python environment into `/workspace`, such as the official ComfyUI template, don't work with a global volume as their primary volume: the deploy page shows an **Unsupported volume type** warning. For those templates, keep `/workspace` on the volume disk or a network volume, and mount the global volume at a second path, such as `/workspace-global`, for model files only.
 - **Concurrent writes to the same file:** Multiple Pods can write to a global volume concurrently, but when two Pods write to the same file at the same time, the last write wins. For workloads that require file locking or high-concurrency writes, use a network volume instead.

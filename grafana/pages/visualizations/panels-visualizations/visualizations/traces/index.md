@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/panels-visualizations/visualizations/traces/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/panels-visualizations/visualizations/traces/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/visualizations/traces/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/visualizations/traces/index.md)
 
 # Traces
 
@@ -7,8 +7,8 @@ The traces visualization displays traces data in a diagram that allows you to ea
 
 For more information about traces and how to use them, refer to the following documentation:
 
-- [Tracing in Explore](https://grafana.com/docs/grafana/v13.3/explore/trace-integration/)
-- [Tempo data source](https://grafana.com/docs/grafana/v13.3/datasources/tempo/)
+- [Tracing in Explore](https://grafana.com/docs/grafana/v13.4/explore/trace-integration/)
+- [Tempo data source](https://grafana.com/docs/grafana/v13.4/datasources/tempo/)
 - [Getting started with Tempo](https://grafana.com/docs/tempo/latest/getting-started)
 
 ![Screenshot of the trace view](https://grafana.com/media/docs/grafana/panels-visualizations/screenshot-traces-visualization-11.5.png)
@@ -20,26 +20,26 @@ For more information about traces and how to use them, refer to the following do
 After you have tracing data available in your Grafana instance, you can add tracing panels to your Grafana dashboards.
 
 Using a dashboard variable, `traceID`, lets you create a query to show specific traces for a given trace ID.
-For more information about dashboard variables, refer to the [Variables documentation](https://grafana.com/docs/grafana/v13.3/dashboards/variables/).
+For more information about dashboard variables, refer to the [Variables documentation](https://grafana.com/docs/grafana/v13.4/dashboards/variables/).
 
 ### Before you begin
 
 To use this procedure, you need:
 
 - A Grafana instance
-- A [Tempo data source](https://grafana.com/docs/grafana/v13.3/datasources/tempo/) connected to your Grafana instance
+- A [Tempo data source](https://grafana.com/docs/grafana/v13.4/datasources/tempo/) connected to your Grafana instance
 
 ### Steps {#add-the-traces-panel-query}
 
 To view and analyze traces data in a dashboard, you need to add the traces visualization to your dashboard and define a query using the panel editor.
 The query determines the data that is displayed in the visualization.
-For more information on the panel editor, refer to the [Panel editor documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/panel-editor-overview/).
+For more information on the panel editor, refer to the [Panel editor documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/panel-editor-overview/).
 
 This procedure uses dashboard variables and templates to allow you to enter trace IDs which can then be visualized. You'll use a variable called `traceId` and add it as a template query.
 
 1. From your Grafana instance, do one of the following:
    - On a new dashboard: Click or drag a panel onto the dashboard.
-   - On an existing dashboard: Click **Edit** in the top-right corner, click the **Add new element** icon, and then click or drag a panel onto the dashboard.
+   - On an existing dashboard: select **Editing** in the dashboard mode drop-down list, click the **Add new element** icon, and then click or drag a panel onto the dashboard.
 
 2. Click **Configure visualization** to open panel edit mode.
 
@@ -47,9 +47,9 @@ This procedure uses dashboard variables and templates to allow you to enter trac
 
 4. In the top-right corner of the panel editor, select the **All visualizations** tab, search for, and select **Traces**.
 
-5. Under the **Panel options**, enter a **Title** for your trace panel or have Grafana create one using [generative AI features](https://grafana.com/docs/grafana/v13.3/dashboards/manage-dashboards/#set-up-generative-ai-features-for-dashboards).
+5. Under the **Panel options**, enter a **Title** for your trace panel or have Grafana create one using [generative AI features](https://grafana.com/docs/grafana/v13.4/dashboards/manage-dashboards/#set-up-generative-ai-features-for-dashboards).
 
-   For more information on the panel editor, refer to the [Configure panel options documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-panel-options/).
+   For more information on the panel editor, refer to the [Configure panel options documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/configure-panel-options/).
 
 6. In the query editor, click the **TraceQL** query type tab.
 
@@ -65,7 +65,7 @@ This procedure uses dashboard variables and templates to allow you to enter trac
 
 1. Click **Save**.
 2. Enter an optional description of your changes, and click **Save**.
-3. Click **Exit edit**.
+3. Select **Viewing** in the dashboard mode drop-down list.
 4. Verify that the panel works by using a valid trace ID for the data source used for the trace panel and editing the ID in the dashboard variable.
 
 ![Results of query in trace panel](https://grafana.com/static/img/docs/panels/traces/screenshot-traces-traceid-panel.png)
@@ -75,20 +75,21 @@ This procedure uses dashboard variables and templates to allow you to enter trac
 While you can add a trace visualization to a dashboard, having to manually add trace IDs as a dashboard variable is cumbersome.
 It's more useful to instead be able to use TraceQL queries to search for specific types of traces and then select appropriate traces from matching results.
 
-1. In the same dashboard where you added the trace visualization, click **Edit** in the top-right corner.
+1. In the same dashboard where you added the trace visualization, select **Editing** in the dashboard mode drop-down list.
 2. Click the **Add new element** icon, and then click or drag a panel onto the dashboard.
 3. Click **Configure visualization**.
 4. Select the same trace data source you used in the previous task.
 5. In the top-right corner of the panel editor, select the **All visualizations** tab, search for, and select **Table**.
 6. In the query editor, select the **TraceQL** tab.
-7. Under the **Panel options**, enter a **Title** for your trace panel or have Grafana create one using [generative AI features](https://grafana.com/docs/grafana/v13.3/dashboards/manage-dashboards/#set-up-generative-ai-features-for-dashboards).
+7. Under the **Panel options**, enter a **Title** for your trace panel or have Grafana create one using [generative AI features](https://grafana.com/docs/grafana/v13.4/dashboards/manage-dashboards/#set-up-generative-ai-features-for-dashboards).
 8. Add an appropriate TraceQL query to search for traces that you would like to visualize in the dashboard. This example uses a simple, static query. You can write the TraceQL query as a template query to take advantage of other dashboard variables, if they exist. This lets you create dynamic queries based on these variables.
 
 ![Create a dynamic query](https://grafana.com/static/img/docs/panels/traces/screenshot-traces-dynamic-query.png)
 
 1. Click **Save**.
 2. Enter an optional description of your changes, and click **Save**.
-3. Click **Back** and **Exit edit**.
+3. Click **Back**.
+4. Select **Viewing** in the dashboard mode drop-down list.
 
 When results are returned from a query, the results are rendered in the panel’s table.
 
@@ -113,7 +114,8 @@ To create a set of data links in the panel, use the following steps:
 
 1. Select **Save** to save the data link.
 2. Enter an optional description of your changes, and click **Save**.
-3. Click **Back** and **Exit edit**.
+3. Click **Back**.
+4. Select **Viewing** in the dashboard mode drop-down list.
 
 You should now see a list of matching traces in the table visualization. While selecting the **TraceID** or **SpanID** fields will give you the option to either open the **Explore** page to visualize the trace or following the data link, selecting any other field (such as **Start time**, **Name** or **Duration**) automatically follows the data link, filling in the `traceId` dashboard variable, and then shows the relevant trace in the trace panel.
 
@@ -130,14 +132,14 @@ The following section describes the configuration options available in the panel
 ### Panel options
 
 In the **Panel options** section of the panel editor pane, set options like the panel title, description, and show/hide rules.
-To learn more, refer to [Configure panel options](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/configure-panel-options/).
+To learn more, refer to [Configure panel options](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/configure-panel-options/).
 
 | Option                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Title                  | Text entered in this field appears at the top of your panel in the panel editor and in the dashboard. You can use [variables you have defined](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/) or [built-in variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/built-in-variables).                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| Description            | Add a description to a panel to share with users any important information about it, such as its purpose. Text entered in this field appears in a tooltip in the upper-left corner of the panel. Conversely, toggle on the **Use as subtitle** switch to display the description just below the panel title instead. You can use [variables you have defined](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/) or dashboard-scoped [built-in variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/built-in-variables) (such as `$__from`, `$__to`, `$__dashboard`, `$__org`, and `$__user`). Query-scoped global variables (such as `$__interval` and `$__interval_ms`) are not available in this field. |
+| Title                  | Text entered in this field appears at the top of your panel in the panel editor and in the dashboard. You can use [variables you have defined](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/) or [built-in variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/built-in-variables).                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| Description            | Add a description to a panel to share with users any important information about it, such as its purpose. Text entered in this field appears in a tooltip in the upper-left corner of the panel. Conversely, toggle on the **Use as subtitle** switch to display the description just below the panel title instead. You can use [variables you have defined](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/) or dashboard-scoped [built-in variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/built-in-variables) (such as `$__from`, `$__to`, `$__dashboard`, `$__org`, and `$__user`). Query-scoped global variables (such as `$__interval` and `$__interval_ms`) are not available in this field. |
 | Transparent background | Toggle this switch on and off to control whether or not the panel has the same background color as the dashboard.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| Panel links            | Add [links to the panel](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/manage-dashboard-links/#panel-links) to create shortcuts to other dashboards, panels, and external websites. Access panel links by clicking the icon next to the panel title.                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| Panel links            | Add [links to the panel](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/manage-dashboard-links/#panel-links) to create shortcuts to other dashboards, panels, and external websites. Access panel links by clicking the icon next to the panel title.                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | Repeat options         | Set whether to repeat the panel for each value in the selected variable.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | Show/hide rules        | Set whether to show or hide panels based on various rules.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 

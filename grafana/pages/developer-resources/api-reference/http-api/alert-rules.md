@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/alert-rules.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/alert-rules.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/alert-rules.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/alert-rules.md)
 
 # Alert rules HTTP API
 
@@ -6,9 +6,9 @@
 >
 > Available in Grafana 13.3 and later.
 >
-> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 >
-> The legacy [Alerting Provisioning HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/api-legacy/alerting_provisioning/) is still available. Together with the [Alert notifications HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/alert-notifications/), this API partially replaces it. Refer to [Migrate from the legacy Alerting Provisioning API](#migrate-from-the-legacy-alerting-provisioning-api) to learn how both APIs match.
+> The legacy [Alerting Provisioning HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/alerting_provisioning/) is still available. Together with the [Alert notifications HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/alert-notifications/), this API partially replaces it. Refer to [Migrate from the legacy Alerting Provisioning API](#migrate-from-the-legacy-alerting-provisioning-api) to learn how both APIs match.
 >
 > **This document may not contain the latest version of the API. For the most up-to-date list of available endpoints, refer to [rules.alerting.grafana.app/v1beta1](https://play.grafana.org/swagger?api=rules.alerting.grafana.app-v1beta1) in Swagger.**
 >
@@ -24,13 +24,13 @@ Before you begin, ensure you have the following:
 
 - **Grafana Alerting enabled:** Grafana Alerting must be enabled on your instance.
 - **A target folder:** Alert rules, recording rules, and rule sequences must belong to a folder. Pass the folder UID in `metadata.annotations["grafana.app/folder"]`. Root-level placement isn't supported.
-- **API authentication:** Authenticate with a service account token or basic authentication (OSS and Enterprise). Refer to [HTTP API authentication](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/authentication/).
+- **API authentication:** Authenticate with a service account token or basic authentication (OSS and Enterprise). Refer to [HTTP API authentication](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/authentication/).
 
 ## Requirements
 
 By default, users with the **Viewer** basic role can read alert rules, recording rules, and rule sequences in folders they have access to, and users with the **Editor** or **Admin** basic role can also create, update, and delete them.
 
-If you're running Grafana Enterprise or Grafana Cloud and want to configure granular role-based access control (RBAC) permissions, including folder scopes, data source query permissions, and provenance permissions for `grafana.com/provenance`, refer to [Configure RBAC for Grafana Alerting](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-rbac/).
+If you're running Grafana Enterprise or Grafana Cloud and want to configure granular role-based access control (RBAC) permissions, including folder scopes, data source query permissions, and provenance permissions for `grafana.com/provenance`, refer to [Configure RBAC for Grafana Alerting](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-rbac/).
 
 ## Alert rules
 
@@ -64,7 +64,7 @@ The following table lists the main endpoints for `AlertRule` resources. For `PAT
 
 **Base path:** `/apis/rules.alerting.grafana.app/v1beta1/namespaces/{namespace}/`
 
-Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 | Method | Summary                                       | Path                |
 | ------ | --------------------------------------------- | ------------------- |
@@ -82,7 +82,7 @@ Lists the `AlertRule` resources in the namespace.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Query parameters**:
 
@@ -113,7 +113,7 @@ Retrieves an `AlertRule` resource by `metadata.name`, including its runtime `sta
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` (rule UID) of the alert rule.
 
 ##### Example request
@@ -138,7 +138,7 @@ Creates an `AlertRule` resource in the folder specified by `metadata.annotations
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -309,7 +309,7 @@ Replaces an existing `AlertRule` resource. Retrieve the current resource first a
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the alert rule.
 
 ##### Example request
@@ -395,7 +395,7 @@ Deletes the `AlertRule` resource with the given `metadata.name`.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the alert rule.
 
 ##### Example request
@@ -457,7 +457,7 @@ Lists the `RecordingRule` resources in the namespace. Supports `limit`, `continu
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -481,7 +481,7 @@ Retrieves a `RecordingRule` resource by `metadata.name`, including its runtime `
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` (rule UID) of the recording rule.
 
 ##### Example request
@@ -506,7 +506,7 @@ Creates a `RecordingRule` resource in the folder specified by `metadata.annotati
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -568,7 +568,7 @@ Replaces an existing `RecordingRule` resource. Include `metadata.resourceVersion
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the recording rule.
 
 ##### Example request
@@ -627,7 +627,7 @@ Deletes a `RecordingRule` resource by `metadata.name`.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the recording rule.
 
 ##### Example request
@@ -653,7 +653,7 @@ The response returns `200 OK` with the deleted `RecordingRule` object (or a `Sta
 
 > **Note**
 >
-> Rule sequences are in [public preview](https://grafana.com/docs/release-life-cycle/#public-preview). For evaluation behavior and constraints, refer to [Configure rule sequences](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/rule-sequences/).
+> Rule sequences are in [public preview](https://grafana.com/docs/release-life-cycle/#public-preview). For evaluation behavior and constraints, refer to [Configure rule sequences](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/rule-sequences/).
 
 A `RuleSequence` resource (`rulesequences`) evaluates existing Grafana-managed recording rules and optional alert rules in a defined order at a shared evaluation interval.
 
@@ -687,7 +687,7 @@ Lists the `RuleSequence` resources in the namespace.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -711,7 +711,7 @@ Retrieves a `RuleSequence` resource by `metadata.name`.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the rule sequence.
 
 ##### Example request
@@ -736,7 +736,7 @@ Creates a `RuleSequence` resource in the folder specified by `metadata.annotatio
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ##### Example request
 
@@ -786,7 +786,7 @@ Updates the evaluation order, rule membership, or interval of a `RuleSequence` r
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the rule sequence.
 
 ##### Example request
@@ -836,7 +836,7 @@ Deletes a `RuleSequence` resource without deleting the rules it references. Remo
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the rule sequence.
 
 ##### Example request
@@ -924,7 +924,7 @@ The endpoints for rule sequences return the following status codes:
 
 ## Migrate from the legacy Alerting Provisioning API
 
-Together with the [Alert notifications HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/alert-notifications/), this API partially replaces the legacy [Alerting Provisioning HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/api-legacy/alerting_provisioning/). Specifically, this API replaces the alert rule and rule group CRUD endpoints, while notification endpoints move to `notifications.alerting.grafana.app/v1beta1`.
+Together with the [Alert notifications HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/alert-notifications/), this API partially replaces the legacy [Alerting Provisioning HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/alerting_provisioning/). Specifically, this API replaces the alert rule and rule group CRUD endpoints, while notification endpoints move to `notifications.alerting.grafana.app/v1beta1`.
 
 The following table shows how the legacy alert rule endpoints map to `rules.alerting.grafana.app/v1beta1`:
 
@@ -947,13 +947,13 @@ When you migrate, consider the following differences:
 - **Metadata placement:** `uid` moves to `metadata.name`, `folderUID` moves to `metadata.annotations["grafana.app/folder"]`, and optimistic concurrency uses `metadata.resourceVersion`.
 - **Expressions map:** The legacy `data` array and top-level `condition` string become `spec.expressions`, a map keyed by `refId` where the alert condition or recorded query sets `"source": true` and `relativeTimeRange` uses duration strings (such as `"from": "5m", "to": "0s"`) instead of integer seconds.
 - **Provenance:** Instead of sending the `X-Disable-Provenance` request header, set `metadata.annotations["grafana.com/provenance"]` to `"api"` to lock a rule from UI edits, or omit the annotation to allow UI edits.
-- **Notification endpoints:** Contact points, notification policies, templates, and mute timings are managed through the [Alert notifications HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/alert-notifications/).
+- **Notification endpoints:** Contact points, notification policies, templates, and mute timings are managed through the [Alert notifications HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/alert-notifications/).
 
 ## Related resources
 
 Use the following resources to keep working with Grafana Alerting APIs:
 
-- **Alert notifications HTTP API:** Refer to [Alert notifications HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/alert-notifications/).
-- **Alert enrichment HTTP API:** Refer to [Alert enrichment HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/alert-enrichment/).
-- **Rule sequences:** Refer to [Configure rule sequences](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/rule-sequences/).
-- **API structure:** Refer to [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- **Alert notifications HTTP API:** Refer to [Alert notifications HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/alert-notifications/).
+- **Alert enrichment HTTP API:** Refer to [Alert enrichment HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/alert-enrichment/).
+- **Rule sequences:** Refer to [Configure rule sequences](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/rule-sequences/).
+- **API structure:** Refer to [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).

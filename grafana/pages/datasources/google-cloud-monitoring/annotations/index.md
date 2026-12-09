@@ -1,8 +1,8 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/google-cloud-monitoring/annotations/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/google-cloud-monitoring/annotations/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/google-cloud-monitoring/annotations/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/google-cloud-monitoring/annotations/index.md)
 
 # Google Cloud Monitoring annotations
 
-[Annotations](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/annotate-visualizations/) overlay rich event information on top of graphs. You can use annotations to mark important events, deployments, or incidents on your dashboards.
+[Annotations](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/annotate-visualizations/) overlay rich event information on top of graphs. You can use annotations to mark important events, deployments, or incidents on your dashboards.
 
 ## Before you begin
 
@@ -22,23 +22,24 @@ Keep the following limitations in mind when using annotations:
 
 To add an annotation query to a dashboard:
 
-1. Navigate to the dashboard you want to update and click **Edit**.
-2. Click the **Add new element** icon (blue plus sign).
-3. Click **Annotation query**.
-4. Enter a name for the annotation query.
-5. If you don't want to use the annotation query right away, clear the **Enabled** checkbox.
-6. Select a color for the annotation event markers.
-7. Select an option in the **Show annotation controls in** drop-down list to control where on the dashboard the annotation is displayed.
-8. Select an option in the **Show in** drop-down list to control the panels in which the annotation is displayed.
-9. Click **Open query editor** to open the **Annotation Query** dialog box.
-10. Select your Google Cloud Monitoring data source from the **Data source** drop-down list.
-11. Configure the annotation query and field mappings.
-12. (Optional) Click **Test annotation query** to ensure that the query is working properly.
-13. Click **Close** when you've completed the query setup.
-14. Click **Save**.
-15. (Optional) Enter a description of the changes you've made.
-16. Click **Save**.
-17. Click **Exit edit**.
+1. Navigate to the dashboard you want to update.
+2. Select **Editing** in the dashboard mode drop-down list.
+3. Click the **Add new element** icon (blue plus sign).
+4. Click **Annotation query**.
+5. Enter a name for the annotation query.
+6. If you don't want to use the annotation query right away, clear the **Enabled** checkbox.
+7. Select a color for the annotation event markers.
+8. Select an option in the **Show annotation controls in** drop-down list to control where on the dashboard the annotation is displayed.
+9. Select an option in the **Show in** drop-down list to control the panels in which the annotation is displayed.
+10. Click **Open query editor** to open the **Annotation Query** dialog box.
+11. Select your Google Cloud Monitoring data source from the **Data source** drop-down list.
+12. Configure the annotation query and field mappings.
+13. (Optional) Click **Test annotation query** to ensure that the query is working properly.
+14. Click **Close** when you've completed the query setup.
+15. Click **Save**.
+16. (Optional) Enter a description of the changes you've made.
+17. Click **Save**.
+18. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Configure the annotation query
 

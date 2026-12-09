@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/setup-grafana/configure-security/audit-grafana.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/setup-grafana/configure-security/audit-grafana.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/setup-grafana/configure-security/audit-grafana.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/setup-grafana/configure-security/audit-grafana.md)
 
 # Audit a Grafana instance
 
@@ -6,7 +6,7 @@ Auditing allows you to track important changes to your Grafana instance. Dependi
 
 > **Note**
 >
-> Available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.3/introduction/grafana-enterprise/) and [Grafana Cloud](https://grafana.com/docs/grafana-cloud/).
+> Available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.4/introduction/grafana-enterprise/) and [Grafana Cloud](https://grafana.com/docs/grafana-cloud/).
 
 Only API requests or UI actions that trigger an API request generate an audit log.
 
@@ -24,37 +24,39 @@ Audit logs are JSON objects representing user actions like:
 
 Audit logs contain the following fields. The fields followed by **\*** are always available, the others depend on the type of action logged.
 
-| Field name              | Type    | Description                                                                                                                                                                                                              |
-| ----------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `timestamp`\*           | string  | The date and time the request was made, in coordinated universal time (UTC) using the [RFC3339](https://tools.ietf.org/html/rfc3339#section-5.6) format.                                                                 |
-| `user`\*                | object  | Information about the user that made the request. Either one of the `UserID` or `ApiKeyID` fields contains content if `isAnonymous=false`.                                                                               |
-| `user.userId`           | number  | ID of the Grafana user that made the request.                                                                                                                                                                            |
-| `user.orgId`\*          | number  | Current organization of the user that made the request.                                                                                                                                                                  |
-| `user.orgRole`          | string  | Current role of the user that made the request.                                                                                                                                                                          |
-| `user.name`             | string  | Name of the Grafana user that made the request.                                                                                                                                                                          |
-| `user.authTokenId`      | number  | ID of the user authentication token.                                                                                                                                                                                     |
-| `user.apiKeyId`         | number  | ID of the Grafana API key used to make the request.                                                                                                                                                                      |
-| `user.isAnonymous`\*    | boolean | If an anonymous user made the request, `true`. Otherwise, `false`.                                                                                                                                                       |
-| `action`\*              | string  | The request action. For example, `create`, `update`, or `manage-permissions`.                                                                                                                                            |
-| `request`\*             | object  | Information about the HTTP request.                                                                                                                                                                                      |
-| `request.params`        | object  | Request’s path parameters.                                                                                                                                                                                               |
-| `request.query`         | object  | Request’s query parameters.                                                                                                                                                                                              |
-| `request.body`          | string  | Request’s body. Filled with `<non-marshalable format>` when it isn't a valid JSON.                                                                                                                                       |
-| `result`\*              | object  | Information about the HTTP response.                                                                                                                                                                                     |
-| `result.statusType`     | string  | If the request action was successful, `success`. Otherwise, `failure`.                                                                                                                                                   |
-| `result.statusCode`     | number  | HTTP status of the request.                                                                                                                                                                                              |
-| `result.failureMessage` | string  | HTTP error message.                                                                                                                                                                                                      |
-| `result.body`           | string  | Response body. Filled with `<non-marshalable format>` when it isn't a valid JSON.                                                                                                                                        |
-| `resources`             | array   | Information about the resources that the request action affected. This field can be null for non-resource actions such as `login` or `logout`.                                                                           |
-| `resources[x].id`       | number  | ID of the resource, when available.                                                                                                                                                                                      |
-| `resources[x].type`\*   | string  | The type of the resource that was logged: `alert`, `alert-notification`, `annotation`, `api-key`, `auth-token`, `dashboard`, `datasource`, `folder`, `org`, `panel`, `playlist`, `report`, `team`, `user`, or `version`. |
-| `resources[x].uid`      | string  | UID of the resource, when available.                                                                                                                                                                                     |
-| `resources[x].name`     | string  | Name of the resource, when available. Grafana currently populates this field for `user` resources.                                                                                                                       |
-| `requestUri`\*          | string  | Request URI.                                                                                                                                                                                                             |
-| `ipAddress`\*           | string  | IP address that the request was made from.                                                                                                                                                                               |
-| `userAgent`\*           | string  | Agent through which the request was made.                                                                                                                                                                                |
-| `grafanaVersion`\*      | string  | Current version of Grafana when this log is created.                                                                                                                                                                     |
-| `additionalData`        | object  | Additional information that can be provided about the request.                                                                                                                                                           |
+| Field name                     | Type    | Description                                                                                                                                                                                                              |
+| ------------------------------ | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `timestamp`\*                  | string  | The date and time the request was made, in coordinated universal time (UTC) using the [RFC3339](https://tools.ietf.org/html/rfc3339#section-5.6) format.                                                                 |
+| `user`\*                       | object  | Information about the user that made the request. Either one of the `UserID` or `ApiKeyID` fields contains content if `isAnonymous=false`.                                                                               |
+| `user.userId`                  | number  | ID of the Grafana user that made the request.                                                                                                                                                                            |
+| `user.orgId`\*                 | number  | Current organization of the user that made the request.                                                                                                                                                                  |
+| `user.orgRole`                 | string  | Current role of the user that made the request.                                                                                                                                                                          |
+| `user.name`                    | string  | Name of the Grafana user that made the request.                                                                                                                                                                          |
+| `user.authTokenId`             | number  | ID of the user authentication token.                                                                                                                                                                                     |
+| `user.apiKeyId`                | number  | ID of the Grafana API key used to make the request.                                                                                                                                                                      |
+| `user.serviceAccountTokenId`   | number  | ID of the service account token used to make the request.                                                                                                                                                                |
+| `user.serviceAccountTokenName` | string  | Name of the service account token used to make the request.                                                                                                                                                              |
+| `user.isAnonymous`\*           | boolean | If an anonymous user made the request, `true`. Otherwise, `false`.                                                                                                                                                       |
+| `action`\*                     | string  | The request action. For example, `create`, `update`, or `manage-permissions`.                                                                                                                                            |
+| `request`\*                    | object  | Information about the HTTP request.                                                                                                                                                                                      |
+| `request.params`               | object  | Request’s path parameters.                                                                                                                                                                                               |
+| `request.query`                | object  | Request’s query parameters.                                                                                                                                                                                              |
+| `request.body`                 | string  | Request’s body. Filled with `<non-marshalable format>` when it isn't a valid JSON.                                                                                                                                       |
+| `result`\*                     | object  | Information about the HTTP response.                                                                                                                                                                                     |
+| `result.statusType`            | string  | If the request action was successful, `success`. Otherwise, `failure`.                                                                                                                                                   |
+| `result.statusCode`            | number  | HTTP status of the request.                                                                                                                                                                                              |
+| `result.failureMessage`        | string  | HTTP error message.                                                                                                                                                                                                      |
+| `result.body`                  | string  | Response body. Filled with `<non-marshalable format>` when it isn't a valid JSON.                                                                                                                                        |
+| `resources`                    | array   | Information about the resources that the request action affected. This field can be null for non-resource actions such as `login` or `logout`.                                                                           |
+| `resources[x].id`              | number  | ID of the resource, when available.                                                                                                                                                                                      |
+| `resources[x].type`\*          | string  | The type of the resource that was logged: `alert`, `alert-notification`, `annotation`, `api-key`, `auth-token`, `dashboard`, `datasource`, `folder`, `org`, `panel`, `playlist`, `report`, `team`, `user`, or `version`. |
+| `resources[x].uid`             | string  | UID of the resource, when available.                                                                                                                                                                                     |
+| `resources[x].name`            | string  | Name of the resource, when available. Grafana currently populates this field for `user` resources.                                                                                                                       |
+| `requestUri`\*                 | string  | Request URI.                                                                                                                                                                                                             |
+| `ipAddress`\*                  | string  | IP address that the request was made from.                                                                                                                                                                               |
+| `userAgent`\*                  | string  | Agent through which the request was made.                                                                                                                                                                                |
+| `grafanaVersion`\*             | string  | Current version of Grafana when this log is created.                                                                                                                                                                     |
+| `additionalData`               | object  | Additional information that can be provided about the request.                                                                                                                                                           |
 
 The `additionalData` field can contain the following information:
 
@@ -130,7 +132,7 @@ Almost all recorded actions correspond to API requests or UI actions that trigge
 
 \* Where `AUTH-MODULE` is the name of the authentication module: `grafana`, `saml`,
 `ldap`, etc. \
-\*\* Includes manual log out, token expired/revoked, and [SAML Single Logout](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-security/configure-authentication/saml/#single-logout).
+\*\* Includes manual log out, token expired/revoked, and [SAML Single Logout](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-security/configure-authentication/saml/#single-logout).
 
 #### Service accounts
 
@@ -341,7 +343,7 @@ You can also record `GET` requests. Refer to [Configure audit logging](#configur
 >
 > The auditing feature is disabled by default.
 
-Audit logs can be saved into files, sent to a Loki-compatible endpoint, or sent to the Grafana default logger. You can choose which exporter to use in the [configuration file](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/).
+Audit logs can be saved into files, sent to a Loki-compatible endpoint, or sent to the Grafana default logger. You can choose which exporter to use in the [configuration file](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/).
 
 Options are `file`, `loki`, and `logger`. Use spaces to separate multiple modes, such as `file loki`.
 
@@ -461,4 +463,4 @@ url = user:password@localhost:3000
 >
 > The console exporter is only available in Grafana Enterprise.
 
-Audit logs are sent to the Grafana default logger. The audit logs use the `auditing.console` logger and are logged on `debug`-level. To learn how to enable debug logging, refer to the [log configuration](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#log) section. Accessing the audit logs in this way isn't recommended for production use.
+Audit logs are sent to the Grafana default logger. The audit logs use the `auditing.console` logger and are logged on `debug`-level. To learn how to enable debug logging, refer to the [log configuration](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#log) section. Accessing the audit logs in this way isn't recommended for production use.

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/google-cloud-monitoring/template-variables/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/google-cloud-monitoring/template-variables/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/google-cloud-monitoring/template-variables/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/google-cloud-monitoring/template-variables/index.md)
 
 # Google Cloud Monitoring template variables
 
@@ -6,7 +6,7 @@ Instead of hard-coding details such as server, application, and sensor names in 
 Grafana lists these variables in dropdown select boxes at the top of the dashboard to help you change the data displayed in your dashboard.
 Grafana refers to such variables as template variables.
 
-For an introduction to templating and template variables, refer to the [Templating](https://grafana.com/docs/grafana/v13.3/dashboards/variables/) and [Add and manage variables](https://grafana.com/docs/grafana/v13.3/dashboards/variables/add-template-variables/) documentation.
+For an introduction to templating and template variables, refer to the [Templating](https://grafana.com/docs/grafana/v13.4/dashboards/variables/) and [Add and manage variables](https://grafana.com/docs/grafana/v13.4/dashboards/variables/add-template-variables/) documentation.
 
 ## Use query variables
 
@@ -29,4 +29,4 @@ The Google Cloud Monitoring data source provides the following **Query Types**:
 ## Use variables in queries
 
 Use Grafana's variable syntax to include variables in queries.
-For details, refer to the [variable syntax documentation](https://grafana.com/docs/grafana/v13.3/dashboards/variables/variable-syntax/).
+For details, refer to the [variable syntax documentation](https://grafana.com/docs/grafana/v13.4/dashboards/variables/variable-syntax/).

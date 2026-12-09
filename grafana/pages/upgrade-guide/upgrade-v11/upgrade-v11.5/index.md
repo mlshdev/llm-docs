@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/upgrade-guide/upgrade-v11/upgrade-v11.5/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/upgrade-guide/upgrade-v11/upgrade-v11.5/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/upgrade-guide/upgrade-v11/upgrade-v11.5/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/upgrade-guide/upgrade-v11/upgrade-v11.5/index.md)
 
 # Upgrade to Grafana v11.5
 
@@ -9,9 +9,9 @@ In addition to common tasks you should complete for all versions of Grafana, the
 
 > **Note**
 >
-> There might be breaking changes in some releases. We outline these changes in the [What's New ](https://grafana.com/docs/grafana/v13.3/whatsnew/) document for each release.
+> There might be breaking changes in some releases. We outline these changes in the [What's New ](https://grafana.com/docs/grafana/v13.4/whatsnew/) document for each release.
 
-For versions of Grafana prior to v9.2, we published additional information in the [Release Notes](https://grafana.com/docs/grafana/v13.3/release-notes/).
+For versions of Grafana prior to v9.2, we published additional information in the [Release Notes](https://grafana.com/docs/grafana/v13.4/release-notes/).
 
 When available, we list all changes with links to pull requests or issues in the [Changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md).
 
@@ -32,7 +32,7 @@ The Grafana configuration files are located in the following directories:
 - Default configuration: `$WORKING_DIR/defaults.ini` (Don't change this file)
 - Custom configuration: `$WORKING_DIR/custom.ini`
 
-For more information on where to find configuration files, refer to [Configuration file location](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#configuration-file-location).
+For more information on where to find configuration files, refer to [Configuration file location](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#configuration-file-location).
 
 > **Note**
 >
@@ -92,7 +92,7 @@ restore:
 
 ## Upgrade Grafana
 
-The following sections provide instructions for how to upgrade Grafana based on your installation method. For more information on where to find configuration files, refer to [Configuration file location](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#configuration-file-location).
+The following sections provide instructions for how to upgrade Grafana based on your installation method. For more information on where to find configuration files, refer to [Configuration file location](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#configuration-file-location).
 
 ### Debian
 
@@ -150,7 +150,7 @@ To upgrade Grafana installed using RPM or YUM complete the following steps:
    This enables you to upgrade Grafana without the risk of losing your configuration changes.
 
 2. Perform one of the following steps based on your installation.
-   - If you [downloaded an RPM package](https://grafana.com/grafana/download) to install Grafana, then complete the steps documented in [Install Grafana on Red Hat, RHEL, or Fedora](https://grafana.com/docs/grafana/v13.3/setup-grafana/installation/redhat-rhel-fedora/) or [Install Grafana on SUSE or openSUSE](https://grafana.com/docs/grafana/v13.3//setup-grafana/installation/suse-opensuse/) to upgrade Grafana.
+   - If you [downloaded an RPM package](https://grafana.com/grafana/download) to install Grafana, then complete the steps documented in [Install Grafana on Red Hat, RHEL, or Fedora](https://grafana.com/docs/grafana/v13.4/setup-grafana/installation/redhat-rhel-fedora/) or [Install Grafana on SUSE or openSUSE](https://grafana.com/docs/grafana/v13.4//setup-grafana/installation/suse-opensuse/) to upgrade Grafana.
 
    - If you used the Grafana YUM repository, run the following command:
 
@@ -168,7 +168,7 @@ To upgrade Grafana installed using RPM or YUM complete the following steps:
 
 To upgrade Grafana running in a Docker container, complete the following steps:
 
-1. Use Grafana [environment variables](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#override-configuration-with-environment-variables) to save your custom configurations; this is the recommended method. Alternatively, you can view your configuration files manually by accessing the deployed container.
+1. Use Grafana [environment variables](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#override-configuration-with-environment-variables) to save your custom configurations; this is the recommended method. Alternatively, you can view your configuration files manually by accessing the deployed container.
 
    This enables you to upgrade Grafana without the risk of losing your configuration changes.
 

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/fundamentals/dashboards-overview/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/fundamentals/dashboards-overview/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/fundamentals/dashboards-overview/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/fundamentals/dashboards-overview/index.md)
 
 # Grafana dashboards overview
 
@@ -46,7 +46,7 @@ The following image shows the Query Editor associated with the Prometheus data s
 
 ## Transformations
 
-When the data format in a visualization doesn’t meet your requirements, you can apply a [transformation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/transform-data/) that manipulates the data returned by a query.
+When the data format in a visualization doesn’t meet your requirements, you can apply a [transformation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/transform-data/) that manipulates the data returned by a query.
 You might not need to transform data when you're first starting out, but they're powerful and worth mentioning.
 
 Transforming data is useful in the following kinds of situations:

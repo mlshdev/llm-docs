@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/configure-notifications/template-notifications/manage-notification-templates.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/configure-notifications/template-notifications/manage-notification-templates.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/configure-notifications/template-notifications/manage-notification-templates.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/configure-notifications/template-notifications/manage-notification-templates.md)
 
 # Manage notification templates
 
@@ -65,7 +65,7 @@ To create a notification template group that contains more than one notification
 
 4. Save your changes.
 
-For more details on how to write notification templates, refer to the [template reference](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/template-notifications/reference/) and [examples](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/template-notifications/examples/).
+For more details on how to write notification templates, refer to the [template reference](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/template-notifications/reference/) and [examples](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/template-notifications/examples/).
 
 ## Preview a notification template
 

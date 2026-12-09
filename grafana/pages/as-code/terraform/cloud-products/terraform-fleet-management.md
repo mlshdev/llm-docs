@@ -1,9 +1,13 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/terraform/terraform-fleet-management.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/terraform/terraform-fleet-management.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/terraform/cloud-products/terraform-fleet-management.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/terraform/cloud-products/terraform-fleet-management.md)
 
 # Manage Fleet Management in Grafana Cloud using Terraform
 
 Learn how to create [Grafana Fleet Management](https://grafana.com/docs/grafana-cloud/send-data/fleet-management/) collectors and pipelines in Grafana Cloud using Terraform.
 This guide shows you how to create an access policy and a token for Fleet Management, preregister a collector with remote attributes, and create a configuration pipeline.
+
+> **Note**
+>
+> The Grafana Terraform provider is updated frequently. For the latest provider version and the complete reference for every resource and data source, refer to the [Grafana provider in the Terraform Registry](https://registry.terraform.io/providers/grafana/grafana/latest/docs).
 
 Fleet Management supports [Grafana Alloy](https://grafana.com/docs/alloy/latest/) and the [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/).
 The two collector types connect to Fleet Management differently and use different configuration syntax, so this guide shows both paths side by side.
@@ -23,7 +27,7 @@ Before you begin, ensure you have the following:
 
 > **Note**
 >
-> All of the following Terraform configuration files should be saved in the same directory.
+> Save all the Terraform configuration files in the same directory.
 
 ## Configure a provider for Grafana Cloud
 
@@ -571,6 +575,16 @@ After you apply the changes in the Terraform configurations and run your collect
 - Telemetry is being exported to Grafana Cloud. For example, host metrics are visible in Grafana Cloud Metrics:
 
 ![A dashboard in Grafana Cloud which shows OTLP host metrics data, including a graph for memory usage.](https://grafana.com/media/docs/fleet-management/screenshot-fleet-management-terraform-validate-host-metrics.png)
+
+## Other data sources
+
+The Grafana provider also includes the following Fleet Management data sources, which you can use to read collectors that are already registered.
+These data sources require provider version 3.22.3 or later.
+
+| Data source                                                                                                                                           | Description                                          |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| [`grafana_fleet_management_collector`](https://registry.terraform.io/providers/grafana/grafana/latest/docs/data-sources/fleet_management_collector)   | Reads a single collector by ID.                      |
+| [`grafana_fleet_management_collectors`](https://registry.terraform.io/providers/grafana/grafana/latest/docs/data-sources/fleet_management_collectors) | Lists all collectors registered in Fleet Management. |
 
 ## Summary
 

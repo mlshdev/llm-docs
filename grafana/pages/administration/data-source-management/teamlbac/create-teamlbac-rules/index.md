@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/data-source-management/teamlbac/create-teamlbac-rules/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/data-source-management/teamlbac/create-teamlbac-rules/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/data-source-management/teamlbac/create-teamlbac-rules/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/data-source-management/teamlbac/create-teamlbac-rules/index.md)
 
 # Create LBAC for data sources rules
 
@@ -46,7 +46,7 @@ For Tempo and Cloud Traces, rules use attribute selectors rather than LogQL labe
 { resource.service.name="checkout", resource.env="prod" }
 ```
 
-The same logic applies as for logs and metrics: comma-separated conditions in one rule combine with **AND**, and multiple rules across a team combine with **OR**. For more information, refer to [Configure team LBAC for Tempo or Cloud Traces](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/teamlbac/configure-teamlbac-for-tempo/).
+The same logic applies as for logs and metrics: comma-separated conditions in one rule combine with **AND**, and multiple rules across a team combine with **OR**. For more information, refer to [Configure team LBAC for Tempo or Cloud Traces](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/configure-teamlbac-for-tempo/).
 
 ### Best practices
 
@@ -58,7 +58,7 @@ Follow these recommendations when you set up rules:
 - For a first setup, create as few rules as possible for each team and prefer rules that grant access over rules that exclude data, because access is the union of all rules.
 - Use a dedicated data source for LBAC, and keep a separate data source without LBAC for full access, so the separation is clear.
 - Manage rules as code with the Grafana Terraform provider for repeatable, reviewable setups.
-- To validate rules, test them in [Explore](https://grafana.com/docs/grafana/v13.3/explore/). Explore shows the logs or metrics that a rule returns.
+- To validate rules, test them in [Explore](https://grafana.com/docs/grafana/v13.4/explore/). Explore shows the logs or metrics that a rule returns.
 
 ## Examples
 
@@ -149,6 +149,6 @@ User A can access only logs or metrics that match `{ project_id="project-dev" }`
 
 Set up LBAC for data sources for your data source:
 
-- [Configure LBAC for data sources for Loki](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/teamlbac/configure-teamlbac-for-loki/)
-- [Configure LBAC for data sources for Prometheus](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/teamlbac/configure-teamlbac-for-prometheus/)
-- [Configure team LBAC for Tempo or Cloud Traces](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/teamlbac/configure-teamlbac-for-tempo/)
+- [Configure LBAC for data sources for Loki](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/configure-teamlbac-for-loki/)
+- [Configure LBAC for data sources for Prometheus](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/configure-teamlbac-for-prometheus/)
+- [Configure team LBAC for Tempo or Cloud Traces](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/configure-teamlbac-for-tempo/)

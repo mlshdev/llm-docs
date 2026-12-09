@@ -1,10 +1,10 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/plugin-management/plugin-integrate.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/plugin-management/plugin-integrate.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/plugin-management/plugin-integrate.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/plugin-management/plugin-integrate.md)
 
 # Allow plugin backend communication
 
 By default, you can only communicate with plugin backends remotely.
 
-However, you can configure your Grafana instance to let the frontends of installed plugins to directly communicate with the backends of other plugins installed locally. You can use this configuration to, for example, enable a [canvas panel](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/canvas/) to call an application resource API that is permitted by the `actions_allow_post_url` option.
+However, you can configure your Grafana instance to let the frontends of installed plugins to directly communicate with the backends of other plugins installed locally. You can use this configuration to, for example, enable a [canvas panel](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/canvas/) to call an application resource API that is permitted by the `actions_allow_post_url` option.
 
 ## Integrate your plugins
 

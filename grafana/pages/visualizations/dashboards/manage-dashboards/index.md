@@ -1,15 +1,15 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/manage-dashboards/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/manage-dashboards/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/manage-dashboards/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/manage-dashboards/index.md)
 
 # Manage dashboards
 
 On the **Dashboards** page, you can perform dashboard management tasks such as:
 
 - [Browsing](#browse-dashboards) and [creating](#create-a-dashboard-folder) dashboard folders
-- [Working with team folders](https://grafana.com/docs/grafana/v13.3/administration/team-management/team-folders/)
+- [Working with team folders](https://grafana.com/docs/grafana/v13.4/administration/team-management/team-folders/)
 - [Managing folder permissions](#folder-permissions)
 - [Adding generative AI features to dashboards](#set-up-generative-ai-features-for-dashboards)
 
-For more information about creating dashboards, refer to [Build dashboards](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/).
+For more information about creating dashboards, refer to [Build dashboards](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/).
 
 ## Browse dashboards
 
@@ -19,7 +19,7 @@ On the **Dashboards** page, you can browse and manage folders and dashboards. Th
 - Move dashboards between folders.
 - Delete multiple dashboards and folders.
 - Navigate to a folder.
-- Manage folder permissions. For more information, refer to [Dashboard permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#dashboard-permissions).
+- Manage folder permissions. For more information, refer to [Dashboard permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#dashboard-permissions).
 
 The page lists all the dashboards to which you have access, grouped into folders. Dashboards without a folder are displayed at the top level alongside folders.
 
@@ -33,13 +33,13 @@ If you have permission to view all folders, you won't see a **Shared with me**.
 
 If you belong to teams that own folders, the **Dashboards** page displays a **My team folders** section near the top of the page.
 
-For more information, refer to [Manage team folders](https://grafana.com/docs/grafana/v13.3/administration/team-management/team-folders/).
+For more information, refer to [Manage team folders](https://grafana.com/docs/grafana/v13.4/administration/team-management/team-folders/).
 
 ## Create a dashboard folder
 
 Folders help you organize and group dashboards, which is useful when you have many dashboards or multiple teams using the same Grafana instance.
 
-> **Before you begin:** Ensure you have permission to create root-level folders, or Edit or Admin access to a parent folder to create subfolders. For more information about dashboard permissions, refer to [Dashboard permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#dashboard-permissions).
+> **Before you begin:** Ensure you have permission to create root-level folders, or Edit or Admin access to a parent folder to create subfolders. For more information about dashboard permissions, refer to [Dashboard permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#dashboard-permissions).
 
 **To create a dashboard folder:**
 
@@ -82,7 +82,7 @@ You can assign permissions to a folder. Dashboards in the folder inherit any per
 
 Changes are saved automatically.
 
-For more information about dashboard permissions, refer to [Dashboard permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#dashboard-permissions).
+For more information about dashboard permissions, refer to [Dashboard permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#dashboard-permissions).
 
 ## Dashboard and folder deletion
 
@@ -99,7 +99,7 @@ You can access the list of deleted dashboards from the **Dashboards** page by cl
 
 > **Note**
 >
-> You can restore dashboards that you deleted. Users with admin rights can restore any dashboard.
+> You can restore dashboards that you deleted. Users with admin permission on a given folder can restore any dashboard deleted from that folder. The **Recently deleted** list only shows dashboards you can restore.
 
 To restore one or more dashboards, follow these steps:
 

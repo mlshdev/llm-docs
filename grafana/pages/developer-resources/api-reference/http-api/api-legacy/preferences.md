@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/api-legacy/preferences.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/api-legacy/preferences.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/api-legacy/preferences.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/api-legacy/preferences.md)
 
 # User and Org Preferences API
 
@@ -8,17 +8,17 @@
 >
 > **This change doesn't disrupt or break your current setup**. Legacy APIs are not being disabled and remain fully accessible and operative, but `/api` routes will no longer be updated.
 >
-> To learn more refer to the [new API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> To learn more refer to the [new API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 > **Note**
 >
-> This HTTP API is deprecated. Use the [Preferences HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/preferences/) instead. To learn how the legacy endpoints map to the new ones, refer to [Migrate from the legacy Preferences API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/preferences/#migrate-from-the-legacy-preferences-api).
+> This HTTP API is deprecated. Use the [Preferences HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/preferences/) instead. To learn how the legacy endpoints map to the new ones, refer to [Migrate from the legacy Preferences API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/preferences/#migrate-from-the-legacy-preferences-api).
 
 Keys:
 
 - **theme** - One of: `light`, `dark`, or an empty string for the default theme
 - **homeDashboardId** - Deprecated. Use `homeDashboardUID` instead.
-- **homeDashboardUID**: The `:uid` of a dashboard
+- **homeDashboardUID** - The `:uid` of a dashboard, or the reserved value `global-home`, which shows the instance default home (`home_page`, `default_home_dashboard_path`, or the Grafana home page) instead of the dashboard set at the next level. An empty string clears the preference so the next level applies. `GET` returns the stored value as-is, including `global-home`; the resolved home that Grafana computes from all levels never contains it.
 - **timezone** - Any valid IANA timezone string (e.g., `America/New_York`, `Europe/London`), `utc`, `browser`, or an empty string for the default.
 
 Omitting a key will cause the current value to be replaced with the
@@ -72,7 +72,7 @@ Authorization: Bearer <SERVICE_ACCOUNT_TOKEN>
 
 {
   "theme": "",
-  "homeDashboardUID":"home",
+  "homeDashboardUID":"jcIIG-07z",
   "timezone":"utc"
 }
 ```
@@ -162,7 +162,7 @@ Authorization: Bearer <SERVICE_ACCOUNT_TOKEN>
 
 {
   "theme": "",
-  "homeDashboardUID":"home",
+  "homeDashboardUID":"jcIIG-07z",
   "timezone":"utc"
 }
 ```

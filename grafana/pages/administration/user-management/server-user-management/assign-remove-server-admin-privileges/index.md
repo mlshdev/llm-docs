@@ -1,8 +1,8 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/user-management/server-user-management/assign-remove-server-admin-privileges/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/user-management/server-user-management/assign-remove-server-admin-privileges/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/user-management/server-user-management/assign-remove-server-admin-privileges/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/user-management/server-user-management/assign-remove-server-admin-privileges/index.md)
 
 # Assign or remove Grafana server administrator privileges
 
-Grafana server administrators are responsible for creating users, organizations, and managing permissions. For more information about the server administration role, refer to [Grafana server administrators](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#grafana-server-administrators).
+Grafana server administrators are responsible for creating users, organizations, and managing permissions. For more information about the server administration role, refer to [Grafana server administrators](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#grafana-server-administrators).
 
 > **Note**
 >
@@ -10,7 +10,7 @@ Grafana server administrators are responsible for creating users, organizations,
 
 ## Before you begin
 
-- [Add a user](https://grafana.com/docs/grafana/v13.3/administration/user-management/server-user-management/#add-a-user)
+- [Add a user](https://grafana.com/docs/grafana/v13.4/administration/user-management/server-user-management/#add-a-user)
 - Ensure you have Grafana server administrator privileges
 
 **To assign or remove Grafana administrator privileges**:

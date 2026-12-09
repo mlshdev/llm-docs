@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/tutorials/create-alerts-from-flux-queries/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/tutorials/create-alerts-from-flux-queries/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/tutorials/create-alerts-from-flux-queries/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/tutorials/create-alerts-from-flux-queries/index.md)
 
 # How to create Grafana alerts with InfluxDB and the Flux query language
 
@@ -69,7 +69,7 @@ And here is a preview of this alert when the state is `Alerting`:
 
 Note that the Reduce expression above is needed. Without it, when previewing the results, Grafana would display `invalid format of evaluation results for the alert definition B: looks like time series data, only reduced data can be alerted on`.
 
-💡Tip: In case your locale is still stubbornly using Fahrenheit, we can modify the above Flux query by adding (before the aggregateWindow statement) a map() function to to convert (or map) the values from °C to °F. Note that we are not creating a new field. We are simply remapping the existing value.
+💡Tip: In case your locale is still stubbornly using Fahrenheit, we can modify the above Flux query by adding (before the aggregateWindow statement) a map() function to convert (or map) the values from °C to °F. Note that we are not creating a new field. We are simply remapping the existing value.
 
 ```flux
 |> map(fn: (r) => ({r with _value: r._value * 1.8 + 32.0}))

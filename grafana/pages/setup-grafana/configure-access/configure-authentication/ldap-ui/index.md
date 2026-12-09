@@ -1,8 +1,8 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/setup-grafana/configure-access/configure-authentication/ldap-ui/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/setup-grafana/configure-access/configure-authentication/ldap-ui/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/setup-grafana/configure-access/configure-authentication/ldap-ui/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/setup-grafana/configure-access/configure-authentication/ldap-ui/_index.md)
 
 # Configure LDAP authentication using the Grafana user interface
 
-This page explains how to configure LDAP authentication in Grafana using the Grafana user interface. For more detailed information about configuring LDAP authentication using the configuration file, refer to [LDAP authentication](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/ldap/).
+This page explains how to configure LDAP authentication in Grafana using the Grafana user interface. For more detailed information about configuring LDAP authentication using the configuration file, refer to [LDAP authentication](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/ldap/).
 
 Benefits of using the Grafana user interface to configure LDAP authentication include:
 

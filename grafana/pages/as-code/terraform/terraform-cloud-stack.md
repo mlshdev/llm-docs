@@ -1,25 +1,29 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/terraform/terraform-cloud-stack.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/terraform/terraform-cloud-stack.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/terraform/terraform-cloud-stack.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/terraform/terraform-cloud-stack.md)
 
 # Create and manage a Grafana Cloud stack using Terraform
 
-Learn how to add a data source, a dashboard, and a folder to a Grafana Cloud stack using Terraform.
-
-## Prerequisites
-
-Before you begin, ensure you have the following:
-
-- A Grafana Cloud account, as shown in [Get started](https://grafana.com/docs/grafana-cloud/get-started/)
-- [Terraform](https://www.terraform.io/downloads) installed on your machine
+Learn how to create a Grafana Cloud stack using Terraform, and add a data source, a folder, and a dashboard to it.
 
 > **Note**
 >
-> All of the following Terraform configuration files should be saved in the same directory.
+> The Grafana Terraform provider is updated frequently. For the latest provider version and the complete reference for every resource and data source, refer to the [Grafana provider in the Terraform Registry](https://registry.terraform.io/providers/grafana/grafana/latest/docs).
+
+## Before you begin
+
+Before you begin, ensure you have the following:
+
+- A Grafana Cloud account, as shown in [Get started](https://grafana.com/docs/grafana-cloud/get-started/).
+- [Terraform](https://developer.hashicorp.com/terraform/install) installed on your machine.
+
+> **Note**
+>
+> Save all the Terraform configuration files in the same directory.
 
 ## Create a Cloud stack
 
 1. Create a Terraform configuration file.
 
-   This Terraform configuration will create a Grafana Cloud stack and a second token needed for your Grafana instance.
+   This Terraform configuration creates a Grafana Cloud stack, and a service account and token that Terraform uses to manage resources in the stack.
 
    Create a file named `cloud-stack.tf` and add the following:
 
@@ -28,23 +32,23 @@ Before you begin, ensure you have the following:
      required_providers {
        grafana = {
          source  = "grafana/grafana"
-         version = ">= 2.9.0"
+         version = ">= 2.13.0"
        }
      }
    }
    // Step 1: Create a stack
    provider "grafana" {
      alias = "cloud"
-     cloud_access_policy_token = "<cloud-access-token>"
+     cloud_access_policy_token = "<CLOUD_ACCESS_POLICY_TOKEN>"
    }
 
 
    resource "grafana_cloud_stack" "my_stack" {
      provider = grafana.cloud
 
-     name               = "<stack-name>"
-     slug               = "<stack-name>"
-     region_slug        = "<region>" # Example "us","eu" etc
+     name               = "<STACK_NAME>"
+     slug               = "<STACK_NAME>"
+     region_slug        = "<REGION>"
      delete_protection  = true
    }
 
@@ -53,7 +57,7 @@ Before you begin, ensure you have the following:
      provider   = grafana.cloud
      stack_slug = grafana_cloud_stack.my_stack.slug
 
-     name        = "<service-account-name>"
+     name        = "<SERVICE_ACCOUNT_NAME>"
      role        = "Admin"
      is_disabled = false
    }
@@ -80,144 +84,145 @@ Before you begin, ensure you have the following:
    }
    ```
 
-2. Replace the following field values:
-   - `<cloud-access-token>` with your Grafana Cloud Access Policy Token.
-     To create a new one, refer to [Grafana Cloud Access Policies](https://grafana.com/docs/grafana-cloud/account-management/authentication-and-permissions/access-policies/).
+2. Replace the following placeholders:
+   - *`<CLOUD_ACCESS_POLICY_TOKEN>`*: Your Grafana Cloud access policy token.
+     To create one, refer to [Grafana Cloud access policies](https://grafana.com/docs/grafana-cloud/account-management/authentication-and-permissions/access-policies/).
      Add all stacks to the realms list.
-     The scopes needed for the example are:
-     - dashboards:read
-     - orgs:read
-     - stack-dashboards:read
-     - stacks:read
-     - dashboards:write
-     - orgs:write
-     - stack-dashboards:write
-     - stacks:write
-     - stack-service-accounts:write
-     - dashboards:delete
-     - stack-dashboards:delete
-     - stacks:delete
-   - `<stack-name>` with the name of your stack.
-   - `<region>` with the region in which you want to create the stack. For example `us`, `eu`.
-   - `<service-account-name>` with a name for the serviceaccount that will be created to use for operations within the stack/instance.
+     The example needs the following scopes:
+     - `dashboards:read`
+     - `orgs:read`
+     - `stack-dashboards:read`
+     - `stacks:read`
+     - `dashboards:write`
+     - `orgs:write`
+     - `stack-dashboards:write`
+     - `stacks:write`
+     - `stack-service-accounts:write`
+     - `dashboards:delete`
+     - `stack-dashboards:delete`
+     - `stacks:delete`
+   - *`<STACK_NAME>`*: The name of your stack.
+   - *`<REGION>`*: The region where you want to create the stack, for example `us` or `eu`.
+   - *`<SERVICE_ACCOUNT_NAME>`*: A name for the service account that Terraform uses to manage resources in the stack.
 
-The first provider block, `grafana.cloud`, uses the Cloud Access Policy Token from the Cloud Portal and is referenced as a parameter when creating the Cloud stack and the token in the Grafana instance to provide the necessary authentication.
+The first provider block, `grafana.cloud`, uses the access policy token to authenticate to the Grafana Cloud API. Terraform uses it to create the stack, the service account, and the token.
 
-The second provider block, `grafana.my_stack`, is referenced as a parameter when creating resources inside the Grafana instance.
+The second provider block, `grafana.my_stack`, uses the service account token to authenticate to the new stack. Terraform uses it to create resources inside the stack.
 
 ## Add a data source
 
-This guide uses the InfluxDB data source. The required arguments for [grafana\_data\_source (Resource)](https://registry.terraform.io/providers/grafana/grafana/latest/docs/resources/data_source) vary depending on the type of data source you select.
+This guide uses the InfluxDB data source. The required arguments for [`grafana_data_source`](https://registry.terraform.io/providers/grafana/grafana/latest/docs/resources/data_source) vary depending on the type of data source.
 
 1. Create a file named `datasource.tf` and add the following:
 
    ```terraform
-   resource "grafana_data_source" "<data-source-name>" {
+   resource "grafana_data_source" "influxdb" {
      provider = grafana.my_stack
 
      type          = "influxdb"
-     name          = "<data-source-name>"
-     url           = "<data-source-url>"
-     username      = "<username>"
-     password      = "<password>"
-     database_name = "<db-name>"
+     name          = "<DATA_SOURCE_NAME>"
+     url           = "<DATA_SOURCE_URL>"
+     username      = "<USERNAME>"
+     database_name = "<DATABASE_NAME>"
+
+     secure_json_data_encoded = jsonencode({
+       password = "<PASSWORD>"
+     })
    }
    ```
 
-2. Replace the following field values:
-   - `<data-source-name>` with the name of the data source to be added in Grafana.
-   - `<data-source-url>` with URL of your data source.
-   - `<username>` with the username for authenticating with your data source.
-   - `<password>` with password for authenticating with your data source.
-   - `<db-name>` with name of your database.
+2. Replace the following placeholders:
+   - *`<DATA_SOURCE_NAME>`*: The name of the data source in Grafana.
+   - *`<DATA_SOURCE_URL>`*: The URL of your InfluxDB instance.
+   - *`<USERNAME>`*: The username to authenticate with your data source.
+   - *`<PASSWORD>`*: The password to authenticate with your data source.
+   - *`<DATABASE_NAME>`*: The name of your database.
 
 ## Add a folder
 
-This Terraform configuration creates a folder in your Grafana instance using [grafana\_folder (Resource)](https://registry.terraform.io/providers/grafana/grafana/latest/docs/resources/folder).
+This Terraform configuration creates a folder in your Grafana instance using [`grafana_folder`](https://registry.terraform.io/providers/grafana/grafana/latest/docs/resources/folder).
 
 1. Create a file named `folder.tf` and add the following:
 
    ```terraform
-   resource "grafana_folder" "<folder-name>" {
+   resource "grafana_folder" "my_folder" {
      provider = grafana.my_stack
 
-     title = "<folder-name>"
+     title = "<FOLDER_TITLE>"
    }
    ```
 
-2. Replace the following field value:
-   - `<folder-name>` with a name for the folder.
+2. Replace *`<FOLDER_TITLE>`* with a name for the folder.
 
 ## Add a dashboard to the folder
 
-This Terraform configuration creates a dashboard inside the folder created above in your Grafana instance using [grafana\_dashboard (Resource)](https://registry.terraform.io/providers/grafana/grafana/latest/docs/resources/dashboard).
+This Terraform configuration creates a dashboard inside the folder from the previous section using [`grafana_dashboard`](https://registry.terraform.io/providers/grafana/grafana/latest/docs/resources/dashboard).
 
 1. Create a file named `dashboard.tf` and add the following:
 
    ```terraform
-   # Using a JSON file
-   resource "grafana_dashboard" "dashboard" {
+   resource "grafana_dashboard" "my_dashboard" {
      provider = grafana.my_stack
 
-     config_json = file("<file-name>.json")
-     folder = grafana_folder.<folder-name>.id
+     config_json = file("<DASHBOARD_FILE>.json")
+     folder      = grafana_folder.my_folder.uid
    }
    ```
 
-2. Replace the following field value:
+2. Replace *`<DASHBOARD_FILE>`* with the name of the JSON file that contains the dashboard model.
 
-   - `<file-name>` with the name of the JSON file that has the source code for the dashboard.
-
-   The dashboard is represented by its JSON source code and referenced in the `config_json` parameter.
+   The `config_json` argument reads the dashboard from its JSON model.
 
 ## Apply the Terraform configuration
 
-In a terminal, run the following commands from the directory where all of the configuration files are located.
+In a terminal, run the following commands from the directory that contains the configuration files.
 
-1. Initialize a working directory containing Terraform configuration files.
+1. Initialize the working directory and install the Grafana provider:
 
-   ```shell
+   ```sh
    terraform init
    ```
 
-2. Preview the changes that Terraform will make.
+2. Preview the changes that Terraform makes:
 
-   ```shell
+   ```sh
    terraform plan
    ```
 
-3. Apply the configuration files.
+3. Apply the configuration:
 
-   ```shell
+   ```sh
    terraform apply
    ```
 
-## Validation
+## Verify the resources
 
-Once you apply the changes in the Terraform configurations, you should be able to verify the following:
+After Terraform applies the configuration, verify the following:
 
-- The new Grafana stack is created and visible in the Cloud Portal
+- The new Grafana Cloud stack appears in the Cloud Portal.
 
-![Cloud Portal](https://grafana.com/static/img/docs/grafana-cloud/terraform/cloud_portal_tf.png)
+![The Cloud Portal showing the new Grafana Cloud stack](https://grafana.com/static/img/docs/grafana-cloud/terraform/cloud_portal_tf.png)
 
-- A service account key token is added in your Grafana instance. In the following image, the service account key token named "terraform serviceaccount key" was added by the [grafana\_cloud\_stack\_service\_account\_token (Resource)](#create-a-cloud-stack).
+- The service account token appears in your Grafana instance. In the following image, the [`grafana_cloud_stack_service_account_token`](#create-a-cloud-stack) resource added the token named "terraform serviceaccount key".
 
-![API Key](https://grafana.com/media/docs/grafana-cloud/screenshot-api_key_tf.png)
+![The service account token created by Terraform](https://grafana.com/media/docs/grafana-cloud/screenshot-api_key_tf.png)
 
-- A new data source (InfluxDB in this example) is visible in the grafana instance.
+- The data source, InfluxDB in this example, appears in **Connections** > **Data sources** in your Grafana instance.
 
-![InfluxDB data source](https://grafana.com/media/docs/grafana-cloud/screenshot-influxdb_datasource_tf.png)
+![The InfluxDB data source created by Terraform](https://grafana.com/media/docs/grafana-cloud/screenshot-influxdb_datasource_tf.png)
 
-- A new folder in Grafana. In the following image, a folder named "Demos" was added by the [grafana\_folder (Resource)](https://grafana.com/docs/grafana/v13.3/as-code/terraform/#add-a-folder).
+- The folder appears in **Dashboards**. In the following image, the [`grafana_folder`](#add-a-folder) resource added a folder named "Demos".
 
-![Folder](https://grafana.com/media/docs/grafana-cloud/screenshot-folder_tf.png)
+![The Demos folder created by Terraform](https://grafana.com/media/docs/grafana-cloud/screenshot-folder_tf.png)
 
-- A new dashboard in the Grafana instance. In the following image a dashboard named "InfluxDB Cloud Demos" was created inside the "Demos" folder.
+- The dashboard appears inside the folder. In the following image, Terraform created a dashboard named "InfluxDB Cloud Demos" inside the "Demos" folder.
 
-![InfluxDB dashboard](https://grafana.com/static/img/docs/grafana-cloud/terraform/influxdb_dashboard_tf.png)
+![The InfluxDB Cloud Demos dashboard created by Terraform](https://grafana.com/static/img/docs/grafana-cloud/terraform/influxdb_dashboard_tf.png)
 
-## Summary
+## Next steps
 
-In this guide, you created a Grafana Cloud stack along with a data source, folder, and dashboard imported from a JSON file using Terraform.
+You created a Grafana Cloud stack, and added a data source, a folder, and a dashboard to it using Terraform. To continue:
 
-To learn more about managing Grafana Cloud using Terraform, refer to the [Grafana provider documentation](https://registry.terraform.io/providers/grafana/grafana/latest/docs).
+- Manage dashboards from a Git repository with CI/CD. Refer to [Create and manage dashboards using Terraform and GitHub Actions](https://grafana.com/docs/grafana/v13.4/as-code/terraform/grafana-resources/dashboards-github-action/).
+- Configure other Grafana Cloud products. Refer to [Manage other Grafana Cloud products with Terraform](https://grafana.com/docs/grafana/v13.4/as-code/terraform/cloud-products/).
+- Explore all available resources in the [Grafana provider documentation](https://registry.terraform.io/providers/grafana/grafana/latest/docs).

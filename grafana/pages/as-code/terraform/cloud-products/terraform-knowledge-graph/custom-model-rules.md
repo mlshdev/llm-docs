@@ -1,8 +1,12 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/terraform/terraform-knowledge-graph/custom-model-rules.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/terraform/terraform-knowledge-graph/custom-model-rules.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/terraform/cloud-products/terraform-knowledge-graph/custom-model-rules.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/terraform/cloud-products/terraform-knowledge-graph/custom-model-rules.md)
 
 # Create custom model rules using Terraform
 
 Custom model rules in [Knowledge Graph](https://grafana.com/docs/grafana-cloud/knowledge-graph/) allow you to define how entities are discovered and modeled based on Prometheus queries. These rules enable you to create custom entity types, define their relationships, and specify how they should be enriched with additional data.
+
+> **Note**
+>
+> The Grafana Terraform provider is updated frequently. For the latest provider version and the complete reference for every resource and data source, refer to the [Grafana provider in the Terraform Registry](https://registry.terraform.io/providers/grafana/grafana/latest/docs).
 
 For information about managing entities and relations in the Knowledge Graph UI, refer to [Manage entities and relations](https://grafana.com/docs/grafana-cloud/knowledge-graph/configure/manage-entities-relations/).
 
@@ -417,5 +421,5 @@ After applying the Terraform configuration, verify that:
 ## Related documentation
 
 - [Manage entities and relations in Knowledge Graph](https://grafana.com/docs/grafana-cloud/knowledge-graph/configure/manage-entities-relations/)
-- [Get started with Terraform for Knowledge Graph](https://grafana.com/docs/grafana/v13.3/as-code/terraform/terraform-knowledge-graph/getting-started/)
+- [Get started with Terraform for Knowledge Graph](https://grafana.com/docs/grafana/v13.4/as-code/terraform/cloud-products/terraform-knowledge-graph/getting-started/)
 - [Knowledge graph basics](https://grafana.com/docs/grafana-cloud/knowledge-graph/knowledge-graph-basics/)

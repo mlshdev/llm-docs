@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-0.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-0.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-0.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-0.md)
 
 # What’s new in Grafana v10.0
 
@@ -56,7 +56,7 @@ To get started creating subfolders, enable the `nestedFolders` feature toggle. I
 
 *Generally available in all editions of Grafana.*
 
-We're promoting the canvas panel out of public preview and into general availability. Over the past several months we've introduced multiple enhancements to the panel such as the ability to draw connections between elements, the ability to set the color and size of connections based on data, and the ability to add data links. We're excited to include Canvas as a first class citizen in Grafana’s core panel library. To learn more about the panel, refer to our [Canvas documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/canvas/). Also, check out our [latest blog post about canvas](https://grafana.com/blog/2023/05/11/use-canvas-panels-to-customize-visualizations-in-grafana/).
+We're promoting the canvas panel out of public preview and into general availability. Over the past several months we've introduced multiple enhancements to the panel such as the ability to draw connections between elements, the ability to set the color and size of connections based on data, and the ability to add data links. We're excited to include Canvas as a first class citizen in Grafana’s core panel library. To learn more about the panel, refer to our [Canvas documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/canvas/). Also, check out our [latest blog post about canvas](https://grafana.com/blog/2023/05/11/use-canvas-panels-to-customize-visualizations-in-grafana/).
 
 ![](https://grafana.com/media/docs/grafana/screenshot-grafana-10-0-canvas-service-graph.png)
 
@@ -66,7 +66,7 @@ We're promoting the canvas panel out of public preview and into general availabi
 
 *Experimental in all editions of Grafana*
 
-The Trends panel allows you to display trends where the x-axis is numeric and not time. This experimental panel addresses gaps that were not solved by either the Time series or XY Chart panels. For example, you can plot function graphs, rpm/torque curves, supply/demand relationships, and more. To learn more about the Trend panel, refer to the [Trend documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/trend/).
+The Trends panel allows you to display trends where the x-axis is numeric and not time. This experimental panel addresses gaps that were not solved by either the Time series or XY Chart panels. For example, you can plot function graphs, rpm/torque curves, supply/demand relationships, and more. To learn more about the Trend panel, refer to the [Trend documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/trend/).
 
 ![](https://grafana.com/media/docs/grafana/screenshot-grafana-10-0-trend-panel-new-colors.png)
 
@@ -123,7 +123,7 @@ With this flow, selecting a data source has been greatly simplified, providing a
 
 We've implemented support for adding time regions to the Time series panel. Time regions provide a more contextualized experience, enabling you to highlight certain days of the week, such as Monday to Friday to display work weeks, right alongside your data. Time regions are also a useful way to highlight specific parts of a day like night, work hours, or whatever you want to define for each day. They allow you to quickly orient yourself in parts of the day or ignore highlighted parts of the time series.
 
-To learn more, refer to our [time region documentation](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/annotate-visualizations/#add-time-regions).
+To learn more, refer to our [time region documentation](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/annotate-visualizations/#add-time-regions).
 
 ![](https://grafana.com/media/docs/grafana/screenshot-grafana-10-0-time-regions.png)
 
@@ -135,7 +135,7 @@ To learn more, refer to our [time region documentation](https://grafana.com/docs
 
 You can now filter dashboard annotations to apply annotations to all panels or selected panels, or use them to exclude selected panels.
 
-To learn more, refer to our [documentation about adding annotation queries](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/annotate-visualizations/#add-new-annotation-queries).
+To learn more, refer to our [documentation about adding annotation queries](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/annotate-visualizations/#add-new-annotation-queries).
 
 ![](https://grafana.com/media/docs/grafana/screenshot-grafana-10-0-annotation-filtering.png)
 
@@ -183,7 +183,7 @@ With this update, we've made the following improvements:
 
 To try it out, enable the `publicDashboards` feature toggle. If you’re using Grafana Cloud, and would like to enable this feature, please contact customer support.
 
-To learn more, refer to our [public dashboards documentation](https://grafana.com/docs/grafana/v13.3/dashboards/share-dashboards-panels/shared-dashboards/).
+To learn more, refer to our [public dashboards documentation](https://grafana.com/docs/grafana/v13.4/dashboards/share-dashboards-panels/shared-dashboards/).
 
 ### Public dashboards insights
 
@@ -207,7 +207,7 @@ To try it out, please contact customer support.
 >
 > This feature will have a cost by active users after being promoted into general availability.
 
-To learn more, refer to our [public dashboards documentation](https://grafana.com/docs/grafana/v13.3/dashboards/share-dashboards-panels/shared-dashboards/).
+To learn more, refer to our [public dashboards documentation](https://grafana.com/docs/grafana/v13.4/dashboards/share-dashboards-panels/shared-dashboards/).
 
 ## Authentication and authorization
 
@@ -216,11 +216,11 @@ To learn more, refer to our [public dashboards documentation](https://grafana.co
 *Generally available in Grafana Enterprise, Cloud Pro, and Cloud Advanced.*
 
 You can now configure SAML using our new user interface, making the process easier and more convenient than ever before.
-With the new user interface (UI), you can now configure SAML without needing to restart Grafana and you can control access to the configuration UI by using [role-based access control (RBAC)](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/), which makes the process much faster and more efficient.
+With the new user interface (UI), you can now configure SAML without needing to restart Grafana and you can control access to the configuration UI by using [role-based access control (RBAC)](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/), which makes the process much faster and more efficient.
 
 The SAML UI is available in Grafana Enterprise, Cloud Pro, and Advanced. It's user-friendly, with clear instructions and helpful prompts to guide you through the process.
 
-For more information on how to set up SAML using the Grafana UI, refer to [Configure SAML authentication using the Grafana user interface](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/saml-ui/).
+For more information on how to set up SAML using the Grafana UI, refer to [Configure SAML authentication using the Grafana user interface](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/saml-ui/).
 
 ### Case-insensitive usernames and email addresses
 

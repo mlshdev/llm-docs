@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/panels-visualizations/query-transform-data/share-query/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/panels-visualizations/query-transform-data/share-query/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/query-transform-data/share-query/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/query-transform-data/share-query/index.md)
 
 # Share query results with another panel
 
@@ -8,13 +8,13 @@ The Dashboard data source lets you select a panel in your dashboard that contain
 
 This strategy can drastically reduce the number of queries being made when you for example have several panels visualizing the same data.
 
-1. [Create a dashboard](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/create-dashboard/).
+1. [Create a dashboard](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/create-dashboard/).
 
 2. Create a panel.
 
 3. Change the panel title to "Source panel". You'll use this panel as a source for the other panels.
 
-4. Define the [query](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/#add-a-query) or queries that you want share.
+4. Define the [query](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/#add-a-query) or queries that you want share.
 
    If you don't have a data source available, use the **Grafana** data source, which returns a random time series that you can use for testing.
 

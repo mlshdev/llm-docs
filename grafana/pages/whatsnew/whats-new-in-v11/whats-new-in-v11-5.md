@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-5.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-5.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-5.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-5.md)
 
 # What’s new in Grafana v11.5
 
@@ -9,4 +9,4 @@ We've also made it more secure to run third-party apps and data sources, and imp
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=RGiktzfhRd0)
 
-For even more detail about all the changes in this release, refer to the [changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md). For the specific steps we recommend when you upgrade to v11.5, check out our [Upgrade Guide](https://grafana.com/docs/grafana/v13.3/upgrade-guide/upgrade-v11/upgrade-v11.5/).
+For even more detail about all the changes in this release, refer to the [changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md). For the specific steps we recommend when you upgrade to v11.5, check out our [Upgrade Guide](https://grafana.com/docs/grafana/v13.4/upgrade-guide/upgrade-v11/upgrade-v11.5/).

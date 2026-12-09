@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/annotations.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/annotations.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/annotations.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/annotations.md)
 
 # Annotations API
 
@@ -6,9 +6,9 @@
 >
 > Available in Grafana 12.4 and later.
 >
-> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 >
-> The legacy [Annotations API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/api-legacy/annotations/) is still available, and removal will be announced well in advance to avoid disruptions. Refer to [Migrate from the legacy Annotations API](#migrate-from-the-legacy-annotations-api) to learn more about how both APIs match, and how to migrate.
+> The legacy [Annotations API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/annotations/) is still available, and removal will be announced well in advance to avoid disruptions. Refer to [Migrate from the legacy Annotations API](#migrate-from-the-legacy-annotations-api) to learn more about how both APIs match, and how to migrate.
 >
 > **This document may not contain the latest version of the API. For the most up-to-date list of available endpoints, refer to [annotation.grafana.app/v0alpha1](https://play.grafana.org/swagger?api=annotation.grafana.app-v0alpha1) in Swagger.**
 >
@@ -18,12 +18,12 @@ Annotations mark points or regions in time with text and tags. An annotation tha
 
 ## Before you begin
 
-**This API is in alpha (`v0alpha1`) and might change**. For more details about versioning, refer to [New API versioning](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis#version).
+**This API is in alpha (`v0alpha1`) and might change**. For more details about versioning, refer to [New API versioning](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis#version).
 
 Availability depends on where you run Grafana:
 
 - **Grafana Cloud:** The API is rolling out gradually and might not be available on your stack yet.
-- **Self-managed Grafana:** The API is disabled by default. To enable it, set `enabled = true` in the [`[annotations.app_platform]`](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#annotationsapp_platform) section of the Grafana configuration.
+- **Self-managed Grafana:** The API is disabled by default. To enable it, set `enabled = true` in the [`[annotations.app_platform]`](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#annotationsapp_platform) section of the Grafana configuration.
 
 **Alert annotations aren't available in this API yet**
 
@@ -34,7 +34,7 @@ If you're running Grafana Enterprise or Grafana Cloud, you need the `annotations
 - **Organization annotations** (no `dashboardUID`): `annotations:*`, `annotations:type:*`, or `annotations:type:organization`.
 - **Dashboard annotations**: `dashboards:*` or `dashboards:uid:<DASHBOARD_UID>`, or the equivalent `folders:*` or `folders:uid:<FOLDER_UID>` scope for the folder that contains the dashboard.
 
-Listing tags requires `annotations:read` with an organization scope. For the full list of actions and scopes, refer to [Role-based access control permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/custom-role-actions-scopes/).
+Listing tags requires `annotations:read` with the `annotations:type:organization` scope. For the full list of actions and scopes, refer to [Role-based access control permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/custom-role-actions-scopes/).
 
 ## Endpoints
 
@@ -42,7 +42,7 @@ These are the available endpoints:
 
 **Base path:** `/apis/annotation.grafana.app/v0alpha1/namespaces/{namespace}/`
 
-Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 | Method | Summary                                                                             | Path                 |
 | ------ | ----------------------------------------------------------------------------------- | -------------------- |
@@ -106,7 +106,7 @@ Lists the annotations in the namespace, up to `limit` at a time. To filter annot
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ### Example request
 
@@ -162,7 +162,7 @@ Finds annotations that match the query parameters. Results are returned most rec
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Query parameters**:
 
@@ -230,11 +230,11 @@ If `metadata.continue` is empty or missing, there are no more results. Otherwise
 
 `GET /apis/annotation.grafana.app/v0alpha1/namespaces/{namespace}/tags`
 
-Lists the tags used by annotations, with the number of annotations that use each tag.
+Lists the tags used by annotations, with the number of annotations that use each tag. Tags are organization-wide, so the list and counts cover every annotation in the organization.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Query parameters**:
 
@@ -277,7 +277,7 @@ Retrieves an annotation by name.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the annotation.
 
 ### Example request
@@ -327,7 +327,7 @@ Creates an annotation. Set `metadata.generateName` to `a-` and Grafana assigns t
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ### Example request
 
@@ -392,7 +392,7 @@ Creates an organization annotation by using the Graphite-compatible event format
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Required JSON body fields**:
 
@@ -457,7 +457,7 @@ Replaces an annotation. Provide the entire annotation, including `metadata.name`
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the annotation.
 
 ### Example request
@@ -525,7 +525,7 @@ Updates only the fields you provide, using a JSON merge patch. The same restrict
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the annotation.
 
 ### Example request
@@ -583,7 +583,7 @@ Deletes an annotation.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The `metadata.name` of the annotation.
 
 ### Example request
@@ -637,7 +637,7 @@ The endpoints on this page return the following status codes:
 
 ## Migrate from the legacy Annotations API
 
-This API replaces the legacy [Annotations API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/api-legacy/annotations/) (`/api/annotations`).
+This API replaces the legacy [Annotations API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/annotations/) (`/api/annotations`).
 
 **Alert annotations aren't available in this API yet**. For the moment, use the legacy API to work with them.
 
@@ -656,5 +656,6 @@ The following table describes how the legacy API maps to this API:
 | `data`.                                                               | Not available.                                                                                                                    |
 | `PUT` and `PATCH` can change `time` and `timeEnd`.                    | `PUT` and `PATCH` can update `text` and `tags`. You can't modify `time`, `timeEnd`, `dashboardUID`, and `panelID` after creation. |
 | `GET /api/annotations/tags` with `tag` filter. Tags are in `result`.  | `GET /tags` with `contains` filter. Tags are at the top level of the response.                                                    |
+| `GET /api/annotations/tags` requires `annotations:read`.              | `GET /tags` requires `annotations:read` with the `annotations:type:organization` scope.                                           |
 | `POST /api/annotations/mass-delete`.                                  | Not available. Delete annotations individually.                                                                                   |
 | `POST /api/annotations/graphite`.                                     | `POST /graphite`, with the same request body. The response is the created annotation.                                             |

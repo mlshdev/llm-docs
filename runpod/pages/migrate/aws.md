@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/aws.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/migrate/aws.mdx)
+> Pinned source for Runpod main: [migrate/aws.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/migrate/aws.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/aws
 
 # Migrate from AWS to Runpod
@@ -823,7 +823,7 @@ Scripts and CI jobs that manage AWS resources move to runpodctl or REST API v2. 
 1. Call the Runpod endpoint from the same network your callers use, with production-shaped payloads. Compare outputs with the AWS endpoint on a fixed set of inputs. Measure latency for warm requests and for a cold start from zero workers, and decide whether you need a warm worker.
 2. Keep the AWS endpoint serving. Send a copy of traffic, or a small share, to Runpod and watch error rates, queue delay, and worker counts with `runpodctl serverless health ENDPOINT_ID` and the endpoint's **Metrics** tab.
 3. Move traffic in steps behind a flag or a weighted route in your own gateway. Keep the AWS endpoint until Runpod has carried full load through a peak.
-4. Cap `--workers-max`, set an idle timeout and an execution timeout on each endpoint, and stop or delete Pods you aren't using. A stopped Pod still bills for its volume disk. Runpod accounts have a default spend limit of $80 per hour across all resources. Turn on low balance notifications in [billing](https://docs.runpod.io/accounts-billing/billing), and review spend with `runpodctl billing pods` and `runpodctl billing serverless`.
+4. Cap `--workers-max`, set an idle timeout and an execution timeout on each endpoint, and stop or delete Pods you aren't using. A stopped Pod still bills for its volume disk. Runpod accounts have a default spend limit of $80 per hour across all resources, which a paid [usage tier](https://docs.runpod.io/accounts-billing/usage-tiers) raises. Your usage tier also limits how many GPUs and vCPUs you can run at once. Turn on low balance notifications in [billing](https://docs.runpod.io/accounts-billing/billing), and review spend with `runpodctl billing pods` and `runpodctl billing serverless`.
 5. Delete what you replaced, in this order. Deleting a SageMaker endpoint doesn't delete its endpoint configuration or model, and terminating an instance doesn't always delete its volumes.
 
 Remove SageMaker autoscaling, endpoints, and notebooks:

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/panels-visualizations/configure-value-mappings/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/panels-visualizations/configure-value-mappings/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/configure-value-mappings/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/configure-value-mappings/index.md)
 
 # Configure value mappings
 
@@ -14,20 +14,20 @@ Value mappings bypass unit formatting set in the **Standard options** section of
 
 You can configure value mappings for the following visualizations:
 
-- [Bar chart](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/bar-chart/)
-- [Bar gauge](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/bar-gauge/)
-- [Candlestick](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/candlestick/)
-- [Canvas](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/canvas/)
-- [Gauge](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/gauge/)
-- [Geomap](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/geomap/)
-- [Histogram](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/histogram/)
-- [Pie chart](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/pie-chart/)
-- [Stat](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/stat/)
-- [State timeline](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/state-timeline/)
-- [Status history](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/status-history/)
-- [Table](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/table/)
-- [Time series](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/time-series/)
-- [Trend](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/trend/)
+- [Bar chart](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/bar-chart/)
+- [Bar gauge](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/bar-gauge/)
+- [Candlestick](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/candlestick/)
+- [Canvas](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/canvas/)
+- [Gauge](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/gauge/)
+- [Geomap](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/geomap/)
+- [Histogram](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/histogram/)
+- [Pie chart](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/pie-chart/)
+- [Stat](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/stat/)
+- [State timeline](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/state-timeline/)
+- [Status history](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/status-history/)
+- [Table](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/table/)
+- [Time series](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/time-series/)
+- [Trend](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/trend/)
 
 ## Types of value mappings
 
@@ -108,9 +108,9 @@ ERROR[\s\S]*
 
 1. Navigate to the panel you want to update.
 
-2. Hover over any part of the panel you want to work on to display the menu on the top right corner.
+2. Hover over any part of the panel you want to work on to display the actions tooltip.
 
-3. Click the menu and select **Edit**.
+3. Click the **Edit visualization** icon.
 
 4. Scroll to the **Value mappings** section and expand it.
 
@@ -133,4 +133,5 @@ ERROR[\s\S]*
 After you've added a mapping, the **Edit value mappings** button replaces the **Add value mappings** button. Click the edit button to add or update mappings.
 
 1. Click **Save dashboard**.
-2. Click **Back** and then **Exit edit**.
+2. Click **Back**.
+3. Select **Viewing** in the dashboard mode drop-down list.

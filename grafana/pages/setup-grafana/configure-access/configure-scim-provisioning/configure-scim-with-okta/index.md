@@ -1,10 +1,10 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/setup-grafana/configure-access/configure-scim-provisioning/configure-scim-with-okta/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/setup-grafana/configure-access/configure-scim-provisioning/configure-scim-with-okta/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/setup-grafana/configure-access/configure-scim-provisioning/configure-scim-with-okta/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/setup-grafana/configure-access/configure-scim-provisioning/configure-scim-with-okta/_index.md)
 
 # Configure SCIM with Okta
 
 > **Note**
 >
-> Available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.3/introduction/grafana-enterprise/) and [Grafana Cloud](https://grafana.com/docs/grafana-cloud/).
+> Available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.4/introduction/grafana-enterprise/) and [Grafana Cloud](https://grafana.com/docs/grafana-cloud/).
 
 This guide explains how to configure SCIM provisioning with Okta to automate user and team management in Grafana.
 
@@ -14,16 +14,16 @@ Before configuring SCIM with Okta, ensure you have:
 
 - Grafana Enterprise or a paid Grafana Cloud account with SCIM provisioning enabled.
 - Admin access to both Grafana and Okta
-- [SAML authentication configured with Okta](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/saml/configure-saml-with-okta/)
+- [SAML authentication configured with Okta](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/saml/configure-saml-with-okta/)
 - SCIM feature enabled in Grafana
 
 > **Note**
 >
 > **Important SAML and SCIM Configuration:**
 > When using SAML for authentication alongside SCIM provisioning with Okta, it is crucial to correctly align user identifiers.
-> For detailed information on why this is critical for security and how to configure it, refer to the main [SCIM provisioning documentation](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-scim-provisioning/).
+> For detailed information on why this is critical for security and how to configure it, refer to the main [SCIM provisioning documentation](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-scim-provisioning/).
 >
-> Ensure your Okta SAML application is configured to send a stable, unique identifier (that will map to the Grafana SCIM `externalId`) as a SAML claim. Then, configure the Grafana SAML settings to use this claim. For general Okta SAML setup, refer to [Set up SAML with Okta](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/saml/configure-saml-with-okta/).
+> Ensure your Okta SAML application is configured to send a stable, unique identifier (that will map to the Grafana SCIM `externalId`) as a SAML claim. Then, configure the Grafana SAML settings to use this claim. For general Okta SAML setup, refer to [Set up SAML with Okta](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/saml/configure-saml-with-okta/).
 
 ## Configure SCIM in Grafana
 

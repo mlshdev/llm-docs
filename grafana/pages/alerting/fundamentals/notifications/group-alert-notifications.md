@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/fundamentals/notifications/group-alert-notifications.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/fundamentals/notifications/group-alert-notifications.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/fundamentals/notifications/group-alert-notifications.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/fundamentals/notifications/group-alert-notifications.md)
 
 # Group alert notifications
 
@@ -12,7 +12,9 @@ Grouping in Grafana Alerting allows you to batch relevant alerts together into a
 
 Grouping combines similar alert instances within a specific period into a single notification, reducing alert noise.
 
-In the [notification policy](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/notifications/notification-policies/), you can configure how to group multiple alerts into a single notification:
+Grafana Alerting uses **alert group** for this temporary notification batch. In [Grafana IRM](https://grafana.com/docs/grafana-cloud/alerting-and-irm/irm/use/respond-to-alerts/), the same term refers to a persistent object with a status, responders, and an escalation chain.
+
+In the [notification policy](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/notifications/notification-policies/), you can configure how to group multiple alerts into a single notification:
 
 - The `Group by` option specifies the criteria for grouping incoming alerts within the policy. The default is by alert rule.
 - [Timing options](#timing-options) determine when and how often to send the notification.

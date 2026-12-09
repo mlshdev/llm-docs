@@ -1,9 +1,13 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/terraform/terraform-secrets-management.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/terraform/terraform-secrets-management.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/terraform/cloud-products/terraform-secrets-management.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/terraform/cloud-products/terraform-secrets-management.md)
 
 # Manage secrets in Grafana Cloud using Terraform
 
 Use the Terraform Grafana provider to create and manage secure values in [Grafana Secrets Management](https://grafana.com/docs/grafana-cloud/platform/security-and-account-management/security-and-access/manage-secrets/) as code.
 With Terraform, you keep secrets such as API keys, tokens, passwords, and certificates in version-controlled, declarative infrastructure alongside the rest of your Grafana stack.
+
+> **Note**
+>
+> The Grafana Terraform provider is updated frequently. For the latest provider version and the complete reference for every resource and data source, refer to the [Grafana provider in the Terraform Registry](https://registry.terraform.io/providers/grafana/grafana/latest/docs).
 
 This guide covers *secure values*, which you manage with the [`grafana_apps_secret_securevalue_v1beta1`](https://registry.terraform.io/providers/grafana/grafana/latest/docs/resources/apps_secret_securevalue_v1beta1) resource.
 By default, Grafana stores secure values in the built-in *system keeper*, which requires no setup.
@@ -37,7 +41,7 @@ The `grafana/grafana` provider downloads automatically when you run `terraform i
 
 > **Note**
 >
-> All of the following Terraform configuration files should be saved in the same directory.
+> Save all the Terraform configuration files in the same directory.
 
 ## Create a service account token
 
@@ -46,8 +50,8 @@ Terraform authenticates against Grafana with a service account token.
 To create a service account and token, follow these steps:
 
 1. Create a service account and token in Grafana.
-   To create them, refer to [Service account tokens](https://grafana.com/docs/grafana/latest/administration/service-accounts/#service-account-tokens).
-   You can also refer to [Create and manage a Grafana Cloud stack using Terraform](https://grafana.com/docs/grafana/v13.3/as-code/terraform/terraform-cloud-stack/) to set up a service account and token.
+   To create them, refer to [Service account tokens](https://grafana.com/docs/grafana/v13.4/administration/service-accounts/#service-account-tokens).
+   You can also refer to [Create and manage a Grafana Cloud stack using Terraform](https://grafana.com/docs/grafana/v13.4/as-code/terraform/terraform-cloud-stack/) to set up a service account and token.
 
 2. Make sure the service account has the role-based access control (RBAC) actions needed to manage secure values:
 
@@ -112,7 +116,7 @@ You can also use a secrets manager or a `terraform.tfvars` file.
 Don't set variables in a file that you commit.
 
 For other authentication options, refer to the [Grafana provider documentation](https://registry.terraform.io/providers/grafana/grafana/latest/docs#authentication).
-For end-to-end stack management, refer to [Create and manage a Grafana Cloud stack using Terraform](https://grafana.com/docs/grafana/v13.3/as-code/terraform/terraform-cloud-stack/).
+For end-to-end stack management, refer to [Create and manage a Grafana Cloud stack using Terraform](https://grafana.com/docs/grafana/v13.4/as-code/terraform/terraform-cloud-stack/).
 
 ## Define a secure value
 

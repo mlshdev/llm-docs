@@ -1,16 +1,16 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/mssql/alerting/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/mssql/alerting/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/mssql/alerting/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/mssql/alerting/index.md)
 
 # Microsoft SQL Server alerting
 
 You can use Grafana Alerting with Microsoft SQL Server to create alerts based on your SQL Server data. This allows you to monitor metrics, detect anomalies, and receive notifications when specific conditions are met.
 
-For general information about Grafana Alerting, refer to [Grafana Alerting](https://grafana.com/docs/grafana/v13.3/alerting/).
+For general information about Grafana Alerting, refer to [Grafana Alerting](https://grafana.com/docs/grafana/v13.4/alerting/).
 
 ## Before you begin
 
 Before creating alerts with Microsoft SQL Server, ensure you have:
 
-- A [configured Microsoft SQL Server data source](https://grafana.com/docs/grafana/v13.3/datasources/mssql/configure/)
+- A [configured Microsoft SQL Server data source](https://grafana.com/docs/grafana/v13.4/datasources/mssql/configure/)
 - Appropriate permissions to create alert rules
 - Understanding of the metrics you want to monitor
 
@@ -24,7 +24,7 @@ To create a valid alert query:
 - Return numeric values for the metrics you want to alert on
 - Sort results by the time column
 
-For more information on writing time series queries, refer to [Microsoft SQL Server query editor](https://grafana.com/docs/grafana/v13.3/datasources/mssql/query-editor/).
+For more information on writing time series queries, refer to [Microsoft SQL Server query editor](https://grafana.com/docs/grafana/v13.4/datasources/mssql/query-editor/).
 
 ### Query format requirements
 
@@ -51,7 +51,7 @@ To create an alert rule using Microsoft SQL Server:
 8. Configure notifications and labels.
 9. Click **Save rule**.
 
-For detailed instructions, refer to [Create a Grafana-managed alert rule](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/create-grafana-managed-rule/).
+For detailed instructions, refer to [Create a Grafana-managed alert rule](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/create-grafana-managed-rule/).
 
 ## Example alert queries
 

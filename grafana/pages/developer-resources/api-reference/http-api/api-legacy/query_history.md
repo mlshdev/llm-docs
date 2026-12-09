@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/api-legacy/query_history.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/api-legacy/query_history.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/api-legacy/query_history.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/api-legacy/query_history.md)
 
 # Query history API
 
@@ -6,11 +6,11 @@
 >
 > Starting in Grafana 13, `/api` endpoints are being deprecated in favor of the `/apis` route. **This change doesn't disrupt or break your current setup**. Legacy APIs are not being disabled and remain fully accessible and operative, but `/api` routes will no longer be updated.
 >
-> **This API will not be migrated**. Refer to [API deprecation notes](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis-migration#deprecation-notes) for more details and alternatives.
+> **This API will not be migrated**. Refer to [API deprecation notes](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis-migration#deprecation-notes) for more details and alternatives.
 
 > **Note**
 >
-> The new [Queries HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/queries/) is related to this API, but it isn't a full replacement. It lets you store, share, and manage queries on the server, but it doesn't record the queries you run or support starring. The Queries HTTP API is only available in Grafana Enterprise and Grafana Cloud. Refer to [Differences from the legacy Query history API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/queries/#differences-from-the-legacy-query-history-api) to learn how both APIs match.
+> The new [Queries HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/queries/) is related to this API, but it isn't a full replacement. It lets you store, share, and manage queries on the server, but it doesn't record the queries you run or support starring. The Queries HTTP API is only available in Grafana Enterprise and Grafana Cloud. Refer to [Differences from the legacy Query history API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/queries/#differences-from-the-legacy-query-history-api) to learn how both APIs match.
 
 This API can be used to add queries to Query history. It requires that the user is logged in and that Query history feature is enabled in config file.
 

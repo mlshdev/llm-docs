@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/correlations/use-correlations-in-visualizations/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/correlations/use-correlations-in-visualizations/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/correlations/use-correlations-in-visualizations/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/correlations/use-correlations-in-visualizations/index.md)
 
 # Use correlations in visualizations
 
@@ -22,7 +22,7 @@
 2. Open Explore.
 3. Select a data source that you chose as the source data source of the correlation.
 4. Run a query that results in data containing fields required to build variables in the target query.
-5. Links are added to cell rows in the column representing the field with the assigned link ([the results field](https://grafana.com/docs/grafana/v13.3/administration/correlations/correlation-configuration/#source-data-source-and-result-field).
+5. Links are added to cell rows in the column representing the field with the assigned link ([the results field](https://grafana.com/docs/grafana/v13.4/administration/correlations/correlation-configuration/#source-data-source-and-result-field).
 6. Cells containing multiple links accessible with a context menu.
 
 ![](https://grafana.com/static/img/docs/correlations/correlations-in-table-10-0.png)

@@ -1,6 +1,6 @@
 # Runpod main
 
-> Documentation generated from the latest `main` branch commit of [runpod/docs](https://github.com/runpod/docs) and pinned to immutable source commit `6080a679b0568200bbc47c1c8b25e265bf40004e`.
+> Documentation generated from the latest `main` branch commit of [runpod/docs](https://github.com/runpod/docs) and pinned to immutable source commit `26c3cd1cfa140abf25be88c24be9eac964d78558`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for Runpod main.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -73,7 +73,7 @@
 - [Overview](pages/serverless/overview.md): Pay-as-you-go compute for AI models and compute-intensive workloads. Review configuration and operations guidance for Runpod Serverless. (9950 bytes)
 - [Quickstart](pages/serverless/quickstart.md): Write a handler function, build a worker image, create an endpoint, and send your first request. See Runpod Serverless setup and usage details. (6760 bytes)
 - [Install the Runpod Serverless SDK](pages/serverless/sdks.md): Install and configure the Serverless SDK for Python, JavaScript, or Go to interact with Serverless endpoints programmatically. (3177 bytes)
-- [Pricing](pages/serverless/pricing.md): Learn how Serverless billing works to optimize your costs. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (3780 bytes)
+- [Pricing](pages/serverless/pricing.md): Learn how Serverless billing works to optimize your costs. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (4042 bytes)
 - [Overview](pages/serverless/workers/handler-functions.md): Write custom handler functions to process incoming requests to your queue-based endpoints. See Runpod Serverless setup and usage details. (11409 bytes)
 - [Local testing](pages/serverless/development/local-testing.md): Test your Serverless handlers locally before deploying to production. Review configuration and operations guidance for Runpod Serverless. (6560 bytes)
 - [Validate inputs](pages/serverless/development/validation.md): Validate handler inputs using the Runpod SDK schema validator. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (3144 bytes)
@@ -84,7 +84,7 @@
 - [Aggregate streaming outputs](pages/serverless/development/aggregate-outputs.md): Automatically collect and aggregate yielded results from streaming handler functions. See Runpod Serverless setup and usage details. (9108 bytes)
 - [Fitness checks and preflight checks](pages/serverless/development/fitness-checks.md): Validate Serverless worker dependencies at startup with custom and automatic fitness checks, failure handling, configuration, and operations guidance. (10688 bytes)
 - [Build a concurrent handler](pages/serverless/workers/concurrent-handler.md): Build a concurrent handler function to process multiple requests simultaneously on a single worker. See Runpod Serverless setup and usage details. (8883 bytes)
-- [Overview](pages/serverless/workers/overview.md): Package your handler function for deployment. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (9179 bytes)
+- [Overview](pages/serverless/workers/overview.md): Package your handler function for deployment. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (9532 bytes)
 - [Create a Dockerfile](pages/serverless/workers/create-dockerfile.md): Package your handler function for deployment. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (6281 bytes)
 - [Deploy workers from Docker Hub](pages/serverless/workers/deploy.md): Build, test, and deploy your worker image from Docker Hub. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (5893 bytes)
 - [Deploy workers from GitHub](pages/serverless/workers/github-integration.md): Speed up development by deploying workers directly from GitHub. Review configuration and operations guidance for Runpod Serverless. (10594 bytes)
@@ -136,7 +136,7 @@
 ## Pods
 
 - [Overview](pages/pods/overview.md): Get on-demand access to powerful computing resources. Review setup, configuration, storage, networking, and operations guidance for Runpod Pods. (3748 bytes)
-- [Pricing](pages/pods/pricing.md): Explore pricing options for Pods, including on-demand pricing and storage costs. Review setup, configuration, and operations guidance for Runpod Pods. (3075 bytes)
+- [Pricing](pages/pods/pricing.md): Explore pricing options for Pods, including on-demand pricing and storage costs. Review setup, configuration, and operations guidance for Runpod Pods. (3338 bytes)
 - [Choose a Pod](pages/pods/choose-a-pod.md): Select the right Pod by evaluating your resource requirements. Review setup, configuration, and operations guidance for Runpod Pods. (5186 bytes)
 - [Manage Pods](pages/pods/manage-pods.md): Create, start, stop, restart, and terminate Pods using the Runpod console or CLI. Review setup, configuration, and operations guidance for Runpod Pods. (8832 bytes)
 - [Maintenance, outages, and data safety](pages/pods/maintenance-and-outages.md): Understand how Runpod handles planned and unplanned maintenance and how to protect your data. See setup and usage details for Runpod Pods. (3577 bytes)
@@ -183,7 +183,7 @@
 - [Network volumes](pages/storage/network-volumes.md): Persistent, portable storage for your AI workloads. Review configuration, access methods, and usage guidance for managing storage on Runpod. (7972 bytes)
 - [High-performance storage](pages/storage/high-performance-storage.md): Premium storage tier for demanding AI workloads with up to 3x throughput and 4x IOPS. Review configuration and usage guidance for Runpod storage. (5239 bytes)
 - [S3-compatible API](pages/storage/s3-api.md): Use Runpod's S3-compatible API to access and manage your network volumes. Review configuration and usage guidance for Runpod storage. (26928 bytes)
-- [Overview](pages/storage/globalvolume/overview.md): Create a Runpod global volume, attach it across data centers, and review the free 100 GB of storage, costs, and limitations. (8616 bytes)
+- [Overview](pages/storage/globalvolume/overview.md): Create a Runpod global volume, attach it across data centers, and review the free 100 GB of storage, costs, and limitations. (9150 bytes)
 - [Global volumes for Pods](pages/storage/globalvolume/globalvolume-pods.md): Attach a global volume to a GPU Pod for elastic, region-independent storage that persists across sessions. (2773 bytes)
 - [Global volumes for Serverless](pages/storage/globalvolume/globalvolume-serverless.md): Attach a global volume to a Serverless endpoint so workers share access to model weights and other read-heavy data across all data centers. (4219 bytes)
 - [External volumes](pages/storage/external-volumes.md): Mount your own S3-compatible bucket on Runpod Pods and Serverless endpoints as an external volume, without copying data or paying Runpod storage fees. (14331 bytes)
@@ -200,7 +200,7 @@
 
 ## Instant Clusters
 
-- [Overview](pages/instant-clusters.md): Fully managed compute clusters for multi-node training and AI inference. Review configuration and operations guidance for Runpod Clusters. (4347 bytes)
+- [Overview](pages/instant-clusters.md): Fully managed compute clusters for multi-node training and AI inference. Review configuration and operations guidance for Runpod Clusters. (4556 bytes)
 - [Configuration reference](pages/instant-clusters/configuration.md): Environment variables, network interfaces, and NCCL configuration for Clusters. Review configuration and operations guidance for Runpod Clusters. (6590 bytes)
 - [Slurm Clusters](pages/instant-clusters/slurm-clusters.md): Deploy Slurm Clusters on Runpod with zero configuration. Review setup, configuration, scaling, and operations guidance for Runpod Clusters. (4285 bytes)
 - [Scale an Instant Cluster](pages/instant-clusters/scale-clusters.md): Add pods to a running Cluster to increase GPU capacity. Review setup, configuration, scaling, and operations guidance for Runpod Clusters. (1796 bytes)
@@ -218,14 +218,20 @@
 
 ## Accounts and billing
 
-- [Manage accounts](pages/accounts-billing/manage-accounts.md): Create accounts, manage teams, and configure user permissions in Runpod. Review account, billing, and management details for Runpod. (7588 bytes)
-- [Billing overview](pages/accounts-billing/billing.md): Understand how Runpod billing works, manage your credits, and configure payment methods. Review account, billing, and management details for Runpod. (8252 bytes)
+- [Manage accounts](pages/accounts-billing/manage-accounts.md): Create a Runpod account, configure hourly spend limits to control costs, and monitor account activity with detailed audit logs. (2670 bytes)
+- [Billing overview](pages/accounts-billing/billing.md): Understand how Runpod billing works, manage your credits, and configure payment methods. Review account, billing, and management details for Runpod. (8719 bytes)
+- [Usage tiers](pages/accounts-billing/usage-tiers.md): See how many GPUs, vCPUs, and other resources your Runpod account can run at once, and raise your limits by moving to a higher usage tier. (11848 bytes)
 - [Cost centers](pages/accounts-billing/cost-centers.md): Track and organize Runpod spending by team, project, or department. Review account, billing, and management details for Runpod. (6433 bytes)
 - [Referral, affiliate, and creator programs](pages/accounts-billing/referrals.md): Earn additional revenue through Runpod's referral, affiliate, and creator programs. Review account, billing, and management details for Runpod. (6764 bytes)
 - [Troubleshoot payment card declines](pages/accounts-billing/manage-payment-cards.md): Resolve declined payment cards and prevent service interruptions on Runpod. Review account, billing, and management details for Runpod. (4017 bytes)
 - [Post-paid billing](pages/accounts-billing/post-paid-billing.md): Learn how Runpod's enterprise post-paid billing works: usage is metered and invoiced in arrears at your contracted rates, with a different console experience. (4594 bytes)
 - [Sales tax on Runpod purchases](pages/accounts-billing/sales-tax.md): Understand how sales tax applies to Runpod purchases, what determines your rate, and how it appears on your receipts. (2082 bytes)
 - [Adding your tax ID](pages/accounts-billing/add-tax-id.md): Add or update the tax ID on your Runpod account through checkout or account settings, and review the supported countries. (1814 bytes)
+
+## Teams
+
+- [Team accounts](pages/teams/overview.md): Convert your Runpod account to a team account to invite members, share resources, and assign roles. (2812 bytes)
+- [Roles and permissions](pages/teams/roles-and-permissions.md): Learn about the four team account roles in Runpod and what each role allows members to do. (3338 bytes)
 
 ## Organizations (Beta)
 
@@ -266,7 +272,7 @@
 - [Migrate from Together AI to Runpod](pages/migrate/together-ai.md): Move Together AI serverless models, dedicated endpoints, fine-tunes, batch jobs, and GPU clusters to Runpod. (106392 bytes)
 - [Migrate from Fireworks AI to Runpod](pages/migrate/fireworks-ai.md): Move Fireworks AI serverless inference, on-demand deployments, custom models, and fine-tuning to Runpod Serverless, Public Endpoints, and Pods. (87742 bytes)
 - [Migrate from Hugging Face Inference Endpoints to Runpod](pages/migrate/hugging-face.md): Move Hugging Face Inference Endpoints, Inference Providers calls, GPU Spaces, and Jobs to Runpod while your models stay on the Hugging Face Hub. (87044 bytes)
-- [Migrate from AWS to Runpod](pages/migrate/aws.md): Move GPU training, inference, and batch workloads from EC2, SageMaker AI, and Bedrock to Runpod while keeping data and auth on AWS. (100199 bytes)
+- [Migrate from AWS to Runpod](pages/migrate/aws.md): Move GPU training, inference, and batch workloads from EC2, SageMaker AI, and Bedrock to Runpod while keeping data and auth on AWS. (100359 bytes)
 - [Migrate from Google Cloud to Runpod](pages/migrate/google-cloud.md): Move GPU training, inference, and batch workloads from Compute Engine, Vertex AI, Cloud Run, and GKE to Runpod, and keep the rest on Google Cloud. (104279 bytes)
 - [Migrate from Azure to Runpod](pages/migrate/azure.md): Move GPU VMs, Azure Machine Learning endpoints, Container Apps GPU apps, and open-model inference from Azure to Runpod, with Terraform and code examples. (100571 bytes)
 - [Cog](pages/tutorials/migrations/cog/overview.md): Migrate your Cog model to Runpod. Follow implementation steps, configuration guidance, and examples in this Runpod tutorial. (5178 bytes)

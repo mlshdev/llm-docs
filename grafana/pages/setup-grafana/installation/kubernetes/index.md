@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/setup-grafana/installation/kubernetes/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/setup-grafana/installation/kubernetes/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/setup-grafana/installation/kubernetes/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/setup-grafana/installation/kubernetes/index.md)
 
 # Deploy Grafana on Kubernetes
 
@@ -497,7 +497,7 @@ If you need to go back to any other `REVISION`, just repeat the steps above and 
 
 ## Provision Grafana resources using configuration files
 
-Provisioning can add, update, or delete resources specified in your configuration files when Grafana starts. For detailed information, refer to [Grafana Provisioning](https://grafana.com/docs/grafana/v13.3/administration/provisioning).
+Provisioning can add, update, or delete resources specified in your configuration files when Grafana starts. For detailed information, refer to [Grafana Provisioning](https://grafana.com/docs/grafana/v13.4/administration/provisioning).
 
 This section outlines general instructions for provisioning Grafana resources within Kubernetes, using a persistent volume to supply the configuration files to the Grafana pod.
 

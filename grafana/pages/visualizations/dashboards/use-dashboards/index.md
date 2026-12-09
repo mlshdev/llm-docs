@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/use-dashboards/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/use-dashboards/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/use-dashboards/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/use-dashboards/index.md)
 
 # Use dashboards
 
@@ -13,15 +13,15 @@ The dashboard user interface provides a number of features that you can use to c
 The following image and descriptions highlight all dashboard features.
 Hover your cursor over a number to display information about the dashboard element.
 
-![An annotated image of a Grafana dashboard](https://grafana.com/media/docs/grafana/dashboards/screenshot-dashboard-image-map-v13.1.png)
+![An annotated image of a Grafana dashboard](https://grafana.com/media/docs/grafana/dashboards/screenshot-dashboard-imagemap-v13.3.png)
 
 **Dashboard folder**
 
-Click the dashboard folder name to access the folder and perform other [folder management tasks](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/manage-dashboards/).
+Click the dashboard folder name to access the folder and perform other [folder management tasks](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/manage-dashboards/).
 
 **Dashboard title**
 
-Create your own dashboard titles or have Grafana create them for you using [generative AI features](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/manage-dashboards/#set-up-generative-ai-features-for-dashboards).
+Create your own dashboard titles or have Grafana create them for you using [generative AI features](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/manage-dashboards/#set-up-generative-ai-features-for-dashboards).
 
 **Mark as favorite**
 
@@ -29,7 +29,7 @@ Mark the dashboard as one of your favorites to include it in your list of **Star
 
 **Public label**
 
-[Externally shared dashboards](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/share-dashboards-panels/shared-dashboards/), it's marked with the **Public** label.
+[Externally shared dashboards](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/share-dashboards-panels/shared-dashboards/), it's marked with the **Public** label.
 
 **Grafana Assistant**
 
@@ -41,11 +41,11 @@ Invite new users to join your Grafana organization.
 
 **Variables and filters**
 
-Use [variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/) and [filters](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/filter-group-by/), to create more interactive and dynamic dashboards.
+Use [variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/) and [filters](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/filter-group-by/), to create more interactive and dynamic dashboards.
 
 **Dashboard links**
 
-Link to other dashboards, panels, and external websites. Learn more about [dashboard links](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/manage-dashboard-links/).
+Link to other dashboards, panels, and external websites. Learn more about [dashboard links](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/manage-dashboard-links/).
 
 **Current dashboard time range and time picker**
 
@@ -66,15 +66,15 @@ Select a dashboard auto refresh time interval.
 
 **Share dashboard**
 
-Access [dashboard sharing](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/share-dashboards-panels/) options.
+Access [dashboard sharing](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/share-dashboards-panels/) options.
 
-**Edit**
+**Dashboard mode selector**
 
-Enter edit mode, so you can make changes and access dashboard settings.
+Click to select either **Viewing** or **Editing** dashboard mode.
 
 **Export**
 
-Access [dashboard exporting](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/share-dashboards-panels/#export-dashboards) options.
+Access [dashboard exporting](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/share-dashboards-panels/#export-dashboards) options.
 
 **Content outline**
 
@@ -82,11 +82,11 @@ The outline provides a tree-like structure that lets you quickly navigate the da
 
 **Filters overview**
 
-Open the [filters](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/filter-group-by/) overview drawer.
+Open the [filters](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/filter-group-by/) overview drawer.
 
 **Dashboard insights**
 
-View [dashboard analytics](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/assess-dashboard-usage/) including information about users, activity, query counts.
+View [dashboard analytics](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/assess-dashboard-usage/) including information about users, activity, query counts.
 
 **Hide**
 
@@ -98,19 +98,19 @@ The dashboard toolbar.
 
 **Row title**
 
-A row is one way you can [group panels](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/create-dashboard/#panel-groupings) in a dashboard.
+A row is one way you can [group panels](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/create-dashboard/#panel-groupings) in a dashboard.
 
 **Tab title**
 
-A tab is one way you can [group panels](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/create-dashboard/#panel-groupings) in a dashboard.
+A tab is one way you can [group panels](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/create-dashboard/#panel-groupings) in a dashboard.
 
 **Panel title**
 
-Create your own panel titles or have Grafana create them for you using [generative AI features](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/manage-dashboards/#set-up-generative-ai-features-for-dashboards).
+Create your own panel titles or have Grafana create them for you using [generative AI features](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/manage-dashboards/#set-up-generative-ai-features-for-dashboards).
 
 **Dashboard panel**
 
-The [panel](https://grafana.com/docs/grafana/v13.3/panels-visualizations/panel-overview/) is the primary building block of a dashboard.
+The [panel](https://grafana.com/docs/grafana/v13.4/panels-visualizations/panel-overview/) is the primary building block of a dashboard.
 
 **Panel legend**
 
@@ -228,7 +228,7 @@ You can set an absolute time range in the following ways:
 - Type values into the **From** and **To** fields. You can type exact time values or relative values, such as `now-24h`, and then click **Apply time range**.
 - Click in the **From** or **To** field. Grafana displays a calendar. Click the day or days you want to use as the current time range and then click **Apply time range**.
 
-This section also displays recently used absolute ranges.
+For precise ranges, include milliseconds after the seconds, for example `2020-05-14 00:00:00.123`. The **From** and **To** fields and the time picker tooltip show non-zero milliseconds. The toolbar and recently used range labels show them only for ranges shorter than one minute.
 
 #### Semi-relative time range
 
@@ -306,4 +306,4 @@ Filters help you narrow the data displayed in a dashboard.
 After you've added a filter in the dashboard settings, you can create label/value filter pairs on the dashboard.
 These filters are applied to all metric queries that use the specified data source and to all panels on the dashboard.
 
-To learn more, refer to the [Filter and Group by documentation](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/filter-group-by/).
+To learn more, refer to the [Filter and Group by documentation](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/filter-group-by/).

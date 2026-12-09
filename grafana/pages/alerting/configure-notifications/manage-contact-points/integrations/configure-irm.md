@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-irm.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-irm.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-irm.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-irm.md)
 
 [//]: <> "The IRM instructions are different for Grafana Cloud, so this page is currently skipped from Cloud docs."
 
@@ -56,8 +56,8 @@ After configuring the contact point in Grafana Alerting and the integration in G
 
 For more information, see:
 
-- **[Configure contact points](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/manage-contact-points/)** – Learn how to test the integration and enable notifications in Alerting.
-- **[Webhook contact point](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/manage-contact-points/integrations/webhook-notifier)** – Learn the format of the webhook payload and additional settings in Alerting.
+- **[Configure contact points](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/manage-contact-points/)** – Learn how to test the integration and enable notifications in Alerting.
+- **[Webhook contact point](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/manage-contact-points/integrations/webhook-notifier)** – Learn the format of the webhook payload and additional settings in Alerting.
 - **[Configure IRM alert templates](https://grafana.com/docs/grafana-cloud/alerting-and-irm/irm/configure/escalation-routing/alert-templates/)** – Learn how to process the incoming webhook messages in IRM.
 
 ## Enable heartbeat monitoring in Grafana IRM (optional)
@@ -92,12 +92,12 @@ You can now click the **Test** button to send an alert to the heartbeat endpoint
 
 #### Create an alert rule in Grafana Alerting
 
-Create a [Grafana-managed alert rule](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/create-grafana-managed-rule/) with the following settings:
+Create a [Grafana-managed alert rule](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/create-grafana-managed-rule/) with the following settings:
 
 - **Always firing** – Use a query and alert condition that constantly fire. For example, select a Prometheus data source and set the query to `vector(1) > 0`.
-- Configure a [pending period](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rule-evaluation/#pending-period) that is shorter than the **heartbeat interval**.
+- Configure a [pending period](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rule-evaluation/#pending-period) that is shorter than the **heartbeat interval**.
 - Choose the **webhook contact point** you created for the heartbeat to forward alerts.
-- Adjust [timing options](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/notifications/group-alert-notifications/#timing-options) in the alert rule or notification policy to ensure alerts are forwarded before the **heartbeat interval** elapses:
+- Adjust [timing options](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/notifications/group-alert-notifications/#timing-options) in the alert rule or notification policy to ensure alerts are forwarded before the **heartbeat interval** elapses:
   - **Group wait**: `0s`
   - **Group interval**: `1s`
   - **Repeat interval**: shorter than the **heartbeat interval**.

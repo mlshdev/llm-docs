@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/2b5f17425f8ab0b5672526491bf1d5a6801d37f0/doc/ffmpeg-formats.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/e9abcb89f6b9742694020a1bc3fecc6c22f59ba1/doc/ffmpeg-formats.texi)
 
 # Description
 
@@ -907,7 +907,8 @@ It accepts the following options:
 
 - http\_multiple
   Use multiple HTTP connections for downloading HTTP segments.
-  Enabled by default for HTTP/1.1 servers.
+  Enabled by default for unencrypted segments on HTTP/1.1 servers.
+  Set to 1 to also prefetch AES-128 segments whose key is already cached.
 
 - http\_seekable
   Use HTTP partial requests for downloading HTTP segments.
@@ -1263,6 +1264,28 @@ This demuxer accepts the following options:
 - ignore\_editlist
   Ignore any edit list atoms. The demuxer, by default, modifies the stream index to reflect the
   timeline described by the edit list. Default is false.
+
+- best\_fit\_ts *bool*
+  Fit audio timestamps to the packet length in samples when that length is
+  known from the codec. For example, a muxer using a 48 kHz track clock for
+  44.1 kHz AAC may round every 1024-sample packet to 1115 ticks. This
+  accumulates about 6 ms of drift in 15 s.
+
+A packet duration within one track tick of the expected length is set to
+that length, even when the track clock equals the sample rate. Other
+durations are rescaled, with the rounding carried from one to the next. A
+short final packet on a clock that equals the sample rate keeps its exact
+duration. Edit list media times follow the packets they point into.
+
+Tracks with a repeated duration that converts to a different packet length
+keep the clock of the file. So do tracks whose packets a parser re-times,
+tracks with composition offsets or multiple sample descriptions, AAC tracks
+that may use implicit SBR, fragmented files, and non-seekable input.
+
+Ruling out fragments walks the movie header box once before its tracks are
+read, which may cost extra requests on network input.
+
+Default is disabled.
 
 - advanced\_editlist
   Modify the stream index to reflect the timeline described by the edit list. `ignore_editlist`

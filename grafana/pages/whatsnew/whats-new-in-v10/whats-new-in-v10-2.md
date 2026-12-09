@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-2.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-2.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-2.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-2.md)
 
 # What’s new in Grafana v10.2
 
@@ -10,7 +10,7 @@ For even more detail about all the changes in this release, refer to the [change
 
 *Generally available in all editions of Grafana*
 
-Public dashboards allow you to share your visualizations and insights with a broader audience without the requirement of a login. You can effortlessly use our current sharing model and create a public dashboard URL to share with anyone using the generated public URL link. To learn more, refer to the [Public dashboards documentation](https://grafana.com/docs/grafana/v13.3/dashboards/share-dashboards-panels/shared-dashboards), as well as the following video demo:
+Public dashboards allow you to share your visualizations and insights with a broader audience without the requirement of a login. You can effortlessly use our current sharing model and create a public dashboard URL to share with anyone using the generated public URL link. To learn more, refer to the [Public dashboards documentation](https://grafana.com/docs/grafana/v13.4/dashboards/share-dashboards-panels/shared-dashboards), as well as the following video demo:
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=XHwwRCdxHMg?rel=0)
 
@@ -18,21 +18,21 @@ Public dashboards allow you to share your visualizations and insights with a bro
 
 *Generally available in all editions of Grafana*
 
-Introducing Content Outline in Grafana Explore. It's easy to lose track of your place when you're running complex mixed queries or switching between logs and traces. Content outline is our first step towards seamless navigation from log lines to traces and back to queries, ensuring quicker searches while preserving context. Experience efficient, contextual investigations with this update in Grafana Explore. To learn more, refer to the [Content outline documentation](https://grafana.com/docs/grafana/v13.3/explore/#content-outline), as well as the following video demo.
+Introducing Content Outline in Grafana Explore. It's easy to lose track of your place when you're running complex mixed queries or switching between logs and traces. Content outline is our first step towards seamless navigation from log lines to traces and back to queries, ensuring quicker searches while preserving context. Experience efficient, contextual investigations with this update in Grafana Explore. To learn more, refer to the [Content outline documentation](https://grafana.com/docs/grafana/v13.4/explore/#content-outline), as well as the following video demo.
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=cE7J1-S4ZCQ?rel=0)
 
 ## Correlations
 
-Grafana Correlations is a new public preview feature you can use to establish links from any data source query to any other, carrying forward data like namespace, host, or label values. This is extremely powerful for performing root cause analysis with a diverse set of data sources. For more information, refer to [the documentation](https://grafana.com/docs/grafana/v13.3/administration/correlations/).
+Grafana Correlations is a new public preview feature you can use to establish links from any data source query to any other, carrying forward data like namespace, host, or label values. This is extremely powerful for performing root cause analysis with a diverse set of data sources. For more information, refer to [the documentation](https://grafana.com/docs/grafana/v13.4/administration/correlations/).
 
 ### Create Correlations the easy way in Grafana Explore
 
 *Available in public preview in all editions of Grafana*
 
-Creating correlations has just become easier. Try out our new correlations editor in Explore by selecting the **+ Add > Add correlation** option from the top bar or from the command palette. The editor shows all possible places where you can place data links and guides you through building and testing target queries. For more information, refer to [the documentation](https://grafana.com/docs/grafana/v13.3/administration/correlations/).
+Creating correlations has just become easier. Try out our new correlations editor in Explore by selecting the **+ Add > Add correlation** option from the top bar or from the command palette. The editor shows all possible places where you can place data links and guides you through building and testing target queries. For more information, refer to [the documentation](https://grafana.com/docs/grafana/v13.4/administration/correlations/).
 
-To try out **Correlations**, enable the `correlations` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/#preview-feature-toggles).
+To try out **Correlations**, enable the `correlations` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/#preview-feature-toggles).
 
 ![](https://grafana.com/media/docs/grafana/correlations-explore-editor-10-2.png)
 
@@ -42,9 +42,9 @@ To try out **Correlations**, enable the `correlations` [feature toggle](https://
 
 *Available in public preview in all editions of Grafana*
 
-In previous versions of Grafana, if a data source was provisioned, the only way to add correlations to it was also with provisioning. Now, that's no longer the case, and you can easily create new correlations mixing both methods—using the **Administration** page or provisioning. For more information, refer to [the documentation](https://grafana.com/docs/grafana/v13.3/administration/correlations/).
+In previous versions of Grafana, if a data source was provisioned, the only way to add correlations to it was also with provisioning. Now, that's no longer the case, and you can easily create new correlations mixing both methods—using the **Administration** page or provisioning. For more information, refer to [the documentation](https://grafana.com/docs/grafana/v13.4/administration/correlations/).
 
-To try out **Correlations**, enable the `correlations` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/#preview-feature-toggles).
+To try out **Correlations**, enable the `correlations` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/#preview-feature-toggles).
 
 ## Dashboards and visualizations
 
@@ -57,7 +57,7 @@ You can now use generative AI to assist you in your Grafana dashboards. So far g
 - **Generate panel and dashboard titles and descriptions** - You can now generate a title and description for your panel or dashboard based on the data you've added to it. This is useful when you want to quickly visualize your data and don't want to spend time coming up with a title or description.
 - **Generate dashboard save changes summary** - You can now generate a summary of the changes you've made to a dashboard when you save it. This is great for effortlessly tracking the history of a dashboard.
 
-To enable these features, you must first enable the `dashgpt` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/#experimental-feature-toggles). Then install and configure Grafana's LLM app plugin. For more information, refer to the [Grafana LLM app plugin documentation](https://grafana.com/docs/grafana-cloud/alerting-and-irm/machine-learning/configure/llm-plugin/).
+To enable these features, you must first enable the `dashgpt` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/#experimental-feature-toggles). Then install and configure Grafana's LLM app plugin. For more information, refer to the [Grafana LLM app plugin documentation](https://grafana.com/docs/grafana-cloud/alerting-and-irm/machine-learning/configure/llm-plugin/).
 
 When enabled, look for the **✨ Auto generate** option next to the **Title** and **Description** fields in your panels and dashboards, or when you press the **Save** button.
 
@@ -81,7 +81,7 @@ To try it out, go to the **Dashboards** section of your Grafana instance.
 
 You can now add buttons to your canvas visualizations. Buttons can be configured to call an API endpoint. This pushes Grafana's capabilities to new heights, allowing you to create interactive dashboards that can be used to control external systems.
 
-To learn more, refer to our [Canvas button element documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/canvas/#button), as well as the following video demo.
+To learn more, refer to our [Canvas button element documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/canvas/#button), as well as the following video demo.
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=T6fg1TpfBUg?rel=0)
 
@@ -157,11 +157,11 @@ We've placed special focus on the Tempo data source over the past couple of mont
 
 Requires Tempo or Grafana Enterprise Traces (GET) v2.2 or greater.
 
-We've added an **Aggregate By** option to the [TraceQL query editor](https://grafana.com/docs/grafana/v13.3/datasources/tempo/query-editor/traceql-search/#write-traceql-queries-using-search) to leverage Tempo's [metrics summary API](https://grafana.com/docs/tempo/latest/api_docs/metrics-summary/). You can calculate RED metrics (total span count, percent erroring spans, and latency information) for spans of `kind=server` received in the last hour that match your filter criteria, grouped by whatever attributes you specify.
+We've added an **Aggregate By** option to the [TraceQL query editor](https://grafana.com/docs/grafana/v13.4/datasources/tempo/query-editor/traceql-search/#write-traceql-queries-using-search) to leverage Tempo's [metrics summary API](https://grafana.com/docs/tempo/latest/api_docs/metrics-summary/). You can calculate RED metrics (total span count, percent erroring spans, and latency information) for spans of `kind=server` received in the last hour that match your filter criteria, grouped by whatever attributes you specify.
 
-This feature is disabled by default. To enable it, use the `metricsSummary` [experimental feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/#experimental-feature-toggles).
+This feature is disabled by default. To enable it, use the `metricsSummary` [experimental feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/#experimental-feature-toggles).
 
-For more information, refer to the [documentation](https://grafana.com/docs/grafana/v13.3/datasources/tempo/query-editor/traceql-search/#optional-use-aggregate-by), as well as the following video demo.
+For more information, refer to the [documentation](https://grafana.com/docs/grafana/v13.4/datasources/tempo/query-editor/traceql-search/#optional-use-aggregate-by), as well as the following video demo.
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=g97CjKOZqT4?rel=0)
 
@@ -233,7 +233,7 @@ Enable this feature by setting the `managed_identity_enabled` property to `true`
 
 *Azure MSI Authentication*
 
-Learn more in the [Microsoft SQL Server documentation](https://grafana.com/docs/grafana/v13.3/datasources/mssql/).
+Learn more in the [Microsoft SQL Server documentation](https://grafana.com/docs/grafana/v13.4/datasources/mssql/).
 
 ## Transformations
 
@@ -243,7 +243,7 @@ As our work on improving the user experience of transforming data continues, we'
 
 *Experimental in all editions of Grafana*
 
-Previously, the only transformation that supported [dashboard variables](https://grafana.com/docs/grafana/v13.3/dashboards/variables/) was the **Add field from calculation** transformation. We've now extended the support for variables to the **Filter by value**, **Create heatmap**, **Histogram**, **Sort by**, **Limit**, **Filter by name**, and **Join by field** transformations.
+Previously, the only transformation that supported [dashboard variables](https://grafana.com/docs/grafana/v13.4/dashboards/variables/) was the **Add field from calculation** transformation. We've now extended the support for variables to the **Filter by value**, **Create heatmap**, **Histogram**, **Sort by**, **Limit**, **Filter by name**, and **Join by field** transformations.
 
 We've also made it easier to find the correct dashboard variable by displaying available variables in the fields that support them, either in the drop-down or as a suggestion when you type **$** or press Ctrl + Space.
 
@@ -267,7 +267,7 @@ The **Add field from calculation** transformation has been updated.
 
 Also, **Row index** can now show the index as a percentage.
 
-Learn more in the [Add field from calculation documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/transform-data/#add-field-from-calculation).
+Learn more in the [Add field from calculation documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/transform-data/#add-field-from-calculation).
 
 ### Format strings with transformations
 
@@ -279,7 +279,7 @@ With the new **Format string** transformation, you can manipulate string fields 
 - **Trim** removes white space characters at the start and end of your string.
 - **Substring** selects a part of your string field.
 
-Learn more in the [Format string documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/transform-data/#format-string).
+Learn more in the [Format string documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/transform-data/#format-string).
 
 ### See which transformations will work with your data
 
@@ -291,7 +291,7 @@ We've added initial support to detect situations in which various transformation
 
 *Transformation that has been disabled because it doesn't have the necessary data*
 
-If you have the `transformationsRedesign` feature flag set, you'll be able to access this functionality right away. If you'd like to try it, enable this feature flag in your [Grafana configuration](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#feature_toggles).
+If you have the `transformationsRedesign` feature flag set, you'll be able to access this functionality right away. If you'd like to try it, enable this feature flag in your [Grafana configuration](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#feature_toggles).
 
 ### Choose your timezome in the Format time and Convert field type transformations
 
@@ -311,7 +311,7 @@ We've added support for setting timezones manually when formatting times as stri
 
 Use the Grafana Alerting - Grafana OnCall integration to effortlessly connect alerts generated by Grafana Alerting with Grafana OnCall. From there, you can route them according to defined escalation chains and schedules.
 
-To learn more, refer to the [Grafana OnCall integration for Alerting documentation](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/manage-contact-points/integrations/configure-oncall/), as well as the following video demo.
+To learn more, refer to the [Grafana OnCall integration for Alerting documentation](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/manage-contact-points/integrations/configure-oncall/), as well as the following video demo.
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=abRn5I61hxs?rel=0)
 
@@ -337,11 +337,11 @@ We're excited to introduce the "No basic role," a new basic role with no permiss
 
 Previously, permissions were granted based on predefined sets of capabilities. Now, with the "No basic role," you have the flexibility to be even more granular.
 
-For more details on basic roles and permissions, refer to the [documentation](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/).
+For more details on basic roles and permissions, refer to the [documentation](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/).
 
 ### New service account permissions
 
-[Service accounts](https://grafana.com/docs/grafana/v13.3/administration/service-accounts/) allow you to create tokens to access Grafana's API and dashboards. Service accounts are a powerful tool for authenticating with Grafana's API and accessing data sources. However, without proper access controls, service accounts can pose a security risk to your Grafana instance. In Grafana 10.2, we've added new tools to limit service accounts to just the resources they need to access.
+[Service accounts](https://grafana.com/docs/grafana/v13.4/administration/service-accounts/) allow you to create tokens to access Grafana's API and dashboards. Service accounts are a powerful tool for authenticating with Grafana's API and accessing data sources. However, without proper access controls, service accounts can pose a security risk to your Grafana instance. In Grafana 10.2, we've added new tools to limit service accounts to just the resources they need to access.
 
 #### Add dashboard and folder permissions to service accounts
 
@@ -352,7 +352,7 @@ This means that you can now create a service account that can be used to access 
 
 This is useful if you want to limit the access service accounts have to your Grafana instance.
 
-Learn more in our [dashboard and folder permissions documentation](https://grafana.com/docs/grafana/v13.3/administration/user-management/manage-dashboard-permissions/#manage-dashboard-permissions).
+Learn more in our [dashboard and folder permissions documentation](https://grafana.com/docs/grafana/v13.4/administration/user-management/manage-dashboard-permissions/#manage-dashboard-permissions).
 
 #### Add data source permissions to service accounts
 
@@ -366,7 +366,7 @@ For example, imagine you have a team of developers who need to access a specific
 Instead of giving them full access to your Grafana instance, you can create a service account that has access only to that data source.
 This way, you can limit the potential damage that could be caused by a compromised service account.
 
-Learn more in our [data source permissions documentation](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/#data-source-permissions).
+Learn more in our [data source permissions documentation](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/#data-source-permissions).
 
 ![](https://grafana.com/media/docs/grafana/screenshot-grafana-10-2-sa-managed-permissions.png)
 
@@ -381,21 +381,21 @@ This is useful if you want to limit the access users have to your Grafana instan
 
 We've also added support for controlling allowed groups when using Google OIDC.
 
-Refer to the [Google Authentication documentation](http://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/google/) to learn how to use these new options.
+Refer to the [Google Authentication documentation](http://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/google/) to learn how to use these new options.
 
 ### Configure refresh token handling separately for OAuth providers
 
 *Available in public preview in all editions of Grafana*
 
-With Grafana v9.3, we introduced a [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/) called `accessTokenExpirationCheck`. It improves the security of Grafana by checking the expiration of the access token and automatically refreshing the expired access token when a user is logged in using one of the OAuth providers.
+With Grafana v9.3, we introduced a [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/) called `accessTokenExpirationCheck`. It improves the security of Grafana by checking the expiration of the access token and automatically refreshing the expired access token when a user is logged in using one of the OAuth providers.
 
 With the current release, we've introduced a new configuration option for each OAuth provider called `use_refresh_token` that allows you to configure whether the particular OAuth integration should use refresh tokens to automatically refresh access tokens when they expire. In addition, to further improve security and provide secure defaults, `use_refresh_token` is enabled by default for providers that support either refreshing tokens automatically or client-controlled fetching of refresh tokens. It's enabled by default for the following OAuth providers: `AzureAD`, `GitLab`, `Google`.
 
-For more information on how to set up refresh token handling, please refer to [the documentation of the particular OAuth provider.](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/).
+For more information on how to set up refresh token handling, please refer to [the documentation of the particular OAuth provider.](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/).
 
 > **Note**
 >
-> The `use_refresh_token` configuration must be used in conjunction with the `accessTokenExpirationCheck` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/). If you disable the `accessTokenExpirationCheck` feature toggle, Grafana won't check the expiration of the access token and won't automatically refresh the expired access token, even if the `use_refresh_token` configuration is set to `true`.
+> The `use_refresh_token` configuration must be used in conjunction with the `accessTokenExpirationCheck` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/). If you disable the `accessTokenExpirationCheck` feature toggle, Grafana won't check the expiration of the access token and won't automatically refresh the expired access token, even if the `use_refresh_token` configuration is set to `true`.
 >
 > The `accessTokenExpirationCheck` feature toggle will be removed in Grafana v10.3.
 
@@ -403,7 +403,7 @@ For more information on how to set up refresh token handling, please refer to [t
 
 *Generally available in Grafana Enterprise and Grafana Cloud*
 
-With the current release, we enabled RBAC permission validation (`rbac.permission_validation_enabled` setting) by default. This means that the permissions provided in the request during custom role creation or update are validated against the list of [available permissions and their scopes](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/custom-role-actions-scopes/#action-definitions). If the request contains a permission that is not available or the scope of the permission is not valid, the request is rejected with an error message.
+With the current release, we enabled RBAC permission validation (`rbac.permission_validation_enabled` setting) by default. This means that the permissions provided in the request during custom role creation or update are validated against the list of [available permissions and their scopes](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/custom-role-actions-scopes/#action-definitions). If the request contains a permission that is not available or the scope of the permission is not valid, the request is rejected with an error message.
 
 ## Recorded queries: Record multiple metrics from a single query
 

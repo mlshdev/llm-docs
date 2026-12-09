@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/api-legacy/annotations.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/api-legacy/annotations.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/api-legacy/annotations.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/api-legacy/annotations.md)
 
 # Annotations API
 
@@ -8,17 +8,17 @@
 >
 > **This change doesn't disrupt or break your current setup**. Legacy APIs are not being disabled and remain fully accessible and operative, but `/api` routes will no longer be updated.
 >
-> To learn more refer to the [new API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> To learn more refer to the [new API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 > **Note**
 >
-> The new [Annotations HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/annotations/) is rolling out gradually in Grafana Cloud, and is available in self-managed Grafana when enabled. Refer to [Migrate from the legacy Annotations API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/annotations/#migrate-from-the-legacy-annotations-api) to learn more about the new API, and how to migrate.
+> The new [Annotations HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/annotations/) is rolling out gradually in Grafana Cloud, and is available in self-managed Grafana when enabled. Refer to [Migrate from the legacy Annotations API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/annotations/#migrate-from-the-legacy-annotations-api) to learn more about the new API, and how to migrate.
 
 Annotations are saved in the Grafana database (SQLite, MySQL or Postgres). Annotations can be organization annotations that can be shown on any dashboard by configuring an annotation data source - they are filtered by tags. Or they can be tied to a panel on a dashboard and are then only shown on that panel.
 
 ## Requirements
 
-If you are running Grafana Enterprise, for some endpoints you'll need to have specific permissions. Refer to [Role-based access control permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/custom-role-actions-scopes/) for more information.
+If you are running Grafana Enterprise, for some endpoints you'll need to have specific permissions. Refer to [Role-based access control permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/custom-role-actions-scopes/) for more information.
 
 ## Find Annotations
 
@@ -47,7 +47,8 @@ Query Parameters:
 - `from`: epoch datetime in milliseconds. Optional.
 - `to`: epoch datetime in milliseconds. Optional.
 - `limit`: number. Optional - default is 100. Max limit for results returned.
-- `alertId`: number. Optional. Find annotations for a specified alert.
+- `alertUID`: string. Optional. Find annotations for a specified alert rule by its UID.
+- `alertId`: Removed. Use `alertUID` instead. The parameter is ignored if it's sent.
 - `dashboardId`: Deprecated. Use dashboardUID instead.
 - `dashboardUID`: string. Optional. Find annotations that are scoped to a specific dashboard, when dashboardUID presents, dashboardId would be ignored.
 - `panelId`: number. Optional. Find annotations that are scoped to a specific panel
@@ -95,7 +96,7 @@ Content-Type: application/json
 
 > **Note**
 >
-> Alerting fields, `alertId`, `alertName`, `newState`, `prevState`, are omitted when the annotation isn't tied to an alert. A missing `alertId` means the same as `0`: not an alert annotation.
+> Alerting fields, `alertUID`, `alertId`, `alertName`, `newState`, `prevState`, are omitted when the annotation isn't tied to an alert. `alertUID` identifies the alert rule. `alertId` is deprecated. Use `alertUID` instead. An annotation with neither field isn't an alert annotation.
 
 > Starting in Grafana v6.4 regions annotations are now returned in one entity that now includes the timeEnd property.
 
@@ -319,7 +320,7 @@ Content-Type: application/json
 
 `GET /api/annotations/tags`
 
-Find all the event tags created in the annotations.
+Find all the event tags created in the annotations. Tags are organization-wide, so the list and counts cover every annotation in the organization.
 
 **Required permissions**
 

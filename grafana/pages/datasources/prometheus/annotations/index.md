@@ -1,10 +1,10 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/prometheus/annotations/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/prometheus/annotations/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/prometheus/annotations/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/prometheus/annotations/index.md)
 
 # Prometheus annotations
 
 Annotations overlay event data on your dashboard graphs, helping you correlate events with metrics. You can use Prometheus as a data source for annotations to display events such as deployments, alerts, or threshold crossings on your visualizations.
 
-For general information about annotations, refer to [Annotate visualizations](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/annotate-visualizations/).
+For general information about annotations, refer to [Annotate visualizations](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/annotate-visualizations/).
 
 ## Before you begin
 
@@ -18,25 +18,26 @@ Before creating Prometheus annotations, ensure you have:
 
 To add a Prometheus annotation to your dashboard:
 
-1. Navigate to the dashboard you want to update and click **Edit**.
-2. Click the **Add new element** icon (blue plus sign).
-3. Click **Annotation query**.
-4. Enter a name for the annotation query.
-5. If you don't want to use the annotation query right away, clear the **Enabled** checkbox.
-6. Select a color for the annotation event markers.
-7. Select an option in the **Show annotation controls in** drop-down list to control where on the dashboard the annotation is displayed.
-8. Select an option in the **Show in** drop-down list to control the panels in which the annotation is displayed.
-9. Click **Open query editor** to open the **Annotation Query** dialog box.
-10. Select your **Prometheus** data source from the **Data source** drop-down list.
-11. Enter a PromQL expression in the query field.
-12. Set the **Min step** to control annotation density (a larger step means fewer annotations).
-13. Configure the field mappings to control what appears in the annotation tooltip.
-14. (Optional) Click **Test annotation query** to ensure that the query is working properly.
-15. Click **Close** when you've completed the query setup.
-16. Click **Save**.
-17. (Optional) Enter a description of the changes you've made.
-18. Click **Save**.
-19. Click **Exit edit**.
+1. Navigate to the dashboard you want to update.
+2. Select **Editing** in the dashboard mode drop-down list.
+3. Click the **Add new element** icon (blue plus sign).
+4. Click **Annotation query**.
+5. Enter a name for the annotation query.
+6. If you don't want to use the annotation query right away, clear the **Enabled** checkbox.
+7. Select a color for the annotation event markers.
+8. Select an option in the **Show annotation controls in** drop-down list to control where on the dashboard the annotation is displayed.
+9. Select an option in the **Show in** drop-down list to control the panels in which the annotation is displayed.
+10. Click **Open query editor** to open the **Annotation Query** dialog box.
+11. Select your **Prometheus** data source from the **Data source** drop-down list.
+12. Enter a PromQL expression in the query field.
+13. Set the **Min step** to control annotation density (a larger step means fewer annotations).
+14. Configure the field mappings to control what appears in the annotation tooltip.
+15. (Optional) Click **Test annotation query** to ensure that the query is working properly.
+16. Click **Close** when you've completed the query setup.
+17. Click **Save**.
+18. (Optional) Enter a description of the changes you've made.
+19. Click **Save**.
+20. Select **Viewing** in the dashboard mode drop-down list.
 
 ## How Prometheus annotations work
 
@@ -190,4 +191,4 @@ Range annotations display as shaded regions rather than vertical lines, represen
 
 Because PromQL doesn't natively return start/end time pairs, range annotations with Prometheus are limited to scenarios where you have separate metrics for start and end times (for example, via recording rules or custom metrics pushed to `Pushgateway`). For most use cases, point annotations (using the examples in this page) are the practical approach.
 
-If your annotations aren't appearing or you encounter errors, refer to [Troubleshoot Prometheus data source issues](https://grafana.com/docs/grafana/v13.3/datasources/prometheus/troubleshooting/#annotation-errors).
+If your annotations aren't appearing or you encounter errors, refer to [Troubleshoot Prometheus data source issues](https://grafana.com/docs/grafana/v13.4/datasources/prometheus/troubleshooting/#annotation-errors).

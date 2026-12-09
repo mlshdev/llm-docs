@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-0.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-0.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-0.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-0.md)
 
 # What’s new in Grafana v11.0
 
@@ -6,7 +6,7 @@ Welcome to Grafana 11.0! This release contains some major improvements: most not
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=96ZXShRyMB8)
 
-For even more detail about all the changes in this release, refer to the [changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md). For the specific steps we recommend when you upgrade to v11.0, check out our [Upgrade Guide](https://grafana.com/docs/grafana/v13.3/upgrade-guide/upgrade-v11/upgrade-v11.0/).
+For even more detail about all the changes in this release, refer to the [changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md). For the specific steps we recommend when you upgrade to v11.0, check out our [Upgrade Guide](https://grafana.com/docs/grafana/v13.4/upgrade-guide/upgrade-v11/upgrade-v11.0/).
 
 ## Breaking changes
 
@@ -29,7 +29,7 @@ Explore Metrics is a query-less experience for browsing Prometheus-compatible me
 
 … all without writing any queries!
 
-To learn more, refer to [Explore Metrics](https://grafana.com/docs/grafana/v13.3/explore/explore-metrics/) as well as the following video demo:
+To learn more, refer to [Explore Metrics](https://grafana.com/docs/grafana/v13.4/explore/explore-metrics/) as well as the following video demo:
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=JbaPufQs5LY)
 
@@ -66,7 +66,7 @@ We moved the time picker into the dashboard canvas and now, together with templa
 
 #### Known limitations
 
-- The [variable dependency graph](https://grafana.com/docs/grafana/v13.3/dashboards/variables/inspect-variable/) is not yet available.
+- The [variable dependency graph](https://grafana.com/docs/grafana/v13.4/dashboards/variables/inspect-variable/) is not yet available.
 - It's no longer possible to switch a regular panel to a library panel from the edit view.
 
 If you want to learn more, in detail, about all the improvements we've made, don't miss our blog post.
@@ -150,7 +150,7 @@ We've updated data links so that you can add them to almost all elements or elem
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=0iO2gqv0XNA)
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/canvas/)
+[Documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/canvas/)
 
 ### Infinite panning for the canvas visualization
 
@@ -160,7 +160,7 @@ With the newly added **Infinite panning** editor option, you can now view and na
 
 To try out this feature, you must first enable the `canvasPanelPanZoom` feature toggle.
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/canvas/)
+[Documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/canvas/)
 
 ### Colored table rows with conditional formatting
 
@@ -172,7 +172,7 @@ Grafana 11 adds the ability to color full table rows using the **Colored backgro
 
 This feature is useful for a wide variety of use cases including mapping status fields to colors (for example, `info`, `debug`, `warning`) and allowing rows to be colored based on threshold values. This is one of the first steps in making formatting tables more seamless, and allows for quick scanning of data using the table visualization.
 
-To learn more, refer to the [documentation for the Colored background cell type](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/table/#color-background-gradient-or-solid).
+To learn more, refer to the [documentation for the Colored background cell type](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/table/#color-background-gradient-or-solid).
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=PLfADTtCnmg)
 
@@ -206,9 +206,9 @@ Introducing a major performance improvement for the PDF export feature.
 
 Are you tired of waiting for your PDF to be generated or your report to be sent? We're working on a major update of the dashboard-to-PDF feature to make it faster for large dashboards. The generation time will no longer be proportional to the number of panels in your dashboard. As an example, an SLO dashboard containing around 200 panels has gone from taking more than seven minutes to be generated to only eleven seconds.
 
-This update also fixes all [caveats](https://grafana.com/docs/grafana/v13.3/dashboards/create-reports/#caveats) related to rendering a report with panels or rows set to repeat by a variable, like rendering repeating panels inside collapsed rows.
+This update also fixes all [caveats](https://grafana.com/docs/grafana/v13.4/dashboards/create-reports/#caveats) related to rendering a report with panels or rows set to repeat by a variable, like rendering repeating panels inside collapsed rows.
 
-To try out this update, enable the `newPDFRendering` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/).
+To try out this update, enable the `newPDFRendering` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/).
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=ypk1usnE7D8)
 
@@ -220,7 +220,7 @@ To try out this update, enable the `newPDFRendering` [feature toggle](https://gr
 
 (Re-)introducing "Keep Last State" to Grafana managed alert rules.
 
-You can now choose to keep the last evaluated state of an alert rule when that rule produces "No Data" or "Error" results. Simply choose the "Keep Last State" option for no data or error handling when editing a rule. Refer to the Alerting documentation on state and health of alert rules for more information.[](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rules/state-and-health/#state-and-health-of-alert-rules)
+You can now choose to keep the last evaluated state of an alert rule when that rule produces "No Data" or "Error" results. Simply choose the "Keep Last State" option for no data or error handling when editing a rule. Refer to the Alerting documentation on state and health of alert rules for more information.[](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rules/state-and-health/#state-and-health-of-alert-rules)
 
 ### Alert detail view redesign
 
@@ -270,14 +270,14 @@ The older non-TraceQL powered editor has been removed. Any existing queries usin
 
 The new TraceQL-powered editor makes it much easier to build your query by way of static filters, better input/selection validation, copy query to the TraceQL tab, query preview, dedicated status filter, and the ability to run aggregate by (metrics summary) queries.
 
-Refer to [Query tracing data](https://grafana.com/docs/grafana/v13.3/datasources/tempo/query-editor/) to learn more.
+Refer to [Query tracing data](https://grafana.com/docs/grafana/v13.4/datasources/tempo/query-editor/) to learn more.
 
 #### Removal of Loki Search tab in Tempo
 
 The Loki Search tab has been around since before we could natively query Tempo for traces.
 This search is used by a low number of users in comparison to the TraceQL-powered editor (Search tab) or the TraceQL tab itself.
 
-If you would like to see what logs are linked to a specific trace or service, you can use the [Trace to logs feature](https://grafana.com/docs/grafana/v13.3/datasources/tempo/configure-tempo-data-source/#trace-to-logs), which provides an easy way to create a custom link and set an appropriate time range if necessary.
+If you would like to see what logs are linked to a specific trace or service, you can use the [Trace to logs feature](https://grafana.com/docs/grafana/v13.4/datasources/tempo/configure-tempo-data-source/#trace-to-logs), which provides an easy way to create a custom link and set an appropriate time range if necessary.
 
 ### MSSQL: Windows Active Directory (Kerberos) authentication
 
@@ -292,7 +292,7 @@ There are four primary ways to authenticate from Grafana to a MSSQL instance wit
 3. Specify the path to an up to date [credential cache](https://web.mit.edu/kerberos/krb5-1.12/doc/basic/ccache_def.html).
 4. Specify the path to a JSON document that holds information about several credential caches and the user and database for each one.
 
-To get started, refer to the [Getting Started documentation for MSSQL](https://grafana.com/docs/grafana/v13.3/getting-started/get-started-grafana-ms-sql-server/#windows-active-directory-kerberos).
+To get started, refer to the [Getting Started documentation for MSSQL](https://grafana.com/docs/grafana/v13.4/getting-started/get-started-grafana-ms-sql-server/#windows-active-directory-kerberos).
 
 ## Authentication and authorization
 
@@ -304,16 +304,16 @@ If you manage your users using Grafana's built-in basic authorization as an iden
 
 Starting with Grafana v11.0, you can enable an opinionated strong password policy feature. This configuration option validates all password updates to comply with our strong password policy.
 
-To learn more about the strong password policy in Grafana, refer to the [documentation](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/grafana/#strong-password-policy).
+To learn more about the strong password policy in Grafana, refer to the [documentation](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/grafana/#strong-password-policy).
 
 ### Anonymous users are billed in Grafana Enterprise
 
 *Generally available in Grafana Enterprise*
 
-We are announcing a license change to the anonymous access feature in Grafana 11. As you may already be aware, anonymous access allows users access to Grafana without login credentials. Anonymous access was an early feature of Grafana to share dashboards; however, we recently introduced [Public Dashboards](https://grafana.com/docs/grafana/v13.3/dashboards/share-dashboards-panels/shared-dashboards) which allows you to share dashboards in a more secure manner. We also noticed that anonymous access inadvertently resulted in user licensing issues. After careful consideration, we have decided to charge for the continued use of anonymous access starting in Grafana 11.
+We are announcing a license change to the anonymous access feature in Grafana 11. As you may already be aware, anonymous access allows users access to Grafana without login credentials. Anonymous access was an early feature of Grafana to share dashboards; however, we recently introduced [Public Dashboards](https://grafana.com/docs/grafana/v13.4/dashboards/share-dashboards-panels/shared-dashboards) which allows you to share dashboards in a more secure manner. We also noticed that anonymous access inadvertently resulted in user licensing issues. After careful consideration, we have decided to charge for the continued use of anonymous access starting in Grafana 11.
 
 **Affected Grafana versions**
 
-[Anonymous authentication](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/grafana/#anonymous-authentication) is disabled by default in Grafana Cloud. This licensing change only affects Grafana Enterprise (self-managed) edition. Anonymous users will be charged as active users in Grafana Enterprise.
+[Anonymous authentication](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/grafana/#anonymous-authentication) is disabled by default in Grafana Cloud. This licensing change only affects Grafana Enterprise (self-managed) edition. Anonymous users will be charged as active users in Grafana Enterprise.
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/grafana/#anonymous-devices)
+[Documentation](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/grafana/#anonymous-devices)

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/build-dashboards/view-dashboard-json-model/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/build-dashboards/view-dashboard-json-model/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/build-dashboards/view-dashboard-json-model/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/build-dashboards/view-dashboard-json-model/index.md)
 
 # Dashboard JSON model
 
@@ -21,12 +21,13 @@ There are currently three dashboard JSON schema models:
 To access the JSON representation of a dashboard:
 
 1. Navigate to the dashboard.
-2. Click **Edit** in the top-right corner.
+2. Select **Editing** in the dashboard mode drop-down list.
 3. In the toolbar, click the **Dashboard options** icon.
 4. In the sidebar, click **View all settings**.
 5. Go to the **JSON Model** tab.
 6. When you've finished updating the JSON, click **Save changes** at the bottom of the tab.
-7. Click **Back** and **Exit edit**.
+7. Click **Back**.
+8. Select **Viewing** in the dashboard mode drop-down list.
 
 ## V2 Resource model
 
@@ -161,7 +162,7 @@ Each field in the dashboard JSON is explained below with its usage:
 | **time**          | time range for dashboard, i.e. last 6 hours, last 7 days, etc                                                                                            |
 | **timepicker**    | timepicker metadata, see [timepicker section](#timepicker) for details                                                                                   |
 | **templating**    | templating metadata, see [templating section](#templating) for details                                                                                   |
-| **annotations**   | annotations metadata, see [annotations](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/annotate-visualizations/) for how to add them |
+| **annotations**   | annotations metadata, see [annotations](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/annotate-visualizations/) for how to add them |
 | **refresh**       | auto-refresh interval                                                                                                                                    |
 | **schemaVersion** | version of the JSON schema (integer), incremented each time a Grafana update brings changes to said schema                                               |
 | **version**       | version of the dashboard (integer), incremented each time the dashboard is updated                                                                       |

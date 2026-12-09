@@ -1,8 +1,8 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/fundamentals/timeseries-dimensions/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/fundamentals/timeseries-dimensions/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/fundamentals/timeseries-dimensions/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/fundamentals/timeseries-dimensions/index.md)
 
 # Time series dimensions
 
-In [Introduction to time series](https://grafana.com/docs/grafana/v13.3/fundamentals/timeseries/#time-series-databases), the concept of *labels*, also called *tags*, is introduced:
+In [Introduction to time series](https://grafana.com/docs/grafana/v13.4/fundamentals/timeseries/#time-series-databases), the concept of *labels*, also called *tags*, is introduced:
 
 > Another feature of a TSDB is the ability to filter measurements using *tags*. Each data point is labeled with a tag that adds context information, such as where the measurement was taken.
 
@@ -75,7 +75,7 @@ In this case the labels that represent the dimensions will have two keys based o
 > **Note**
 >
 > Multiple dimensions are not supported in a way that maps to multiple alerts in Grafana, but rather they are treated as multiple conditions to a single alert.
-> For more information, see the documentation on [creating alerts with multiple series](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/create-grafana-managed-rule/#single-and-multi-dimensional-rule).
+> For more information, see the documentation on [creating alerts with multiple series](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/create-grafana-managed-rule/#single-and-multi-dimensional-rule).
 
 ### Multiple values
 

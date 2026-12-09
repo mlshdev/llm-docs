@@ -1,8 +1,8 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/aws-cloudwatch/query-editor/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/aws-cloudwatch/query-editor/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/aws-cloudwatch/query-editor/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/aws-cloudwatch/query-editor/index.md)
 
 # Amazon CloudWatch query editor
 
-Grafana provides a query editor for the CloudWatch data source, which allows you to query, visualize, and alert on logs and metrics stored in Amazon CloudWatch. It is located on the [Explore](https://grafana.com/docs/grafana/v13.3/explore/) page. For general documentation on querying data sources in Grafana, refer to [Query and transform data](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/).
+Grafana provides a query editor for the CloudWatch data source, which allows you to query, visualize, and alert on logs and metrics stored in Amazon CloudWatch. It is located on the [Explore](https://grafana.com/docs/grafana/v13.4/explore/) page. For general documentation on querying data sources in Grafana, refer to [Query and transform data](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/).
 
 ## Key concepts
 
@@ -47,7 +47,7 @@ The following are the components of the CloudWatch query editor.
 
 ## Use Builder and Code modes
 
-Both the Metric Search and Metric Insights query types provide two editing modes. Use the **Builder** and **Code** toggle in the query editor to switch between them.
+The Metric Search, Metric Insights, and PromQL query types each provide two editing modes. Use the **Builder** and **Code** toggle in the query editor to switch between them.
 
 ### Builder mode
 
@@ -55,6 +55,7 @@ Builder mode lets you construct a query from drop-downs and form fields without 
 
 - For **Metric Search** queries, select the namespace, metric name, statistic, and dimensions.
 - For **Metric Insights** queries, select the namespace, metric name, filter, group, and order options using the [Metrics Insights keywords](#use-metrics-insights-keywords). Grafana constructs a SQL query based on your selections.
+- For **PromQL** queries, refer to [Use PromQL Builder mode](#use-promql-builder-mode).
 
 ### Code mode
 
@@ -62,6 +63,7 @@ Code mode lets you write your query directly in a code editor:
 
 - For **Metric Search** queries, write a metric math or `SEARCH` expression.
 - For **Metric Insights** queries, write a Metrics Insights SQL query.
+- For **PromQL** queries, refer to [Use PromQL Code mode](#use-promql-code-mode).
 
 The code editor includes a built-in autocomplete feature that suggests keywords, aggregations, namespaces, metrics, labels, and label values.
 Suggestions appear after typing a space, comma, or dollar (`$`) character, or by pressing <key>CTRL</key>+<key>Space</key>.
@@ -74,10 +76,11 @@ To run the query, click **Run query** above the code editor.
 
 ## Query CloudWatch metrics
 
-You can create two types of queries in the CloudWatch query editor:
+You can create three types of queries in the CloudWatch query editor:
 
 - [Metric Search](#metric-search-queries), which helps you retrieve and filter available metrics.
 - [Metric Insights](#use-metric-insights-syntax), which uses the Metrics Insights feature to fetch time series data.
+- [PromQL](#promql-queries), which queries CloudWatch metrics using Prometheus Query Language (PromQL).
 
 The query type you use depends on how you want to interact with AWS metrics. Use the drop-down in the upper middle of the query editor to select which type you want to create.
 
@@ -119,7 +122,7 @@ The query returns the average CPU utilization for all EC2 instances in the defau
 
 Auto-scaling events add new instances to the graph without manual instance ID tracking. As with other metric search queries, AWS returns up to 100 metrics per `GetMetricData` request.
 
-Click [**Inspect queries**](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/#navigate-the-query-editor) in the footer of the editor pane and select **Meta Data** to see the search expression that's automatically built to support wildcards.
+Click [**Inspect queries**](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/#navigate-the-query-editor) in the footer of the editor pane and select **Meta Data** to see the search expression that's automatically built to support wildcards.
 
 To learn more about search expressions, refer to the [CloudWatch documentation](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/search-expression-syntax.html).
 The search expression is defined by default in such a way that the queried metrics must match the defined dimension names exactly.
@@ -193,7 +196,7 @@ For details about the Metrics Insights syntax, refer to the [AWS reference docum
 
 For information about Metrics Insights limits, refer to the [AWS feature documentation](https://docs.aws.amazon.com/console/cloudwatch/metricsinsights).
 
-You can also augment queries by using [template variables](https://grafana.com/docs/grafana/v13.3/dashboards/variables/add-template-variables/).
+You can also augment queries by using [template variables](https://grafana.com/docs/grafana/v13.4/dashboards/variables/add-template-variables/).
 
 ### Use Metrics Insights keywords
 
@@ -209,6 +212,60 @@ This table summarizes common Metrics Insights query keywords:
 | `GROUP BY`   | Optional. Groups the query results into multiple time series. For example, `GROUP BY ServiceName`.                                                                                                           |
 | `ORDER BY`   | Optional. Specifies the order in which time series are returned. Options are `ASC`, `DESC`.                                                                                                                  |
 | `LIMIT`      | Optional. Limits the number of time series returned.                                                                                                                                                         |
+
+### PromQL queries
+
+The **PromQL** query type lets you query CloudWatch metrics using [Prometheus Query Language (PromQL)](https://prometheus.io/docs/prometheus/latest/querying/basics/). This uses [Amazon CloudWatch's managed PromQL support](https://aws.amazon.com/blogs/mt/introducing-opentelemetry-promql-support-in-amazon-cloudwatch/), which exposes CloudWatch metrics through a Prometheus-compatible query API.
+
+Select **PromQL** from the query type drop-down. No data source configuration changes are required. Grafana sends signed requests to the CloudWatch endpoint for the selected **Region**, so PromQL queries use the same authentication and region settings as your other CloudWatch queries.
+
+> **Note**
+>
+> PromQL support must be available for your metrics in the selected AWS region. For details on availability and CloudWatch's PromQL implementation, refer to the [AWS documentation](https://aws.amazon.com/blogs/mt/introducing-opentelemetry-promql-support-in-amazon-cloudwatch/).
+
+The PromQL query type has two editing modes. Use the **Builder** and **Code** toggle to switch between them:
+
+- [Builder mode](#use-promql-builder-mode), which provides a visual query-building interface.
+- [Code mode](#use-promql-code-mode), which provides a code editor for writing raw PromQL.
+
+Grafana keeps the query in sync when you switch modes. If Grafana can't represent a Code mode query in Builder mode, Grafana shows **Parsing error: Switch to builder mode?** before switching, because parts of the query may be lost. Click **Continue** to switch anyway, or **Cancel** to keep editing in Code mode.
+
+In either mode, enable **Explain** to display a step-by-step explanation of the current PromQL expression.
+
+You can augment PromQL queries with [template variables](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/template-variables/). Grafana interpolates template variables in the expression before sending the query to CloudWatch.
+
+#### Use PromQL Builder mode
+
+Builder mode provides a visual interface for constructing a PromQL query without writing it by hand:
+
+1. Under **Metric**, select a metric.
+2. Under **Label filters**, choose a label key and value to narrow the results.
+3. Optional: Under **Operations**, add operations, such as aggregations and functions, to transform the query.
+
+Grafana constructs the PromQL expression from your selections. Switch to Code mode at any time to view or refine the generated expression.
+
+#### Use PromQL Code mode
+
+Code mode provides a code editor for writing raw PromQL expressions.
+
+The editor autocompletes the following:
+
+- Metric names, as you type, from the CloudWatch metrics available in the current region.
+- Label keys for the selected metric, inside `{}`.
+- Values for a label, after `key="`.
+
+Click **Metrics browser** to open a visual browser that lists CloudWatch metrics for the current region. Select a metric to list its labels, choose labels and values to build a selector, then click **Use query** to write the selector into the editor.
+
+#### PromQL query options
+
+The following options are available for PromQL queries in both Builder and Code modes. To display them, expand **Options**.
+
+| **Option**   | **Description**                                                                                                                                                                                                                                                                                   |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Legend**   | Controls the time series name. `Auto` shows only the labels that distinguish each series. `Verbose` shows the full set of labels. `Custom` lets you provide a template using label names, such as `{{InstanceId}}`. The default is `Auto`.                                                        |
+| **Min step** | The minimum interval between data points. Grafana calculates the step from the time range and the maximum number of data points, and never uses a step smaller than this value. Supports duration strings such as `15s`, `1m`, and `1h`. Leave the field empty to let Grafana calculate the step. |
+| **Format**   | The format of the returned data. Choose `Time series` to render a graph, or `Table` to render tabular data. The default is `Time series`.                                                                                                                                                         |
+| **Type**     | The query type. Choose `Range` to return data over the selected time range, or `Instant` to return a single value at the end of the time range. The default is `Range`.                                                                                                                           |
 
 ## Query CloudWatch Logs
 
@@ -264,7 +321,7 @@ You can also apply optional filters when specifying log groups with the **Name p
 
 Amazon CloudWatch Logs data sources categorize logs by the service or application that generates them and by the type of log. They complement log groups and let you query logs without knowing individual log group names. For details about how Amazon CloudWatch categorizes logs, refer to [Data source discovery and management](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/data-source-discovery-management.html) in the AWS documentation.
 
-Before you use the data source selector, ensure that the IAM role or IAM user for the Grafana data source has the `logs:ListAggregateLogGroupSummaries` permission. For the complete IAM policy examples, refer to [IAM policy examples](https://grafana.com/docs/grafana/v13.3/datasources/aws-cloudwatch/configure/#iam-policy-examples).
+Before you use the data source selector, ensure that the IAM role or IAM user for the Grafana data source has the `logs:ListAggregateLogGroupSummaries` permission. For the complete IAM policy examples, refer to [IAM policy examples](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/configure/#iam-policy-examples).
 
 To query logs by CloudWatch Logs data source, follow these steps:
 
@@ -316,7 +373,7 @@ WHERE `@message` LIKE '%Exception%'
 To reference log groups in a monitoring account, use ARNs instead of LogGroup names.
 
 You can also write queries returning time series data by using the [`stats` command](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CWL_Insights-Visualizing-Log-Data.html).
-When making `stats` queries in [Explore](https://grafana.com/docs/grafana/v13.3/explore/), ensure you are in Metrics Explore mode.
+When making `stats` queries in [Explore](https://grafana.com/docs/grafana/v13.4/explore/), ensure you are in Metrics Explore mode.
 
 ### Create queries for alerting
 
@@ -335,7 +392,7 @@ filter @message like /Exception/
 >
 > If you receive an error like `input data must be a wide series but got ...` when trying to alert on a query, make sure that your query returns valid numeric data that can be output to a Time series panel.
 
-For more information on Grafana alerts, refer to [Alerting](https://grafana.com/docs/grafana/v13.3/alerting/).
+For more information on Grafana alerts, refer to [Alerting](https://grafana.com/docs/grafana/v13.4/alerting/).
 
 ## Common use cases
 
@@ -355,7 +412,7 @@ To enable cross-account observability, complete the following steps:
 
 1. Go to the [Amazon CloudWatch documentation](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-Unified-Cross-Account.html) and follow the instructions for enabling cross-account observability.
 
-2. Add [two API actions](https://grafana.com/docs/grafana/v13.3/datasources/aws-cloudwatch/configure/#cross-account-observability-permissions) to the IAM policy attached to the role/user running the plugin.
+2. Add [two API actions](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/configure/#cross-account-observability-permissions) to the IAM policy attached to the role/user running the plugin.
 
 Cross-account querying is available in the plugin through the **Logs**, **Metric search**, and **Metric Insights** modes.
 After you have configured it, you'll see a **Monitoring account** badge in the query editor header.
@@ -366,4 +423,4 @@ After you have configured it, you'll see a **Monitoring account** badge in the q
 
 ## Query caching
 
-When you enable [query and resource caching](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/#query-and-resource-caching), Grafana temporarily stores the results of data source queries and resource requests. Query caching is available in CloudWatch Metrics in Grafana Cloud and Grafana Enterprise. It is not available in CloudWatch Logs Insights due to how query results are polled from AWS.
+When you enable [query and resource caching](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/#query-and-resource-caching), Grafana temporarily stores the results of data source queries and resource requests. Query caching is available in CloudWatch Metrics in Grafana Cloud and Grafana Enterprise. It is not available in CloudWatch Logs Insights due to how query results are polled from AWS.

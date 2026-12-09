@@ -1,16 +1,16 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/setup-grafana/configure-security/configure-database-encryption/integrate-with-hashicorp-vault/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/setup-grafana/configure-security/configure-database-encryption/integrate-with-hashicorp-vault/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/setup-grafana/configure-security/configure-database-encryption/integrate-with-hashicorp-vault/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/setup-grafana/configure-security/configure-database-encryption/integrate-with-hashicorp-vault/index.md)
 
 # Integrate Grafana with Hashicorp Vault
 
-If you manage your secrets with [Hashicorp Vault](https://www.hashicorp.com/products/vault), you can use them for [Configuration](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/) and [Provisioning](https://grafana.com/docs/grafana/v13.3/administration/provisioning/).
+If you manage your secrets with [Hashicorp Vault](https://www.hashicorp.com/products/vault), you can use them for [Configuration](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/) and [Provisioning](https://grafana.com/docs/grafana/v13.4/administration/provisioning/).
 
 > **Note**
 >
-> Available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.3/introduction/grafana-enterprise/).
+> Available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.4/introduction/grafana-enterprise/).
 
 > **Note**
 >
-> If you have Grafana [set up for high availability](https://grafana.com/docs/grafana/v13.3/setup-grafana/set-up-for-high-availability/), then we advise not to use dynamic secrets for provisioning files.
+> If you have Grafana [set up for high availability](https://grafana.com/docs/grafana/v13.4/setup-grafana/set-up-for-high-availability/), then we advise not to use dynamic secrets for provisioning files.
 > Each Grafana instance is responsible for renewing its own leases. Your data source leases might expire when one of your Grafana servers shuts down.
 
 ## Configuration
@@ -52,7 +52,7 @@ token = s.sAZLyI0r7sFLMPq6MWtoOhAN # replace with your key
 ## Using the Vault expander
 
 After you configure Vault, you must set the configuration or provisioning files you wish to
-use Vault. Vault configuration is an extension of configuration's [variable expansion](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#variable-expansion) and follows the
+use Vault. Vault configuration is an extension of configuration's [variable expansion](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#variable-expansion) and follows the
 `$__vault{<argument>}` syntax.
 
 The argument to Vault consists of three parts separated by a colon:
@@ -90,12 +90,12 @@ $__vault{database:database/creds/grafana:username}
 
 ### Examples
 
-The following examples show you how to set your [configuration](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/) or [provisioning](https://grafana.com/docs/grafana/v13.3/administration/provisioning/) files to use Vault to retrieve configuration values.
+The following examples show you how to set your [configuration](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/) or [provisioning](https://grafana.com/docs/grafana/v13.4/administration/provisioning/) files to use Vault to retrieve configuration values.
 
 #### Configuration
 
 The following is a partial example for using Vault to set up a Grafana configuration file's email and database credentials.
-Refer to [Configuration](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/) for more information.
+Refer to [Configuration](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/) for more information.
 
 ```ini
 [smtp]
@@ -116,7 +116,7 @@ password = $__vault{database:database/creds/grafana:password}
 
 The following is a full examples of a provisioning YAML file setting up a MySQL data source using Vault's
 database secrets engine.
-Refer to [Provisioning](https://grafana.com/docs/grafana/v13.3/administration/provisioning/) for more information.
+Refer to [Provisioning](https://grafana.com/docs/grafana/v13.4/administration/provisioning/) for more information.
 
 **provisioning/custom.yaml**
 

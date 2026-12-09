@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/notebooks.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/notebooks.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/notebooks.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/notebooks.md)
 
 # Notebooks HTTP API
 
@@ -6,25 +6,25 @@
 >
 > Available in Grafana 13.2 and later.
 >
-> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 >
 > **This document may not contain the latest version of the API. For the most up-to-date list of available endpoints, refer to [dashboard.grafana.app/v2beta1](https://play.grafana.org/swagger?api=dashboard.grafana.app-v2beta1) in Swagger.**
 >
 > This API is in `beta`, so it might change in future releases.
 
-Use this API to manage [notebooks](https://grafana.com/docs/grafana/v13.3/visualizations/notebooks/). A notebook combines text, code, and visualization panels in a single document, so you can investigate a problem, explain what you found, and share the supporting data with your team.
+Use this API to manage [notebooks](https://grafana.com/docs/grafana/v13.4/visualizations/notebooks/). A notebook combines text, code, and visualization panels in a single document, so you can investigate a problem, explain what you found, and share the supporting data with your team.
 
 ## Before you begin
 
-**This API is in beta (`v2beta1`) and might change**. For more details about versioning, refer to [New API versioning](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis#version).
+**This API is in beta (`v2beta1`) and might change**. For more details about versioning, refer to [New API versioning](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis#version).
 
-Notebooks are in public preview and disabled by default. To enable them, turn on the `dashboard.notebooks` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/). If the feature toggle is off, requests to the endpoints on this page return `403`.
+Notebooks are in public preview and disabled by default. To enable them, turn on the `dashboard.notebooks` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/). If the feature toggle is off, requests to the endpoints on this page return `403`.
 
 Notebooks can't be stored in folders. Requests that set the `grafana.app/folder` annotation are rejected.
 
 ## Requirements
 
-By default, users with the Viewer role can read all notebooks in the organization, and users with the Editor role can also create, update, and delete them. To customize access, use the `notebooks:read`, `notebooks:create`, `notebooks:write`, and `notebooks:delete` actions. For more information, refer to [Role-based access control permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/custom-role-actions-scopes/).
+By default, users with the Viewer role can read all notebooks in the organization, and users with the Editor role can also create, update, and delete them. To customize access, use the `notebooks:read`, `notebooks:create`, `notebooks:write`, and `notebooks:delete` actions. For more information, refer to [Role-based access control permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/custom-role-actions-scopes/).
 
 ## Endpoints
 
@@ -32,7 +32,7 @@ The following table lists the main endpoints. The Swagger documentation also inc
 
 **Base path:** `/apis/dashboard.grafana.app/v2beta1/namespaces/{namespace}/`
 
-Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 | Method | Summary                                 | Path               |
 | ------ | --------------------------------------- | ------------------ |
@@ -44,7 +44,7 @@ Replace `{namespace}` with your namespace. To learn which namespace to use, refe
 
 ## Notebook structure
 
-A notebook spec is similar to a [dashboard v2 spec](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/dashboard/#use-the-v2-schema), but it uses a notebook layout. It has the following fields:
+A notebook spec is similar to a [dashboard v2 spec](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/dashboard/#use-the-v2-schema), but it uses a notebook layout. It has the following fields:
 
 - **title** – The title of the notebook. If you create a notebook without a title, Grafana names it after the creation time, in UTC, for example `Notebook 2026-11-05 07:30`.
 - **description** – Optional. The description of the notebook.
@@ -67,7 +67,7 @@ Returns the notebooks in the organization. Use the `limit` query parameter to co
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Query parameters**:
 
@@ -129,7 +129,7 @@ Returns the notebook with the given name.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The name of the notebook, from `metadata.name`.
 
 **Required permissions**: `notebooks:read`
@@ -156,7 +156,7 @@ Creates a notebook.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Required permissions**: `notebooks:create`
 
@@ -320,7 +320,7 @@ Replaces the notebook with the given name. Send the full notebook, including `me
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The name of the notebook.
 
 **Required permissions**: `notebooks:write`
@@ -368,7 +368,7 @@ Deletes the notebook with the given name.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The name of the notebook.
 
 **Required permissions**: `notebooks:delete`

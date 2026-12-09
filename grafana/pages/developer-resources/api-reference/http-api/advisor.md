@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/advisor.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/advisor.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/advisor.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/advisor.md)
 
 # Advisor HTTP API
 
@@ -6,21 +6,21 @@
 >
 > Available in Grafana 12.0 and later.
 >
-> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 >
 > **This document may not contain the latest version of the API. For the most up-to-date list of available endpoints, refer to [advisor.grafana.app/v0alpha1](https://play.grafana.org/swagger?api=advisor.grafana.app-v0alpha1) in Swagger.**
 >
 > This API is in `alpha`, so it might change in future releases.
 
-The `/apis/advisor.grafana.app/*` API exposes the results of [Grafana Advisor](https://grafana.com/docs/grafana/v13.3/administration/grafana-advisor/), the app that runs regular health checks on your data sources, plugins, and Grafana instance.
+The `/apis/advisor.grafana.app/*` API exposes the results of [Grafana Advisor](https://grafana.com/grafana/plugins/grafana-advisor-app/docs/), the app that runs regular health checks on your data sources, plugins, and Grafana instance.
 
-Advisor stores each run as a `Check` resource. The check's `status.report` field contains the number of analyzed items and the list of failures. You can [read these checks](#list-checks) to [create an alert based on Grafana Advisor results](https://grafana.com/docs/grafana/v13.3/administration/grafana-advisor/advisor-create-alert/). The rest of the endpoints are for internal use.
+Advisor stores each run as a `Check` resource. The check's `status.report` field contains the number of analyzed items and the list of failures. You can [read these checks](#list-checks) to [create an alert based on Grafana Advisor results](https://grafana.com/grafana/plugins/grafana-advisor-app/docs/advisor-create-alert/). The rest of the endpoints are for internal use.
 
 ## Requirements
 
-To use the API you need **a service account token** to authenticate your requests. Refer to [HTTP API authentication](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/authentication).
+To use the API you need **a service account token** to authenticate your requests. Refer to [HTTP API authentication](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/authentication).
 
-By default, only users with the Admin role can use the Advisor API. For more information, refer to [Organization roles](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#organization-roles).
+By default, only users with the Admin role can use the Advisor API. For more information, refer to [Organization roles](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#organization-roles).
 
 ## Endpoints
 
@@ -34,7 +34,7 @@ These are the available endpoints:
 
 **Base path:** `/apis/advisor.grafana.app/v0alpha1/namespaces/{namespace}/`
 
-Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 | Method | Summary                            | Path                       |
 | ------ | ---------------------------------- | -------------------------- |
@@ -69,7 +69,7 @@ Lists the checks that Advisor has run in the specified namespace, including thei
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Query parameters**:
 
@@ -197,6 +197,6 @@ The endpoints on this page return the following status codes:
 
 Use the following resources to keep working with Grafana Advisor and the Grafana APIs:
 
-- **Alerting on Advisor results:** Refer to [Create an alert based on Grafana Advisor results](https://grafana.com/docs/grafana/v13.3/administration/grafana-advisor/advisor-create-alert/).
-- **Grafana Advisor:** Refer to [Grafana Advisor](https://grafana.com/docs/grafana/v13.3/administration/grafana-advisor/).
-- **API structure:** Refer to [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis).
+- **Alerting on Advisor results:** Refer to [Create an alert based on Grafana Advisor results](https://grafana.com/grafana/plugins/grafana-advisor-app/docs/advisor-create-alert/).
+- **Grafana Advisor:** Refer to [Grafana Advisor](https://grafana.com/grafana/plugins/grafana-advisor-app/docs/).
+- **API structure:** Refer to [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis).

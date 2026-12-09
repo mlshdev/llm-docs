@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/configure-notifications/mute-timings.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/configure-notifications/mute-timings.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/configure-notifications/mute-timings.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/configure-notifications/mute-timings.md)
 
 # Configure mute timings and active time intervals
 
@@ -12,11 +12,11 @@ Active time intervals provide the opposite functionality, where alerts handled b
 
 > **Note**
 >
-> Mute timings and active time intervals are assigned to a [specific Alertmanager](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/#alertmanager-architecture) and only suppress notifications for alerts managed by that Alertmanager.
+> Mute timings and active time intervals are assigned to a [specific Alertmanager](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/#alertmanager-architecture) and only suppress notifications for alerts managed by that Alertmanager.
 
 ## Mute timings and active time intervals vs silences
 
-[Mute timings and active time intervals](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/mute-timings/) and [silences](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/create-silence/) are distinct methods to suppress notifications. They do not prevent alert rules from being evaluated or stop alert instances from appearing in the user interface; they only prevent notifications from being created.
+[Mute timings and active time intervals](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/mute-timings/) and [silences](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/create-silence/) are distinct methods to suppress notifications. They do not prevent alert rules from being evaluated or stop alert instances from appearing in the user interface; they only prevent notifications from being created.
 
 The following table highlights the key differences between mute timings and silences.
 
@@ -25,9 +25,9 @@ The following table highlights the key differences between mute timings and sile
 | **Setup**  | Created and then added to notification policies             | Matches alerts using labels to determine whether to silence them |
 | **Period** | Uses time interval definitions that can repeat periodically | Has a fixed start and end time                                   |
 
-\[//]: <> (
+\[//]: <> '
 
-The function of [Mute timing and active timing](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/mute-timings/) differs from [silences](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/create-silence/), as they are two are distinct methods to suppress notifications. They do not prevent alert rules from being evaluated or stop alert instances from appearing in the user interface; they only prevent notifications from being created.
+The function of [Mute timing and active timing](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/mute-timings/) differs from [silences](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/create-silence/), as they are two are distinct methods to suppress notifications. They do not prevent alert rules from being evaluated or stop alert instances from appearing in the user interface; they only prevent notifications from being created.
 
 The following table highlights the key differences of mute timing and active timing compared with silences.
 
@@ -54,7 +54,7 @@ Use silences for one-time or as-needed suppression of notifications:
 - One-time maintenance or deployment events
 - Temporarily suppress alerts for specific services or components
 
-)
+'
 
 ## Add time intervals
 
@@ -67,7 +67,7 @@ Use silences for one-time or as-needed suppression of notifications:
 
 ## Assign a time interval to a notification policy
 
-After you create a time interval, assign it as a mute timing or an active time interval on a [child notification policy](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/create-notification-policy/#add-a-child-policy). You can't assign these settings to the root policy. They aren't inherited from a parent policy.
+After you create a time interval, assign it as a mute timing or an active time interval on a [child notification policy](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/create-notification-policy/#add-a-child-policy). You can't assign these settings to the root policy. They aren't inherited from a parent policy.
 
 1. In the left-side menu, click **Alerts & IRM**, and then **Alerting**.
 2. Click **Notification configuration**, then select the **Notification policies** tab.

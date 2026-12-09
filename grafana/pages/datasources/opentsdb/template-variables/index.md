@@ -1,10 +1,10 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/opentsdb/template-variables/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/opentsdb/template-variables/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/opentsdb/template-variables/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/opentsdb/template-variables/index.md)
 
 # OpenTSDB template variables
 
 Instead of hard-coding server, application, and sensor names in your metric queries, you can use template variables. Variables appear as drop-down menus at the top of the dashboard, so you can change the data being displayed without editing queries.
 
-For an introduction to template variables, refer to the [Variables](https://grafana.com/docs/grafana/v13.3/dashboards/variables/) documentation.
+For an introduction to template variables, refer to the [Variables](https://grafana.com/docs/grafana/v13.4/dashboards/variables/) documentation.
 
 ## Query variable
 
@@ -28,23 +28,24 @@ The OpenTSDB data source supports query-type template variables that fetch value
 
 To create a query variable:
 
-1. Navigate to the dashboard you want to update and click **Edit**.
-2. Click the **Add new element** icon (blue plus sign).
-3. Click **Variable**.
-4. Select **Query** as the variable type.
-5. Enter a **Name** for your variable (for example, `host`).
-6. Select an option in the **Display** drop-down list to control where on the dashboard the variable is displayed.
-7. Click **Open variable editor** to open the **Query Variable** dialog box.
-8. Select the **OpenTSDB** data source.
-9. Enter your query using one of the supported query functions.
-10. Click **Close** when you've completed the query setup.
-11. (Optional) Configure **Multi-value** to allow selecting multiple values.
-12. (Optional) Configure **Include All value** to add an "All" option.
-13. (Optional) Turn on the **Allow custom values** switch to allow users to enter custom variable values.
-14. Click **Save**.
-15. (Optional) Enter a description of the changes you've made.
-16. Click **Save**.
-17. Click **Exit edit**.
+1. Navigate to the dashboard you want to update.
+2. Select **Editing** in the dashboard mode drop-down list.
+3. Click the **Add new element** icon (blue plus sign).
+4. Click **Variable**.
+5. Select **Query** as the variable type.
+6. Enter a **Name** for your variable (for example, `host`).
+7. Select an option in the **Display** drop-down list to control where on the dashboard the variable is displayed.
+8. Click **Open variable editor** to open the **Query Variable** dialog box.
+9. Select the **OpenTSDB** data source.
+10. Enter your query using one of the supported query functions.
+11. Click **Close** when you've completed the query setup.
+12. (Optional) Configure **Multi-value** to allow selecting multiple values.
+13. (Optional) Configure **Include All value** to add an "All" option.
+14. (Optional) Turn on the **Allow custom values** switch to allow users to enter custom variable values.
+15. Click **Save**.
+16. (Optional) Enter a description of the changes you've made.
+17. Click **Save**.
+18. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Query variable examples
 
@@ -96,7 +97,7 @@ suggest_tagv(web)
 
 Returns tag values matching `web` across all metrics, such as `webserver01`, `webserver02`, `web-prod-01`.
 
-If template variables aren't populating in the **Preview of values** section, refer to [Troubleshooting](https://grafana.com/docs/grafana/v13.3/datasources/opentsdb/troubleshooting/).
+If template variables aren't populating in the **Preview of values** section, refer to [Troubleshooting](https://grafana.com/docs/grafana/v13.4/datasources/opentsdb/troubleshooting/).
 
 ## Nested template variables
 
@@ -215,6 +216,6 @@ Use these in the downsample interval field for automatic interval adjustment:
 
 ## Next steps
 
-- [Build queries](https://grafana.com/docs/grafana/v13.3/datasources/opentsdb/query-editor/) using your template variables.
-- [Set up alerting](https://grafana.com/docs/grafana/v13.3/datasources/opentsdb/alerting/) with templated queries.
-- [Troubleshoot issues](https://grafana.com/docs/grafana/v13.3/datasources/opentsdb/troubleshooting/) if variables aren't populating.
+- [Build queries](https://grafana.com/docs/grafana/v13.4/datasources/opentsdb/query-editor/) using your template variables.
+- [Set up alerting](https://grafana.com/docs/grafana/v13.4/datasources/opentsdb/alerting/) with templated queries.
+- [Troubleshoot issues](https://grafana.com/docs/grafana/v13.4/datasources/opentsdb/troubleshooting/) if variables aren't populating.

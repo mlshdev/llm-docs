@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/team-management/team-folders/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/team-management/team-folders/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/team-management/team-folders/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/team-management/team-folders/index.md)
 
 # Manage team folders
 
@@ -29,7 +29,7 @@ Grafana creates a folder with the same name as the team and assigns that team as
 
 ![New team page with the Team folder section visible and Auto-create a team folder selected.](https://grafana.com/media/whats-new/team-folders/2-new-team-detail.png)
 
-For more information about creating teams, refer to [Configure Grafana Teams](https://grafana.com/docs/grafana/v13.3/administration/team-management/configure-grafana-teams/).
+For more information about creating teams, refer to [Configure Grafana Teams](https://grafana.com/docs/grafana/v13.4/administration/team-management/configure-grafana-teams/).
 
 ## Create or assign a team folder from Dashboards
 
@@ -90,16 +90,16 @@ Each team page includes a **Folders** tab that lists all the folders owned by th
 
 Folder ownership does not replace folder permissions. Team folders use the same permission model as any other folder.
 
-If team members need access to the folder, configure folder permissions for the team or for the users, roles, or service accounts that should use it. For more information, refer to [Manage dashboard permissions](https://grafana.com/docs/grafana/v13.3/administration/user-management/manage-dashboard-permissions/).
+If team members need access to the folder, configure folder permissions for the team or for the users, roles, or service accounts that should use it. For more information, refer to [Manage dashboard permissions](https://grafana.com/docs/grafana/v13.4/administration/user-management/manage-dashboard-permissions/).
 
 ## Limitations
 
 Team folders currently have the following limitations:
 
-- You can select only one team owner per folder.
+- The folder UI shows and edits a single team owner. Several owning teams can be set through the folders API, but the UI doesn't display or manage the additional ones.
 - You can't assign or change a team owner for repository-managed folders.
 
 ## Next steps
 
-- Refer to [Manage dashboards](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/manage-dashboards/) for the rest of the dashboards management workflow.
-- Refer to [Manage dashboard permissions](https://grafana.com/docs/grafana/v13.3/administration/user-management/manage-dashboard-permissions/) to control access to team folders.
+- Refer to [Manage dashboards](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/manage-dashboards/) for the rest of the dashboards management workflow.
+- Refer to [Manage dashboard permissions](https://grafana.com/docs/grafana/v13.4/administration/user-management/manage-dashboard-permissions/) to control access to team folders.

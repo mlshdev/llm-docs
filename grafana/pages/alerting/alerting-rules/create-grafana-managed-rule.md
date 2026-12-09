@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/alerting-rules/create-grafana-managed-rule.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/alerting-rules/create-grafana-managed-rule.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/alerting-rules/create-grafana-managed-rule.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/alerting-rules/create-grafana-managed-rule.md)
 
 > **Caution**
 >
@@ -19,7 +19,7 @@ To create or edit Grafana-managed alert rules, follow the instructions below.
 
 > **Tip**
 >
-> For quick-start tutorials on key alerting features, see [Getting started with Grafana Alerting tutorials](https://grafana.com/docs/grafana/v13.3/alerting/best-practices/tutorials/).
+> For quick-start tutorials on key alerting features, see [Getting started with Grafana Alerting tutorials](https://grafana.com/docs/grafana/v13.4/alerting/best-practices/tutorials/).
 
 ## Before you begin
 
@@ -48,17 +48,17 @@ Only users with **Edit** permissions for the folder storing the rules can edit o
 
 Note that if you delete an alert resource created in the UI, you can no longer retrieve it.
 
-To backup and manage alert rules, you can [provision alerting resources](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/) using options such as configuration files, Terraform, the Alerting API, or `gcx`.
+To backup and manage alert rules, you can [provision alerting resources](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/) using options such as configuration files, Terraform, the Alerting API, or `gcx`.
 
-\[//]: <> (
+\[//]: <> '
 
 ### Provisioning
 
 Note that if you delete an alert resource created in the UI, you can no longer retrieve it.
 
-To backup and manage alert rules, you can [provision alerting resources](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/) using options such as configuration files, Terraform, or the Alerting API.
+To backup and manage alert rules, you can [provision alerting resources](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/) using options such as configuration files, Terraform, or the Alerting API.
 
-)
+'
 
 ### Default versus Advanced options
 
@@ -92,9 +92,9 @@ The **Default** option allows you to configure one query and one alert condition
 
 1. Select a data source.
 
-2. Add a [query](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rules/queries-conditions/).
+2. Add a [query](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rules/queries-conditions/).
 
-3. Add an [alert condition](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rules/queries-conditions/#alert-condition).
+3. Add an [alert condition](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rules/queries-conditions/#alert-condition).
 
    The **When** input includes the reducer function and the last input is the threshold.
 
@@ -104,18 +104,18 @@ The **Default** option allows you to configure one query and one alert condition
 
 1. Select a data source.
 
-2. From the **Options** drop-down menu, specify a [time range](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/use-dashboards/#time-units-and-relative-ranges).
+2. From the **Options** drop-down menu, specify a [time range](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/use-dashboards/#time-units-and-relative-ranges).
 
    Note that Grafana Alerting only supports fixed relative time ranges, for example, `now-24hr: now`.
    It doesn't support absolute time ranges: `2021-12-02 00:00:00 to 2021-12-05 23:59:592` or semi-relative time ranges: `now/d to: now`.
 
 3. Add a query.
 
-   To add multiple [queries](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rules/queries-conditions/), click **Add query**.
+   To add multiple [queries](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rules/queries-conditions/), click **Add query**.
 
    All alert rules are managed by Grafana by default. If you want to switch to a data source-managed alert rule, click **Switch to data source-managed alert rule**.
 
-4. Add one or more [expressions](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rules/queries-conditions/#expression-queries).
+4. Add one or more [expressions](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rules/queries-conditions/#expression-queries).
 
    a. For each expression, select either **Classic condition** to create a single alert rule, or choose from the **Math**, **Reduce**, and **Resample** options to generate separate alert for each series.
 
@@ -123,11 +123,11 @@ The **Default** option allows you to configure one query and one alert condition
 
    b. Click **Preview** to verify that the expression is successful.
 
-5. To add a [recovery threshold](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rules/queries-conditions/#recovery-threshold), enable the **Custom recovery threshold** toggle and enter a value that defines when the alert should recover—transition to `Normal` state from the `Alerting` or `Pending` state.
+5. To add a [recovery threshold](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rules/queries-conditions/#recovery-threshold), enable the **Custom recovery threshold** toggle and enter a value that defines when the alert should recover—transition to `Normal` state from the `Alerting` or `Pending` state.
 
    You can only add one recovery threshold, and it must be part of the alert condition.
 
-6. Click **Set as alert condition** on the query or expression you want to set as your [alert condition](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rules/queries-conditions/#alert-condition).
+6. Click **Set as alert condition** on the query or expression you want to set as your [alert condition](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rules/queries-conditions/#alert-condition).
 
 You can switch between **Default** and **Advanced** options at any time.
 
@@ -139,7 +139,7 @@ If the [Default versus Advanced options](#default-versus-advanced-options) featu
 
 Organize your alert rule with a folder and set of labels.
 
-In the **Labels** section, you can optionally choose whether to add labels to organize your alert rules and their notifications. For more details, refer to [alert rule labels](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rules/annotation-label/#labels).
+In the **Labels** section, you can optionally choose whether to add labels to organize your alert rules and their notifications. For more details, refer to [alert rule labels](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rules/annotation-label/#labels).
 
 1. Select a folder or click **+ New folder**.
 
@@ -149,7 +149,7 @@ In the **Labels** section, you can optionally choose whether to add labels to or
 
 ## Configure alert evaluation behavior
 
-Use [alert rule evaluation](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rule-evaluation/) to determine how frequently an alert rule should be evaluated and how quickly it should change its state.
+Use [alert rule evaluation](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rule-evaluation/) to determine how frequently an alert rule should be evaluated and how quickly it should change its state.
 
 To do this, you need to make sure that your alert rule is in the right evaluation group and set a pending period time that works best for your use case.
 
@@ -159,14 +159,14 @@ To do this, you need to make sure that your alert rule is in the right evaluatio
 
    All rules within the same group are evaluated concurrently over the same time interval.
 
-2. Enter a [pending period](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rule-evaluation/#pending-period).
+2. Enter a [pending period](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rule-evaluation/#pending-period).
 
    The pending period is the period in which an alert rule can be in breach of the condition until it fires.
 
    After a condition is met, the alert goes into the **Pending** state.
    If the condition remains active for the duration specified, the alert transitions to the **Firing** state, else it reverts to the **Normal** state.
 
-3. Optionally, set the [Keep firing for](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rule-evaluation/#keep-firing-for) period.
+3. Optionally, set the [Keep firing for](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rule-evaluation/#keep-firing-for) period.
 
    You can set the minimum amount of time that an alert remains firing after the breached threshold expression no longer returns any results. This sets an alert to a "Recovering" state for the duration of time set here. The Recovering state can be used to reduce noise from flapping alerts. Select "none" to stop an alert from firing immediately after the breach threshold is cleared.
 
@@ -174,7 +174,7 @@ To do this, you need to make sure that your alert rule is in the right evaluatio
 
    You can pause alert rule evaluation to prevent noisy alerting while tuning your alerts.
    Pausing stops alert rule evaluation and doesn't create any alert instances.
-   This is different from [mute timings](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/mute-timings/), which stop notifications from being delivered, but still allow for alert rule evaluation and the creation of alert instances.
+   This is different from [mute timings](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/mute-timings/), which stop notifications from being delivered, but still allow for alert rule evaluation and the creation of alert instances.
 
 5. In **Configure no data and error handling**, you can define the alerting behavior and alerting state for two scenarios:
 
@@ -223,19 +223,19 @@ To do this, you need to make sure that your alert rule is in the right evaluatio
 
      The alert instance keeps its current state.
 
-   For more details, refer to [alert instance states](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rule-evaluation/stale-alert-instances/) and [modify the no data or error state](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rule-evaluation/nodata-and-error-states/#modify-the-no-data-or-error-state).
+   For more details, refer to [alert instance states](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rule-evaluation/stale-alert-instances/) and [modify the no data or error state](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rule-evaluation/nodata-and-error-states/#modify-the-no-data-or-error-state).
 
-6. In **Configure no data and error handling**, you can also configure [Missing series evaluations to resolve](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rule-evaluation/stale-alert-instances/#configure-missing-series-evaluations-to-resolve): how many consecutive evaluation intervals must pass without data before an alert instance is considered stale.
+6. In **Configure no data and error handling**, you can also configure [Missing series evaluations to resolve](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rule-evaluation/stale-alert-instances/#configure-missing-series-evaluations-to-resolve): how many consecutive evaluation intervals must pass without data before an alert instance is considered stale.
 
 ## Configure notifications
 
 Configure who receives notifications when the alert rule fires.
 
-The **Default** option allows you to select a [contact point](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/notifications/contact-points/) to handle notifications for this alert rule. The **Advanced** option routes notifications through [notification policies](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/notifications/notification-policies/).
+The **Default** option allows you to select a [contact point](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/notifications/contact-points/) to handle notifications for this alert rule. The **Advanced** option routes notifications through [notification policies](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/notifications/notification-policies/).
 
 **Default options**
 
-1. Select an existing [contact point](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/notifications/contact-points/).
+1. Select an existing [contact point](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/notifications/contact-points/).
 
    All notifications for this alert rule are sent to this contact point automatically and notification policies aren't used.
 
@@ -243,7 +243,7 @@ The **Default** option allows you to select a [contact point](https://grafana.co
 
 **Advanced options**
 
-With this option, all notifications for this alert rule are managed by the [notification policy tree](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/notifications/notification-policies/), which routes alerts based on their labels.
+With this option, all notifications for this alert rule are managed by the [notification policy tree](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/notifications/notification-policies/), which routes alerts based on their labels.
 
 Click **Change** to change the routing from the default policy to another policy.
 
@@ -261,39 +261,9 @@ If the [Default versus Advanced options](#default-versus-advanced-options) featu
 
 ## Configure notification message
 
-Use [annotations](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rules/annotation-label/#annotations) to add information to alert messages that can help respond to the alert.
+Use [annotations](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rules/annotation-label/#annotations) to add information to alert messages that can help respond to the alert.
 
-Annotations are included by default in notification messages, and can use text or [templates](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/templates/) to display dynamic data from queries.
-
-Grafana provides several optional annotations.
-
-1. Optional: Add a summary.
-
-   Short summary of what happened and why.
-
-2. Optional: Add a description.
-
-   Description of what the alert rule does.
-
-3. Optional: Add a Runbook URL.
-
-   Webpage where you keep your runbook for the alert
-
-4. Optional: Add a custom annotation.
-
-   Add any additional information that could help address the alert.
-
-5. Optional: **Link dashboard and panel**.
-
-   [Link the alert rule to a panel](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/link-alert-rules-to-panels/) to facilitate alert investigation.
-
-6. Click **Save rule**.
-
-\[//]: <> (
-
-Use [annotations](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rules/annotation-label/#annotations) to add information to alert messages that can help respond to the alert.
-
-Annotations are included by default in notification messages, and can use text or [templates](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/templates/) to display dynamic data from queries.
+Annotations are included by default in notification messages, and can use text or [templates](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/templates/) to display dynamic data from queries.
 
 Grafana provides several optional annotations.
 
@@ -315,8 +285,38 @@ Grafana provides several optional annotations.
 
 5. Optional: **Link dashboard and panel**.
 
-   [Link the alert rule to a panel](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/link-alert-rules-to-panels/) to facilitate alert investigation.
+   [Link the alert rule to a panel](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/link-alert-rules-to-panels/) to facilitate alert investigation.
 
 6. Click **Save rule**.
 
-)
+\[//]: <> '
+
+Use [annotations](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rules/annotation-label/#annotations) to add information to alert messages that can help respond to the alert.
+
+Annotations are included by default in notification messages, and can use text or [templates](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/templates/) to display dynamic data from queries.
+
+Grafana provides several optional annotations.
+
+1. Optional: Add a summary.
+
+   Short summary of what happened and why.
+
+2. Optional: Add a description.
+
+   Description of what the alert rule does.
+
+3. Optional: Add a Runbook URL.
+
+   Webpage where you keep your runbook for the alert
+
+4. Optional: Add a custom annotation.
+
+   Add any additional information that could help address the alert.
+
+5. Optional: **Link dashboard and panel**.
+
+   [Link the alert rule to a panel](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/link-alert-rules-to-panels/) to facilitate alert investigation.
+
+6. Click **Save rule**.
+
+'

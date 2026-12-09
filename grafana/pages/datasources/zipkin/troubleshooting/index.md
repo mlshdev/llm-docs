@@ -1,8 +1,8 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/zipkin/troubleshooting/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/zipkin/troubleshooting/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/zipkin/troubleshooting/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/zipkin/troubleshooting/index.md)
 
 # Troubleshoot Zipkin data source issues
 
-This document provides solutions to common issues you may encounter when configuring or using the Zipkin data source, including connection failures, query errors, JSON upload issues, and configuration problems. For configuration instructions, refer to [Configure Zipkin](https://grafana.com/docs/grafana/v13.3/datasources/zipkin/configure/).
+This document provides solutions to common issues you may encounter when configuring or using the Zipkin data source, including connection failures, query errors, JSON upload issues, and configuration problems. For configuration instructions, refer to [Configure Zipkin](https://grafana.com/docs/grafana/v13.4/datasources/zipkin/configure/).
 
 ## Connection errors
 
@@ -208,13 +208,14 @@ These errors relate to using template variables with the Zipkin data source.
 
 **Solutions:**
 
-1. Navigate to the dashboard you want to update and click **Edit**.
-2. Click the **Dashboard options** icon to open the sidebar.
-3. Expand the **Variables** section.
-4. Verify the variable is defined.
-5. Check the variable name matches the syntax used in the query. Variable names are case-sensitive.
-6. Ensure the variable has a value selected or entered.
-7. For text box variables, verify the viewer has entered a value.
+1. Navigate to the dashboard you want to update.
+2. Select **Editing** in the dashboard mode drop-down list.
+3. Click the **Dashboard options** icon to open the sidebar.
+4. Expand the **Variables** section.
+5. Verify the variable is defined.
+6. Check the variable name matches the syntax used in the query. Variable names are case-sensitive.
+7. Ensure the variable has a value selected or entered.
+8. For text box variables, verify the viewer has entered a value.
 
 ## Enable debug logging
 

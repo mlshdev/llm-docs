@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdk/apps/build-app.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/sdk/apps/build-app.mdx)
+> Pinned source for Runpod main: [sdk/apps/build-app.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/sdk/apps/build-app.mdx)
 > Canonical documentation: https://docs.runpod.io/sdk/apps/build-app
 
 # Build an app

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/git-sync/git-sync-setup/set-up-code.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/git-sync/git-sync-setup/set-up-code.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/git-sync/git-sync-setup/set-up-code.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/git-sync/git-sync-setup/set-up-code.md)
 
 # Set up Git Sync as code
 
@@ -6,11 +6,11 @@ You can also configure Git Sync using `gcx`, the Grafana CLI. Since Git Sync con
 
 For more information, refer to the following documents:
 
-- [Repository resource](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/key-concepts#git-sync-repository-resource) and [Connection resource](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/key-concepts#git-sync-repository-resource) overview
-- [Dashboard CRD Format](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/add-resources/dashboards-migrate)
-- [Grafana CLI documentation](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/)
+- [Repository resource](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/key-concepts#git-sync-repository-resource) and [Connection resource](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/key-concepts#git-sync-repository-resource) overview
+- [Dashboard CRD Format](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/add-resources/dashboards-migrate)
+- [Grafana CLI documentation](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/)
 
-To provision resources from a local file system as code instead of a Git repository, refer to [Set up file provisioning as code](https://grafana.com/docs/grafana/v13.3/as-code/provision-resources/file-path-setup#set-up-file-provisioning-as-code).
+To provision resources from a local file system as code instead of a Git repository, refer to [Set up file provisioning as code](https://grafana.com/docs/grafana/v13.4/as-code/provision-resources/file-path-setup#set-up-file-provisioning-as-code).
 
 ## Set up Git Sync as code with the Grafana CLI
 
@@ -27,8 +27,8 @@ To set up Git Sync as code with `gcx`, follow these steps:
 
 Understand the following:
 
-- Git Sync [Usage and performance limitations](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/usage-limits).
-- The [required resources (connection and repository)](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/key-concepts) to use Git Sync.
+- Git Sync [Usage and performance limitations](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/usage-limits).
+- The [required resources (connection and repository)](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/key-concepts) to use Git Sync.
 
 ## Create the connection resource
 
@@ -87,7 +87,7 @@ Replace the placeholders with your values:
 
 ### Create an OAuth App connection resource
 
-If you're connecting Git Sync with an [OAuth App](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-before/#create-an-oauth-app), create a `connection.yaml` file with the client ID and secret of the app, and the fields for your provider:
+If you're connecting Git Sync with an [OAuth App](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-before/#create-an-oauth-app), create a `connection.yaml` file with the client ID and secret of the app, and the fields for your provider:
 
 ```yaml
 apiVersion: provisioning.grafana.app/v0alpha1
@@ -218,7 +218,7 @@ To use an OAuth App connection, set `spec.connection.name` instead of `secure.to
 
 Replace the placeholders with your values:
 
-- *`<YOUR_TARGET>`*: Git Sync supports two sync targets: `folder` (default) creates a folder named after the repository and places synced resources inside it, while `folderless` places synced resources at the top level without creating a wrapper folder. Refer to [Sync targets](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/key-concepts/#sync-targets) for details.
+- *`<YOUR_TARGET>`*: Git Sync supports two sync targets: `folder` (default) creates a folder named after the repository and places synced resources inside it, while `folderless` places synced resources at the top level without creating a wrapper folder. Refer to [Sync targets](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/key-concepts/#sync-targets) for details.
 - *`<REPOSITORY_NAME>`*: Unique identifier for this repository resource.
 - *`<REPOSITORY_TITLE>`*: Human-readable name displayed in Grafana UI.
 - *`<GIT_REPO_URL>`*: GitHub repository URL.
@@ -301,7 +301,7 @@ In the following table, replace `<TYPE>` with the repository type set in `spec.t
 
 ## Push the resources to Grafana
 
-Before pushing any resources, configure `gcx` with your Grafana instance details. Refer to the [Grafana CLI documentation](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/) for setup instructions.
+Before pushing any resources, configure `gcx` with your Grafana instance details. Refer to the [Grafana CLI documentation](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/) for setup instructions.
 
 Next, push the connection (if required) and repository configuration files:
 

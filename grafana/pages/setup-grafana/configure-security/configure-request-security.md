@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/setup-grafana/configure-security/configure-request-security.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/setup-grafana/configure-security/configure-request-security.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/setup-grafana/configure-security/configure-request-security.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/setup-grafana/configure-security/configure-request-security.md)
 
 # Configure request security
 
@@ -8,7 +8,7 @@ This can be used to limit access to internal systems that the server Grafana run
 
 > **Note**
 >
-> Available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.3/introduction/grafana-enterprise/) and to users on select Grafana Cloud account plans. For pricing information, visit our [pricing page](https://grafana.com/pricing/) or contact our sales team.
+> Available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.4/introduction/grafana-enterprise/) and to users on select Grafana Cloud account plans. For pricing information, visit our [pricing page](https://grafana.com/pricing/) or contact our sales team.
 
 > **Note**
 >

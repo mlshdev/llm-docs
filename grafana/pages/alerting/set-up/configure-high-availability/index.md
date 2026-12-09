@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/set-up/configure-high-availability/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/set-up/configure-high-availability/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/set-up/configure-high-availability/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/set-up/configure-high-availability/_index.md)
 
 # Configure high availability
 
@@ -202,7 +202,7 @@ The default value is `200`. This setting applies to both Memberlist and Redis HA
 
 ## Verify your high availability setup
 
-When running multiple Grafana instances, all alert rules are evaluated on every instance by default. This multiple evaluation of alert rules is visible in the [state history](https://grafana.com/docs/grafana/v13.3/alerting/monitor-status/view-alert-state-history/) and provides a straightforward way to verify that your high availability configuration is working correctly.
+When running multiple Grafana instances, all alert rules are evaluated on every instance by default. This multiple evaluation of alert rules is visible in the [state history](https://grafana.com/docs/grafana/v13.4/alerting/monitor-status/view-alert-state-history/) and provides a straightforward way to verify that your high availability configuration is working correctly.
 
 > **Note**
 >
@@ -245,7 +245,7 @@ Note that these alerting high availability metrics are exposed via the `/metrics
         - grafana:3000
 ```
 
-For more information on monitoring alerting metrics, refer to [Alerting meta-monitoring](https://grafana.com/docs/grafana/v13.3/alerting/monitor/). For a demo, see [alerting high availability examples using Docker Compose](https://github.com/grafana/alerting-ha-docker-examples/).
+For more information on monitoring alerting metrics, refer to [Alerting meta-monitoring](https://grafana.com/docs/grafana/v13.4/alerting/monitor/). For a demo, see [alerting high availability examples using Docker Compose](https://github.com/grafana/alerting-ha-docker-examples/).
 
 ## Prevent duplicate notifications
 
@@ -255,4 +255,4 @@ When multiple Grafana instances are running, all alert rules are evaluated on ea
 
 Alertmanagers in HA mode communicate with each other to coordinate notification delivery. However, this setup can sometimes lead to duplicated or out-of-order notifications. By design, HA prioritizes sending duplicate notifications over the risk of missing notifications.
 
-To avoid duplicate notifications, you can configure a shared alertmanager to manage notifications for all Grafana instances. For more information, refer to [add an external alertmanager](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-alertmanager/).
+To avoid duplicate notifications, you can configure a shared alertmanager to manage notifications for all Grafana instances. For more information, refer to [add an external alertmanager](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-alertmanager/).

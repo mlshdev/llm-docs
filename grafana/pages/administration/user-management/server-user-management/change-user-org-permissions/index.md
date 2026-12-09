@@ -1,12 +1,12 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/user-management/server-user-management/change-user-org-permissions/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/user-management/server-user-management/change-user-org-permissions/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/user-management/server-user-management/change-user-org-permissions/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/user-management/server-user-management/change-user-org-permissions/index.md)
 
 # Change a user's organization permissions
 
-Update organization permissions when you want to enhance or restrict a user's access to organization resources. For more information about organization permissions, refer to [Organization roles](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#organization-roles).
+Update organization permissions when you want to enhance or restrict a user's access to organization resources. For more information about organization permissions, refer to [Organization roles](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#organization-roles).
 
 ## Before you begin
 
-- [Add a user to an organization](https://grafana.com/docs/grafana/v13.3/administration/user-management/server-user-management/add-remove-user-to-org/)
+- [Add a user to an organization](https://grafana.com/docs/grafana/v13.4/administration/user-management/server-user-management/add-remove-user-to-org/)
 - Ensure you have Grafana server administrator privileges
 
 **To change a user's organization permissions**:

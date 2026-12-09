@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/troubleshooting/send-panel-to-grafana-support/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/troubleshooting/send-panel-to-grafana-support/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/troubleshooting/send-panel-to-grafana-support/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/troubleshooting/send-panel-to-grafana-support/index.md)
 
 # Send a panel to Grafana Labs support
 
@@ -8,9 +8,9 @@ The panel that you send includes all query response data and all visualizations 
 
 1. Open the dashboard that contains the panel you want to send to Grafana Labs.
 
-2. Hover over any part of the panel to display the actions menu on the top right corner.
+2. Hover over any part of the panel to display the actions tooltip.
 
-3. Click the menu and select **More > Get help**.
+3. Click the **More actions** menu icon and select **More > Get help**.
 
    Grafana opens a standalone support dashboard that contains the data you are sending to Grafana Labs Technical Support.
 

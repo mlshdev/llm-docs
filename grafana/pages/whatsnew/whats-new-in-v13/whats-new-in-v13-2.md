@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/whatsnew/whats-new-in-v13/whats-new-in-v13-2.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/whatsnew/whats-new-in-v13/whats-new-in-v13-2.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/whatsnew/whats-new-in-v13/whats-new-in-v13-2.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/whatsnew/whats-new-in-v13/whats-new-in-v13-2.md)
 
 # What's new in Grafana v13.2
 
@@ -10,4 +10,4 @@ Saved queries are now generally available in Grafana Enterprise and Grafana Clou
 
 View panel mode gains a controls sidebar in public preview, so you can adjust visualization options without edit permissions and fan a busy time series out into one graph per series or label to see which one is actually moving. Query variables get a redesigned editor, OpenSearch adds an index picker to configuration and query editing, and BigQuery and Google Cloud Monitoring can now authenticate with Google Workload Identity Federation in Grafana Cloud instead of a service account key file.
 
-For even more detail about all the changes in this release, refer to the [changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md). For the specific steps we recommend when you upgrade to v13.2, check out our [Upgrade Guide](https://grafana.com/docs/grafana/v13.3/upgrade-guide/upgrade-v13/upgrade-v13.2/).
+For even more detail about all the changes in this release, refer to the [changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md). For the specific steps we recommend when you upgrade to v13.2, check out our [Upgrade Guide](https://grafana.com/docs/grafana/v13.4/upgrade-guide/upgrade-v13/upgrade-v13.2/).

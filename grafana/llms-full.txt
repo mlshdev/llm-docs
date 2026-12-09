@@ -1,10 +1,10 @@
-# Grafana v13.3.2: full documentation
+# Grafana v13.4.0: full documentation
 
 Source repository: https://github.com/grafana/grafana
-Release tag: v13.3.2
-Source commit: b8e90ef2a99c8629339e7233a7a813456d87c075
+Release tag: v13.4.0
+Source commit: 4382f47d9e675888cc1d547a3c6dd559b255a358
 
 This corpus is published as 2 retrieval-sized volumes. Read the volumes in order for the complete corpus.
 
-- [Volume 1](llms-full.001.txt): 648 documents, 8383333 bytes, SHA-256 `43d69a11d3d6d7c2f92af9337c90e807ab445729fcd88cafd0bfe6d09937b69e`.
-- [Volume 2](llms-full.002.txt): 41 documents, 660493 bytes, SHA-256 `41d8c8aa45c83b6f35dd694968ee48cbc17879033321836b0e6b715d55bba7e3`.
+- [Volume 1](llms-full.001.txt): 648 documents, 8382204 bytes, SHA-256 `b92fd73c7462ecb07eccd45002ae6e3dfb444b35d67bbdb1a89808b9be748e68`.
+- [Volume 2](llms-full.002.txt): 53 documents, 1012420 bytes, SHA-256 `6569ce0379a127b0d18e2f4a6cc3bd4209e90f2c050a6b7593496e80f333d041`.

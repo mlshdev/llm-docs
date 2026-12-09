@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/api-legacy/org.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/api-legacy/org.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/api-legacy/org.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/api-legacy/org.md)
 
 # Organization API
 
@@ -8,7 +8,7 @@
 >
 > **This change doesn't disrupt or break your current setup**. Legacy APIs are not being disabled and remain fully accessible and operative, but `/api` routes will no longer be updated.
 >
-> To learn more refer to the [new API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> To learn more refer to the [new API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 The Organization HTTP API is divided in two resources, `/api/org` (current organization)
 and `/api/orgs` (admin organizations). One big difference between these are that
@@ -304,7 +304,7 @@ Content-Type: application/json
 >
 > You can't authenticate to the Admin Organizations HTTP API with service account tokens.
 > Service accounts are limited to an organization and an organization role.
-> They can't be granted [Grafana server administrator permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#grafana-server-administrators).
+> They can't be granted [Grafana server administrator permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#grafana-server-administrators).
 >
 > To use these API endpoints you have to use Basic authentication and the Grafana user must have the Grafana server administrator permission.
 >

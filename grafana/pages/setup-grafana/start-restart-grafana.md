@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/setup-grafana/start-restart-grafana.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/setup-grafana/start-restart-grafana.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/setup-grafana/start-restart-grafana.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/setup-grafana/start-restart-grafana.md)
 
 # Start the Grafana server
 
@@ -6,7 +6,7 @@ This topic includes instructions for starting the Grafana server. For certain co
 
 The following instructions start the `grafana-server` process as the `grafana` user, which was created during the package installation.
 
-If you installed with the APT repository or `.deb` package, then you can start the server using `systemd` or `init.d`. If you installed a binary `.tar.gz` file, then you execute the binary.
+The Debian package includes a `systemd` service. On a system without `systemd`, run `sudo -u grafana grafana server` or configure your own service. If you installed from a `.tar.gz` file, run the binary directly.
 
 ## Linux
 
@@ -220,5 +220,5 @@ To restart Grafana:
 
 After the Grafana server is up and running, consider taking the next steps:
 
-- Refer to [Get Started](https://grafana.com/docs/grafana/v13.3/getting-started/) to learn how to build your first dashboard.
-- Refer to [Configuration](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/) to learn about how you can customize your environment.
+- Refer to [Get Started](https://grafana.com/docs/grafana/v13.4/getting-started/) to learn how to build your first dashboard.
+- Refer to [Configuration](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/) to learn about how you can customize your environment.

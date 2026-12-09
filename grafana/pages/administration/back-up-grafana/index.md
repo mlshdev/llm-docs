@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/back-up-grafana/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/back-up-grafana/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/back-up-grafana/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/back-up-grafana/index.md)
 
 # Back up Grafana
 
@@ -13,7 +13,7 @@ The Grafana configuration files are located in the following directories:
 - Default configuration: `$WORKING_DIR/defaults.ini` (Don't change this file)
 - Custom configuration: `$WORKING_DIR/custom.ini`
 
-For more information on where to find configuration files, refer to [Configuration file location](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#configuration-file-location).
+For more information on where to find configuration files, refer to [Configuration file location](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#configuration-file-location).
 
 > **Note**
 >

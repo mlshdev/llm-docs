@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/ai-tools/grafana-assistant/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/ai-tools/grafana-assistant/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/ai-tools/grafana-assistant/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/ai-tools/grafana-assistant/_index.md)
 
 # Grafana Assistant
 
@@ -22,6 +22,6 @@ The following is required:
 
 ## Use Assistant on-prem
 
-- To set up Assistant on-prem refer to [Connect to your deployment](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-assistant/self-managed#connect-your-deployment) in the main Assistant documentation.
-- For a list of available features, refer to [Review available features](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-assistant/self-managed#review-available-features).
+- To set up Assistant on-prem refer to [Connect to your deployment](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-assistant/self-managed#connect-your-deployment) in the main Assistant documentation.
+- For a list of available features, refer to [Review available features](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-assistant/self-managed#review-available-features).
 - For management options and pricing, refer to [Manage access and usage information](https://grafana.com/docs/grafana-cloud/machine-learning/assistant/on-premise/#manage-access-and-usage).

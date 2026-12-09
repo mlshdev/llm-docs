@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/plugin-management/plugin-sign.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/plugin-management/plugin-sign.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/plugin-management/plugin-sign.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/plugin-management/plugin-sign.md)
 
 # Plugin signatures
 
@@ -44,7 +44,7 @@ All plugins are signed under a *signature level*. The signature level determines
 >
 > Unsigned plugins are not supported in Grafana Cloud.
 
-We strongly recommend that you don't run unsigned plugins in your Grafana instance. However, if you're aware of the risks and you still want to load an unsigned plugin, refer to [Configuration](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#allow_loading_unsigned_plugins).
+We strongly recommend that you don't run unsigned plugins in your Grafana instance. However, if you're aware of the risks and you still want to load an unsigned plugin, refer to [Configuration](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#allow_loading_unsigned_plugins).
 
 If you've allowed loading of an unsigned plugin, then Grafana writes a warning message to the server log:
 

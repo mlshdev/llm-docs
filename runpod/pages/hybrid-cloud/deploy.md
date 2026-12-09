@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [hybrid-cloud/deploy.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/hybrid-cloud/deploy.mdx)
+> Pinned source for Runpod main: [hybrid-cloud/deploy.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/hybrid-cloud/deploy.mdx)
 > Canonical documentation: https://docs.runpod.io/hybrid-cloud/deploy
 
 # Deploy Pods on your private compute

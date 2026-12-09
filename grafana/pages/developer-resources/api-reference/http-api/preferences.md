@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/preferences.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/preferences.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/preferences.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/preferences.md)
 
 # Preferences HTTP API
 
@@ -6,9 +6,9 @@
 >
 > Available in Grafana 13.2 and later.
 >
-> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 >
-> The legacy [Preferences API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/api-legacy/preferences/) is still available, and removal will be announced well in advance to avoid disruptions. Refer to [Migrate from the legacy Preferences API](#migrate-from-the-legacy-preferences-api) to learn more about how both APIs match, and how to migrate.
+> The legacy [Preferences API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/preferences/) is still available, and removal will be announced well in advance to avoid disruptions. Refer to [Migrate from the legacy Preferences API](#migrate-from-the-legacy-preferences-api) to learn more about how both APIs match, and how to migrate.
 >
 > **This document may not contain the latest version of the API. For the most up-to-date list of available endpoints, refer to [preferences.grafana.app/v1](https://play.grafana.org/swagger?api=preferences.grafana.app-v1) in Swagger.**
 
@@ -16,7 +16,7 @@ Use this API to read and change user, team, and organization preferences, such a
 
 ## Requirements
 
-Access depends on who owns the preferences, not on role-based access control actions. You can read and change your own preferences. Team members can read team preferences, and users who can edit the team can change them. Every user in the organization can read organization preferences, and users with the Admin role can change them. Organization administrators can't read or change the preferences of other users. For more information, refer to [Organization preferences](https://grafana.com/docs/grafana/v13.3/administration/organization-preferences/).
+Access depends on who owns the preferences, not on role-based access control actions. You can read and change your own preferences. Team members can read team preferences, and users who can edit the team can change them. Every user in the organization can read organization preferences, and users with the Admin role can change them. Organization administrators can't read or change the preferences of other users. For more information, refer to [Organization preferences](https://grafana.com/docs/grafana/v13.4/administration/organization-preferences/).
 
 ## Endpoints
 
@@ -24,7 +24,7 @@ The following table lists the main endpoints. The Swagger documentation also inc
 
 **Base path:** `/apis/preferences.grafana.app/v1/namespaces/{namespace}/`
 
-Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 | Method | Summary                                           | Path                 |
 | ------ | ------------------------------------------------- | -------------------- |
@@ -78,7 +78,7 @@ Returns the preferences that apply to you, after combining your user, team, and 
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Required permissions**: None. The response only includes the preferences that apply to you.
 
@@ -130,7 +130,7 @@ Returns the preferences objects that apply to you: your user preferences, the pr
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Query parameters**:
 
@@ -203,7 +203,7 @@ Returns the preferences object with the given name.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: `user-{user_uid}`, `team-{team_uid}`, or `namespace`.
 
 **Required permissions**: Read access for the owner. Refer to [Requirements](#requirements).
@@ -250,7 +250,7 @@ Creates the preferences for a user, a team, or the organization. You can also us
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Required permissions**: Only access-policy tokens with explicit permissions can create preferences with `POST`. User and service account requests return `403`. Use [Update preferences](#update-preferences) or [Patch preferences](#patch-preferences) instead.
 
@@ -312,7 +312,7 @@ Replaces the preferences with the given name. If no preferences exist for the ow
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: `user-{user_uid}`, `team-{team_uid}`, or `namespace`.
 
 **Required permissions**: Write access for the owner. Refer to [Requirements](#requirements).
@@ -360,7 +360,7 @@ Updates one or more preferences without changing the others. If no preferences e
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: `user-{user_uid}`, `team-{team_uid}`, or `namespace`.
 
 **Required permissions**: Write access for the owner. Refer to [Requirements](#requirements).
@@ -394,7 +394,7 @@ Deletes the preferences with the given name. After that, every field falls back 
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: `user-{user_uid}`, `team-{team_uid}`, or `namespace`.
 
 **Required permissions**: Write access for the owner. Refer to [Requirements](#requirements).
@@ -447,7 +447,7 @@ The legacy API has separate endpoints for the current user, the current organiza
 
 When you migrate, consider the following differences:
 
-- **Team preferences:** The legacy [team preferences endpoints](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/api-legacy/team/) use the numeric team ID. The new API uses the team UID.
+- **Team preferences:** The legacy [team preferences endpoints](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/team/) use the numeric team ID. The new API uses the team UID.
 - **Home dashboard:** `homeDashboardId` isn't available. Use `homeDashboardUID`.
 - **Effective preferences:** The legacy API has no equivalent of [Get merged preferences](#get-merged-preferences).
 - **Responses:** Updates return the saved preferences object instead of a `{"message":"Preferences updated"}` message.

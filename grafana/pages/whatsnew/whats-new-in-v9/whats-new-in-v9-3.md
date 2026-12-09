@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/whatsnew/whats-new-in-v9/whats-new-in-v9-3.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/whatsnew/whats-new-in-v9/whats-new-in-v9-3.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/whatsnew/whats-new-in-v9/whats-new-in-v9-3.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/whatsnew/whats-new-in-v9/whats-new-in-v9-3.md)
 
 # What's new in Grafana v9.3
 
@@ -30,7 +30,7 @@ We have added four new languages to Grafana: Spanish, French, German, and Simpli
 
 With millions of users across the globe, Grafana has a global footprint. In order to make it accessible to a wider audience, we have taken the first steps in localizing key workflows. You can now set Grafana’s language for the navigation, viewing dashboards, and some settings. This will cover the main activities a Viewer performs within Grafana.
 
-Read more about configuring the [default language for your organization](https://grafana.com/docs/grafana/v13.3/administration/organization-preferences/) and [updating your profile](https://grafana.com/docs/grafana/v13.3/administration/user-management/user-preferences/) in our documentation.
+Read more about configuring the [default language for your organization](https://grafana.com/docs/grafana/v13.4/administration/organization-preferences/) and [updating your profile](https://grafana.com/docs/grafana/v13.4/administration/user-management/user-preferences/) in our documentation.
 
 ![](https://grafana.com/static/img/docs/internationalization/internationalization-9-3.png)
 
@@ -40,7 +40,7 @@ Read more about configuring the [default language for your organization](https:/
 
 Generally available in all editions of Grafana
 
-We have added a new alpha layer type in Geomap called photo layer. This layer enables you to render a photo at each data point. To learn more about the photo layer and the geomap panel, refer to [Photos layer](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/geomap/#photos-layer-alpha).
+We have added a new alpha layer type in Geomap called photo layer. This layer enables you to render a photo at each data point. To learn more about the photo layer and the geomap panel, refer to [Photos layer](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/geomap/#photos-layer-alpha).
 
 ![](https://grafana.com/static/img/docs/geomap-panel/geomap-photos-9-3-0.png)
 
@@ -52,7 +52,7 @@ Available in **beta** in all editions of Grafana
 
 Canvas is a new panel that combines the power of Grafana with the flexibility of custom elements. Canvas visualizations are extensible form-built panels that allow you to explicitly place elements within static and dynamic layouts. This empowers you to design custom visualizations and overlay data in ways that aren’t possible with standard Grafana panels, all within Grafana’s UI. If you’ve used popular UI and web design tools, then designing Canvas panels will feel very familiar.
 
-In Grafana v9.3, we have added icon value mapping support to the Canvas panel. This enables you to dynamically set which icon to display based on your data. To learn more about the Canvas panel, refer to [Canvas](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/canvas/).
+In Grafana v9.3, we have added icon value mapping support to the Canvas panel. This enables you to dynamically set which icon to display based on your data. To learn more about the Canvas panel, refer to [Canvas](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/canvas/).
 
 [Canvas panel icon value mapping support](https://grafana.com/static/img/docs/canvas-panel/canvas-icon-value-mapping-support-9-3-0.mp4)
 
@@ -74,9 +74,9 @@ Available in **experimental** in Grafana Open Source, Enterprise, and Cloud Adva
 
 Annotations are now supported in public dashboards, with the exception of query annotations. They are turned off by default, but can be turned on in your public dashboard settings.
 
-Note that because Public Dashboards is an experimental feature, you need to enable it in Grafana using the `publicDashboards` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#feature_toggles), or open a support ticket requesting public dashboards if you are a Cloud Advanced customer.
+Note that because Public Dashboards is an experimental feature, you need to enable it in Grafana using the `publicDashboards` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#feature_toggles), or open a support ticket requesting public dashboards if you are a Cloud Advanced customer.
 
-To learn more about public dashboards, refer to [Public dashboards](https://grafana.com/docs/grafana/v13.3/dashboards/share-dashboards-panels/shared-dashboards/).
+To learn more about public dashboards, refer to [Public dashboards](https://grafana.com/docs/grafana/v13.4/dashboards/share-dashboards-panels/shared-dashboards/).
 
 ## New transformation: Partition by values
 
@@ -124,7 +124,7 @@ Generally available in Grafana Enterprise, Cloud Pro, and Cloud Advanced.
 
 Because dashboards appear on a screen and reports are PDFs, it can be challenging to render data just the way you want to. Sometimes the report doesn't show enough columns in a table, or the titles appear too small. Now you can adjust the scale of your report to zoom in and make each text field and panel larger or zoom out to show more data.
 
-The zoom feature is located in the **Format Report** section of your reporting configuration. To learn more about reporting, refer to [Create and manage reports](https://grafana.com/docs/grafana/v13.3/dashboards/create-reports/).
+The zoom feature is located in the **Format Report** section of your reporting configuration. To learn more about reporting, refer to [Create and manage reports](https://grafana.com/docs/grafana/v13.4/dashboards/create-reports/).
 
 ![](https://grafana.com/static/img/docs/enterprise/reports/report-zoom.png)
 
@@ -142,7 +142,7 @@ As part of our efforts to improve the security of Grafana, we are introducing a 
 
 Because this feature introduces a breaking change, it is behind the `accessTokenExpirationCheck` feature toggle and is disabled by default. Enabling this functionality without configuring refresh tokens for the specific OAuth provider will sign users out after their access token has expired, and they would need to sign in again every time.
 
-Complete documentation on how to configure obtaining a refresh token can be found on the [authentication configuration page](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/), in the instructions for your Oauth identity provider.
+Complete documentation on how to configure obtaining a refresh token can be found on the [authentication configuration page](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/), in the instructions for your Oauth identity provider.
 
 ### Resolve user conflicts in Grafana's CLI
 
@@ -172,7 +172,7 @@ If you use an LDAP directory to authenticate to Grafana but prefer to assign org
 or via API, you can now skip user organization role synchronization with your LDAP
 directory.
 
-Use the `skip_org_role_sync` [LDAP authentication configuration option](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/ldap/#disable-org-role-synchronization)
+Use the `skip_org_role_sync` [LDAP authentication configuration option](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/ldap/#disable-org-role-synchronization)
 when configuring LDAP authentication to prevent the synchronization between your LDAP groups and organization roles
 and make user roles editable manually.
 
@@ -183,7 +183,7 @@ Generally available in all editions of Grafana
 If you use Azure AD OAuth2 authentication and use `SecurityEnabled` groups that you don't want Azure to embed in the
 authentication token, you can configure Grafana to use Microsoft's Graph API instead.
 
-Use the [`force_use_graph_api` configuration option](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/azuread/#force-fetching-groups-from-microsoft-graph-api)
+Use the [`force_use_graph_api` configuration option](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/azuread/#force-fetching-groups-from-microsoft-graph-api)
 when configuring Azure AD authentication to force Grafana to fetch groups using Graph API.
 
 ### RBAC: List token's permissions
@@ -191,22 +191,22 @@ when configuring Azure AD authentication to force Grafana to fetch groups using 
 Generally available in Grafana Enterprise and Cloud Advanced
 
 We added a new endpoint to help users diagnose permissions-related issues with user and token authorization.
-[This endpoint](https://grafana.com/docs/grafana/v13.3/developers/http_api/access_control/#list-your-permissions) allows users to get the
+[This endpoint](https://grafana.com/docs/grafana/v13.4/developers/http_api/access_control/#list-your-permissions) allows users to get the
 full list of RBAC permissions associated with their token.
 
-For more details, refer to [Debug the permissions of a service account token](https://grafana.com/docs/grafana/v13.3/administration/service-accounts/#debug-the-permissions-of-a-service-account-token).
+For more details, refer to [Debug the permissions of a service account token](https://grafana.com/docs/grafana/v13.4/administration/service-accounts/#debug-the-permissions-of-a-service-account-token).
 
 ### RBAC with Terraform: Extended support for provisioning permissions
 
 Generally available in Grafana Enterprise and Cloud Advanced
 
-All Grafana users can now use the latest release of [Terraform's Grafana provider](https://registry.terraform.io/providers/grafana/grafana/latest/docs) (version 1.31.1+) to provision [user and team access to service accounts](https://grafana.com/docs/grafana/v13.3/administration/service-accounts/#manage-users-and-teams-permissions-for-a-service-account-in-grafana).
+All Grafana users can now use the latest release of [Terraform's Grafana provider](https://registry.terraform.io/providers/grafana/grafana/latest/docs) (version 1.31.1+) to provision [user and team access to service accounts](https://grafana.com/docs/grafana/v13.4/administration/service-accounts/#manage-users-and-teams-permissions-for-a-service-account-in-grafana).
 
 This allows full management of service accounts through Terraform - from creating a service account and allowing users to access it to assigning roles to the service account and generating service account tokens.
 
-Grafana Enterprise and Cloud Pro and Advanced users can now provision [access to data sources](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/#data-source-permissions) for Grafana's `Viewer`, `Editor`, and `Admin` basic roles, as well as assign `Edit` permission.
+Grafana Enterprise and Cloud Pro and Advanced users can now provision [access to data sources](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/#data-source-permissions) for Grafana's `Viewer`, `Editor`, and `Admin` basic roles, as well as assign `Edit` permission.
 
-We have also added [documentation on provisioning RBAC roles and role assignments](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/rbac-terraform-provisioning/) to guide our Grafana Enterprise and Cloud Pro and Advanced users through this process.
+We have also added [documentation on provisioning RBAC roles and role assignments](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/rbac-terraform-provisioning/) to guide our Grafana Enterprise and Cloud Pro and Advanced users through this process.
 
 Finally, we have fixed several access control related bugs to ensure a smoother provisioning experience.
 

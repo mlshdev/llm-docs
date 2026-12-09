@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-1.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-1.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-1.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-1.md)
 
 # What’s new in Grafana v11.1
 
@@ -6,7 +6,7 @@ Welcome to Grafana 11.1! This release contains some minor improvements following
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=gjQX9-7Hsfs)
 
-For even more detail about all the changes in this release, refer to the [changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md). For the specific steps we recommend when you upgrade to v11.1, check out our [Upgrade Guide](https://grafana.com/docs/grafana/v13.3/upgrade-guide/upgrade-v11/upgrade-v11.1/).
+For even more detail about all the changes in this release, refer to the [changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md). For the specific steps we recommend when you upgrade to v11.1, check out our [Upgrade Guide](https://grafana.com/docs/grafana/v13.4/upgrade-guide/upgrade-v11/upgrade-v11.1/).
 
 ## Dashboards and visualizations
 
@@ -20,7 +20,7 @@ We’ve made a number of small improvements to the data visualization experience
 
 A longstanding feature request for the table visualization is to allow wrapping of text within cells. In Grafana 11.1 we've added this capability! By default, the column with the longest text is selected for wrapping. You can also configure wrapping manually using field overrides.
 
-Learn more about the table panel in our [table panel documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/table/).
+Learn more about the table panel in our [table panel documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/table/).
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=wBLxYp2BLAU)
 
@@ -32,7 +32,7 @@ Learn more about the table panel in our [table panel documentation](https://graf
 
 *Generally available in all editions of Grafana*
 
-Sometimes less is more! The **Standard** behavior for percent change in the [stat visualization](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/stat/#show-percent-change) is to color positive percent changes green and negative percent changes red. Depending on your use case however, you may want to customize how percent change color is set. We've added the options to have percent change color mode **Inverted** (with positive red and negative green) or match the **Same as value**.
+Sometimes less is more! The **Standard** behavior for percent change in the [stat visualization](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/stat/#show-percent-change) is to color positive percent changes green and negative percent changes red. Depending on your use case however, you may want to customize how percent change color is set. We've added the options to have percent change color mode **Inverted** (with positive red and negative green) or match the **Same as value**.
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=LrkR6_hcqPc)
 
@@ -46,9 +46,9 @@ XY charts provide a way to visualize arbitrary x and y values in a graph so that
 
 ![An xy chart showing height weight distribution](https://grafana.com/media/docs/grafana/panels-visualizations/screenshot-xy-charts-v11.0.png)
 
-Over the past several months we’ve introduced multiple enhancements to the visualizations like auto mode, which now handles most scenarios that previously required manual configuration. Additionally, we've added better control over point styling and further improved performance. We’re excited to include XY chart as a first class citizen in the core Grafana visualization library. To learn more about the panel, refer to [the documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/xy-chart/).
+Over the past several months we’ve introduced multiple enhancements to the visualizations like auto mode, which now handles most scenarios that previously required manual configuration. Additionally, we've added better control over point styling and further improved performance. We’re excited to include XY chart as a first class citizen in the core Grafana visualization library. To learn more about the panel, refer to [the documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/xy-chart/).
 
-To use the new XY chart visualization, you must first enable the `autoMigrateXYChartPanel` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/).
+To use the new XY chart visualization, you must first enable the `autoMigrateXYChartPanel` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/).
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=3d3Lx-Jz_kM)
 
@@ -66,7 +66,7 @@ The new settings page provides you with a holistic view of where Grafana-managed
 
 ![Alert settings page](https://grafana.com/media/docs/alerting/alert-settings.png)
 
-Learn more in the [Alertmanager configuration documentation](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-alertmanager/).
+Learn more in the [Alertmanager configuration documentation](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-alertmanager/).
 
 ### Alerting template selector
 
@@ -76,7 +76,7 @@ Enables you to easily choose which templates you want to use in your alert notif
 
 Select from existing templates or enter a custom one for your specific needs. You can switch between the two tabs to access the list of available templates and copy them across to the customized version.
 
-Learn more in the [documentation](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/manage-contact-points/).
+Learn more in the [documentation](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/manage-contact-points/).
 
 ### Add OAuth2 to HTTP settings for vanilla Alertmanager / Mimir
 
@@ -92,7 +92,7 @@ Note that OAuth2 is not yet implemented for the Grafana built-in Alertmanager.
 
 Pause and resume alert rule evaluation directly from the Alert rules list and details view. This helps Improve visibility of when alert rules have been paused by displaying “Paused” as the alert rule state.
 
-Learn more in the [alert rules documentation](https://grafana.com/docs/grafana/v13.3/alerting/manage-notifications/view-alert-rules/).
+Learn more in the [alert rules documentation](https://grafana.com/docs/grafana/v13.4/alerting/manage-notifications/view-alert-rules/).
 
 ### Removes requirement of datasources:query permission for reading rules
 
@@ -140,7 +140,7 @@ The GeoMap panel can now be used with a keyboard! Focus the map area, move aroun
 
 ### Panel shortcut keyboard support
 
-We have [panel shortcuts](https://grafana.com/docs/grafana/v13.3/dashboards/use-dashboards/#keyboard-shortcuts), which previously only worked on whichever panel you hovered over. It now also takes into account the keyboard focus.
+We have [panel shortcuts](https://grafana.com/docs/grafana/v13.4/dashboards/use-dashboards/#keyboard-shortcuts), which previously only worked on whichever panel you hovered over. It now also takes into account the keyboard focus.
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=Tc0pTXtCsKQ)
 

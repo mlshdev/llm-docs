@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/roles-and-permissions/access-control/plugin-role-definitions/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/roles-and-permissions/access-control/plugin-role-definitions/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/roles-and-permissions/access-control/plugin-role-definitions/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/roles-and-permissions/access-control/plugin-role-definitions/index.md)
 
 # Grafana Cloud app plugin role definitions
 
@@ -8,7 +8,7 @@
 
 This page lists the RBAC roles available for Grafana Cloud app plugins. Plugin roles control access to specific plugin features and can be assigned to users, teams, or basic roles.
 
-For general information about how RBAC works with app plugins, refer to [RBAC for app plugins](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/rbac-for-app-plugins/).
+For general information about how RBAC works with app plugins, refer to [RBAC for app plugins](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/rbac-for-app-plugins/).
 
 > **Note**
 >
@@ -38,11 +38,11 @@ When you assign a user a basic organization role (Viewer, Editor, or Admin), the
 | **Kubernetes Monitoring**        | Read all                                | Read all                                                    | Admin access                                  |
 | **Labels**                       | Read labels                             | + Create, edit, delete labels                               | + Full write access                           |
 | **Machine Learning**             | Read forecasting, outliers, sift        | + Write forecasting, outliers, sift                         | + Full write access                           |
-| **OnCall**                       | Read all                                | + Write alert groups, schedules, maintenance, user settings | + Write integrations, escalation chains, etc. |
 | **Private Data Connect**         | —                                       | —                                                           | Full access                                   |
 | **Session Replay**               | View session recordings                 | View session recordings                                     | View session recordings                       |
 | **SLO**                          | Read SLOs                               | Create, edit, delete SLOs                                   | + Modify org preferences                      |
 | **Synthetic Monitoring**         | Read checks, probes, alerts, thresholds | + Create, edit, delete checks, probes, alerts, thresholds   | + Manage access tokens                        |
+| **Workflows**                    | Read workflows                          | Create, edit, delete workflows                              | Create, edit, delete workflows                |
 
 > **Note**
 >
@@ -375,6 +375,19 @@ Plugin ID: `grafana-synthetic-monitoring-app`
 | `plugins:grafana-synthetic-monitoring-app:thresholds-writer`    | Read and edit thresholds        |
 | `plugins:grafana-synthetic-monitoring-app:access-tokens-writer` | Create and delete access tokens |
 
+## Workflows plugin
+
+> **Public preview**
+>
+> Grafana Workflows is in public preview.
+
+Plugin ID: `grafana-workflows-app`
+
+| Plugin role                                      | Description                            |
+| ------------------------------------------------ | -------------------------------------- |
+| `plugins:grafana-workflows-app:workflows-reader` | Read workflow definitions              |
+| `plugins:grafana-workflows-app:workflows-writer` | Create and manage workflow definitions |
+
 ## Role assignment
 
 Plugin roles can be assigned to:
@@ -388,7 +401,7 @@ To assign roles, use:
 - **UI**: Administration > Users/Teams > Select user/team > Roles tab
 - **API**: `PUT /api/access-control/users/{userId}/roles` or `PUT /api/access-control/teams/{teamId}/roles`
 
-For more information about managing RBAC roles, refer to [Manage RBAC roles](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/manage-rbac-roles/).
+For more information about managing RBAC roles, refer to [Manage RBAC roles](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/manage-rbac-roles/).
 
 ## Query plugin roles
 
@@ -402,7 +415,7 @@ curl -s -H "Authorization: Bearer YOUR_SERVICE_ACCOUNT_TOKEN" \
 
 ## Related documentation
 
-- [RBAC for app plugins](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/rbac-for-app-plugins/): Overview of how RBAC works with app plugins
-- [Folder access control](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/folder-access-control/): How folders interact with plugin roles
-- [RBAC fixed role definitions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/rbac-fixed-basic-role-definitions/): Fixed roles for Grafana features
-- [Manage RBAC roles](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/manage-rbac-roles/): How to manage role assignments
+- [RBAC for app plugins](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/rbac-for-app-plugins/): Overview of how RBAC works with app plugins
+- [Folder access control](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/folder-access-control/): How folders interact with plugin roles
+- [RBAC fixed role definitions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/rbac-fixed-basic-role-definitions/): Fixed roles for Grafana features
+- [Manage RBAC roles](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/manage-rbac-roles/): How to manage role assignments

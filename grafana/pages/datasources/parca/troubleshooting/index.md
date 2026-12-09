@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/parca/troubleshooting/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/parca/troubleshooting/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/parca/troubleshooting/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/parca/troubleshooting/index.md)
 
 # Troubleshoot Parca data source issues
 
@@ -6,11 +6,11 @@
 >
 > This plugin is deprecated and will only receive critical security updates. Support will end on January 2, 2027.
 
-This page provides solutions to common issues you might encounter when installing, configuring, or using the Parca data source. For installation and configuration instructions, refer to [Configure the Parca data source](https://grafana.com/docs/grafana/v13.3/datasources/parca/configure/).
+This page provides solutions to common issues you might encounter when installing, configuring, or using the Parca data source. For installation and configuration instructions, refer to [Configure the Parca data source](https://grafana.com/docs/grafana/v13.4/datasources/parca/configure/).
 
 ## Installation issues
 
-These errors occur when Grafana can't load the manually installed Parca data source. Because Grafana doesn't bundle it, you build and install it yourself. Refer to [Install the data source](https://grafana.com/docs/grafana/v13.3/datasources/parca/configure/#install-the-data-source).
+These errors occur when Grafana can't load the manually installed Parca data source. Because Grafana doesn't bundle it, you build and install it yourself. Refer to [Install the data source](https://grafana.com/docs/grafana/v13.4/datasources/parca/configure/#install-the-data-source).
 
 ### Parca doesn't appear in the data source list
 
@@ -24,7 +24,7 @@ These errors occur when Grafana can't load the manually installed Parca data sou
 | Cause                       | Solution                                                                                                                                                                                                               |
 | --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Data source isn't installed | Build and install the Parca data source. Grafana 13.2 and later don't bundle it.                                                                                                                                       |
-| Wrong plugin directory      | Confirm the files are in a `parca` directory inside the configured plugin path. Refer to the `plugins` option in [Configure Grafana](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#plugins). |
+| Wrong plugin directory      | Confirm the files are in a `parca` directory inside the configured plugin path. Refer to the `plugins` option in [Configure Grafana](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#plugins). |
 | `plugin.json` missing       | Verify the `parca` directory contains `plugin.json` at its top level. Copy the *contents* of `dist/`, not the `dist` directory itself.                                                                                 |
 | Unsigned plugin blocked     | Add `allow_loading_unsigned_plugins = parca` to the `[plugins]` section of your Grafana configuration file and restart Grafana.                                                                                        |
 | Grafana wasn't restarted    | Restart Grafana. It discovers plugins only at startup.                                                                                                                                                                 |
@@ -128,7 +128,7 @@ These errors occur when running queries against the Parca data source.
 | No profile type selected        | Select a profile type from the drop-down menu. This field is required -- queries silently return empty data without it.                                                                                                     |
 | Time range doesn't contain data | Expand the dashboard time range or verify that profiling data exists for the selected period.                                                                                                                               |
 | Label selector too restrictive  | Remove or broaden label filters to verify that matching profiles exist.                                                                                                                                                     |
-| Label selector syntax error     | Verify the label selector uses valid syntax (for example, `{job="my-service"}`). Refer to the [query editor documentation](https://grafana.com/docs/grafana/v13.3/datasources/parca/query-editor/) for supported operators. |
+| Label selector syntax error     | Verify the label selector uses valid syntax (for example, `{job="my-service"}`). Refer to the [query editor documentation](https://grafana.com/docs/grafana/v13.4/datasources/parca/query-editor/) for supported operators. |
 | Parca isn't scraping targets    | Check your Parca configuration to verify that targets are being scraped and profiles collected.                                                                                                                             |
 
 ## Query editor issues
@@ -159,7 +159,7 @@ These issues relate to the query editor interface.
 
 **Solution:**
 
-This is expected behavior. The **Both** query type is only available in [Explore](https://grafana.com/docs/grafana/v13.3/explore/). Dashboard panels support only one visualization type, so Grafana limits the options to **Metric** or **Profile**. If a query set to **Both** in Explore is used in a dashboard, Grafana automatically changes it to **Profile**.
+This is expected behavior. The **Both** query type is only available in [Explore](https://grafana.com/docs/grafana/v13.4/explore/). Dashboard panels support only one visualization type, so Grafana limits the options to **Metric** or **Profile**. If a query set to **Both** in Explore is used in a dashboard, Grafana automatically changes it to **Profile**.
 
 ### Autocomplete suggestions don't appear
 
@@ -203,7 +203,7 @@ These issues relate to using template variables with the Parca data source.
 
 **Solution:**
 
-Parca doesn't support query-type variables. You can't use the Parca data source to dynamically populate variable drop-downs. Use **Custom** variables with manually defined values, **Text box** variables for free-form input, or a different data source for query-type variables. Refer to [Parca template variables](https://grafana.com/docs/grafana/v13.3/datasources/parca/template-variables/) for supported variable types and examples.
+Parca doesn't support query-type variables. You can't use the Parca data source to dynamically populate variable drop-downs. Use **Custom** variables with manually defined values, **Text box** variables for free-form input, or a different data source for query-type variables. Refer to [Parca template variables](https://grafana.com/docs/grafana/v13.4/datasources/parca/template-variables/) for supported variable types and examples.
 
 ## Enable debug logging
 

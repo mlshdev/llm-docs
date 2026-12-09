@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/organization-preferences/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/organization-preferences/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/organization-preferences/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/organization-preferences/index.md)
 
 # Organization preferences
 
@@ -6,9 +6,9 @@ Grafana preferences are basic settings. They control the Grafana UI theme, home 
 
 Preferences are sometimes confusing because they can be set at four different levels, listed from highest level to lowest:
 
-- **Server -** Affects all users on the Grafana server. Set by a [Grafana server admin](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#grafana-server-administrators).
-- **Organization -** Affects all users in an organization. Set by an [Organization admin](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#organization-roles).
-- **Team -** Affects all users assigned to a team. Set by an Organization Admin or Team Admin. To learn more about these roles, refer to [Teams and permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#teams-and-permissions).
+- **Server -** Affects all users on the Grafana server. Set by a [Grafana server admin](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#grafana-server-administrators).
+- **Organization -** Affects all users in an organization. Set by an [Organization admin](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#organization-roles).
+- **Team -** Affects all users assigned to a team. Set by an Organization Admin or Team Admin. To learn more about these roles, refer to [Teams and permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#teams-and-permissions).
 - **User account -** Affects the individual user. Set by the user on their own account.
 
 The lowest level always takes precedence. For example, if a user sets their theme to **Light**, then their visualization of Grafana displays the light theme. Nothing at any higher level can override that.
@@ -19,7 +19,7 @@ If the user is aware of the change and intended it, then that's great! But if th
 
 In Grafana, you can change your names and emails associated with groups or accounts in the Settings or Preferences. This topic provides instructions for each task.
 
-Some tasks require certain permissions. For more information about roles, refer to [Roles and permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/).
+Some tasks require certain permissions. For more information about roles, refer to [Roles and permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/).
 
 ### Change organization name
 
@@ -61,13 +61,13 @@ To change the team name or email, follow these steps:
 
 ### Change user name or email
 
-To learn how to edit your user information, refer to [Edit your profile](https://grafana.com/docs/grafana/v13.3/administration/user-management/user-preferences/#edit-your-profile).
+To learn how to edit your user information, refer to [Edit your profile](https://grafana.com/docs/grafana/v13.4/administration/user-management/user-preferences/#edit-your-profile).
 
 ## Change Grafana UI theme
 
 In Grafana, you can modify the UI theme configured in the Settings or Preferences. Set the UI theme for the server, an organization, a team, or your personal user account using the instructions in this topic.
 
-Some tasks require certain permissions. For more information about roles, refer to [Roles and permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/).
+Some tasks require certain permissions. For more information about roles, refer to [Roles and permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/).
 
 ### Theme options
 
@@ -97,9 +97,9 @@ This opens the **Change theme** drawer, where you can view all themes.
 
 ### Change server UI theme
 
-As a Grafana server administrator, you can change the default Grafana UI theme for all users who are on the server by setting the [default\_theme](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#default_theme) option in the Grafana configuration file.
+As a Grafana server administrator, you can change the default Grafana UI theme for all users who are on the server by setting the [default\_theme](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#default_theme) option in the Grafana configuration file.
 
-To see what the current settings are, refer to [View server settings](https://grafana.com/docs/grafana/v13.3/administration/stats-and-license/#view-server-settings).
+To see what the current settings are, refer to [View server settings](https://grafana.com/docs/grafana/v13.4/administration/stats-and-license/#view-server-settings).
 
 ### Change organization UI theme
 
@@ -133,11 +133,11 @@ You can change the UI theme for your user account. This setting overrides UI the
 
 By default, Grafana uses the timezone in your web browser. However, you can override this setting at the server, organization, team, or individual user level. This topic provides instructions for each task.
 
-Some tasks require certain permissions. For more information about roles, refer to [Roles and permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/).
+Some tasks require certain permissions. For more information about roles, refer to [Roles and permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/).
 
 ### Set server timezone
 
-Grafana server administrators can choose a default timezone for all users on the server by setting the [default\_timezone](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#default_timezone) option in the Grafana configuration file.
+Grafana server administrators can choose a default timezone for all users on the server by setting the [default\_timezone](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#default_timezone) option in the Grafana configuration file.
 
 ### Set organization timezone
 
@@ -167,15 +167,42 @@ You can change the timezone for your user account. This setting overrides timezo
 2. Click to select an option in the **Timezone** list. **Default** is either the browser local timezone or the timezone selected at a higher level.
 3. Click **Save**.
 
-## Change the default home dashboard
+## Change the default home page
 
-The home dashboard you set is the one all users will see by default when they log in. Click the Grafana icon or **Home** in the breadcrumb to return to it. You can set the home dashboard for the server, an organization, a team, or your personal user account. This topic provides instructions for each task.
+When you sign in to Grafana, you see the Grafana home page. Click the Grafana icon or **Home** in the breadcrumb to return to it. You can replace it with a dashboard for the server, an organization, a team, or your personal user account. This topic explains how Grafana picks the home page and provides instructions for each task.
 
-Some tasks require certain permissions. For more information about roles, refer to [Roles and permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/).
+Some tasks require certain permissions. For more information about roles, refer to [Roles and permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/).
 
-### Set the home dashboard for the server
+### How Grafana picks the home page
 
-Users with the Grafana Server Admin flag on their account or access to the configuration file can define a JSON file to use as the home dashboard for all users on the server.
+Grafana checks these sources in order and uses the first one that's set:
+
+1. The **Home Dashboard** preference. Grafana checks the user level first, then the team level, then the organization level, and uses the first level that has a dashboard set.
+2. The [`home_page`](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#home_page) configuration option. Grafana redirects to this path.
+3. The [`default_home_dashboard_path`](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#default_home_dashboard_path) configuration option. Grafana shows the dashboard from this JSON file.
+4. The Grafana home page.
+
+The **Home Dashboard** field at every level also offers **Grafana home**. Select it to ignore the dashboards set at higher levels and show the instance default: `home_page`, `default_home_dashboard_path`, or the Grafana home page. For example, if your organization sets a dashboard and you select **Grafana home** in your profile, you see the instance default instead of the organization's dashboard. At the organization level, **Grafana home** and an empty field have the same effect, because the next level up is the server configuration.
+
+Clear the field to inherit the home page from the next level. For example, a user with an empty field gets their team's dashboard, or the organization's dashboard if the team hasn't set one.
+
+### Set the home page for the server
+
+Users with the Grafana Server Admin flag on their account or access to the configuration file can set the home page for all users on the server in two ways:
+
+- [`home_page`](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#home_page) in the `[users]` section redirects users to a path in Grafana, such as an app plugin page.
+- [`default_home_dashboard_path`](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#default_home_dashboard_path) in the `[dashboards]` section shows a dashboard from a JSON file.
+
+If you set both, `home_page` takes precedence. Both settings apply to users who haven't set a home dashboard preference and to users who select **Grafana home**. A dashboard set in a user, team, or organization preference overrides both.
+
+#### Redirect users to a page
+
+Set `home_page` to a path that matches a frontend route. The path must start with a slash.
+
+```ini
+[users]
+home_page = /a/my-app/home
+```
 
 #### \[Optional] Convert an existing dashboard into a JSON file
 
@@ -186,11 +213,11 @@ Users with the Grafana Server Admin flag on their account or access to the confi
 #### Use a JSON file as the home dashboard
 
 1. Save your JSON file somewhere that Grafana can access it. For example, in the Grafana `data` folder of Grafana.
-2. Update your configuration file to set the path to the JSON file. Refer to [default\_home\_dashboard\_path](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#default_home_dashboard_path) for more information about modifying the Grafana configuration files.
+2. Update your configuration file to set the path to the JSON file. Refer to [default\_home\_dashboard\_path](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#default_home_dashboard_path) for more information about modifying the Grafana configuration files.
 
 ```ini
 [dashboards]
-# Path to a custom default home dashboard. If empty, Grafana uses the unified homepage.
+# Path to a custom default home dashboard. If empty, Grafana shows the Grafana home page.
 default_home_dashboard_path = data/main-dashboard.json
 ```
 
@@ -198,43 +225,37 @@ Replacing `public/dashboards/home.json` on disk is not supported. If you previou
 
 ### Set the home dashboard for your organization
 
-Organization administrators can choose a default home dashboard for their organization.
+Organization administrators can choose a default home dashboard for their organization. Teams and users inherit it unless they set their own dashboard or select **Grafana home**.
 
-1. Navigate to the dashboard you want to set as the home dashboard.
-2. Click the star next to the dashboard title to mark the dashboard as a favorite if it is not already.
-3. Click **Administration** in the left-side menu.
-4. Click **General**.
-5. Click **Default preferences**.
-6. In the **Home Dashboard** field, select the dashboard that you want to use for your home dashboard. Options include all starred dashboards.
-7. Click **Save**.
+1. Click **Administration** in the left-side menu.
+2. Click **General**.
+3. Click **Default preferences**.
+4. In the **Home Dashboard** field, search for and select the dashboard that you want to use, or select **Grafana home** to show the instance default.
+5. Click **Save**.
 
-### Set home dashboard for your team
+### Set the home dashboard for your team
 
-Organization administrators and Team Admins can set a default home dashboard for all users on a team.
+Organization administrators and Team Admins can set a default home dashboard for all users on a team. The team's dashboard overrides the organization's dashboard for team members who haven't set their own.
 
-1. Navigate to the dashboard you want to set as the home dashboard.
-2. Click the star next to the dashboard title to mark the dashboard as a favorite if it is not already.
-3. Click **Administration** in the left-side menu, **Users and access**, and select **Teams**.
-4. Click the team for which you want to change the home dashboard.
-5. Click the **Settings** tab.
-6. In the **Home Dashboard** field, select the dashboard that you want to use for your home dashboard. Options include all starred dashboards.
-7. Click **Save**.
+1. Click **Administration** in the left-side menu, **Users and access**, and select **Teams**.
+2. Click the team for which you want to change the home dashboard.
+3. Click the **Settings** tab.
+4. In the **Home Dashboard** field, search for and select the dashboard that you want to use. Select **Grafana home** to opt the team out of the organization's dashboard and show the instance default instead.
+5. Click **Save**.
 
 ### Set your personal home dashboard
 
-You can choose your own personal home dashboard. This setting overrides all home dashboards set at higher levels.
+You can choose your own personal home dashboard. This setting overrides the home dashboards set at the team and organization levels.
 
-1. Navigate to the dashboard you want to set as the home dashboard.
-2. Click the star next to the dashboard title to mark the dashboard as a favorite if it is not already.
-3. Click the user icon in the top right corner of the page and select **Profile**.
-4. In the **Home Dashboard** field, select the dashboard that you want to use for your home dashboard. Options include all starred dashboards.
-5. Click **Save**.
+1. Click the user icon in the top right corner of the page and select **Profile**.
+2. In the **Home Dashboard** field, search for and select the dashboard that you want to use. Select **Grafana home** to opt out of your team's or organization's dashboard and show the instance default instead.
+3. Click **Save**.
 
 ## Change Grafana language
 
 ### Change server language
 
-Grafana server administrators can change the default Grafana UI language for all users on the server by setting the [default\_language](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#default_language) option in the Grafana configuration file.
+Grafana server administrators can change the default Grafana UI language for all users on the server by setting the [default\_language](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#default_language) option in the Grafana configuration file.
 
 ### Change organization language
 

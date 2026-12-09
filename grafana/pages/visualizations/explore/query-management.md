@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/explore/query-management.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/explore/query-management.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/explore/query-management.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/explore/query-management.md)
 
 # Query management in Explore
 
@@ -6,7 +6,7 @@ Grafana Explore provides a variety of tools to help manage your queries.
 
 > **Note**
 >
-> For help with debugging queries, Explore allows you to investigate query requests and responses, as well as query statistics, via the Query inspector. Refer to [Query inspector in Explore](https://grafana.com/docs/grafana/v13.3/explore/explore-inspector/) for more information.
+> For help with debugging queries, Explore allows you to investigate query requests and responses, as well as query statistics, via the Query inspector. Refer to [Query inspector in Explore](https://grafana.com/docs/grafana/v13.4/explore/explore-inspector/) for more information.
 
 ## Query history
 
@@ -37,7 +37,7 @@ The Query history depicts a history of your queries for the past two weeks, unle
 - Copy a shortened link with the query to the clipboard.
 - Delete a query.
 - Star a query.
-- Add a query from your history to your [saved queries](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/#saved-queries).
+- Add a query from your history to your [saved queries](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/#saved-queries).
 
 By default, query history shows you newest queries first. Click the sort box in the upper right to change to **Oldest first** to older queries first. You can search your queries using keywords.
 

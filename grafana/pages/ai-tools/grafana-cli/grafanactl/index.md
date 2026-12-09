@@ -1,10 +1,10 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/ai-tools/grafana-cli/grafanactl/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/ai-tools/grafana-cli/grafanactl/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/ai-tools/grafana-cli/grafanactl/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/ai-tools/grafana-cli/grafanactl/_index.md)
 
 # Install and set up the `grafanactl` CLI
 
 > **Caution**
 >
-> `grafanactl` is being deprecated, and we're bringing all our learning and experience into the new, improved CLI tool [`gcx`](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx). The `grafanactl` repository in GitHub is scheduled to be archived; check the [repository](https://github.com/grafana/grafanactl) for its current status.
+> `grafanactl` is being deprecated, and we're bringing all our learning and experience into the new, improved CLI tool [`gcx`](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx). The `grafanactl` repository in GitHub is scheduled to be archived; check the [repository](https://github.com/grafana/grafanactl) for its current status.
 >
 > To migrate from `grafanactl` to `gcx`, search-and-replace `grafanactl` with `gcx`. For `grafanactl resources serve`, use `gcx dev serve` instead.
 

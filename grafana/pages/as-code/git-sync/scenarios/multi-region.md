@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/git-sync/scenarios/multi-region.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/git-sync/scenarios/multi-region.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/git-sync/scenarios/multi-region.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/git-sync/scenarios/multi-region.md)
 
 # Git Sync with regional replication
 
@@ -6,8 +6,8 @@ Deploy multiple Grafana instances across regions. Synchronize them with the same
 
 Before you begin, ensure you have the following:
 
-- A Git repository hosted on a [compatible Git provider](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/usage-limits/#compatible-git-providers).
-- A Grafana instance in each region that meets the [Git Sync setup prerequisites](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-before/).
+- A Git repository hosted on a [compatible Git provider](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/usage-limits/#compatible-git-providers).
+- A Grafana instance in each region that meets the [Git Sync setup prerequisites](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-before/).
 - Network connectivity from every regional instance to your Git provider.
 
 ## Use it for
@@ -107,7 +107,7 @@ Keep the following in mind when you run this scenario:
 
 Refer to the following documents to learn more:
 
-- [Git Sync for high availability environments](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/scenarios/high-availability/)
-- [Git Sync key concepts](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/key-concepts/)
-- [Instantaneous pulling and dashboard previews](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-extend/)
-- [Usage and performance limitations](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/usage-limits/)
+- [Git Sync for high availability environments](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/scenarios/high-availability/)
+- [Git Sync key concepts](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/key-concepts/)
+- [Instantaneous pulling and dashboard previews](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-extend/)
+- [Usage and performance limitations](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/usage-limits/)

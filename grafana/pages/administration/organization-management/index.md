@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/organization-management/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/organization-management/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/organization-management/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/organization-management/index.md)
 
 # Manage organizations
 
@@ -29,7 +29,7 @@ The following table summarizes the resources you can share and/or isolate using 
 
 The member of one organization cannot view dashboards assigned to another organization. However, a user can belong to multiple organizations.
 
-Grafana Server Administrators are responsible for creating organizations. For more information about the Grafana Server Administrator role, refer to [Grafana server administrators](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#grafana-server-administrators).
+Grafana Server Administrators are responsible for creating organizations. For more information about the Grafana Server Administrator role, refer to [Grafana server administrators](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#grafana-server-administrators).
 
 ## View a list of organizations
 
@@ -66,9 +66,9 @@ Create an organization when you want to isolate dashboards and other resources f
 
 5. In the Preferences section, select a home dashboard, time zone, and week start.
 
-   For more information about preferences, refer to [Preferences](https://grafana.com/docs/grafana/v13.3/administration/organization-preferences/).
+   For more information about preferences, refer to [Preferences](https://grafana.com/docs/grafana/v13.4/administration/organization-preferences/).
 
-For more information about adding users to an organization, refer to [Add a user to an organization](https://grafana.com/docs/grafana/v13.3/administration/user-management/server-user-management/add-remove-user-to-org/).
+For more information about adding users to an organization, refer to [Add a user to an organization](https://grafana.com/docs/grafana/v13.4/administration/user-management/server-user-management/add-remove-user-to-org/).
 
 ## Delete an organization
 

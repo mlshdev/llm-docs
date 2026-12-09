@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-6.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-6.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-6.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-6.md)
 
 # What’s new in Grafana v11.6
 
@@ -6,4 +6,4 @@ Welcome to Grafana 11.6! This minor release includes a number of dashboarding fe
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=iF7yxO4nUXQ)
 
-For even more detail about all the changes in this release, refer to the [changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md). For the specific steps we recommend when you upgrade to v11.6, check out our [Upgrade Guide](https://grafana.com/docs/grafana/v13.3/upgrade-guide/upgrade-v11/upgrade-v11.6/).
+For even more detail about all the changes in this release, refer to the [changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md). For the specific steps we recommend when you upgrade to v11.6, check out our [Upgrade Guide](https://grafana.com/docs/grafana/v13.4/upgrade-guide/upgrade-v11/upgrade-v11.6/).

@@ -1,10 +1,10 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-teams.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-teams.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-teams.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-teams.md)
 
 # Configure Microsoft Teams for Alerting
 
 Use the Grafana Alerting - Microsoft Teams integration to receive notifications in your team’s channel when your alerts are firing.
 
-Note that you can customize the `title` and `message` of the notification using [notification templates](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/template-notifications/); however, you cannot modify its visual appearance with adaptive cards.
+Note that you can customize the `title` and `message` of the notification using [notification templates](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/template-notifications/); however, you cannot modify its visual appearance with adaptive cards.
 
 ## Before you begin
 

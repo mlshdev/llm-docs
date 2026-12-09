@@ -1,14 +1,14 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/loki/annotations/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/loki/annotations/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/loki/annotations/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/loki/annotations/index.md)
 
 # Loki annotations
 
-[Annotations](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/annotate-visualizations/) overlay rich event information on top of graphs. With the Loki data source, annotations are built from log queries: each log line that a LogQL query returns within the dashboard time range becomes an annotation, so you can correlate log events with the rest of your dashboard data.
+[Annotations](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/annotate-visualizations/) overlay rich event information on top of graphs. With the Loki data source, annotations are built from log queries: each log line that a LogQL query returns within the dashboard time range becomes an annotation, so you can correlate log events with the rest of your dashboard data.
 
 ## Before you begin
 
 Before you create Loki annotations, ensure you have:
 
-- A [configured Loki data source](https://grafana.com/docs/grafana/v13.3/datasources/loki/configure/).
+- A [configured Loki data source](https://grafana.com/docs/grafana/v13.4/datasources/loki/configure/).
 - A [LogQL](https://grafana.com/docs/loki/latest/logql/) log query that returns the events you want to annotate.
 
 ## How Loki annotations work
@@ -22,9 +22,9 @@ You can only use log queries as a source for annotations. Metric queries aren't 
 To add a Loki annotation to a dashboard:
 
 1. Open the dashboard where you want to add annotations.
-2. Click **Edit**, then click **Settings** in the top navigation.
-3. Select the **Annotations** tab.
-4. Click **Add annotation query**.
+2. Select **Editing** in the dashboard mode drop-down list.
+3. Click the **Add new element** icon (plus sign).
+4. Click **Annotation query**.
 5. Enter a **Name** for the annotation, for example, `Deploy events`.
 6. Select your **Loki** data source.
 7. Enter a LogQL log query and configure the optional fields described in the following table.
@@ -64,7 +64,7 @@ If annotations don't appear as expected, try the following solutions.
 
 ### Annotations don't appear
 
-- Verify the log query returns results in [Explore](https://grafana.com/docs/grafana/v13.3/explore/) for the same time range. Annotations come from returned log lines, so a query that returns no logs produces no annotations.
+- Verify the log query returns results in [Explore](https://grafana.com/docs/grafana/v13.4/explore/) for the same time range. Annotations come from returned log lines, so a query that returns no logs produces no annotations.
 - Confirm the query is a log query, not a metric query.
 - Widen the dashboard time range to include the log events you expect.
 
@@ -75,6 +75,6 @@ If annotations don't appear as expected, try the following solutions.
 
 ## Related resources
 
-- [Annotate visualizations](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/annotate-visualizations/)
-- [Loki query editor](https://grafana.com/docs/grafana/v13.3/datasources/loki/query-editor/)
-- [Configure the Loki data source](https://grafana.com/docs/grafana/v13.3/datasources/loki/configure/)
+- [Annotate visualizations](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/annotate-visualizations/)
+- [Loki query editor](https://grafana.com/docs/grafana/v13.4/datasources/loki/query-editor/)
+- [Configure the Loki data source](https://grafana.com/docs/grafana/v13.4/datasources/loki/configure/)

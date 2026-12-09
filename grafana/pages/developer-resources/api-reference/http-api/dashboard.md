@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/dashboard.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/dashboard.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/dashboard.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/dashboard.md)
 
 # Dashboard API
 
@@ -6,7 +6,7 @@
 >
 > Available in Grafana 12.0 and later.
 >
-> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 >
 > This API replaces the legacy `/api/dashboards/*` endpoints, although there may not be an exact match for all legacy endpoints.
 >
@@ -34,16 +34,16 @@ Grafana also serves the older `v0alpha1`, `v1beta1`, `v2alpha1`, and `v2beta1` v
 > - **Library panels:** The `librarypanels` resource, in `v0alpha1`.
 > - **Snapshots:** The `snapshots` resource, in `v0alpha1`.
 > - **Search:** The `search` endpoint, in `v0alpha1`.
-> - **Notebooks:** The `notebooks` resource, in `v2beta1`. Refer to [Notebooks HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/notebooks/).
-> - **Global variables:** The `variables` resource, in `v2beta1`.
+> - **Notebooks:** The `notebooks` resource, in `v2beta1`. Refer to [Notebooks HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/notebooks/).
+> - **Global variables:** The `variables` resource, in `v2`. Grafana also serves it in `v2beta1`, which uses the same schema.
 >
-> Notebooks and global variables are only available if their feature is enabled. For the endpoints of these resources, refer to [dashboard.grafana.app/v0alpha1](https://play.grafana.org/swagger?api=dashboard.grafana.app-v0alpha1) and [dashboard.grafana.app/v2beta1](https://play.grafana.org/swagger?api=dashboard.grafana.app-v2beta1) in Swagger.
+> Notebooks and global variables are only available if their feature is enabled. For the endpoints of these resources, refer to these Swagger pages: [dashboard.grafana.app/v0alpha1](https://play.grafana.org/swagger?api=dashboard.grafana.app-v0alpha1) for library panels, snapshots, and search, [dashboard.grafana.app/v2beta1](https://play.grafana.org/swagger?api=dashboard.grafana.app-v2beta1) for notebooks, and [dashboard.grafana.app/v2](https://play.grafana.org/swagger?api=dashboard.grafana.app-v2) for global variables.
 
 The examples in the following sections use `v1`, except for [Use the v2 schema](#use-the-v2-schema).
 
 ## Requirements
 
-If you're running Grafana Enterprise or Grafana Cloud, some endpoints require specific permissions. For more information, refer to [Role-based access control permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/custom-role-actions-scopes/).
+If you're running Grafana Enterprise or Grafana Cloud, some endpoints require specific permissions. For more information, refer to [Role-based access control permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/custom-role-actions-scopes/).
 
 ## Endpoints
 
@@ -51,7 +51,7 @@ These are the available endpoints:
 
 **Base path:** `/apis/dashboard.grafana.app/v1/namespaces/{namespace}/`
 
-Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 | Method | Summary                                                               | Path                   |
 | ------ | --------------------------------------------------------------------- | ---------------------- |
@@ -70,7 +70,7 @@ Creates a new dashboard.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Required permissions**:
 
@@ -267,7 +267,7 @@ Authorization: Bearer <SERVICE_ACCOUNT_TOKEN>
 
 JSON body schema:
 
-- **metadata.name** – The Grafana [unique identifier](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/#name-name). If you do not want to provide this, set metadata.generateName instead to the prefix you would like for the randomly generated `uid` (cannot be an empty string).
+- **metadata.name** – The Grafana [unique identifier](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/#name-name). If you do not want to provide this, set metadata.generateName instead to the prefix you would like for the randomly generated `uid` (cannot be an empty string).
 - **metadata.annotations.grafana.app/folder** - Optional field, the unique identifier of the folder under which the dashboard should be created.
 - **spec** – The dashboard JSON.
 
@@ -516,7 +516,7 @@ Updates an existing dashboard via the dashboard `uid`. If no dashboard with that
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{uid}`: The unique identifier of the dashboard. This is the `metadata.name` field in the dashboard response and *not* the `metadata.uid` field.
 
 **Required permissions**:
@@ -556,7 +556,7 @@ Authorization: Bearer <SERVICE_ACCOUNT_TOKEN>
 
 JSON body schema:
 
-- **metadata.name** – The [unique identifier](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/#name-name).
+- **metadata.name** – The [unique identifier](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/#name-name).
 - **metadata.annotations.grafana.app/folder** - Optional field, the unique identifier of the folder under which the dashboard should be created.
 - **metadata.annotations.grafana.app/message** - Optional field, to set a commit message for the version history.
 - **spec** – The dashboard JSON.
@@ -607,7 +607,7 @@ Gets a dashboard via the dashboard `uid`.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{uid}`: The unique identifier of the dashboard. This is the `metadata.name` field in the dashboard response and *not* the `metadata.uid` field.
 
 **Required permissions**:
@@ -671,7 +671,7 @@ Retrieves a dashboard with additional access information.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{uid}`: The unique identifier of the dashboard. This is the `metadata.name` field in the dashboard response and *not* the `metadata.uid` field.
 
 #### Example request
@@ -697,7 +697,7 @@ Lists all dashboards in the given organization. You can control the maximum numb
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Query parameters**:
 
@@ -826,7 +826,7 @@ Continue making requests with the updated `continue` token until you receive a r
 
 ## List dashboard history
 
-You can retrieve the full version history of a dashboard using the List endpoint with specific query parameters. For details and examples, refer to [Resource history HTTP API](https://grafana.com/docs/grafana/v13.3/developers/http_api/resource-history/).
+You can retrieve the full version history of a dashboard using the List endpoint with specific query parameters. For details and examples, refer to [Resource history HTTP API](https://grafana.com/docs/grafana/v13.4/developers/http_api/resource-history/).
 
 ## Delete Dashboard
 
@@ -836,7 +836,7 @@ Deletes a dashboard via the dashboard `uid`.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{uid}`: The unique identifier of the dashboard. This is the `metadata.name` field in the dashboard response and *not* the `metadata.uid` field.
 
 **Required permissions**:
@@ -894,7 +894,7 @@ In the v2 schema, panels are defined once in `spec.elements` and placed on the d
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 #### Example request
 
@@ -1008,7 +1008,7 @@ Authorization: Bearer <SERVICE_ACCOUNT_TOKEN>
 
 JSON body schema:
 
-- **metadata.name** – The Grafana [unique identifier](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/#name-name). If you don't want to provide one, set `metadata.generateName` to the prefix you want for the generated UID.
+- **metadata.name** – The Grafana [unique identifier](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/#name-name). If you don't want to provide one, set `metadata.generateName` to the prefix you want for the generated UID.
 - **metadata.annotations.grafana.app/folder** – Optional. The unique identifier of the folder to create the dashboard in.
 - **spec.title**, **spec.description**, **spec.tags** – The title, description, and tags of the dashboard.
 - **spec.elements** – The panels and library panels of the dashboard, keyed by a name that's unique within the dashboard.

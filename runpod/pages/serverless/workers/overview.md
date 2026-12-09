@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/workers/overview.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/serverless/workers/overview.mdx)
+> Pinned source for Runpod main: [serverless/workers/overview.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/serverless/workers/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/workers/overview
 
 # Overview
@@ -117,6 +117,8 @@ The balance requirement is a one-time check, not a charge or a hold:
 > **Note**
 >
 > These tiers apply to personal and team accounts. If your account belongs to an organization, the organization's worker limit applies instead, and Runpod sets it.
+
+The worker limit is separate from your [usage tier](https://docs.runpod.io/accounts-billing/usage-tiers), which limits how many GPUs and vCPUs your account can run at once. Running workers count toward those limits, so an endpoint stops scaling up when your account reaches its GPU or vCPU concurrency limit, even if its max workers setting is higher.
 
 Need more than 60 workers? [Contact support](https://www.runpod.io/contact).
 

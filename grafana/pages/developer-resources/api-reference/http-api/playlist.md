@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/playlist.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/playlist.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/playlist.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/playlist.md)
 
 # Playlist API
 
@@ -6,13 +6,13 @@
 >
 > Available in Grafana 12.4 and later.
 >
-> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 >
 > **This document may not contain the latest version of the API. For the most up-to-date list of available endpoints, refer to [playlist.grafana.app/v1](https://play.grafana.org/swagger?api=playlist.grafana.app-v1) in Swagger.**
 
 ## Requirements
 
-By default, users with the Viewer role can read playlists, and users with the Editor or Admin role can also create, update, and delete them. Users with the None role can also read playlists. If the `playlistsRBAC` feature toggle is turned on, access uses the `playlists:read` and `playlists:write` actions instead. For the related fixed roles, refer to [RBAC role definitions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/rbac-fixed-basic-role-definitions/). For more information about the default access, refer to [Organization roles](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#organization-roles).
+By default, users with the Viewer role can read playlists, and users with the Editor or Admin role can also create, update, and delete them. Users with the None role can also read playlists. If the `playlistsRBAC` feature toggle is turned on, access uses the `playlists:read` and `playlists:write` actions instead. For the related fixed roles, refer to [RBAC role definitions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/rbac-fixed-basic-role-definitions/). For more information about the default access, refer to [Organization roles](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#organization-roles).
 
 ## Endpoints
 
@@ -20,7 +20,7 @@ These are the available endpoints:
 
 **Base path:** `/apis/playlist.grafana.app/v1/namespaces/{namespace}/`
 
-Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 | Method | Summary                                 | Path               |
 | ------ | --------------------------------------- | ------------------ |
@@ -38,7 +38,7 @@ Lists all playlists in the specified namespace.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ### Example request
 
@@ -99,7 +99,7 @@ Retrieves a specific playlist by name.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The UID of the playlist.
 
 ### Example request
@@ -154,7 +154,7 @@ Creates a new playlist.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 ### Example request
 
@@ -178,7 +178,8 @@ Authorization: Bearer <SERVICE_ACCOUNT_TOKEN>
     "items": [
       {
         "type": "dashboard_by_uid",
-        "value": "dashboard-uid-1"
+        "value": "dashboard-uid-1",
+        "interval": "30s"
       },
       {
         "type": "dashboard_by_tag",
@@ -188,6 +189,8 @@ Authorization: Bearer <SERVICE_ACCOUNT_TOKEN>
   }
 }
 ```
+
+Each item accepts an optional `interval` that overrides the playlist's `spec.interval` for that item. Use a number followed by `ms`, `s`, `m`, or `h`. When omitted, the item uses `spec.interval`.
 
 ### Example response
 
@@ -231,7 +234,7 @@ Updates an existing playlist. Provide the entire playlist, including `metadata.r
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The UID of the playlist.
 
 ### Example request
@@ -319,7 +322,7 @@ Deletes a playlist.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The UID of the playlist.
 
 ### Example request

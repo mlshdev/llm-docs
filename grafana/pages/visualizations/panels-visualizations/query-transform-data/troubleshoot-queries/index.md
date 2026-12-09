@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/panels-visualizations/query-transform-data/troubleshoot-queries/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/panels-visualizations/query-transform-data/troubleshoot-queries/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/query-transform-data/troubleshoot-queries/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/query-transform-data/troubleshoot-queries/index.md)
 
 # Troubleshoot queries
 
@@ -14,7 +14,7 @@ The most common problems are related to the query and response from your data so
 like a bug or visualization issue in Grafana, it is almost always a problem with the data source query or
 the data source response. Start by inspecting your panel query and response.
 
-For more information, refer to [Inspect request and response data](https://grafana.com/docs/grafana/v13.3/panels-visualizations/panel-inspector/#inspect-query-request-and-response-data).
+For more information, refer to [Inspect request and response data](https://grafana.com/docs/grafana/v13.4/panels-visualizations/panel-inspector/#inspect-query-request-and-response-data).
 
 ## My query is slow
 

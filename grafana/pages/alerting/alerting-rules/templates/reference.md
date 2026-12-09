@@ -1,10 +1,10 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/alerting-rules/templates/reference.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/alerting-rules/templates/reference.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/alerting-rules/templates/reference.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/alerting-rules/templates/reference.md)
 
 # Annotation and label template reference
 
 Annotations and labels in alert rules can be defined using plain text. However, you can also define templates to customize their values with dynamic data from alert rule queries.
 
-For example, you can template the `summary` annotation to include information from query values, providing relevant alert context for responders. Refer to [Template annotations and labels](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/templates/) for various use cases.
+For example, you can template the `summary` annotation to include information from query values, providing relevant alert context for responders. Refer to [Template annotations and labels](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/templates/) for various use cases.
 
 In templates, variables represent dynamic values from queries, while functions perform actions to transform or format this data.
 
@@ -18,7 +18,7 @@ The `$` and `.` symbols are used to reference variables and their properties. Yo
 {{ $values.A.Value }}
 ```
 
-Templates are based on the **Go templating system**. Refer to [Template language](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/templates/language/) for additional information.
+Templates are based on the **Go templating system**. Refer to [Template language](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/templates/language/) for additional information.
 
 The following variables are available when templating annotations and labels:
 
@@ -30,7 +30,7 @@ The following variables are available when templating annotations and labels:
 
 ### $labels
 
-The `$labels` variable contains all labels from the query. It excludes [user-configured and reserved labels](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rules/annotation-label/#label-types), containing only query labels.
+The `$labels` variable contains all labels from the query. It excludes [user-configured and reserved labels](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rules/annotation-label/#label-types), containing only query labels.
 
 ![](https://grafana.com/media/docs/alerting/query-labels-and-values.png)
 
@@ -48,7 +48,7 @@ The outcome of this template would be:
 CPU usage for server1 has exceeded 80% for the last 5 minutes
 ```
 
-> If you are using a classic condition then `$labels` will not contain any labels from the query. Classic conditions discard these labels to enforce uni-dimensional behavior (at most one alert per alert rule). If you want to use labels from the query in your template then use the example [here](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/templates/examples/#print-all-labels-from-a-classic-condition).
+> If you are using a classic condition then `$labels` will not contain any labels from the query. Classic conditions discard these labels to enforce uni-dimensional behavior (at most one alert per alert rule). If you want to use labels from the query in your template then use the example [here](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/templates/examples/#print-all-labels-from-a-classic-condition).
 
 ### $values
 
@@ -141,7 +141,7 @@ Instead, we recommend using [$values](#values), which contains the same informat
 
 Functions can perform actions in templates such as transforming or formatting data.
 
-Note that the [functions provided by Go's template language](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/templates/language/#functions), such as `index`, `and`, `printf`, and `len`, are available, along with many others.
+Note that the [functions provided by Go's template language](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/templates/language/#functions), such as `index`, `and`, `printf`, and `len`, are available, along with many others.
 
 In addition, the following functions are also available for templating annotations and labels:
 
@@ -328,7 +328,7 @@ example.com:8080
 
 #### graphLink
 
-The `graphLink` function returns the path to the graphical view in [Explore](https://grafana.com/docs/grafana/v13.3/visualizations/explore/) for the given expression and data source:
+The `graphLink` function returns the path to the graphical view in [Explore](https://grafana.com/docs/grafana/v13.4/visualizations/explore/) for the given expression and data source:
 
 ```
 {{ graphLink "{\"expr\": \"up\", \"datasource\": \"gdev-prometheus\"}" }}
@@ -364,7 +364,7 @@ example:8080
 
 #### tableLink
 
-The `tableLink` function returns the path to the tabular view in [Explore](https://grafana.com/docs/grafana/v13.3/visualizations/explore/) for the given expression and data source:
+The `tableLink` function returns the path to the tabular view in [Explore](https://grafana.com/docs/grafana/v13.4/visualizations/explore/) for the given expression and data source:
 
 ```
 {{ tableLink "{\"expr\": \"up\", \"datasource\": \"gdev-prometheus\"}" }}
@@ -424,7 +424,7 @@ The `pathPrefix` function returns the path of the Grafana server as configured i
 
 ## Differences with notification templates
 
-Both notification templates and alert rule templates use the Go templating system. However, the [functions and variables available in notification templates](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/template-notifications/reference/) differ from those used in annotations and labels templates, which are described in this documentation.
+Both notification templates and alert rule templates use the Go templating system. However, the [functions and variables available in notification templates](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/template-notifications/reference/) differ from those used in annotations and labels templates, which are described in this documentation.
 
 Annotation and label templates operate in the context of an individual alert instance, while notification templates apply to a notification that includes a group of alert(s).
 

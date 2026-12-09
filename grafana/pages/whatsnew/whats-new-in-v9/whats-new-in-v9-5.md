@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/whatsnew/whats-new-in-v9/whats-new-in-v9-5.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/whatsnew/whats-new-in-v9/whats-new-in-v9-5.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/whatsnew/whats-new-in-v9/whats-new-in-v9-5.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/whatsnew/whats-new-in-v9/whats-new-in-v9-5.md)
 
 # What's new in Grafana v9.5
 
@@ -78,7 +78,7 @@ This improves Prometheus query editor performance, with the biggest performance 
 
 ## Removal of API key creation from the UI
 
-With this update we are going one step further in deprecating API keys in favor of [service accounts](https://grafana.com/docs/grafana/v13.3/administration/service-accounts/). We've removed the button for creating new API keys through Grafana's user interface, and now only allow the creation of API keys using our HTTP API. We recommend that you migrate your existing API keys to service accounts, and opt for new service accounts instead of new API keys. This change is part of our long-term strategy for sunsetting API keys.
+With this update we are going one step further in deprecating API keys in favor of [service accounts](https://grafana.com/docs/grafana/v13.4/administration/service-accounts/). We've removed the button for creating new API keys through Grafana's user interface, and now only allow the creation of API keys using our HTTP API. We recommend that you migrate your existing API keys to service accounts, and opt for new service accounts instead of new API keys. This change is part of our long-term strategy for sunsetting API keys.
 
 Learn more about the deprecation strategy for API keys and how to manage them in our [Sunsetting API keys](https://github.com/grafana/grafana/issues/53567) GitHub issue.
 
@@ -158,7 +158,7 @@ Get additional help while configuring your Alertmanager. If you enter an invalid
 The `database` field in the provisioning file has been deprecated.
 This information will be stored in the `jsonData` field using the `dbName` property.
 The `database` field will be removed in the future to make InfluxDB consistent with other data sources.
-For more information and examples please refer to the [InfluxDB Provisioning docs](https://grafana.com/docs/grafana/v13.3/datasources/influxdb/#provision-the-data-source).
+For more information and examples please refer to the [InfluxDB Provisioning docs](https://grafana.com/docs/grafana/v13.4/datasources/influxdb/#provision-the-data-source).
 
 ## Auth: Lock organization roles synced from auth providers
 
@@ -172,7 +172,7 @@ This feature should be used if you want to enforce strict role synchronization f
 
 To use this feature, enable the `onlyExternalOrgRoleSync` feature toggle. If you’re using Grafana Cloud and would like to enable this feature, please contact customer support. We'll also be automatically enabling this feature for Grafana Cloud instances over the upcoming weeks.
 
-You can also *prevent* the synchronization of organization roles from a given authentication provider. Learn more in our [skip org role sync](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#authgrafana_com-skip_org_role_sync/)! documentation.
+You can also *prevent* the synchronization of organization roles from a given authentication provider. Learn more in our [skip org role sync](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#authgrafana_com-skip_org_role_sync/)! documentation.
 
 ## Reporting UI adapted to match the new navigation style
 

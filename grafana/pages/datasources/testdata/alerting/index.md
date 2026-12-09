@@ -1,13 +1,13 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/testdata/alerting/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/testdata/alerting/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/testdata/alerting/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/testdata/alerting/index.md)
 
 # TestData alerting
 
-The TestData data source supports [Grafana Alerting](https://grafana.com/docs/grafana/v13.3/alerting/). You can use it to prototype alert rules, test threshold conditions, and verify notification pipelines without connecting to an external data source.
+The TestData data source supports [Grafana Alerting](https://grafana.com/docs/grafana/v13.4/alerting/). You can use it to prototype alert rules, test threshold conditions, and verify notification pipelines without connecting to an external data source.
 
 ## Before you begin
 
-- [Configure the TestData data source](https://grafana.com/docs/grafana/v13.3/datasources/testdata/configure/).
-- Familiarize yourself with [alert rules](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rules/) and how to [create a Grafana-managed alert rule](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/create-grafana-managed-rule/).
+- [Configure the TestData data source](https://grafana.com/docs/grafana/v13.4/datasources/testdata/configure/).
+- Familiarize yourself with [alert rules](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rules/) and how to [create a Grafana-managed alert rule](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/create-grafana-managed-rule/).
 
 ## Choose a scenario for alerting
 
@@ -43,7 +43,7 @@ To create an alert rule using TestData:
 10. Configure notifications and labels.
 11. Click **Save rule**.
 
-For detailed instructions, refer to [Create a Grafana-managed alert rule](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/create-grafana-managed-rule/).
+For detailed instructions, refer to [Create a Grafana-managed alert rule](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/create-grafana-managed-rule/).
 
 ## Example: Predictable Pulse alert
 

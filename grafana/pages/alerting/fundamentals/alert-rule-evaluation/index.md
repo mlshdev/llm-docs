@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/fundamentals/alert-rule-evaluation/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/fundamentals/alert-rule-evaluation/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/fundamentals/alert-rule-evaluation/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/fundamentals/alert-rule-evaluation/_index.md)
 
 # Alert rule evaluation
 
@@ -26,22 +26,30 @@ An alert instance can be in any of the following states, depending on the outcom
 | **Pending**              | The state of an alert when a condition (threshold breach, no data, or error) has been met, but the [pending period](#pending-period) has not yet elapsed.                                                                                                                                                                                  |
 | **Alerting**             | The state of an alert when the threshold has been breached after the [pending period](#pending-period) has elapsed.                                                                                                                                                                                                                        |
 | **Recovering**           | The state of a firing alert when the threshold is no longer breached, but the [keep firing for](#keep-firing-for) period has not yet elapsed.                                                                                                                                                                                              |
-| **No Data<sup>\*</sup>** | The state of an alert when the query returns no data or all values are null after the pending period has elapsed. You can customize the behavior of the [No Data state](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rule-evaluation/nodata-and-error-states/), which by default triggers a different alert.         |
-| **Error<sup>\*</sup>**   | The state of an alert when an error or timeout occurs while evaluating the alert rule after the pending period has elapsed. You can customize the behavior of the [Error state](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rule-evaluation/nodata-and-error-states/), which by default triggers a different alert. |
+| **No Data<sup>\*</sup>** | The state of an alert when the query returns no data or all values are null after the pending period has elapsed. You can customize the behavior of the [No Data state](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rule-evaluation/nodata-and-error-states/), which by default triggers a different alert.         |
+| **Error<sup>\*</sup>**   | The state of an alert when an error or timeout occurs while evaluating the alert rule after the pending period has elapsed. You can customize the behavior of the [Error state](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rule-evaluation/nodata-and-error-states/), which by default triggers a different alert. |
 
 ![A diagram of the distinct alert instance states and transitions.](https://grafana.com/media/docs/alerting/alert-rule-evaluation-full-statediagram_v3.svg)
 
 *The lifecycle diagram of alert instances*
 
-If an alert rule changes (except for updates to annotations, the evaluation interval, or other internal fields), its alert instances reset to the **Normal** state, and update accordingly during the next evaluation.
+If an alert rule changes, its alert instances reset to the **Normal** state, and update accordingly during the next evaluation. Changing the following doesn't reset the state of existing alert instances:
+
+- **Annotations**: for example, the summary or description shown with the alert.
+- **Evaluation interval**: how often the evaluation group the rule belongs to is evaluated.
+- **Evaluation group**: the name of the evaluation group a rule belongs to, and its position among the other rules in that group. Moving a rule to a different folder still resets its instances.
+- **Pending period**: how long the condition must be met before the alert starts firing.
+- **Keep firing for**: how long the alert keeps firing after the condition is no longer met.
+- **Missing series evaluations to resolve**: how many consecutive evaluations a series can be missing before its alert instance resolves.
+- **Threshold value, comparison function, or recovery threshold**: this applies only when a [Threshold](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rules/queries-conditions/#threshold) expression is the alert condition. For example, changing **Is above** to **Is below** doesn't reset the state either. Refer to that section for details.
 
 > **Note**
 >
-> The **No Data** and **Error** states are supported only for Grafana-managed alert rules. Refer to [No Data and Error states](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rule-evaluation/nodata-and-error-states/) to customize their default behavior for triggering a dedicated alert.
+> The **No Data** and **Error** states are supported only for Grafana-managed alert rules. Refer to [No Data and Error states](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rule-evaluation/nodata-and-error-states/) to customize their default behavior for triggering a dedicated alert.
 
 ## Notification routing
 
-Alert instances are routed for [notifications](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/notifications/) in two scenarios:
+Alert instances are routed for [notifications](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/notifications/) in two scenarios:
 
 1. When they transition to the **Alerting** state.
 2. When they transition to **Normal** state and marked as `Resolved`, either from the **Alerting** or **Recovering** state.
@@ -50,7 +58,7 @@ Alert instances are routed for [notifications](https://grafana.com/docs/grafana/
 
 Every alert rule and recording rule is assigned to an evaluation group. Each evaluation group contains an **evaluation interval** that determines how frequently the rule is checked. For instance, the evaluation may occur every `10s`, `30s`, `1m`, `10m`, etc.
 
-Rules can be evaluated concurrently or sequentially. For details, see [How rules are evaluated within a group](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rule-evaluation/evaluation-within-a-group/).
+Rules can be evaluated concurrently or sequentially. For details, see [How rules are evaluated within a group](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rule-evaluation/evaluation-within-a-group/).
 
 ## Pending period
 
@@ -81,7 +89,7 @@ You can also set the **Keep firing for** period to zero to skip the **Recovering
 Keep in mind:
 
 - One alert rule can generate multiple alert instances—one for each series or dimension produced by the rule's query. Alert instances from the same alert rule may be in different states.
-- Only alert instances in the **Alerting** and **Normal (Resolved)** state are routed for [notifications](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/notifications/).
+- Only alert instances in the **Alerting** and **Normal (Resolved)** state are routed for [notifications](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/notifications/).
 
 Consider an alert rule with an **evaluation interval** set at every 30 seconds and a **pending period** of 90 seconds. The evaluation occurs as follows:
 

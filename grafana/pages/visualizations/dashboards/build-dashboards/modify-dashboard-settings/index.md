@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/build-dashboards/modify-dashboard-settings/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/build-dashboards/modify-dashboard-settings/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/build-dashboards/modify-dashboard-settings/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/build-dashboards/modify-dashboard-settings/index.md)
 
 # Modify dashboard settings
 
@@ -10,7 +10,7 @@ The dashboard settings page allows you to:
 
 To access the dashboard setting page:
 
-1. Click **Edit**.
+1. Select **Editing** in the dashboard mode drop-down list.
 2. In the toolbar, click the **Dashboard options** icon.
 3. In the sidebar, click **View all settings**.
 
@@ -18,7 +18,7 @@ To access the dashboard setting page:
 
 Adjust dashboard time settings when you want to change the dashboard timezone, the local browser time, and specify auto-refresh time intervals.
 
-1. On the the **General** tab of the **Settings** page, scroll down to the **Time options** section.
+1. On the **General** tab of the **Settings** page, scroll down to the **Time options** section.
 
 2. Specify time settings as follows.
    - **Time zone:** Specify the local time zone of the service or system that you are monitoring. This can be helpful when monitoring a system or service that operates across several time zones.
@@ -37,13 +37,13 @@ Adjust dashboard time settings when you want to change the dashboard timezone, t
 
 5. Click **Save**.
 
-6. Click **Exit edit**.
+6. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Modify graph tooltip behavior
 
 Use this option to control tooltip and hover highlight behavior across graph panels (for example, time series).
 
-1. On the the **General** tab of the **Settings** page, scroll down to the **Panel options** section.
+1. On the **General** tab of the **Settings** page, scroll down to the **Panel options** section.
 
 2. Choose from the following options to control the tooltip and hover highlight behavior across graph panels:
    - **Default** - Tooltip and hover highlight behavior isn't shared across panels.
@@ -56,7 +56,7 @@ Use this option to control tooltip and hover highlight behavior across graph pan
 
 5. Click **Save**.
 
-6. Click **Exit edit**.
+6. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Add tags
 
@@ -66,7 +66,7 @@ Tags can be up to 50 characters long, including spaces.
 
 To add tags to a dashboard, follow these steps:
 
-1. On the the **General** tab of the **Settings** page, scroll down to the **Tags** section.
+1. On the **General** tab of the **Settings** page, scroll down to the **Tags** section.
 
 2. In the field, enter a new or existing tag.
 
@@ -80,7 +80,7 @@ To add tags to a dashboard, follow these steps:
 
 6. Click **Save**.
 
-7. Click **Exit edit**.
+7. Select **Viewing** in the dashboard mode drop-down list.
 
 When you're on the **Dashboards** page, any tags you've entered show up under the **Tags** column.
 
@@ -88,13 +88,13 @@ When you're on the **Dashboards** page, any tags you've entered show up under th
 
 Annotations setup has been removed from dashboard settings.
 You can now add and manage annotation queries in the dashboard sidebar.
-For more information, refer to [Add annotation queries](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls/#add-annotation-queries).
+For more information, refer to [Add annotation queries](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls/#add-annotation-queries).
 
 ## Add a variable
 
 Variables setup has been removed from dashboard settings.
 You can now add and manage variables in the dashboard sidebar.
-For more information, refer to [Add variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls/#add-variables).
+For more information, refer to [Add variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls/#add-variables).
 
 ## Add a link
 
@@ -110,7 +110,7 @@ Dashboard links enable you to place links to other dashboards and web sites dire
 
 5. Set the rest of the link options.
 
-   For more detailed directions on creating links, refer to [Dashboard links](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/manage-dashboard-links/#dashboard-links)
+   For more detailed directions on creating links, refer to [Dashboard links](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/manage-dashboard-links/#dashboard-links)
 
 6. Click **Save**.
 
@@ -118,7 +118,7 @@ Dashboard links enable you to place links to other dashboards and web sites dire
 
 8. Click **Save**.
 
-9. Click **Exit edit**.
+9. Select **Viewing** in the dashboard mode drop-down list.
 
 ## View dashboard JSON model
 
@@ -126,4 +126,4 @@ A dashboard in Grafana is represented by a JSON object, which stores metadata of
 
 To view a dashboard JSON model, on the **Settings** page, click the **JSON Model** tab.
 
-For more information about the JSON fields, refer to [JSON fields](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/view-dashboard-json-model/#json-fields).
+For more information about the JSON fields, refer to [JSON fields](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/view-dashboard-json-model/#json-fields).

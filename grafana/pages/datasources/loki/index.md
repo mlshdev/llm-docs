@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/loki/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/loki/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/loki/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/loki/_index.md)
 
 # Loki data source
 
@@ -20,12 +20,12 @@ Grafana includes built-in support for Loki, so you don't need to install a plugi
 
 The following documents help you get started with the Loki data source:
 
-- [Configure the Loki data source](https://grafana.com/docs/grafana/v13.3/datasources/loki/configure/)
-- [Loki query editor](https://grafana.com/docs/grafana/v13.3/datasources/loki/query-editor/)
-- [Template variables](https://grafana.com/docs/grafana/v13.3/datasources/loki/template-variables/)
-- [Loki annotations](https://grafana.com/docs/grafana/v13.3/datasources/loki/annotations/)
-- [Loki alerting](https://grafana.com/docs/grafana/v13.3/datasources/loki/alerting/)
-- [Troubleshoot Loki issues](https://grafana.com/docs/grafana/v13.3/datasources/loki/troubleshooting/)
+- [Configure the Loki data source](https://grafana.com/docs/grafana/v13.4/datasources/loki/configure/)
+- [Loki query editor](https://grafana.com/docs/grafana/v13.4/datasources/loki/query-editor/)
+- [Template variables](https://grafana.com/docs/grafana/v13.4/datasources/loki/template-variables/)
+- [Loki annotations](https://grafana.com/docs/grafana/v13.4/datasources/loki/annotations/)
+- [Loki alerting](https://grafana.com/docs/grafana/v13.4/datasources/loki/alerting/)
+- [Troubleshoot Loki issues](https://grafana.com/docs/grafana/v13.4/datasources/loki/troubleshooting/)
 
 To learn more about Loki itself, refer to the following Loki documentation:
 
@@ -38,13 +38,13 @@ To learn more about Loki itself, refer to the following Loki documentation:
 
 After configuring the Loki data source, you can:
 
-- Use [Explore](https://grafana.com/docs/grafana/v13.3/explore/) to query and live tail logs without building a dashboard.
-- Use [Grafana Logs Drilldown](https://grafana.com/docs/grafana/v13.3/explore/simplified-exploration/logs/) to explore your Loki logs without writing LogQL queries.
-- Create a wide variety of [visualizations](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/).
-- Add [transformations](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/transform-data/) to manipulate query results.
-- Set up [alerting](https://grafana.com/docs/grafana/v13.3/alerting/) on your logs.
-- Add [annotations](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/annotate-visualizations/) to overlay log events on your graphs.
-- Optimize performance with [query caching](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/#query-and-resource-caching).
+- Use [Explore](https://grafana.com/docs/grafana/v13.4/explore/) to query and live tail logs without building a dashboard.
+- Use [Grafana Logs Drilldown](https://grafana.com/docs/grafana/v13.4/explore/simplified-exploration/logs/) to explore your Loki logs without writing LogQL queries.
+- Create a wide variety of [visualizations](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/).
+- Add [transformations](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/transform-data/) to manipulate query results.
+- Set up [alerting](https://grafana.com/docs/grafana/v13.4/alerting/) on your logs.
+- Add [annotations](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/annotate-visualizations/) to overlay log events on your graphs.
+- Optimize performance with [query caching](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/#query-and-resource-caching).
 
 To see the Loki data source in action, explore this demo dashboard on Grafana Play:
 
@@ -88,7 +88,7 @@ To see the Loki data source in action, explore this demo dashboard on Grafana Pl
 
 You can query this data source from the command line and from AI coding agents using the Grafana CLI, `gcx`. `gcx` gives you and your agent structured, terminal-based access to your Grafana data sources, which is useful for automation and agent-driven investigations.
 
-`gcx` supports Grafana Cloud and Grafana OSS or Enterprise v12 and later. Before you query, install and authenticate `gcx`. Refer to the [`gcx` CLI documentation](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/) for installation, configuration, and the full command reference.
+`gcx` supports Grafana Cloud and Grafana OSS or Enterprise v12 and later. Before you query, install and authenticate `gcx`. Refer to the [`gcx` CLI documentation](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/) for installation, configuration, and the full command reference.
 
 For example, to query your Loki data source, use the `gcx datasources loki` commands:
 

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/troubleshooting/generate-diagnostic-bundle/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/troubleshooting/generate-diagnostic-bundle/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/troubleshooting/generate-diagnostic-bundle/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/troubleshooting/generate-diagnostic-bundle/index.md)
 
 # Generate a data source diagnostic bundle
 
@@ -36,15 +36,15 @@ To enable it, add the following to your Grafana configuration file and restart G
 enable = grafana.onDemandDiagnostics
 ```
 
-To set a feature toggle in other ways, such as environment variables, refer to the [`feature_toggles` section of Configure Grafana](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#feature_toggles) and [Manage feature toggles](https://grafana.com/docs/grafana/v13.3/administration/feature-toggles/#manage-feature-toggles).
+To set a feature toggle in other ways, such as environment variables, refer to the [`feature_toggles` section of Configure Grafana](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#feature_toggles) and [Manage feature toggles](https://grafana.com/docs/grafana/v13.4/administration/feature-toggles/#manage-feature-toggles).
 
 ## Generate a bundle for a single panel
 
 1. Open the dashboard that contains the panel you want to diagnose.
 
-2. Hover over any part of the panel to display the panel menu in the top right corner.
+2. Hover over any part of the panel to display the actions tooltip.
 
-3. Click the menu and select **More** > **Download diagnostics**.
+3. Click the **More actions** menu icon and select **More** > **Download diagnostics**.
 
    Grafana opens a drawer describing what the bundle contains, including a **May contain sensitive data** warning.
 
@@ -144,6 +144,6 @@ As an experimental feature, on-demand data source diagnostics currently has the 
 
 ## Related resources
 
-- [Send a panel to Grafana Labs support](https://grafana.com/docs/grafana/v13.3/troubleshooting/send-panel-to-grafana-support/)
-- [Generate a HAR capture to send to Grafana Labs support](https://grafana.com/docs/grafana/v13.3/troubleshooting/har-captures/)
-- [Troubleshoot data sources](https://grafana.com/docs/grafana/v13.3/datasources/troubleshooting/)
+- [Send a panel to Grafana Labs support](https://grafana.com/docs/grafana/v13.4/troubleshooting/send-panel-to-grafana-support/)
+- [Generate a HAR capture to send to Grafana Labs support](https://grafana.com/docs/grafana/v13.4/troubleshooting/har-captures/)
+- [Troubleshoot data sources](https://grafana.com/docs/grafana/v13.4/datasources/troubleshooting/)

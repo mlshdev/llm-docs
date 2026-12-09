@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/git-sync/add-resources/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/git-sync/add-resources/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/git-sync/add-resources/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/git-sync/add-resources/_index.md)
 
 # Add non-provisioned resources from Grafana
 
@@ -6,14 +6,18 @@
 >
 > Git Sync functionalities are constantly evolving. [Contact Grafana](https://grafana.com/help/) for support or to report any issues you encounter and help us improve this feature.
 
-At the moment Git Sync only manages dashboards and folders. Alerts, data sources, and library panels are **not** supported yet. If you want to sync existing, non-provisioned resources, you have two options:
+At the moment Git Sync only manages dashboards and folders. Alerts, data sources, and library panels are **not** supported yet.
 
-- [Cherry-pick and copy individual dashboards](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/add-resources/dashboards-copy): Add a copy of a selected dashboard to a provisioned folder. Grafana creates a **new** dashboard with a **new UID**; the original is left untouched and existing links keep pointing to it.
+Non-provisioned resources are resources that no as code tool provisions or manages, such as dashboards you create in the Grafana UI. If another tool, such as Terraform, manages a resource, Git Sync can't take it over in place. Refer to [Release a resource from its manager](https://grafana.com/docs/grafana/v13.4/as-code/resources/manage-resources/#release-a-resource-from-its-manager) first. For more information on both concepts, refer to [Provisioned and managed resources](https://grafana.com/docs/grafana/v13.4/as-code/resources/#provisioned-and-managed-resources).
+
+If you want to sync existing, non-provisioned resources, you have two options:
+
+- [Cherry-pick and copy individual dashboards](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/add-resources/dashboards-copy): Add a copy of a selected dashboard to a provisioned folder. Grafana creates a **new** dashboard with a **new UID**; the original is left untouched and existing links keep pointing to it.
   - This is the simplest option and doesn't require deleting anything.
-- [Migrate existing dashboards](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/add-resources/dashboards-migrate): Move existing dashboards under Git Sync while **keeping their UID**, so existing links and references keep working.
+- [Migrate existing dashboards](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/add-resources/dashboards-migrate): Move existing dashboards under Git Sync while **keeping their UID**, so existing links and references keep working.
   - This option requires additional care since it adopts the resource in place and requires deleting the original resource.
-  - If you chose to migrate your dashboards, refer to [Before you begin](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/add-resources/dashboards-migrate#before-you-begin) for details.
+  - If you chose to migrate your dashboards, refer to [Before you begin](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/add-resources/dashboards-migrate#before-you-begin) for details.
 
 ## Work with Git-managed dashboards
 
-After you've saved a dashboard in Git, it'll be synchronized automatically, and you'll be able to work with it as any other provisioned resource. Refer to [Work with provisioned dashboards](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/provisioned-dashboards/) for more information.
+After you've saved a dashboard in Git, it'll be synchronized automatically, and you'll be able to work with it as any other provisioned resource. Refer to [Work with provisioned dashboards](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/provisioned-dashboards/) for more information.

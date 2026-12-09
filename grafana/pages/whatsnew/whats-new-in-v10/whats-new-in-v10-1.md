@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-1.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-1.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-1.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-1.md)
 
 # What’s new in Grafana v10.1
 
@@ -65,9 +65,9 @@ The Join by field transformation has a new option: outer join (tabular). This op
 
 *Generally available in all editions of Grafana*
 
-You can now choose whether to set a threshold above which values in the data should be disconnected. This can be useful in cases where you have sensors that report a value at a set interval, but you want to disconnect the values when the sensor does not respond. This feature complements the existing [connect null values functionality](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/time-series/#connect-null-values).
+You can now choose whether to set a threshold above which values in the data should be disconnected. This can be useful in cases where you have sensors that report a value at a set interval, but you want to disconnect the values when the sensor does not respond. This feature complements the existing [connect null values functionality](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/time-series/#connect-null-values).
 
-To learn more, refer to our [disconnect values documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/time-series/#disconnect-values).
+To learn more, refer to our [disconnect values documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/time-series/#disconnect-values).
 
 ![](https://grafana.com/media/docs/grafana/screenshot-grafana-10-1-disconnect-values-examples.png)
 
@@ -77,9 +77,9 @@ To learn more, refer to our [disconnect values documentation](https://grafana.co
 
 *Available in public preview in all editions of Grafana*
 
-You can now display network data in the Geomap visualization by using the new beta Network layer. This layer supports the same data format as the [Node graph visualization](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/node-graph/#data-api).
+You can now display network data in the Geomap visualization by using the new beta Network layer. This layer supports the same data format as the [Node graph visualization](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/node-graph/#data-api).
 
-To learn more, refer to our [Geomap network layer documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/geomap/#network-layer-beta).
+To learn more, refer to our [Geomap network layer documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/geomap/#network-layer-beta).
 
 ![](https://grafana.com/media/docs/grafana/screenshot-grafana-10-1-geomap-network-layer-v2.png)
 
@@ -91,7 +91,7 @@ To learn more, refer to our [Geomap network layer documentation](https://grafana
 
 You can now add data links to Heatmap visualizations. This allows you to add links to other dashboards, panels, or external URLs that are relevant to the data in your heatmap. We're pleased to highlight that this feature was a community contribution.
 
-To learn more, refer to both our [Heatmap documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/heatmap/) and our [Configure data links documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-data-links/).
+To learn more, refer to both our [Heatmap documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/heatmap/) and our [Configure data links documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/configure-data-links/).
 
 ![](https://grafana.com/media/docs/grafana/screenshot-grafana-10-1-heatmap-datalinks.png)
 
@@ -103,7 +103,7 @@ To learn more, refer to both our [Heatmap documentation](https://grafana.com/doc
 
 You can now use the resume and pause report functionality to activate draft reports that have all the required fields filled in.
 
-To learn more, refer to our [Create and manage reports documentation](https://grafana.com/docs/grafana/v13.3/dashboards/create-reports/).
+To learn more, refer to our [Create and manage reports documentation](https://grafana.com/docs/grafana/v13.4/dashboards/create-reports/).
 
 ## Data sources
 
@@ -123,7 +123,7 @@ By default, the `step` parameter is set to the value of the `$__interval` variab
 
 *Generally available in all editions of Grafana*
 
-New functionality for linking of Loki log lines in Explore allows you to quickly navigate to specific log entries for precise analysis. By clicking the **Copy shortlink** button for a log line, you can generate and copy a [short URL](https://grafana.com/docs/grafana/v13.3/developers/http_api/short_url/) that provides direct access to the exact log entry within an absolute time range. When you open the link, Grafana automatically scrolls to the corresponding log line and highlights it, making it easy to identify and focus on the relevant information.
+New functionality for linking of Loki log lines in Explore allows you to quickly navigate to specific log entries for precise analysis. By clicking the **Copy shortlink** button for a log line, you can generate and copy a [short URL](https://grafana.com/docs/grafana/v13.4/developers/http_api/short_url/) that provides direct access to the exact log entry within an absolute time range. When you open the link, Grafana automatically scrolls to the corresponding log line and highlights it, making it easy to identify and focus on the relevant information.
 
 ![](https://grafana.com/media/docs/grafana/data-sources/loki-shortlink.png)
 
@@ -170,7 +170,7 @@ Currently, you can add one or more of the following filters:
 
 To only show the spans you've matched, you can enable the **Show matches only** toggle.
 
-Learn more about span filtering in our [Tempo data source documentation](https://grafana.com/docs/grafana/v13.3/datasources/tempo/#span-filters).
+Learn more about span filtering in our [Tempo data source documentation](https://grafana.com/docs/grafana/v13.4/datasources/tempo/#span-filters).
 
 ![](https://grafana.com/media/docs/tempo/screenshot-grafana-tempo-span-filters-v10-1.png)
 
@@ -263,7 +263,7 @@ Data source plugin developers can now use any plugin to visualize data in Explor
 
 *All Alerting features are generally available in all editions of Grafana*
 
-We’ve made a number of improvements to simplify the alert rule creation process as well as improvements to contact points and alert management. For all the details, refer to our [Alerting documentation](https://grafana.com/docs/grafana/v13.3/alerting/).
+We’ve made a number of improvements to simplify the alert rule creation process as well as improvements to contact points and alert management. For all the details, refer to our [Alerting documentation](https://grafana.com/docs/grafana/v13.4/alerting/).
 
 ### Alert rules
 
@@ -369,7 +369,7 @@ We've removed the `onlyExternalOrgRoleSync` feature toggle, and have defaulted t
 
 If you prefer to manage your users' organization roles manually, enable the `skip_org_role_sync` option in the Grafana configuration for your authentication provider.
 
-For context on the previous work done leading up to this change, refer to the [Grafana v9.5 What's new](https://grafana.com/docs/grafana/v13.3/whatsnew/whats-new-in-v9/whats-new-in-v9-5/#auth-lock-organization-roles-synced-from-auth-providers).
+For context on the previous work done leading up to this change, refer to the [Grafana v9.5 What's new](https://grafana.com/docs/grafana/v13.4/whatsnew/whats-new-in-v9/whats-new-in-v9-5/#auth-lock-organization-roles-synced-from-auth-providers).
 
 ### GitLab OIDC support
 
@@ -380,7 +380,7 @@ Grafana now supports GitLab OIDC through the `GitLab` OAuth provider in addition
 This change also allows Grafana to reduce the access scope to only the required scopes for authentication and authorization, instead
 of full read API access.
 
-To learn how to migrate your GitLab OAuth2 setup to OIDC, refer to our [GitLab authentication documentation](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/gitlab/).
+To learn how to migrate your GitLab OAuth2 setup to OIDC, refer to our [GitLab authentication documentation](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/gitlab/).
 
 ### Google OIDC and Team Sync support
 
@@ -390,7 +390,7 @@ Grafana now supports Google OIDC through the `Google` OAuth provider in addition
 
 This release also adds support for Google OIDC in Team Sync. You can now easily add users to teams by using their Google groups.
 
-To learn how to migrate your Google OAuth2 setup to OIDC and how to set up Team Sync, refer to our [Google authentication documentation](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/google/).
+To learn how to migrate your Google OAuth2 setup to OIDC and how to set up Team Sync, refer to our [Google authentication documentation](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/google/).
 
 ## Plugins
 
@@ -408,7 +408,7 @@ We've made the following updates to increase awareness of the [Angular deprecati
 
 #### Other changes
 
-- Angular Plugins will not be loaded if [angular\_support\_enabled](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#angular_support_enabled) is set to `false`.
+- Angular Plugins will not be loaded if [angular\_support\_enabled](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#angular_support_enabled) is set to `false`.
 
 Learn more in our [Angular support deprecation documentation](https://archive.grafana.com/docs/grafana/v12.2/developers/angular_deprecation/).
 

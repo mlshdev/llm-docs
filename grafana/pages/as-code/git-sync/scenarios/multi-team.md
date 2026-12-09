@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/git-sync/scenarios/multi-team.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/git-sync/scenarios/multi-team.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/git-sync/scenarios/multi-team.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/git-sync/scenarios/multi-team.md)
 
 # Git Sync in a Grafana instance shared by multiple teams
 
@@ -6,8 +6,8 @@ Use a single Grafana instance with multiple Repository resources, one per team. 
 
 Before you begin, ensure you have the following:
 
-- One Git repository per team, hosted on a [compatible Git provider](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/usage-limits/#compatible-git-providers).
-- A Grafana instance that meets the [Git Sync setup prerequisites](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-before/).
+- One Git repository per team, hosted on a [compatible Git provider](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/usage-limits/#compatible-git-providers).
+- A Grafana instance that meets the [Git Sync setup prerequisites](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-before/).
 
 ## Use it for
 
@@ -89,7 +89,7 @@ Dashboards
 - Grafana titles each folder with its Repository resource's display name.
 - Each team has complete control over its own repository.
 - Teams can independently manage permissions, branches, and workflows in their repositories.
-- By default, every user with the `Editor` role can edit dashboards in every team's folder, because Git Sync copies organization roles into each provisioned folder. To limit each team to its own folder, set folder-level permissions. Permissions in your Git repositories don't apply to edits made in Grafana. Refer to [Configure folder and dashboard permissions](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/permissions-grafana/#configure-folder-and-dashboard-permissions).
+- By default, every user with the `Editor` role can edit dashboards in every team's folder, because Git Sync copies organization roles into each provisioned folder. To limit each team to its own folder, set folder-level permissions. Permissions in your Git repositories don't apply to edits made in Grafana. Refer to [Configure folder and dashboard permissions](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/permissions-grafana/#configure-folder-and-dashboard-permissions).
 
 ## Configuration parameters
 
@@ -130,7 +130,7 @@ This creates a `security-dashboards` folder in the same Grafana instance.
 
 Each Repository resource counts toward your repository connection limit: 1 on Grafana Cloud Free, 10 on other Grafana Cloud tiers, and 10 by default on self-managed Grafana, where you can change it with `max_repositories`. The alternatives on this page also use one connection per team. One connection per team works for a few teams, but it doesn't scale as you add more.
 
-For more than a few teams, shard by capacity instead. Keep all teams in one repository, group them into shard folders of up to about 1,000 resources each, and connect each shard folder separately. Refer to [Shard by capacity, not by team](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/usage-limits/#shard-by-capacity-not-by-team).
+For more than a few teams, shard by capacity instead. Keep all teams in one repository, group them into shard folders of up to about 1,000 resources each, and connect each shard folder separately. Refer to [Shard by capacity, not by team](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/usage-limits/#shard-by-capacity-not-by-team).
 
 ## Alternative: Shared repository with different paths
 
@@ -184,7 +184,7 @@ This allows teams to use Git branch workflows for collaboration while sharing th
 
 Refer to the following documents to learn more:
 
-- [Git Sync permissions and access control](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/permissions-grafana/)
-- [Git Sync key concepts](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/key-concepts/)
-- [Usage and performance limitations](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/usage-limits/)
-- [Set up Git Sync](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/)
+- [Git Sync permissions and access control](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/permissions-grafana/)
+- [Git Sync key concepts](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/key-concepts/)
+- [Usage and performance limitations](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/usage-limits/)
+- [Set up Git Sync](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/)

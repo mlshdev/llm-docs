@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-alertmanager.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-alertmanager.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-alertmanager.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-alertmanager.md)
 
 # Configure an Alertmanager contact point
 
@@ -14,7 +14,7 @@ This setup avoids duplicating Alertmanager configurations for better maintenance
 >
 > To send all Grafana-managed alerts to an Alertmanager, add it as a data source and enable it to receive all alerts. With this setup, you can configure multiple Alertmanagers to receive all alerts.
 >
-> For setup instructions, refer to [Configure Alertmanagers](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/manage-contact-points/).
+> For setup instructions, refer to [Configure Alertmanagers](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/manage-contact-points/).
 
 ## Configure an Alertmanager for a contact point
 
@@ -28,13 +28,13 @@ To create a contact point with Alertmanager integration, complete the following 
 6. (Optional) Configure [optional settings](#optional-settings).
 7. Click **Save contact point**.
 
-For more details on contact points, including how to test them and enable notifications, refer to [Configure contact points](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/manage-contact-points/).
+For more details on contact points, including how to test them and enable notifications, refer to [Configure contact points](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/manage-contact-points/).
 
 ## Alertmanager settings
 
 | Option | Description                                                                                                                                                                         |
 | ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| URL    | The Alertmanager URL. This field is [protected](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/manage-contact-points/) from modification in Grafana Cloud. |
+| URL    | The Alertmanager URL. This field is [protected](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/manage-contact-points/) from modification in Grafana Cloud. |
 
 #### Optional settings
 

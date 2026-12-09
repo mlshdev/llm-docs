@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/ai-tools/grafana-cli/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/ai-tools/grafana-cli/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/ai-tools/grafana-cli/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/ai-tools/grafana-cli/_index.md)
 
 # Introduction to the Grafana CLI tools
 
@@ -8,5 +8,5 @@ Grafana command-line tools are designed to simplify interaction with Grafana ins
 
 ## Explore
 
-- [gcx](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx): Learn how to use gcx, the Grafana CLI compatible with AI agents
-- [grafanactl CLI (deprecated)](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/grafanactl/): Learn how to install, set up and use the Grafana CLI `grafanactl`
+- [gcx](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx): Learn how to use gcx, the Grafana CLI compatible with AI agents
+- [grafanactl CLI (deprecated)](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/grafanactl/): Learn how to install, set up and use the Grafana CLI `grafanactl`

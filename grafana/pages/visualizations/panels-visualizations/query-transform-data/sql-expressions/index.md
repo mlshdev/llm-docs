@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/panels-visualizations/query-transform-data/sql-expressions/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/panels-visualizations/query-transform-data/sql-expressions/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/query-transform-data/sql-expressions/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/query-transform-data/sql-expressions/index.md)
 
 # SQL expressions
 
@@ -6,7 +6,7 @@ SQL Expressions are server-side expressions that manipulate and transform the re
 
 In Grafana, a server-side expression is a way to transform or calculate data after Grafana retrieves it from the data source, but before Grafana sends it to the frontend for visualization. Grafana evaluates these expressions on the server, not in the browser or at the data source.
 
-For general information on Grafana expressions, refer to [Write expression queries](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/expression-queries/).
+For general information on Grafana expressions, refer to [Write expression queries](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/expression-queries/).
 
 ![Query editor in stacked view with a hidden Prometheus query A and a SQL expression that smooths the series of each namespace with a window function](https://grafana.com/media/docs/grafana/panels-visualizations/screenshot-sql-expressions-example-v13.3.png)
 
@@ -38,7 +38,7 @@ A key capability of SQL expressions is the ability to JOIN data from multiple ta
 
 To work with SQL expressions, you must use data from a backend data source. In Grafana, a backend data source refers to a data source plugin or integration that communicates with a database, service, or API through the Grafana server, rather than directly from the browser (frontend).
 
-Frontend-only data sources, such as the **[Dashboard](https://grafana.com/docs/grafana/v13.3/datasources/#dashboard)** data source, aren't supported. Use one of the compatible data sources listed below for queries that you want to reference in a SQL expression.
+Frontend-only data sources, such as the **[Dashboard](https://grafana.com/docs/grafana/v13.4/datasources/#dashboard)** data source, aren't supported. Use one of the compatible data sources listed below for queries that you want to reference in a SQL expression.
 
 ## Compatible data sources
 
@@ -71,8 +71,8 @@ The following are compatible data sources:
 To create a SQL expression, complete the following steps:
 
 1. Navigate to **Dashboards** in the left-side menu.
-2. Select a dashboard and open a dashboard panel.
-3. Click the ellipsis in the upper right and select **Edit**.
+2. Select a dashboard and hover over a panel to display the actions tooltip.
+3. Click the **Edit visualization** icon.
 4. In the query editor sidebar, click the plus icon next to **Queries & Expressions** and select **Add expression**.
 5. In the editor pane, select **SQL**.
 
@@ -174,6 +174,7 @@ The SQL conversion path:
 
 - The query result appears as a single data frame, without labels, and maps directly to a tabular format.
 - If the frame type is present and is either numeric, wide time series, or multi-frame time series (for example: labeled formats), Grafana automatically converts the data into a table structure.
+- If a column name repeats, later columns get a number, for example `host_2` and `host_3`. The match ignores case.
 
 ## Data source response formats
 
@@ -272,7 +273,7 @@ Following are some best practices for alerting and recording rules:
 
 ### Query limits
 
-Grafana enforces the following limits on SQL expressions. Administrators can configure them in the `[expressions]` section of the Grafana configuration. For more information, refer to [Configure Grafana](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#expressions).
+Grafana enforces the following limits on SQL expressions. Administrators can configure them in the `[expressions]` section of the Grafana configuration. For more information, refer to [Configure Grafana](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#expressions).
 
 - **Input cells**: The total number of cells, that is rows multiplied by columns, across all referenced queries can't exceed `sql_expression_cell_limit`. The default is `100000`. If the input exceeds this limit, the query fails.
 - **Output cells**: The number of cells returned can't exceed `sql_expression_output_cell_limit`. The default is `100000`. If the output exceeds this limit, Grafana truncates the result and returns a warning.
@@ -366,13 +367,13 @@ This approach ensures that a schema exists even when one query returns no data.
 
 ## Grafana Assistant integration
 
-[Grafana Assistant](https://grafana.com/docs/grafana/v13.3/administration/assistant/) brings AI-powered assistance to your SQL expressions workflow. Assistant knows SQL expressions, so it can explain a query, fix syntax errors, and suggest improvements using the correct MySQL-dialect syntax, table references, and column conventions.
+[Grafana Assistant](https://grafana.com/docs/grafana/v13.4/administration/assistant/) brings AI-powered assistance to your SQL expressions workflow. Assistant knows SQL expressions, so it can explain a query, fix syntax errors, and suggest improvements using the correct MySQL-dialect syntax, table references, and column conventions.
 
 You can also ask Assistant to build a panel using natural language. When you ask it to combine or correlate data across multiple queries, it prefers SQL expressions over join transformations and writes the SQL expression directly into your panel.
 
 > **Note**
 >
-> Grafana Assistant is generally available on Grafana Cloud and in public preview for Grafana OSS and Grafana Enterprise. On Grafana Enterprise (version 13.1 and later), Assistant comes pre-installed, so you only need to connect your Grafana Cloud account to start using it. On Grafana OSS, install the Assistant app from the plugin catalog and connect it to a Grafana Cloud stack. For more information, refer to the [Grafana Assistant documentation](https://grafana.com/docs/grafana/v13.3/administration/assistant/).
+> Grafana Assistant is generally available on Grafana Cloud and in public preview for Grafana OSS and Grafana Enterprise. On Grafana Enterprise (version 13.1 and later), Assistant comes pre-installed, so you only need to connect your Grafana Cloud account to start using it. On Grafana OSS, install the Assistant app from the plugin catalog and connect it to a Grafana Cloud stack. For more information, refer to the [Grafana Assistant documentation](https://grafana.com/docs/grafana/v13.4/administration/assistant/).
 
 When Grafana Assistant is available on your instance, the SQL expression editor shows Assistant buttons to the right of the **Run query** button. When you use a button, Assistant opens in the sidebar with your SQL query, any query errors, and your schema column metadata already included as context, so it can reference the actual field names and types in your data. From there you get the full Assistant experience, including follow-up questions, conversation history, and access to the Assistant's built-in tools.
 

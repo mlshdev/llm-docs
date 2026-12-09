@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/concepts.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/concepts.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/concepts.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/concepts.md)
 
 # Data sources, plugins, and integrations
 
@@ -144,12 +144,12 @@ For detailed documentation and how-to guides related to data sources, plugins, a
 
 **Data sources**:
 
-- [Manage data sources](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/)
+- [Manage data sources](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/)
 
 **Plugins**:
 
 - [Browse the Grafana plugin catalog](https://grafana.com/grafana/plugins/)
-- [Manage plugins](https://grafana.com/docs/grafana/v13.3/administration/plugin-management/)
+- [Manage plugins](https://grafana.com/docs/grafana/v13.4/administration/plugin-management/)
 
 **Integrations**:
 

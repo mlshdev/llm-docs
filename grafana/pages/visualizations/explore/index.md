@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/explore/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/explore/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/explore/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/explore/_index.md)
 
 # Explore
 
@@ -16,9 +16,9 @@ To try Explore with sample data, open it on Grafana Play:
 
 ## Explore
 
-- [Get started with Explore](https://grafana.com/docs/grafana/v13.3/visualizations/explore/get-started-with-explore/): Get started using Explore to create queries and do real-time analysis on your data.
-- [Query management](https://grafana.com/docs/grafana/v13.3/visualizations/explore/query-management/): Learn how to manage queries in Explore.
-- [Query inspector in Explore](https://grafana.com/docs/grafana/v13.3/visualizations/explore/explore-inspector/): Learn how to use the Query inspector to troubleshoot issues with your queries.
-- [Logs in Explore](https://grafana.com/docs/grafana/v13.3/visualizations/explore/logs-integration/): Learn about working with logs and log data in Explore.
-- [Traces in Explore](https://grafana.com/docs/grafana/v13.3/visualizations/explore/trace-integration/): Learn about working with traces and tracing data in Explore.
-- [Correlations editor in Explore](https://grafana.com/docs/grafana/v13.3/visualizations/explore/correlations-editor-in-explore/): Learn how to create and use Correlations.
+- [Get started with Explore](https://grafana.com/docs/grafana/v13.4/visualizations/explore/get-started-with-explore/): Get started using Explore to create queries and do real-time analysis on your data.
+- [Query management](https://grafana.com/docs/grafana/v13.4/visualizations/explore/query-management/): Learn how to manage queries in Explore.
+- [Query inspector in Explore](https://grafana.com/docs/grafana/v13.4/visualizations/explore/explore-inspector/): Learn how to use the Query inspector to troubleshoot issues with your queries.
+- [Logs in Explore](https://grafana.com/docs/grafana/v13.4/visualizations/explore/logs-integration/): Learn about working with logs and log data in Explore.
+- [Traces in Explore](https://grafana.com/docs/grafana/v13.4/visualizations/explore/trace-integration/): Learn about working with traces and tracing data in Explore.
+- [Correlations editor in Explore](https://grafana.com/docs/grafana/v13.4/visualizations/explore/correlations-editor-in-explore/): Learn how to create and use Correlations.

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/build-dashboards/annotate-visualizations/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/build-dashboards/annotate-visualizations/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/build-dashboards/annotate-visualizations/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/build-dashboards/annotate-visualizations/index.md)
 
 # Annotate visualizations
 
@@ -18,7 +18,7 @@ You can annotate visualizations in three ways:
 
 In the first two cases, you're creating new annotations, while in the last you're querying existing annotations from data sources. The built-in annotation query also supports this.
 
-This page explains the first and third options; for information about using the HTTP API, refer to [Annotations API](https://grafana.com/docs/grafana/v13.3/developers/http_api/annotations/).
+This page explains the first and third options; for information about using the HTTP API, refer to [Annotations API](https://grafana.com/docs/grafana/v13.4/developers/http_api/annotations/).
 
 Annotations are supported for the following visualization types:
 
@@ -86,7 +86,7 @@ To add an annotation query to a dashboard, follow these steps:
 
 1. Navigate to the dashboard you want to update.
 
-2. Click **Edit**.
+2. Select **Editing** in the dashboard mode drop-down list.
 
 3. Click the **Add new element** icon (blue plus sign).
 
@@ -116,12 +116,12 @@ To add an annotation query to a dashboard, follow these steps:
 
 1. To add a query, do one of the following:
 
-   - Click **Open query editor** to open the **Annotation Query** dialog box, select an option in the **Data source** drop-down list, and write or construct a query. The annotation query options are different for each data source. For information about annotations in a specific data source, refer to the specific [data source](https://grafana.com/docs/grafana/v13.3/datasources/) topic. Proceed to the next step.
-   - Click **Use saved query** to open the **Saved queries** drawer. Choose a [saved query](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/query-transform-data/#saved-queries) to reuse, click **Select query**, and proceed to step 13.
+   - Click **Open query editor** to open the **Annotation Query** dialog box, select an option in the **Data source** drop-down list, and write or construct a query. The annotation query options are different for each data source. For information about annotations in a specific data source, refer to the specific [data source](https://grafana.com/docs/grafana/v13.4/datasources/) topic. Proceed to the next step.
+   - Click **Use saved query** to open the **Saved queries** drawer. Choose a [saved query](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/query-transform-data/#saved-queries) to reuse, click **Select query**, and proceed to step 13.
 
    > **Note**
    >
-   > [Saved queries](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/query-transform-data/#saved-queries) is only available on Grafana Enterprise and Grafana Cloud.
+   > [Saved queries](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/query-transform-data/#saved-queries) is only available on Grafana Enterprise and Grafana Cloud.
 
 2. (Optional) Click **Test annotation query** to ensure that the query is working properly.
 
@@ -133,7 +133,16 @@ To add an annotation query to a dashboard, follow these steps:
 
 6. Click **Save**.
 
-7. Click **Exit edit**.
+7. Select **Viewing** in the dashboard mode drop-down list.
+
+### Add annotation queries to rows and tabs
+
+If your dashboard groups panels into rows or tabs, you can add an annotation query to a row or tab instead of to the whole dashboard.
+The annotation query applies only to the panels in that grouping, and it can use the grouping's section-level variables.
+The annotation toggle is displayed at the top of the row or tab, after the section-level variables.
+
+To add an annotation query to a row or tab, select the row or tab before you add the query.
+For full directions, refer to [Section-level annotations](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-groupings/#section-level-annotations).
 
 ### Saved queries
 
@@ -147,9 +156,9 @@ It also helps you avoid having several users build the same queries for the same
 
 Saved queries are supported in:
 
-- [Dashboards](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/create-dashboard/#create-a-dashboard)
-- [Explore](https://grafana.com/docs/grafana/v13.3/visualizations/explore/query-editor/)
-- [Annotations](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/annotate-visualizations/#add-new-annotation-queries)
+- [Dashboards](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/create-dashboard/#create-a-dashboard)
+- [Explore](https://grafana.com/docs/grafana/v13.4/visualizations/explore/query-editor/)
+- [Annotations](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/annotate-visualizations/#add-annotation-queries)
 
 Learn more about saved queries:
 
@@ -189,7 +198,7 @@ You can apply all the same search, filter, and sort options in the **Starred que
 >
 > When you select a query with a Loki, Mimir, Tempo, or Pyroscope data source, the **Saved queries** dialog box displays a **Drilldown** button.
 > Click the button to open the associated Drilldown app, while maintaining the context of the query.
-> Learn more about these apps in the [Drilldown documentation](https://grafana.com/docs/grafana/v13.3/visualizations/simplified-exploration/).
+> Learn more about these apps in the [Drilldown documentation](https://grafana.com/docs/grafana/v13.4/visualizations/simplified-exploration/).
 
 #### Roles, permissions, and RBAC
 
@@ -223,7 +232,7 @@ However, the substitutions only apply to the query when it's reused, and the ori
 #### Manage saved queries as code
 
 You can manage saved queries as code with the Grafana Terraform provider, which lets you version-control your query library and keep it consistent across instances.
-For more information, refer to [Manage saved queries using Terraform](https://grafana.com/docs/grafana/v13.3/as-code/terraform/manage-saved-queries/).
+For more information, refer to [Manage saved queries using Terraform](https://grafana.com/docs/grafana/v13.4/as-code/terraform/grafana-resources/manage-saved-queries/).
 
 #### Known limitations
 
@@ -240,7 +249,7 @@ To add annotations directly to the dashboard, this query must be enabled.
 
 To confirm if the built-in query is enabled, take the following steps:
 
-1. Click **Edit** in the top-right corner of the dashboard.
+1. Select **Editing** in the dashboard mode drop-down list.
 
 2. Click the **Dashboard options** icon in the toolbar.
 
@@ -258,7 +267,7 @@ To confirm if the built-in query is enabled, take the following steps:
 
 8. Enter an optional description of your changes and click **Save**.
 
-9. Click **Exit edit**.
+9. Select **Viewing** in the dashboard mode drop-down list.
 
 When you copy a dashboard using the **Save As** feature it gets a new dashboard id, so annotations created on the source dashboard is no longer be visible on the copy. You can still show them if you add a new **Annotation Query** and filter by tags. However, this only works if the annotations on the source dashboard had tags to filter by.
 

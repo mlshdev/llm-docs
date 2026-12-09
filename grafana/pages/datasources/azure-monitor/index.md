@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/azure-monitor/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/azure-monitor/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/azure-monitor/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/azure-monitor/_index.md)
 
 # Azure Monitor data source
 
@@ -41,21 +41,21 @@ The Azure Monitor data source supports the following Azure services:
 
 The following documents help you get started with the Azure Monitor data source:
 
-- [Configure the Azure Monitor data source](https://grafana.com/docs/grafana/v13.3/datasources/azure-monitor/configure/) - Set up authentication and connect to Azure
-- [Azure Monitor query editor](https://grafana.com/docs/grafana/v13.3/datasources/azure-monitor/query-editor/) - Create and edit queries for Metrics, Logs, Traces, and Resource Graph
-- [Template variables](https://grafana.com/docs/grafana/v13.3/datasources/azure-monitor/template-variables/) - Create dynamic dashboards with Azure Monitor variables
-- [Alerting](https://grafana.com/docs/grafana/v13.3/datasources/azure-monitor/alerting/) - Create alert rules using Azure Monitor data
-- [Troubleshooting](https://grafana.com/docs/grafana/v13.3/datasources/azure-monitor/troubleshooting/) - Solve common configuration and query errors
+- [Configure the Azure Monitor data source](https://grafana.com/docs/grafana/v13.4/datasources/azure-monitor/configure/) - Set up authentication and connect to Azure
+- [Azure Monitor query editor](https://grafana.com/docs/grafana/v13.4/datasources/azure-monitor/query-editor/) - Create and edit queries for Metrics, Logs, Traces, and Resource Graph
+- [Template variables](https://grafana.com/docs/grafana/v13.4/datasources/azure-monitor/template-variables/) - Create dynamic dashboards with Azure Monitor variables
+- [Alerting](https://grafana.com/docs/grafana/v13.4/datasources/azure-monitor/alerting/) - Create alert rules using Azure Monitor data
+- [Troubleshooting](https://grafana.com/docs/grafana/v13.4/datasources/azure-monitor/troubleshooting/) - Solve common configuration and query errors
 
 ## Additional features
 
 After you have configured the Azure Monitor data source, you can:
 
-- Add [Annotations](https://grafana.com/docs/grafana/v13.3/datasources/azure-monitor/annotations/) to overlay Azure log events on your graphs.
-- Configure and use [Template variables](https://grafana.com/docs/grafana/v13.3/datasources/azure-monitor/template-variables/) for dynamic dashboards.
-- Add [Transformations](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/transform-data/) to manipulate query results.
-- Set up [Alerting](https://grafana.com/docs/grafana/v13.3/datasources/azure-monitor/alerting/) and recording rules using Metrics, Logs, Traces, and Resource Graph queries.
-- Use [Explore](https://grafana.com/docs/grafana/v13.3/explore/) to investigate your Azure data without building a dashboard.
+- Add [Annotations](https://grafana.com/docs/grafana/v13.4/datasources/azure-monitor/annotations/) to overlay Azure log events on your graphs.
+- Configure and use [Template variables](https://grafana.com/docs/grafana/v13.4/datasources/azure-monitor/template-variables/) for dynamic dashboards.
+- Add [Transformations](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/transform-data/) to manipulate query results.
+- Set up [Alerting](https://grafana.com/docs/grafana/v13.4/datasources/azure-monitor/alerting/) and recording rules using Metrics, Logs, Traces, and Resource Graph queries.
+- Use [Explore](https://grafana.com/docs/grafana/v13.4/explore/) to investigate your Azure data without building a dashboard.
 
 ## Pre-built dashboards
 
@@ -147,7 +147,7 @@ Always ensure that your plugin version is up-to-date so you have access to all c
 
 You can query this data source from the command line and from AI coding agents using the Grafana CLI, `gcx`. `gcx` gives you and your agent structured, terminal-based access to your Grafana data sources, which is useful for automation and agent-driven investigations.
 
-`gcx` supports Grafana Cloud and Grafana OSS or Enterprise v12 and later. Before you query, install and authenticate `gcx`. Refer to the [`gcx` CLI documentation](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/) for installation, configuration, and the full command reference.
+`gcx` supports Grafana Cloud and Grafana OSS or Enterprise v12 and later. Before you query, install and authenticate `gcx`. Refer to the [`gcx` CLI documentation](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/) for installation, configuration, and the full command reference.
 
 For example, to explore and query your Azure Monitor data source, use the `gcx datasources azuremonitor` commands:
 

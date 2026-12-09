@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/prometheus/configure/aws-authentication.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/prometheus/configure/aws-authentication.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/prometheus/configure/aws-authentication.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/prometheus/configure/aws-authentication.md)
 
 # Migrate from Prometheus SigV4 to Amazon Managed Service for Prometheus
 
@@ -99,9 +99,9 @@ The following sections cover common issues you may encounter during or after the
 
 If you need to revert migrated data sources back to the core Prometheus type:
 
-1. Set `prometheusTypeMigration` to `false` in your Grafana configuration feature toggles. For more information, refer to [Manage feature toggles](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/#manage-feature-toggles).
+1. Set `prometheusTypeMigration` to `false` in your Grafana configuration feature toggles. For more information, refer to [Manage feature toggles](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/#manage-feature-toggles).
 2. Restart Grafana.
-3. Obtain a bearer token with `read` and `write` permissions for the data source API. For more information, refer to [Data source API](https://grafana.com/docs/grafana/v13.3/developers/http_api/data_source/).
+3. Obtain a bearer token with `read` and `write` permissions for the data source API. For more information, refer to [Data source API](https://grafana.com/docs/grafana/v13.4/developers/http_api/data_source/).
 4. Run the following rollback script, providing your Grafana URL and bearer token:
 
 ```sh

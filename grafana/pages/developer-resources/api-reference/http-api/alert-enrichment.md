@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/alert-enrichment.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/alert-enrichment.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/alert-enrichment.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/alert-enrichment.md)
 
 # Alert enrichment HTTP API
 
@@ -6,7 +6,7 @@
 >
 > Available in Grafana Cloud.
 >
-> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 >
 > **This document may not contain the latest version of the API. For the most up-to-date list of available endpoints, refer to [alertenrichment.grafana.app/v1beta1](https://play.grafana.org/swagger?api=alertenrichment.grafana.app-v1beta1) in Swagger.**
 >
@@ -19,13 +19,13 @@ Use this API to manage [alert enrichment](https://grafana.com/docs/grafana-cloud
 Before you begin, ensure you have the following:
 
 - **Grafana Cloud stack:** Alert enrichment is only available in Grafana Cloud.
-- **API authentication:** Authenticate your requests with a Grafana Cloud service account token. Refer to [HTTP API authentication](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/authentication/).
+- **API authentication:** Authenticate your requests with a Grafana Cloud service account token. Refer to [HTTP API authentication](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/authentication/).
 
 ## Requirements
 
 Managing global alert enrichment resources requires the **Admin** basic role. For per-rule alert enrichment (`spec.alertRuleUids`), users with the **Viewer** basic role can read configurations and users with the **Editor** or **Admin** basic role can create, update, and delete them.
 
-For details on granular role-based access control (RBAC) permissions and roles, refer to [Configure RBAC for Grafana Alerting](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-rbac/#alert-enrichments) and [Alert enrichment](https://grafana.com/docs/grafana-cloud/alerting-and-irm/alerting/configure-notifications/alert-enrichment/#manage-access-to-enrichments).
+For details on granular role-based access control (RBAC) permissions and roles, refer to [Configure RBAC for Grafana Alerting](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-rbac/#alert-enrichments) and [Alert enrichment](https://grafana.com/docs/grafana-cloud/alerting-and-irm/alerting/configure-notifications/alert-enrichment/#manage-access-to-enrichments).
 
 ## Alert enrichment
 
@@ -61,7 +61,7 @@ The following table lists the main endpoints for `AlertEnrichment` resources. Th
 
 **Base path:** `/apis/alertenrichment.grafana.app/v1beta1/namespaces/{namespace}/`
 
-Replace `{namespace}` with your stack namespace, in the format `stacks-<STACK_ID>`. To learn more about namespaces in Grafana Cloud, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/#grafana-cloud).
+Replace `{namespace}` with your stack namespace, in the format `stacks-<STACK_ID>`. To learn more about namespaces in Grafana Cloud, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/#grafana-cloud).
 
 | Method | Summary                                                             | Path                       |
 | ------ | ------------------------------------------------------------------- | -------------------------- |
@@ -452,6 +452,6 @@ The endpoints on this page return the following status codes:
 Use the following resources to keep working with alert enrichment and Grafana Alerting APIs:
 
 - **Alert enrichment guide:** Refer to [Alert enrichment](https://grafana.com/docs/grafana-cloud/alerting-and-irm/alerting/configure-notifications/alert-enrichment/).
-- **Alert rules HTTP API:** Refer to [Alert rules HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/alert-rules/).
-- **Alert notifications HTTP API:** Refer to [Alert notifications HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/alert-notifications/).
-- **API structure:** Refer to [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- **Alert rules HTTP API:** Refer to [Alert rules HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/alert-rules/).
+- **Alert notifications HTTP API:** Refer to [Alert notifications HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/alert-notifications/).
+- **API structure:** Refer to [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).

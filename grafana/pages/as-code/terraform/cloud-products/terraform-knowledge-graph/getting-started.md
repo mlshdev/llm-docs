@@ -1,8 +1,12 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/terraform/terraform-knowledge-graph/getting-started.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/terraform/terraform-knowledge-graph/getting-started.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/terraform/cloud-products/terraform-knowledge-graph/getting-started.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/terraform/cloud-products/terraform-knowledge-graph/getting-started.md)
 
 # Get started with Terraform for Knowledge Graph
 
 Learn how to configure Terraform to manage Grafana Cloud Knowledge Graph resources. This guide walks you through setting up the Grafana Terraform provider and preparing your environment.
+
+> **Note**
+>
+> The Grafana Terraform provider is updated frequently. For the latest provider version and the complete reference for every resource and data source, refer to the [Grafana provider in the Terraform Registry](https://registry.terraform.io/providers/grafana/grafana/latest/docs).
 
 ## Before you begin
 
@@ -14,23 +18,23 @@ Before you begin, ensure you have the following:
 
 > **Note**
 >
-> You don't need to enable the Knowledge Graph before using Terraform. The [`grafana_asserts_stack` resource](https://grafana.com/docs/grafana/v13.3/as-code/terraform/terraform-knowledge-graph/knowledge-graph-stack/) handles the full onboarding flow, including enabling the Knowledge Graph on your stack.
+> You don't need to enable the Knowledge Graph before using Terraform. The [`grafana_asserts_stack` resource](https://grafana.com/docs/grafana/v13.4/as-code/terraform/cloud-products/terraform-knowledge-graph/knowledge-graph-stack/) handles the full onboarding flow, including enabling the Knowledge Graph on your stack.
 
 > **Note**
 >
-> All Terraform configuration files should be saved in the same directory.
+> Save all the Terraform configuration files in the same directory.
 
 ## Configure the Grafana provider
 
 This Terraform configuration sets up the [Grafana provider](https://registry.terraform.io/providers/grafana/grafana/latest/docs) to provide necessary authentication when managing knowledge graph resources.
 
-You can reuse a similar setup to the one described in [Creating and managing a Grafana Cloud stack using Terraform](https://grafana.com/docs/grafana-cloud/as-code/terraform/terraform-cloud-stack/) to set up a service account and a token.
+You can reuse a similar setup to the one described in [Creating and managing a Grafana Cloud stack using Terraform](https://grafana.com/docs/grafana/v13.4/as-code/terraform/terraform-cloud-stack/) to set up a service account and a token.
 
 ### Steps
 
 1. Create a Service account and token in Grafana.
 
-   To create a new one, refer to [Service account tokens](https://grafana.com/docs/grafana/latest/administration/service-accounts/#service-account-tokens).
+   To create a new one, refer to [Service account tokens](https://grafana.com/docs/grafana/v13.4/administration/service-accounts/#service-account-tokens).
 
 2. Create a file named `main.tf` and add the following:
 
@@ -39,7 +43,7 @@ You can reuse a similar setup to the one described in [Creating and managing a G
      required_providers {
        grafana = {
          source  = "grafana/grafana"
-         version = ">= 2.9.0"
+         version = ">= 4.26.0"
        }
      }
    }
@@ -124,10 +128,10 @@ When managing Knowledge Graph resources with Terraform, consider the following b
 
 Now that you have configured the Terraform provider, you can start managing knowledge graph resources:
 
-- [Configure notification alerts](https://grafana.com/docs/grafana/v13.3/as-code/terraform/terraform-knowledge-graph/notification-alerts/)
-- [Define suppressed assertions](https://grafana.com/docs/grafana/v13.3/as-code/terraform/terraform-knowledge-graph/suppressed-assertions/)
-- [Create custom model rules](https://grafana.com/docs/grafana/v13.3/as-code/terraform/terraform-knowledge-graph/custom-model-rules/)
-- [Set up log configurations](https://grafana.com/docs/grafana/v13.3/as-code/terraform/terraform-knowledge-graph/log-configurations/)
-- [Configure thresholds](https://grafana.com/docs/grafana/v13.3/as-code/terraform/terraform-knowledge-graph/thresholds/)
-- [Configure the Knowledge Graph stack](https://grafana.com/docs/grafana/v13.3/as-code/terraform/terraform-knowledge-graph/knowledge-graph-stack/)
-- [Define Prometheus rules](https://grafana.com/docs/grafana/v13.3/as-code/terraform/terraform-knowledge-graph/prometheus-rules/)
+- [Configure notification alerts](https://grafana.com/docs/grafana/v13.4/as-code/terraform/cloud-products/terraform-knowledge-graph/notification-alerts/)
+- [Define suppressed assertions](https://grafana.com/docs/grafana/v13.4/as-code/terraform/cloud-products/terraform-knowledge-graph/suppressed-assertions/)
+- [Create custom model rules](https://grafana.com/docs/grafana/v13.4/as-code/terraform/cloud-products/terraform-knowledge-graph/custom-model-rules/)
+- [Set up log configurations](https://grafana.com/docs/grafana/v13.4/as-code/terraform/cloud-products/terraform-knowledge-graph/log-configurations/)
+- [Configure thresholds](https://grafana.com/docs/grafana/v13.4/as-code/terraform/cloud-products/terraform-knowledge-graph/thresholds/)
+- [Configure the Knowledge Graph stack](https://grafana.com/docs/grafana/v13.4/as-code/terraform/cloud-products/terraform-knowledge-graph/knowledge-graph-stack/)
+- [Define Prometheus rules](https://grafana.com/docs/grafana/v13.4/as-code/terraform/cloud-products/terraform-knowledge-graph/prometheus-rules/)

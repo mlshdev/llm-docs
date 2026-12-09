@@ -1,10 +1,10 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/user-management/manage-dashboard-permissions/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/user-management/manage-dashboard-permissions/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/user-management/manage-dashboard-permissions/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/user-management/manage-dashboard-permissions/index.md)
 
 # Manage dashboard permissions
 
 Dashboard and folder permissions enable you to grant a viewer the ability to edit and save dashboard changes, or limit an editor's permission to modify a dashboard.
 
-For more information about dashboard permissions, refer to [Dashboard permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#dashboard-permissions).
+For more information about dashboard permissions, refer to [Dashboard permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#dashboard-permissions).
 
 ## Grant folder permissions
 
@@ -13,7 +13,7 @@ When you grant user permissions for folders, that setting applies to all dashboa
 ### Before you begin
 
 - Ensure you have organization administrator privileges
-- Identify the dashboard folder permissions you want to modify and the users, service accounts or teams to which you want to grant access. For more information about dashboard permissions, refer to [Dashboard permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#dashboard-permissions).
+- Identify the dashboard folder permissions you want to modify and the users, service accounts or teams to which you want to grant access. For more information about dashboard permissions, refer to [Dashboard permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#dashboard-permissions).
 
 **To grant dashboard folder permissions**:
 
@@ -55,7 +55,7 @@ Grant dashboard permissions when you want to restrict or enhance dashboard acces
 
 # Edit dashboard permissions
 
-Edit dashboard permissions when you are want to enhance or restrict a user's access to a dashboard. For more information about dashboard permissions, refer to [Dashboard permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#dashboard-permissions).
+Edit dashboard permissions when you are want to enhance or restrict a user's access to a dashboard. For more information about dashboard permissions, refer to [Dashboard permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#dashboard-permissions).
 
 ### Before you begin
 
@@ -125,4 +125,4 @@ Folder permissions settings:
 
 Result: User1 has editor permissions for the folder because user1 has permissions on a folder that contains this folder.
 
-> Refer to [Role-based access Control](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/) in Grafana Enterprise to understand how to use RBAC permissions to restrict access to dashboards, folders, administrative functions, and other resources.
+> Refer to [Role-based access Control](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/) in Grafana Enterprise to understand how to use RBAC permissions to restrict access to dashboards, folders, administrative functions, and other resources.

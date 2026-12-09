@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-4.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-4.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-4.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-4.md)
 
 # What’s new in Grafana v10.4
 
@@ -36,7 +36,7 @@ We’ve made a number of small improvements to the data visualization experience
 
 #### Geomap geojson layer now supports styling
 
-You can now visualize geojson styles such as polygons, point color/size, and line strings. To learn more, [refer to the documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/geomap/#geojson-layer).
+You can now visualize geojson styles such as polygons, point color/size, and line strings. To learn more, [refer to the documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/geomap/#geojson-layer).
 
 ![Geomap marker symbol alignment](https://grafana.com/media/docs/grafana/screenshot-grafana-10-4-geomap-geojson-styling-support.png)
 
@@ -56,7 +56,7 @@ You can now view your data links inline to help you keep your tables visually st
 
 *Available in public preview in all editions of Grafana*
 
-You can now create subtables out of your data using the new **Group to nested tables** transformation. To use this feature, enable the `groupToNestedTableTransformation` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/#preview-feature-toggles).
+You can now create subtables out of your data using the new **Group to nested tables** transformation. To use this feature, enable the `groupToNestedTableTransformation` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/#preview-feature-toggles).
 
 [Group to nested tables transformation](https://grafana.com/media/docs/grafana/screen-recording-10-4-table-group-to-nested-table-transformation.mp4)
 
@@ -66,13 +66,13 @@ You can now create subtables out of your data using the new **Group to nested ta
 
 We've added the option to manage library panel permissions through role-based access control (RBAC). With this feature, you can choose who can create, edit, and read library panels. RBAC provides a standardized way of granting, changing, and revoking access when it comes to viewing and modifying Grafana resources, such as dashboards, reports, and administrative settings.
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/manage-library-panels/)
+[Documentation](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/manage-library-panels/)
 
 ### Tooltip improvements
 
 *Available in public preview in all editions of Grafana*
 
-We’ve made a number of small improvements to the way tooltips work in Grafana. To try out the new tooltips, enable the `newVizTooltips` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/).
+We’ve made a number of small improvements to the way tooltips work in Grafana. To try out the new tooltips, enable the `newVizTooltips` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/).
 
 **Copy on click support**
 

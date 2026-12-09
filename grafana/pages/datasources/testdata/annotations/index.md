@@ -1,26 +1,27 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/testdata/annotations/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/testdata/annotations/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/testdata/annotations/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/testdata/annotations/index.md)
 
 # TestData annotations
 
-The TestData data source can generate simulated [annotation](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/annotate-visualizations/) events. Use it to test how dashboards and panels render annotation markers and overlays without connecting to an external source. The generated events are created in the browser and aren't persisted.
+The TestData data source can generate simulated [annotation](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/annotate-visualizations/) events. Use it to test how dashboards and panels render annotation markers and overlays without connecting to an external source. The generated events are created in the browser and aren't persisted.
 
 ## Before you begin
 
-- [Configure the TestData data source](https://grafana.com/docs/grafana/v13.3/datasources/testdata/configure/).
-- Familiarize yourself with [annotations](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/annotate-visualizations/) in Grafana.
+- [Configure the TestData data source](https://grafana.com/docs/grafana/v13.4/datasources/testdata/configure/).
+- Familiarize yourself with [annotations](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/annotate-visualizations/) in Grafana.
 
 ## Add an annotation query
 
 To add a dashboard annotation query that uses TestData:
 
-1. Navigate to the dashboard you want to update and click **Edit**.
-2. Click **Settings**.
-3. Select the **Annotations** tab.
-4. Click **Add annotation query**.
-5. Enter a name for the annotation.
-6. From the **Data source** drop-down, select **TestData**. The drop-down only lists data sources that support annotations.
-7. Set the **Count** field to the number of events you want to generate. Default: `10`.
-8. Click **Save dashboard**.
+1. Navigate to the dashboard you want to update.
+2. Select **Editing** in the dashboard mode drop-down list.
+3. Click **Settings**.
+4. Select the **Annotations** tab.
+5. Click **Add annotation query**.
+6. Enter a name for the annotation.
+7. From the **Data source** drop-down, select **TestData**. The drop-down only lists data sources that support annotations.
+8. Set the **Count** field to the number of events you want to generate. Default: `10`.
+9. Click **Save dashboard**.
 
 TestData distributes the generated events evenly across the current dashboard time range. Each event includes sample text with a link and the tags `text` and `server`.
 
@@ -38,24 +39,25 @@ Because the Annotations scenario doesn't return a visible series on its own, add
 
 Grafana plots the series from the first query and overlays the annotation markers on top. If you run the Annotations scenario by itself, the query returns annotation events but the panel doesn't display a visible series.
 
-For a reference of all TestData scenarios, refer to the [TestData query editor](https://grafana.com/docs/grafana/v13.3/datasources/testdata/query-editor/).
+For a reference of all TestData scenarios, refer to the [TestData query editor](https://grafana.com/docs/grafana/v13.4/datasources/testdata/query-editor/).
 
 ## Example: Overlay annotations on a time series panel
 
 This example creates a time series panel with simulated data, then adds a TestData annotation query so you can verify how the panel renders annotation markers.
 
-1. Navigate to the dashboard you want to update and click **Edit**.
-2. Click the **Add** icon and select **Visualization**.
-3. Select the **TestData** data source.
-4. Choose the **Random Walk** scenario from the **Scenario** drop-down.
-5. Click **Run queries** to render the time series.
-6. Click **Back to dashboard**, then click **Settings**.
-7. Select the **Annotations** tab.
-8. Click **Add annotation query**.
-9. Enter a name for the annotation, for example `Test events`.
-10. From the **Data source** drop-down, select **TestData**.
-11. Set the **Count** field to `5`.
-12. Click **Save dashboard**.
+1. Navigate to the dashboard you want to update.
+2. Select **Editing** in the dashboard mode drop-down list.
+3. Click the **Add** icon and select **Visualization**.
+4. Select the **TestData** data source.
+5. Choose the **Random Walk** scenario from the **Scenario** drop-down.
+6. Click **Run queries** to render the time series.
+7. Click **Back to dashboard**, then click **Settings**.
+8. Select the **Annotations** tab.
+9. Click **Add annotation query**.
+10. Enter a name for the annotation, for example `Test events`.
+11. From the **Data source** drop-down, select **TestData**.
+12. Set the **Count** field to `5`.
+13. Click **Save dashboard**.
 
 Grafana draws five vertical annotation markers evenly across the time range on the time series panel. Hover over a marker to see the sample text and tags. Adjust the **Count** field to change how many markers appear.
 
@@ -67,4 +69,4 @@ Grafana draws five vertical annotation markers evenly across the time range on t
 
 - **Events are synthetic.** TestData generates fixed sample text and tags. You can't customize the event content.
 - **Events aren't persisted.** The data source builds events in the browser each time the query runs. TestData doesn't store annotations or query an external source.
-- **Not evaluated by the alerting engine.** The Annotations scenario runs in the browser, so it can't be used with [Grafana Alerting](https://grafana.com/docs/grafana/v13.3/datasources/testdata/alerting/) or in any context that requires server-side evaluation.
+- **Not evaluated by the alerting engine.** The Annotations scenario runs in the browser, so it can't be used with [Grafana Alerting](https://grafana.com/docs/grafana/v13.4/datasources/testdata/alerting/) or in any context that requires server-side evaluation.

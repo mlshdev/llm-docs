@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/share-dashboards-panels/shared-dashboards.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/share-dashboards-panels/shared-dashboards.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/share-dashboards-panels/shared-dashboards.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/share-dashboards-panels/shared-dashboards.md)
 
 # Externally shared dashboards
 
@@ -10,12 +10,12 @@ Externally shared dashboards allow you to share your Grafana dashboard with anyo
 
 If you change a dashboard, ensure that you save the changes before sharing.
 
-In order to create public dashboards, you need to be an Admin, have the `dashboards.public:write` permission, or the `fixed:dashboards.public:write` [RBAC role](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/rbac-fixed-basic-role-definitions/#fixed-role-definitions).
+In order to create public dashboards, you need to be an Admin, have the `dashboards.public:write` permission, or the `fixed:dashboards.public:write` [RBAC role](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/rbac-fixed-basic-role-definitions/#fixed-role-definitions).
 
 > **Warning**
 >
 > Sharing your dashboard externally could result in a large number of queries to the data sources used by your dashboard.
-> This can be mitigated by using the Enterprise [caching](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/#query-and-resource-caching) and/or rate limiting features.
+> This can be mitigated by using the Enterprise [caching](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/#query-and-resource-caching) and/or rate limiting features.
 
 ## Shared dashboards list
 
@@ -39,7 +39,7 @@ You can also click the name of the dashboard to navigate to the dashboard intern
 >
 > This feature was previously called **email sharing**.
 >
-> Available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.3/introduction/grafana-enterprise/) and [Grafana Cloud](https://grafana.com/docs/grafana-cloud).
+> Available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.4/introduction/grafana-enterprise/) and [Grafana Cloud](https://grafana.com/docs/grafana-cloud).
 
 > **Note**
 >
@@ -115,7 +115,7 @@ The viewer receives an email with a new one-time use link. This invalidates all 
 
 To see a list of users who have accessed your externally shared dashboard by way of an emailed link, follow these steps:
 
-1. Click **Administration** in in the main menu.
+1. Click **Administration** in the main menu.
 2. Select **Users and access** > **Users**.
 3. On the **Users** page, click the **Shared dashboard users** tab.
 
@@ -181,13 +181,13 @@ You can update the access to externally shared dashboard links by following thes
 
 > **Note**
 >
-> Available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.3/introduction/grafana-enterprise/) and [Grafana Cloud](https://grafana.com/docs/grafana-cloud).
+> Available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.4/introduction/grafana-enterprise/) and [Grafana Cloud](https://grafana.com/docs/grafana-cloud).
 
 You can check usage analytics about your externally shared dashboard by clicking the insights icon in the dashboard header:
 
 ![Dashboard insights icon](https://grafana.com/media/docs/grafana/dashboards/screenshot-dashboard-insights-icon-11.2.png)
 
-Learn more about the kind of information provided in the [dashboard insights documentation](https://grafana.com/docs/grafana/v13.3/dashboards/assess-dashboard-usage/#dashboard-insights).
+Learn more about the kind of information provided in the [dashboard insights documentation](https://grafana.com/docs/grafana/v13.4/dashboards/assess-dashboard-usage/#dashboard-insights).
 
 ## Supported data sources
 
@@ -278,4 +278,4 @@ guaranteed because plugin developers can override this functionality. The follow
 
 ## Custom branding
 
-If you're a Grafana Enterprise customer, you can use custom branding to change the appearance of an externally shared dashboard footer. For more information, refer to [Custom branding](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/configure-custom-branding/).
+If you're a Grafana Enterprise customer, you can use custom branding to change the appearance of an externally shared dashboard footer. For more information, refer to [Custom branding](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/configure-custom-branding/).

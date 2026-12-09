@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/git-sync/git-sync-setup/set-up-before.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/git-sync/git-sync-setup/set-up-before.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/git-sync/git-sync-setup/set-up-before.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/git-sync/git-sync-setup/set-up-before.md)
 
 # Before you begin
 
@@ -6,15 +6,15 @@ Before you begin to set up Git Sync, ensure you have the following:
 
 - A Grafana instance (Cloud, OSS, or Enterprise)
 - Administration rights in your Grafana organization
-- A [Git provider](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/usage-limits#compatible-providers)
-- If you're [using webhooks or image rendering](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-extend), a public instance with external access
+- A [Git provider](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/usage-limits#compatible-providers)
+- If you're [using webhooks or image rendering](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-extend), a public instance with external access
 - Optional: The [Image Renderer service](https://github.com/grafana/grafana-image-renderer) to save image previews with your PRs
 
 ## Enable required feature toggles
 
 The `provisioning` feature toggle is enabled by default in Grafana Cloud and, starting in Grafana v13, for OSS and Enterprise as well. No manual configuration is required.
 
-For more information about feature toggles, refer to [Configure feature toggles](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/).
+For more information about feature toggles, refer to [Configure feature toggles](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/).
 
 ## Enable Git providers
 
@@ -33,7 +33,7 @@ If you're using Grafana Enterprise v12.4.0 and want to set up Git Sync with pure
 
 ## Enable OAuth connection types
 
-If you're using self-managed Grafana and the OAuth App connection type for your provider isn't available, add it to `connection_types` in your configuration file:
+Grafana enables the OAuth App connection types by default. If you set `connection_types` in your configuration file, add the OAuth App connection type for your provider to the list:
 
 1. Open your Grafana configuration file, either `grafana.ini` or `custom.ini`.
 
@@ -71,7 +71,7 @@ Git Sync uses two types of network traffic:
 - **Webhooks (instantaneous sync)**: From the Git Server to Grafana stack
   - Inbound traffic to the stack's public endpoint
   - Your Git server must be able to reach `*.grafana.net`
-  - Required only if you're [using webhooks](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-extend)
+  - Required only if you're [using webhooks](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-extend)
 
 ### AWS PrivateLink and Private Data Source Connect
 
@@ -112,9 +112,9 @@ By default, folders provisioned with Git Sync have these roles:
 - Editor = Editor
 - Viewer = Viewer.
 
-Refer to [Git Sync permissions](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/permissions-grafana) for details on how to set up permissions in Git Sync. To modify them, refer to [Manage folder permissions](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/use-git-sync#manage-folder-permissions).
+Refer to [Git Sync permissions](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/permissions-grafana) for details on how to set up permissions in Git Sync. To modify them, refer to [Manage folder permissions](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/use-git-sync#manage-folder-permissions).
 
-Refer to [Roles and permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions) for more information about Grafana roles.
+Refer to [Roles and permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions) for more information about Grafana roles.
 
 ## Create a GitHub App
 
@@ -147,7 +147,7 @@ To create the GitHub App, follow these steps:
 On the app page:
 
 1. Copy the **AppID** from the **About** section
-2. Select the **Generate private key** from the banner or scroll down to to the **Private Keys** section to generate a key
+2. Select the **Generate private key** from the banner or scroll down to the **Private Keys** section to generate a key
 3. A PEM file containing your private key will be downloaded to your computer
 
 Finally, install the app:
@@ -158,7 +158,7 @@ Finally, install the app:
 4. Click **Install**.
 5. On the installation page, copy **`installationID`** from the page URL <https://github.com/settings/installations/installationID>
 
-You can now proceed to [Set up Git Sync](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/)!
+You can now proceed to [Set up Git Sync](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/)!
 
 ## Create an OAuth App
 
@@ -240,6 +240,6 @@ Both URLs must use `https://`, unless you set `allow_insecure` in the `[provisio
 
 For further details on how Git Sync operates, refer to:
 
-- [Git Sync key concepts](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/key-concepts)
-- [Git Sync supported resources](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/#supported-resources)
-- [Git Sync usage and performance limitations](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/usage-limits)
+- [Git Sync key concepts](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/key-concepts)
+- [Git Sync supported resources](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/#supported-resources)
+- [Git Sync usage and performance limitations](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/usage-limits)

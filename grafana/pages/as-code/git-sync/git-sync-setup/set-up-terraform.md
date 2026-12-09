@@ -1,8 +1,12 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/git-sync/git-sync-setup/set-up-terraform.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/git-sync/git-sync-setup/set-up-terraform.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/git-sync/git-sync-setup/set-up-terraform.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/git-sync/git-sync-setup/set-up-terraform.md)
 
 # Set up Git Sync with Terraform
 
 You can configure Git Sync via the Grafana provisioning app platform using Terraform.
+
+> **Note**
+>
+> The Grafana Terraform provider is updated frequently. For the latest provider version and the complete reference for every resource and data source, refer to the [Grafana provider in the Terraform Registry](https://registry.terraform.io/providers/grafana/grafana/latest/docs).
 
 To do so, follow these steps:
 
@@ -30,7 +34,7 @@ You need the three files described in this document to set up Git Sync with Terr
 
 Configure the [Grafana Terraform provider](https://registry.terraform.io/providers/grafana/grafana/latest/docs) with the authentication required to set up Git Sync.
 
-1. Create a service account and token in Grafana. For more information refer to [Service account tokens](https://grafana.com/docs/grafana/latest/administration/service-accounts/#service-account-tokens) or [Create and manage a Grafana Cloud stack using Terraform](https://grafana.com/docs/grafana-cloud/as-code/terraform/terraform-cloud-stack/).
+1. Create a service account and token in Grafana. For more information refer to [Service account tokens](https://grafana.com/docs/grafana/v13.4/administration/service-accounts/#service-account-tokens) or [Create and manage a Grafana Cloud stack using Terraform](https://grafana.com/docs/grafana/v13.4/as-code/terraform/terraform-cloud-stack/).
 
 2. Make sure that the token has the Admin or the `Provisioning:Repositories` writer permission.
 
@@ -72,7 +76,7 @@ You need to create one or two resources to configure and manage Git Sync:
 - The [connection resource](#configure-the-connection-resource) configures your Git provider credentials. This resource is only needed if you're connecting with OAuth or GitHub App.
 - The [repository resource](#configure-the-repository-resource) configures the Git repository to sync Grafana resources with.
 
-For better understanding of the required resources, refer to [Git Sync key concepts](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/key-concepts).
+For better understanding of the required resources, refer to [Git Sync key concepts](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/key-concepts).
 
 ### Configure the Connection resource
 
@@ -123,7 +127,7 @@ resource "grafana_apps_provisioning_repository_v0alpha1" "example" {
     description = "Folder-scoped GitHub repository authenticated directly with a token"
     type        = "github"
 
-    workflows = "<YOUR-WORKFLOWS>" # For example, ["write", "branch"]
+    workflows = "<YOUR_WORKFLOWS>" # For example, ["write", "branch"]
 
     sync {
       enabled          = "<SYNC_ENABLED>"
@@ -155,7 +159,7 @@ Replace the following field values:
 
 - *`<YOUR_WORKFLOWS>`*: Array with the workflows you want Git Sync to use. For example, `["write", "branch"]`. Use `write` to allow direct commits, `branch` to force using PRs, or leave blank if the repository is read-only.
 - *`<SYNC_ENABLED>`*: Whether you want to enable automatic synchronization. Allowed values are `true` and `false`.
-- *`<YOUR_SYNC_TARGET>`*: Where you want to place your provisioned resources. Git Sync supports two sync targets: `folder` (default) creates a folder named after the repository and places synced resources inside it, while `folderless` places synced resources at the top level without creating a wrapper folder. Refer to [Sync targets](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/key-concepts/#sync-targets) for details.
+- *`<YOUR_SYNC_TARGET>`*: Where you want to place your provisioned resources. Git Sync supports two sync targets: `folder` (default) creates a folder named after the repository and places synced resources inside it, while `folderless` places synced resources at the top level without creating a wrapper folder. Refer to [Sync targets](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/key-concepts/#sync-targets) for details.
 - *`<SYNC_INTERVAL>`*: How often your Grafana instance automatically pulls updates from the folder managed with Git Sync. The default value is `300` seconds in Grafana Cloud, and `60` seconds in Grafana OSS/Enterprise.
 - *`<YOUR_GITHUB_REPO_URL>`*: The repository you want to synchronize using Git Sync. For example, `https://github.com/example/grafana-dashboards`.
 - *`<SYNC_BRANCH>`*: The branch where you want to perform the sync. For example, `main`.

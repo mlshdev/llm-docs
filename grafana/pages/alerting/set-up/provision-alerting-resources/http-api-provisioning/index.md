@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/set-up/provision-alerting-resources/http-api-provisioning/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/set-up/provision-alerting-resources/http-api-provisioning/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/set-up/provision-alerting-resources/http-api-provisioning/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/set-up/provision-alerting-resources/http-api-provisioning/_index.md)
 
 # Use the HTTP API to manage alerting resources (legacy)
 
@@ -6,15 +6,15 @@
 >
 > This page documents the legacy Alerting Provisioning HTTP API (`/api/v1/provisioning/*`). Starting in Grafana 13, legacy `/api` endpoints are deprecated in favor of the new `/apis` endpoints.
 >
-> To provision alerting resources using the new HTTP APIs, refer to [Use the new HTTP APIs to manage alerting resources](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/http-apis-provisioning/). For details on migrating from legacy `/api` endpoints, refer to [Migrate to the new Grafana APIs](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis-migration/#alerting-provisioning-api).
+> To provision alerting resources using the new HTTP APIs, refer to [Use the new HTTP APIs to manage alerting resources](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/http-apis-provisioning/). For details on migrating from legacy `/api` endpoints, refer to [Migrate to the new Grafana APIs](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis-migration/#alerting-provisioning-api).
 
 The Alerting Provisioning HTTP API can be used to create, modify, and delete resources relevant to Grafana-managed alerts. This API is the one used by our [Grafana Terraform provider](https://registry.terraform.io/providers/grafana/grafana/latest/docs).
 
-> If you are running Grafana Enterprise, you need to add specific permissions for some endpoints. For more information, refer to [Role-based access control permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/custom-role-actions-scopes/).
+> If you are running Grafana Enterprise, you need to add specific permissions for some endpoints. For more information, refer to [Role-based access control permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/custom-role-actions-scopes/).
 
 > **Warning**
 >
-> This API is partially replaced by the [Alert rules HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/alert-rules/) (for alert rules, recording rules, and rule groups) and the [Alert notifications HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/alert-notifications/) (for contact points, notification policies, notification template groups, and mute timings, including staged Alertmanager configurations). Those legacy endpoints are deprecated and will be removed in a future release. The file-provisioning `export` endpoints and receiver permission endpoints remain on this API.
+> This API is partially replaced by the [Alert rules HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/alert-rules/) (for alert rules, recording rules, and rule groups) and the [Alert notifications HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/alert-notifications/) (for contact points, notification policies, notification template groups, and mute timings, including staged Alertmanager configurations). Those legacy endpoints are deprecated and will be removed in a future release. The file-provisioning `export` endpoints and receiver permission endpoints remain on this API.
 
 ## Grafana-managed endpoints
 
@@ -22,7 +22,7 @@ The Alerting Provisioning HTTP API can be used to create, modify, and delete res
 >
 > In the Alerting provisioning HTTP API, the endpoints use a JSON format that differs from the format returned by the `export` endpoints.
 >
-> The `export` endpoints allow you to export alerting resources in a JSON format suitable for [provisioning via files](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning/). However, this format cannot be used to update resources via the HTTP API.
+> The `export` endpoints allow you to export alerting resources in a JSON format suitable for [provisioning via files](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning/). However, this format cannot be used to update resources via the HTTP API.
 
 ### Alert rules
 
@@ -859,7 +859,7 @@ GET /api/v1/provisioning/alert-rules/:uid/export
 - `text/yaml`
 - `text/hcl`
 
-These outputs are for [file provisioning](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning) or [Terraform provisioning](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning), and they-including the JSON output—cannot be used to update resources via the HTTP API.
+These outputs are for [file provisioning](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning) or [Terraform provisioning](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning), and they-including the JSON output—cannot be used to update resources via the HTTP API.
 
 #### Parameters
 
@@ -946,7 +946,7 @@ GET /api/v1/provisioning/folder/:folderUid/rule-groups/:group/export
 - `text/yaml`
 - `text/hcl`
 
-These outputs are for [file provisioning](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning) or [Terraform provisioning](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning), and they-including the JSON output—cannot be used to update resources via the HTTP API.
+These outputs are for [file provisioning](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning) or [Terraform provisioning](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning), and they-including the JSON output—cannot be used to update resources via the HTTP API.
 
 #### Parameters
 
@@ -1020,7 +1020,7 @@ GET /api/v1/provisioning/alert-rules/export
 - `text/yaml`
 - `text/hcl`
 
-These outputs are for [file provisioning](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning) or [Terraform provisioning](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning), and they-including the JSON output—cannot be used to update resources via the HTTP API.
+These outputs are for [file provisioning](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning) or [Terraform provisioning](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning), and they-including the JSON output—cannot be used to update resources via the HTTP API.
 
 #### Parameters
 
@@ -1098,7 +1098,7 @@ GET /api/v1/provisioning/contact-points/export
 - `text/yaml`
 - `text/hcl`
 
-These outputs are for [file provisioning](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning) or [Terraform provisioning](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning), and they-including the JSON output—cannot be used to update resources via the HTTP API.
+These outputs are for [file provisioning](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning) or [Terraform provisioning](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning), and they-including the JSON output—cannot be used to update resources via the HTTP API.
 
 #### Parameters
 
@@ -1381,7 +1381,7 @@ GET /api/v1/provisioning/mute-timings/export
 - `text/yaml`
 - `text/hcl`
 
-These outputs are for [file provisioning](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning) or [Terraform provisioning](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning), and they-including the JSON output—cannot be used to update resources via the HTTP API.
+These outputs are for [file provisioning](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning) or [Terraform provisioning](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning), and they-including the JSON output—cannot be used to update resources via the HTTP API.
 
 #### Parameters
 
@@ -1429,7 +1429,7 @@ GET /api/v1/provisioning/mute-timings/:name/export
 - `text/yaml`
 - `text/hcl`
 
-These outputs are for [file provisioning](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning) or [Terraform provisioning](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning), and they-including the JSON output—cannot be used to update resources via the HTTP API.
+These outputs are for [file provisioning](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning) or [Terraform provisioning](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning), and they-including the JSON output—cannot be used to update resources via the HTTP API.
 
 #### Parameters
 
@@ -1504,7 +1504,7 @@ GET /api/v1/provisioning/policies/export
 - `text/yaml`
 - `text/hcl`
 
-These outputs are for [file provisioning](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning) or [Terraform provisioning](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning), and they-including the JSON output—cannot be used to update resources via the HTTP API.
+These outputs are for [file provisioning](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning) or [Terraform provisioning](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning), and they-including the JSON output—cannot be used to update resources via the HTTP API.
 
 #### Parameters
 
@@ -1748,11 +1748,11 @@ PUT /api/v1/provisioning/alert-rules/:uid
 
 #### Parameters
 
-\| Name                         | Source | Type                                            | Go type                       | Required | Default | Description                                               |
+\| Name | Source | Type | Go type | Required | Default | Description |
 \| ---------------------------- | ------ | ----------------------------------------------- | ----------------------------- | :------: | ------- | --------------------------------------------------------- | --- |
-\| `UID`                        | path   | string                                          | string                        |    ✓     |         | Alert rule UID                                            |
-\| `X-Disable-Provenance: true` | header | string                                          | string                        |          |         | Allows editing of provisioned resources in the Grafana UI |
-\| `Body`                       | body   | [ProvisionedAlertRule](#provisionedalertrule) | `models.ProvisionedAlertRule` |          |         |                                                           |     |
+\| `UID` | path | string | string | ✓ | | Alert rule UID |
+\| `X-Disable-Provenance: true` | header | string | string | | | Allows editing of provisioned resources in the Grafana UI |
+\| `Body` | body | [ProvisionedAlertRule](#provisionedalertrule) | `models.ProvisionedAlertRule` | | | | |
 
 #### All responses
 
@@ -1978,11 +1978,11 @@ PUT /api/v1/provisioning/templates/:name
 
 #### Parameters
 
-\| Name                         | Source | Type                                                          | Go type                              | Required | Default | Description                                               |
+\| Name | Source | Type | Go type | Required | Default | Description |
 \| ---------------------------- | ------ | ------------------------------------------------------------- | ------------------------------------ | -------- | :-----: | --------------------------------------------------------- | --- |
-\| `name`                       | path   | string                                                        | string                               | ✓        |         | Name of the template group                                |
-\| `X-Disable-Provenance: true` | header | string                                                        | string                               |          |         | Allows editing of provisioned resources in the Grafana UI |
-\| `Body`                       | body   | [NotificationTemplateContent](#notificationtemplatecontent) | `models.NotificationTemplateContent` |          |         |                                                           |     |
+\| `name` | path | string | string | ✓ | | Name of the template group |
+\| `X-Disable-Provenance: true` | header | string | string | | | Allows editing of provisioned resources in the Grafana UI |
+\| `Body` | body | [NotificationTemplateContent](#notificationtemplatecontent) | `models.NotificationTemplateContent` | | | | |
 
 #### All responses
 

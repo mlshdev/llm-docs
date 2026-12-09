@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/tutorials/iis/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/tutorials/iis/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/tutorials/iis/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/tutorials/iis/index.md)
 
 # Use IIS with URL Rewrite as a reverse proxy
 
@@ -28,7 +28,7 @@ You will also need the Application Request Routing (ARR) module for IIS for prox
 
 ## Grafana Config
 
-The Grafana config can be set by creating a file named/editing the existing file named `custom.ini` in the `conf` subdirectory of your Grafana installation. See the [installation instructions](https://grafana.com/docs/grafana/v13.3/installation/windows/#configure) for more details.
+The Grafana config can be set by creating a file named/editing the existing file named `custom.ini` in the `conf` subdirectory of your Grafana installation. See the [installation instructions](https://grafana.com/docs/grafana/v13.4/installation/windows/#configure) for more details.
 
 Using the example from above, if the subpath is `grafana` (you can set this to whatever is required) and the parent site is `yourdomain.com:8080`, then you would add this to the `custom.ini` config file:
 

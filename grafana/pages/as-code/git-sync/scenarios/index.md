@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/git-sync/scenarios/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/git-sync/scenarios/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/git-sync/scenarios/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/git-sync/scenarios/_index.md)
 
 # Git Sync deployment scenarios
 
@@ -10,19 +10,19 @@ This guide shows practical deployment scenarios for Git Sync. Learn how to confi
 
 Choose the scenario that matches your setup:
 
-- [Single instance Git Sync](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/scenarios/single-instance/)
-- [Git Sync for development and production environments](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/scenarios/dev-prod/)
-- [Git Sync with regional replication](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/scenarios/multi-region/)
-- [Testing sandboxes with Git Sync](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/scenarios/testing-sandboxes/)
-- [Git Sync for high availability environments](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/scenarios/high-availability/)
-- [Git Sync in a Grafana instance shared by multiple teams](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/scenarios/multi-team/)
+- [Single instance Git Sync](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/scenarios/single-instance/)
+- [Git Sync for development and production environments](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/scenarios/dev-prod/)
+- [Git Sync with regional replication](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/scenarios/multi-region/)
+- [Testing sandboxes with Git Sync](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/scenarios/testing-sandboxes/)
+- [Git Sync for high availability environments](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/scenarios/high-availability/)
+- [Git Sync in a Grafana instance shared by multiple teams](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/scenarios/multi-team/)
 
 ## Learn more
 
 Refer to the following documents to learn more:
 
-- [Git Sync introduction](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/)
-- [Git Sync key concepts](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/key-concepts/)
-- [Git Sync setup guide](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/)
-- [Dashboard provisioning](https://grafana.com/docs/grafana/v13.3/administration/provisioning/)
-- [Observability as Code](https://grafana.com/docs/grafana/v13.3/as-code/)
+- [Git Sync introduction](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/)
+- [Git Sync key concepts](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/key-concepts/)
+- [Git Sync setup guide](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/)
+- [Dashboard provisioning](https://grafana.com/docs/grafana/v13.4/administration/provisioning/)
+- [Observability as Code](https://grafana.com/docs/grafana/v13.4/as-code/)

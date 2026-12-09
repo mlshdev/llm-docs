@@ -1,10 +1,10 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/testdata/template-variables/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/testdata/template-variables/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/testdata/template-variables/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/testdata/template-variables/index.md)
 
 # TestData template variables
 
 Use template variables with the TestData data source to test dynamic, reusable dashboards. TestData provides a hierarchical metric tree that you can query to populate variable drop-downs with simulated values.
 
-For an introduction to templating and template variables, refer to the [Templating](https://grafana.com/docs/grafana/v13.3/dashboards/variables/) and [Add and manage variables](https://grafana.com/docs/grafana/v13.3/dashboards/variables/add-template-variables/) documentation.
+For an introduction to templating and template variables, refer to the [Templating](https://grafana.com/docs/grafana/v13.4/dashboards/variables/) and [Add and manage variables](https://grafana.com/docs/grafana/v13.4/dashboards/variables/add-template-variables/) documentation.
 
 ## Supported variable types
 
@@ -18,15 +18,16 @@ For an introduction to templating and template variables, refer to the [Templati
 
 To create a query variable using TestData:
 
-1. Navigate to the dashboard you want to update and click **Edit**.
-2. Click the **Add new element** icon (blue plus sign).
-3. Click **Variable**.
-4. Select **Query** as the variable type.
-5. Enter a **Name** for your variable.
-6. Select an option in the **Display** drop-down list to control where on the dashboard the variable is displayed.
-7. Click **Open variable editor** to open the **Query Variable** dialog box.
-8. Select the **TestData** data source.
-9. Enter your query in the **Query** field.
+1. Navigate to the dashboard you want to update.
+2. Select **Editing** in the dashboard mode drop-down list.
+3. Click the **Add new element** icon (blue plus sign).
+4. Click **Variable**.
+5. Select **Query** as the variable type.
+6. Enter a **Name** for your variable.
+7. Select an option in the **Display** drop-down list to control where on the dashboard the variable is displayed.
+8. Click **Open variable editor** to open the **Query Variable** dialog box.
+9. Select the **TestData** data source.
+10. Enter your query in the **Query** field.
 
 ## Metric tree queries
 
@@ -64,24 +65,25 @@ If your query string starts with `value`, TestData returns the query string itse
 
 This example walks through creating a query variable that populates a drop-down with simulated region values, then using it in a panel query.
 
-1. Navigate to the dashboard you want to update and click **Edit**.
-2. Click the **Add new element** icon (blue plus sign).
-3. Click **Variable**.
-4. Select **Query** as the variable type.
-5. Enter a **Name** for your variable (for example, `host`).
-6. Select an option in the **Display** drop-down list to control where on the dashboard the variable is displayed.
-7. Click **Open variable editor** to open the **Query Variable** dialog box.
-8. Select the **TestData** data source.
-9. Enter `*` in the **Query** field. This populates the variable with the top-level nodes (A through H).
-10. Name the variable `region`.
-11. Click **Close** when you've completed the query setup.
-12. (Optional) Configure **Multi-value** to allow selecting multiple values.
-13. (Optional) Configure **Include All value** to add an "All" option.
-14. (Optional) Turn on the **Allow custom values** switch to allow users to enter custom variable values.
-15. Click **Save**.
-16. (Optional) Enter a description of the changes you've made.
-17. Click **Save**.
-18. Click **Exit edit**.
+1. Navigate to the dashboard you want to update.
+2. Select **Editing** in the dashboard mode drop-down list.
+3. Click the **Add new element** icon (blue plus sign).
+4. Click **Variable**.
+5. Select **Query** as the variable type.
+6. Enter a **Name** for your variable (for example, `host`).
+7. Select an option in the **Display** drop-down list to control where on the dashboard the variable is displayed.
+8. Click **Open variable editor** to open the **Query Variable** dialog box.
+9. Select the **TestData** data source.
+10. Enter `*` in the **Query** field. This populates the variable with the top-level nodes (A through H).
+11. Name the variable `region`.
+12. Click **Close** when you've completed the query setup.
+13. (Optional) Configure **Multi-value** to allow selecting multiple values.
+14. (Optional) Configure **Include All value** to add an "All" option.
+15. (Optional) Turn on the **Allow custom values** switch to allow users to enter custom variable values.
+16. Click **Save**.
+17. (Optional) Enter a description of the changes you've made.
+18. Click **Save**.
+19. Select **Viewing** in the dashboard mode drop-down list.
 
 To use the variable in a panel:
 
@@ -118,4 +120,4 @@ With a variable named `env` set to `production`, entering `env=$env` in the **La
 
 ## Limitations
 
-TestData doesn't support the use of [filters](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/filter-group-by/). Filters require the data source to implement tag key and value lookups, which TestData doesn't provide.
+TestData doesn't support the use of [filters](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/filter-group-by/). Filters require the data source to implement tag key and value lookups, which TestData doesn't provide.

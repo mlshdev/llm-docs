@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/parca/template-variables/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/parca/template-variables/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/parca/template-variables/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/parca/template-variables/index.md)
 
 # Parca template variables
 
@@ -8,7 +8,7 @@
 
 Instead of hard-coding label values in your profiling queries, you can use template variables to create dynamic, reusable dashboards. Variables appear as drop-down menus at the top of the dashboard, making it easy to switch between services, instances, or environments without editing queries.
 
-For an introduction to template variables, refer to the [Variables](https://grafana.com/docs/grafana/v13.3/dashboards/variables/) documentation.
+For an introduction to template variables, refer to the [Variables](https://grafana.com/docs/grafana/v13.4/dashboards/variables/) documentation.
 
 ## Supported variable types
 
@@ -40,19 +40,20 @@ The Parca query editor's label selector field supports template variable interpo
 
 Create a custom variable to switch between services in your profiling dashboard.
 
-1. Navigate to the dashboard you want to update and click **Edit**.
-2. Click the **Add new element** icon (blue plus sign).
-3. Click **Variable**.
-4. Select **Custom** as the variable type.
-5. Enter a **Name**, for example `service`.
-6. Select an option in the **Display** drop-down list to control where on the dashboard the variable is displayed.
-7. Click **Open variable editor** to open the **Custom options** dialog box.
-8. Enter comma-separated values, for example `frontend, backend, api-gateway`.
-9. Click **Apply**.
-10. Click **Save**.
-11. (Optional) Enter a description of the changes you've made.
-12. Click **Save**.
-13. Click **Exit edit**.
+1. Navigate to the dashboard you want to update.
+2. Select **Editing** in the dashboard mode drop-down list.
+3. Click the **Add new element** icon (blue plus sign).
+4. Click **Variable**.
+5. Select **Custom** as the variable type.
+6. Enter a **Name**, for example `service`.
+7. Select an option in the **Display** drop-down list to control where on the dashboard the variable is displayed.
+8. Click **Open variable editor** to open the **Custom options** dialog box.
+9. Enter comma-separated values, for example `frontend, backend, api-gateway`.
+10. Click **Apply**.
+11. Click **Save**.
+12. (Optional) Enter a description of the changes you've made.
+13. Click **Save**.
+14. Select **Viewing** in the dashboard mode drop-down list.
 
 In your Parca query's label selector, reference the variable:
 
@@ -79,16 +80,17 @@ In your Parca query's label selector, reference both variables:
 
 Create a text box variable for free-form label filtering.
 
-1. Navigate to the dashboard you want to update and click **Edit**.
-2. Click the **Add new element** icon (blue plus sign).
-3. Click **Variable**.
-4. Select **Textbox** as the variable type.
-5. Enter a **Name**, for example `label_filter`.
-6. Optionally set a default **Value**, for example `job="my-service"`.
-7. Click **Save**.
-8. (Optional) Enter a description of the changes you've made.
-9. Click **Save**.
-10. Click **Exit edit**.
+1. Navigate to the dashboard you want to update.
+2. Select **Editing** in the dashboard mode drop-down list.
+3. Click the **Add new element** icon (blue plus sign).
+4. Click **Variable**.
+5. Select **Textbox** as the variable type.
+6. Enter a **Name**, for example `label_filter`.
+7. Optionally set a default **Value**, for example `job="my-service"`.
+8. Click **Save**.
+9. (Optional) Enter a description of the changes you've made.
+10. Click **Save**.
+11. Select **Viewing** in the dashboard mode drop-down list.
 
 In your Parca query's label selector, reference the variable:
 
@@ -104,9 +106,9 @@ Parca template variable support has the following limitations:
 
 - **No query variable support:** You can't use Parca as a data source for populating variable options. Define values manually with custom variables or use another data source.
 - **Label selector only:** Variables are interpolated in the label selector field. The profile type drop-down doesn't support variables.
-- **No free-form filters:** Parca doesn't support free-form [filters](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/filter-group-by/).
+- **No free-form filters:** Parca doesn't support free-form [filters](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/filter-group-by/).
 
 ## Next steps
 
-- [Build queries](https://grafana.com/docs/grafana/v13.3/datasources/parca/query-editor/) using your template variables.
-- [Troubleshoot issues](https://grafana.com/docs/grafana/v13.3/datasources/parca/troubleshooting/) if queries aren't returning expected data.
+- [Build queries](https://grafana.com/docs/grafana/v13.4/datasources/parca/query-editor/) using your template variables.
+- [Troubleshoot issues](https://grafana.com/docs/grafana/v13.4/datasources/parca/troubleshooting/) if queries aren't returning expected data.

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [pods/storage/transfer-files.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/pods/storage/transfer-files.mdx)
+> Pinned source for Runpod main: [pods/storage/transfer-files.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/pods/storage/transfer-files.mdx)
 > Canonical documentation: https://docs.runpod.io/pods/storage/transfer-files
 
 # Transfer files

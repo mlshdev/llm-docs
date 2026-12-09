@@ -1,9 +1,13 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/terraform/terraform-cloud-provider-o11y.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/terraform/terraform-cloud-provider-o11y.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/terraform/cloud-products/terraform-cloud-provider-o11y.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/terraform/cloud-products/terraform-cloud-provider-o11y.md)
 
 # Manage Cloud Provider Observability in Grafana Cloud using Terraform
 
 Manage Cloud Provider Observability, including Amazon CloudWatch and Microsoft Azure resources, in Grafana Cloud using Terraform.
 For more information on Cloud Provider Observability, refer to the [Cloud Provider Observability](https://grafana.com/docs/grafana-cloud/monitor-infrastructure/monitor-cloud-provider/) documentation.
+
+> **Note**
+>
+> The Grafana Terraform provider is updated frequently. For the latest provider version and the complete reference for every resource and data source, refer to the [Grafana provider in the Terraform Registry](https://registry.terraform.io/providers/grafana/grafana/latest/docs).
 
 ## Before you begin
 
@@ -18,7 +22,7 @@ Before you begin, ensure you have the following:
 
 > **Note**
 >
-> Save all of the following Terraform configuration files in the same directory.
+> Save all the Terraform configuration files in the same directory.
 
 ## Configure authentication for the Grafana Provider
 
@@ -54,7 +58,7 @@ To configure authentication for the Grafana Provider:
    - To obtain the regional Cloud Provider API endpoint, use your access policy token and the following command to return a list of all of the Grafana stacks you own, along with their respective Cloud Provider API hostnames:
 
    ```bash
-   curl -sH "Authorization: Bearer @@@GRAFANA_CLOUD_ACCESS_POLICY_TOKEN@@@" "https://grafana.com/api/instances" | \
+   curl -sH "Authorization: Bearer <GRAFANA_CLOUD_ACCESS_POLICY_TOKEN>" "https://grafana.com/api/instances" | \
    jq '[.items[]|{stackName: .slug, clusterName:.clusterSlug, cloudProviderAPIURL: "https://cloud-provider-api-\(.clusterSlug).grafana.net"}]'
    ```
 
@@ -65,26 +69,33 @@ To configure authentication for the Grafana Provider:
 
 3. Create a file named `cloud-provider.tf` and add the following code block:
 
-   ```tf
+   ```terraform
    terraform {
-       required_providers {
+     required_providers {
        grafana = {
-           source  = "grafana/grafana"
+         source = "grafana/grafana"
        }
      }
    }
 
    provider "grafana" {
-       cloud_provider_url      = "<@@@CLOUD_PROVIDER_URL@@@"
-       cloud_access_policy_token     = "@@@CLOUD_ACCESS_POLICY_TOKEN@@@>"
+     cloud_provider_url          = "<CLOUD_PROVIDER_URL>"
+     cloud_provider_access_token = "<CLOUD_PROVIDER_ACCESS_TOKEN>"
    }
    ```
 
-4. Create a `variables.tf` file and paste the `CLOUD_ACCESS_POLICY_TOKEN` and `CLOUD_PROVIDER_URL` variables with your values.
+4. Replace the following placeholders:
 
-5. Run the following Terraform command:
-   ```tf
-   terraform apply -var-file="variables.tf"
+   - *`<CLOUD_PROVIDER_URL>`*: The regional Cloud Provider API endpoint from the previous step.
+   - *`<CLOUD_PROVIDER_ACCESS_TOKEN>`*: The Grafana Cloud access policy token you created in step 1.
+
+   Alternatively, set the `GRAFANA_CLOUD_PROVIDER_URL` and `GRAFANA_CLOUD_PROVIDER_ACCESS_TOKEN` environment variables instead of hardcoding them in `cloud-provider.tf`.
+
+5. Initialize and apply your Terraform configuration once you have added your resource definitions:
+
+   ```bash
+   terraform init
+   terraform apply
    ```
 
 ## Configure your resources
@@ -111,3 +122,12 @@ You can define the following Cloud Provider Observability resources and data sou
 | `grafana_cloud_provider_aws_cloudwatch_scrape_job`        | Represents a Grafana AWS scrape job. This configures Grafana to fetch a list of metrics and statistics for one or many AWS services, and for a given `grafana_cloud_provider_aws_account`. For a full reference of this resource, refer to the [Terraform Grafana Provider reference documentation](https://registry.terraform.io/providers/grafana/grafana/latest/docs/resources/cloud_provider_aws_cloudwatch_scrape_job).                    |
 | `grafana_cloud_provider_aws_resource_metadata_scrape_job` | Represents a Grafana AWS Resource Metadata scrape job. This resource configures Grafana to fetch resource metadata for one or multiple AWS services, for a given `grafana_cloud_provider_aws_account`. For a full reference of this resource, refer to the [Terraform Grafana Provider reference documentation](https://registry.terraform.io/providers/grafana/grafana/latest/docs/resources/cloud_provider_aws_resource_metadata_scrape_job). |
 | `grafana_cloud_provider_azure_credential`                 | A resource representing an Azure Service Principal credential used by Grafana Cloud to pull Azure Monitor metrics from one or more subscriptions. For a full reference of this resource, refer to the [Terraform Grafana Provider resource documentation](https://registry.terraform.io/providers/grafana/grafana/latest/docs/resources/cloud_provider_azure_credential).                                                                       |
+
+You can also read existing Cloud Provider Observability configuration with the following data sources:
+
+| Data source name                                                                                                                                                                  | Description                                                           |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| [`grafana_cloud_provider_aws_account`](https://registry.terraform.io/providers/grafana/grafana/latest/docs/data-sources/cloud_provider_aws_account)                               | Reads an AWS account that's connected to Grafana Cloud.               |
+| [`grafana_cloud_provider_aws_cloudwatch_scrape_job`](https://registry.terraform.io/providers/grafana/grafana/latest/docs/data-sources/cloud_provider_aws_cloudwatch_scrape_job)   | Reads a single Amazon CloudWatch scrape job.                          |
+| [`grafana_cloud_provider_aws_cloudwatch_scrape_jobs`](https://registry.terraform.io/providers/grafana/grafana/latest/docs/data-sources/cloud_provider_aws_cloudwatch_scrape_jobs) | Lists all Amazon CloudWatch scrape jobs in a stack.                   |
+| [`grafana_cloud_provider_azure_credential`](https://registry.terraform.io/providers/grafana/grafana/latest/docs/data-sources/cloud_provider_azure_credential)                     | Reads a Microsoft Azure credential that's connected to Grafana Cloud. |

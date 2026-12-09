@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/build-dashboards/filter-group-by/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/build-dashboards/filter-group-by/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/build-dashboards/filter-group-by/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/build-dashboards/filter-group-by/index.md)
 
 # Filter and group by controls
 
@@ -39,7 +39,7 @@ To add filters and group by controls, follow these steps:
 
 1. Navigate to the dashboard you want to update.
 
-2. Click **Edit**.
+2. Select **Editing** in the dashboard mode drop-down list.
 
 3. Click the **Add new element** icon (blue plus sign).
 
@@ -76,7 +76,7 @@ To add filters and group by controls, follow these steps:
 
 11. Enter an optional description of your dashboard changes, and then click **Save**.
 
-12. Click **Exit edit**.
+12. Select **Viewing** in the dashboard mode drop-down list.
 
 Now you can filter and group data on the dashboard.
 
@@ -110,12 +110,12 @@ To enable this functionality, you need to add an override for every field by whi
 In the override:
 
 - Select a field name.
-- Add the **Standard options > Filter from values** override property.
-- Enable the **Filter from values** switch to allow viewers to update dashboard filters by interacting with the panel.
+- Add the **Standard options > Cross-filter** override property.
+- Enable the **Cross-filter** switch to allow viewers to update dashboard filters by interacting with the panel.
 
 You can also do this programmatically by returning the data frame with the appropriate `filterable` property on the desired fields.
 
-For provisioned dashboards, **Filter from values** uses the JSON property ID `filterable`.
+For provisioned dashboards, **Cross-filter** uses the JSON property ID `filterable`.
 For example, add the following override to the panel's `fieldConfig.overrides` array to enable filtering from the `service` field:
 
 ```json
@@ -162,6 +162,11 @@ If one of the panels in the dashboard using that data source doesn't include tha
 
 ![Table, filtered and bar chart returning no results](https://grafana.com/media/docs/grafana/panels-visualizations/screenshot-adhoc-filter-no-data-v12.2.png)
 
+From the filter field at the top of the dashboard, you can do the following as needed:
+
+- Change the operator to any of the following: `=~`, `!~`, `<`, `<=`, `>`, `>=`.
+- Delete the filter.
+
 For some visualizations, if your query doesn't include some type of data grouping, you might need to group the data first.
 For more information, refer to [Group from the panel](#group-from-the-panel).
 
@@ -189,7 +194,7 @@ To use filters on data from an unsupported data source, follow these steps:
 
 1. Navigate to the dashboard with the panel with the data you want to filter.
 
-2. Click **Edit** in top-right corner of the dashboard.
+2. Select **Editing** in the dashboard mode drop-down list.
 
 3. Click the **Add new element** icon and click or drag a panel onto the dashboard.
 
@@ -213,7 +218,9 @@ To use filters on data from an unsupported data source, follow these steps:
 
 9. Enter an optional description of your changes and click **Save**.
 
-10. Click **Back** and then **Exit edit**.
+10. Click **Back**.
+
+11. Select **Viewing** in the dashboard mode drop-down list.
 
 Now you can filter the data from the source panel by way of the Dashboard data source.
 Add as many panels as you need.

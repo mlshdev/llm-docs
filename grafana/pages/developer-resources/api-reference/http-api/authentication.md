@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/authentication.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/authentication.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/authentication.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/authentication.md)
 
 # Authentication options for the HTTP APIs
 
@@ -30,7 +30,7 @@ To create a service account token:
 1. Go to **Administration** in the left-side menu
 2. Click **Users and access > Service Accounts**.
 
-For more information on how to use service account tokens, refer to the [Service Accounts](https://grafana.com/docs/grafana/v13.3/administration/service-accounts/) documentation.
+For more information on how to use service account tokens, refer to the [Service Accounts](https://grafana.com/docs/grafana/v13.4/administration/service-accounts/) documentation.
 
 You use the token in all requests in the `Authorization` header, for example:
 

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/assistant/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/assistant/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/assistant/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/assistant/_index.md)
 
 # Grafana Assistant and other AI tools
 
@@ -8,4 +8,4 @@ Grafana Assistant on-premise keeps the Assistant experience inside your Grafana 
 
 > **Tip**
 >
-> For more information about Assistant and other AI tools, refer to the [AI tools](https://grafana.com/docs/grafana/v13.3/ai-tools/) section.
+> For more information about Assistant and other AI tools, refer to the [AI tools](https://grafana.com/docs/grafana/v13.4/ai-tools/) section.

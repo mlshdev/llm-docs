@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/parca/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/parca/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/parca/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/parca/_index.md)
 
 # Parca data source
 
@@ -6,7 +6,7 @@
 >
 > This plugin is deprecated and will only receive critical security updates. Support will end on January 2, 2027.
 
-Parca is a continuous profiling database for analysis of CPU and memory usage, down to the line number and throughout time. You can use the Parca data source to query your profiles in [Explore](https://grafana.com/docs/grafana/v13.3/explore/) and to build profiling dashboards.
+Parca is a continuous profiling database for analysis of CPU and memory usage, down to the line number and throughout time. You can use the Parca data source to query your profiles in [Explore](https://grafana.com/docs/grafana/v13.4/explore/) and to build profiling dashboards.
 
 The Parca data source is developed and released from the standalone [grafana/grafana-parca-datasource](https://github.com/grafana/grafana-parca-datasource) repository. Grafana doesn't bundle it, so you build it from source and install it manually before you can use it.
 
@@ -19,9 +19,9 @@ Refer to the [Parca documentation](https://www.parca.dev/docs) to learn about co
 To use Parca profiling data in Grafana, you should:
 
 1. [Set up Parca](https://www.parca.dev/docs/quickstart) to scrape profiles from your applications.
-2. [Build and install the Parca data source](https://grafana.com/docs/grafana/v13.3/datasources/parca/configure/#install-the-data-source) on your Grafana instance.
-3. [Configure the Parca data source](https://grafana.com/docs/grafana/v13.3/datasources/parca/configure/) in Grafana.
-4. [Query your profiling data](https://grafana.com/docs/grafana/v13.3/datasources/parca/query-editor/) using the query editor in Explore.
+2. [Build and install the Parca data source](https://grafana.com/docs/grafana/v13.4/datasources/parca/configure/#install-the-data-source) on your Grafana instance.
+3. [Configure the Parca data source](https://grafana.com/docs/grafana/v13.4/datasources/parca/configure/) in Grafana.
+4. [Query your profiling data](https://grafana.com/docs/grafana/v13.4/datasources/parca/query-editor/) using the query editor in Explore.
 
 ## Supported Parca versions
 
@@ -40,22 +40,22 @@ This data source supports Parca v0.19 and later.
 
 The following pages help you get started with the Parca data source:
 
-- [Configure the Parca data source](https://grafana.com/docs/grafana/v13.3/datasources/parca/configure/)
-- [Parca query editor](https://grafana.com/docs/grafana/v13.3/datasources/parca/query-editor/)
-- [Template variables](https://grafana.com/docs/grafana/v13.3/datasources/parca/template-variables/)
-- [Troubleshoot Parca data source issues](https://grafana.com/docs/grafana/v13.3/datasources/parca/troubleshooting/)
+- [Configure the Parca data source](https://grafana.com/docs/grafana/v13.4/datasources/parca/configure/)
+- [Parca query editor](https://grafana.com/docs/grafana/v13.4/datasources/parca/query-editor/)
+- [Template variables](https://grafana.com/docs/grafana/v13.4/datasources/parca/template-variables/)
+- [Troubleshoot Parca data source issues](https://grafana.com/docs/grafana/v13.4/datasources/parca/troubleshooting/)
 
 ## Explore profiling data
 
-[Explore](https://grafana.com/docs/grafana/v13.3/explore/) is the primary way to interact with Parca data in Grafana. Use Explore to query profiles and metrics without building a dashboard, and to select the **Both** query type to view flame graphs and time-series data side by side.
+[Explore](https://grafana.com/docs/grafana/v13.4/explore/) is the primary way to interact with Parca data in Grafana. Use Explore to query profiles and metrics without building a dashboard, and to select the **Both** query type to view flame graphs and time-series data side by side.
 
 ## Integrate profiles into dashboards
 
-Using the Parca data source, you can embed profiling data in your dashboards alongside other signals like logs and metrics. For example, you can place a [flame graph panel](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/flame-graph/) showing CPU profiles next to a metrics panel tracking request latency to correlate performance bottlenecks with application behavior.
+Using the Parca data source, you can embed profiling data in your dashboards alongside other signals like logs and metrics. For example, you can place a [flame graph panel](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/flame-graph/) showing CPU profiles next to a metrics panel tracking request latency to correlate performance bottlenecks with application behavior.
 
 ## Updates
 
-Because you install the Parca data source manually, Grafana can't update it for you. To update, pull the latest changes from [grafana/grafana-parca-datasource](https://github.com/grafana/grafana-parca-datasource), rebuild, and replace the contents of your plugin directory. Refer to [Install the data source](https://grafana.com/docs/grafana/v13.3/datasources/parca/configure/#install-the-data-source) for the build and deployment steps.
+Because you install the Parca data source manually, Grafana can't update it for you. To update, pull the latest changes from [grafana/grafana-parca-datasource](https://github.com/grafana/grafana-parca-datasource), rebuild, and replace the contents of your plugin directory. Refer to [Install the data source](https://grafana.com/docs/grafana/v13.4/datasources/parca/configure/#install-the-data-source) for the build and deployment steps.
 
 The Parca data source only receives critical security updates until January 2, 2027. After that date it receives no further updates.
 

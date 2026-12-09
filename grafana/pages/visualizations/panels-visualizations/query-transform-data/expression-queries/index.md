@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/panels-visualizations/query-transform-data/expression-queries/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/panels-visualizations/query-transform-data/expression-queries/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/query-transform-data/expression-queries/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/query-transform-data/expression-queries/index.md)
 
 # Write expression queries
 
@@ -10,7 +10,7 @@ Server-side expressions allow you to manipulate data returned from queries with 
 
 ### Using expressions
 
-Expressions are most commonly used for [Grafana Alerting](https://grafana.com/docs/grafana/v13.3/alerting/). The processing is done server-side, so expressions can operate without a browser session. However, expressions can also be used with backend data sources and visualization.
+Expressions are most commonly used for [Grafana Alerting](https://grafana.com/docs/grafana/v13.4/alerting/). The processing is done server-side, so expressions can operate without a browser session. However, expressions can also be used with backend data sources and visualization.
 
 > **Note**
 >
@@ -22,7 +22,7 @@ Expressions are meant to augment data sources by enabling queries from different
 >
 > When possible, you should do data processing inside the data source. Copying data from storage to the Grafana server for processing is inefficient, so expressions are targeted at lightweight data processing.
 
-Expressions work with data source queries that return time series or number data. They also operate on [multiple-dimensional data](https://grafana.com/docs/grafana/v13.3/fundamentals/timeseries-dimensions/). For example, a query that returns multiple series, where each series is identified by labels or tags.
+Expressions work with data source queries that return time series or number data. They also operate on [multiple-dimensional data](https://grafana.com/docs/grafana/v13.4/fundamentals/timeseries-dimensions/). For example, a query that returns multiple series, where each series is identified by labels or tags.
 
 An individual expression takes one or more queries or other expressions as input and adds data to the result. Each individual expression or query is represented by a variable that is a named identifier known as its RefID (e.g., the default letter `A` or `B`).
 
@@ -35,7 +35,7 @@ Expressions work with two types of data.
 - A collection of time series.
 - A collection of numbers, where each number is an item.
 
-Each collection is returned from a single data source query or expression and represented by the RefID. Each collection is a set, where each item in the set is uniquely identified by its dimensions which are stored as [labels](https://grafana.com/docs/grafana/v13.3/fundamentals/timeseries-dimensions/#labels) or key-value pairs.
+Each collection is returned from a single data source query or expression and represented by the RefID. Each collection is a set, where each item in the set is uniquely identified by its dimensions which are stored as [labels](https://grafana.com/docs/grafana/v13.4/fundamentals/timeseries-dimensions/#labels) or key-value pairs.
 
 ### Data source queries
 
@@ -124,7 +124,7 @@ is\_number takes a number or a series and returns `1` for all real number values
 
 ###### log
 
-Log returns the natural logarithm of of its argument which can be a number or a series. If the value is less than 0, NaN is returned. For example `log(-1)` or `log($A)`.
+Log returns the natural logarithm of its argument which can be a number or a series. If the value is less than 0, NaN is returned. For example `log(-1)` or `log($A)`.
 
 ###### inf, infn, nan, and null
 
@@ -221,12 +221,12 @@ For more information about expressions, refer to [About expressions](#about-expr
 
 4. Write the expression.
 
-For more information about the query editor, refer to [Navigate the query editor](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/query-transform-data/#navigate-the-query-editor).
+For more information about the query editor, refer to [Navigate the query editor](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/query-transform-data/#navigate-the-query-editor).
 
 ## Special cases
 
 When any queried data source returns no series or numbers, the expression engine returns `NoData`. For example, if a request contains two data source queries that are merged by an expression, if `NoData` is returned by at least one of the data source queries, then the returned result for the entire query is `NoData`.
 
-For more information about how [Grafana Alerting](https://grafana.com/docs/grafana/v13.3/alerting/) processes `NoData` results, refer to [No data and error handling](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/create-grafana-managed-rule/#configure-no-data-and-error-handling).
+For more information about how [Grafana Alerting](https://grafana.com/docs/grafana/v13.4/alerting/) processes `NoData` results, refer to [No data and error handling](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/create-grafana-managed-rule/#configure-no-data-and-error-handling).
 
 In the case of using an expression on multiple queries, the expression engine requires that all of the queries return an identical timestamp. For example, if using math to combine the results of multiple SQL queries which each use `SELECT NOW() AS "time"`, the expression will only work if all queries evaluate `NOW()` to an identical timestamp; which does not always happen. To resolve this, you can replace `NOW()` with an arbitrary time, such as `SELECT 1 AS "time"`, or any other valid UNIX timestamp.

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/alerting-rules/alerting-migration.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/alerting-rules/alerting-migration.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/alerting-rules/alerting-migration.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/alerting-rules/alerting-migration.md)
 
 # Import data source-managed rules to Grafana-managed rules
 
@@ -18,7 +18,7 @@ Choose the method that best fits your workflow. As a best practice, test and val
 
 Rules only tell you about a problem if the notification reaches someone. Grafana-managed rules route through the Grafana Alertmanager, not through the Alertmanager your data source-managed rules used, so imported rules notify through whatever contact points and notification policies already exist in Grafana.
 
-Consider [importing your Alertmanager configuration](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/import-alertmanager-configuration/) before you import rules. Grafana imports the configuration as it is and runs it the way your Prometheus or Mimir Alertmanager does. You can then route the rules you import through the imported policy tree.
+Consider [importing your Alertmanager configuration](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/import-alertmanager-configuration/) before you import rules. Grafana imports the configuration as it is and runs it the way your Prometheus or Mimir Alertmanager does. You can then route the rules you import through the imported policy tree.
 
 ## How it works
 
@@ -32,12 +32,13 @@ The copied rules are converted to Grafana-managed rules, preserving their behavi
 
   The newly created rules are assigned unique UIDs.
   If you don’t want a UID to be auto-generated, you can specify one using the `__grafana_alert_rule_uid__` label.
+  Grafana uses this label only to set the UID and doesn’t add it to the labels of the imported rule.
 
 - **Query offset**
 
   A query offset is applied to each rule. For example, an offset of `1m` adjusts the query's time range to `To: now-1m`.
 
-  The rule query offset is taken from the `query_offset` value in the rule group configuration. If empty, it defaults to the [`rule_query_offset` configuration setting](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#rule_query_offset), which is `1m` by default.
+  The rule query offset is taken from the `query_offset` value in the rule group configuration. If empty, it defaults to the [`rule_query_offset` configuration setting](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#rule_query_offset), which is `1m` by default.
 
 - **Rule query conversion**
 
@@ -45,7 +46,7 @@ The copied rules are converted to Grafana-managed rules, preserving their behavi
 
 - **Missing series evaluations to resolve**
 
-  The [Missing series evaluations to resolve](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rule-evaluation/stale-alert-instances/#configure-missing-series-evaluations-to-resolve) setting is set to `1` to replicate Prometheus’s alert eviction behavior.
+  The [Missing series evaluations to resolve](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rule-evaluation/stale-alert-instances/#configure-missing-series-evaluations-to-resolve) setting is set to `1` to replicate Prometheus’s alert eviction behavior.
 
 - **Rule group labels**
 
@@ -53,7 +54,7 @@ The copied rules are converted to Grafana-managed rules, preserving their behavi
 
 - **Sequential evaluation**
 
-  Imported rules are evaluated sequentially within each rule group, mirroring Prometheus behavior. This differs from native Grafana-managed alert rules, where the evaluation order is not enforced. For more details, refer to [evaluation strategies](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rule-evaluation/).
+  Imported rules are evaluated sequentially within each rule group, mirroring Prometheus behavior. This differs from native Grafana-managed alert rules, where the evaluation order is not enforced. For more details, refer to [evaluation strategies](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rule-evaluation/).
 
 - **Feature compatibility**
 
@@ -81,6 +82,10 @@ To use Grafana Alerting to migrate rules, you need the following [RBAC permissio
 - **Folders**: `Creator`.
 
   The Folders permission is optional and only necessary if you want to create new folders for your target namespace. If your account doesn't have permissions to view a namespace, the tool creates a new one.
+
+> **Note**
+>
+> When the `alertingMigrationWizardUI` feature toggle is enabled, the import wizard replaces the **Import to Grafana-managed rules** page. To import rules with the wizard, go to **Alerting** > **Alert rules** and click **More** > **Import alert rules**. This opens the **Rules** step of the wizard on the **Import** tab of the Grafana Alerting settings, which requires the Organization administrator role. For more information, refer to [Import with the Grafana Alerting user interface](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/import-alertmanager-configuration/#import-with-the-grafana-alerting-user-interface).
 
 To convert data source-managed alert rules to Grafana managed alerts:
 
@@ -207,6 +212,12 @@ Do not enable this header when using the `rules sync` command, as it relies on t
 #### `X-Grafana-Alerting-Alert-Rules-Paused`
 
 Set to `true` to import alert rules in paused state.
+
+#### `X-Grafana-Alerting-Exec-Err-State`
+
+The error state of the imported alert rules: `OK`, `Alerting`, `Error`, or `KeepLast`. The value is case-sensitive and applies to every alert rule in the request. If not set, the rules use `OK`. Recording rules ignore it.
+
+With `KeepLast`, an evaluation error leaves firing alerts firing. Pending alerts stay Pending and become firing once the `for` duration has passed, even if the query keeps failing. Re-importing a group with a different value updates the error state of its rules and resets their alert state once.
 
 #### `X-Grafana-Alerting-Recording-Rules-Paused`
 

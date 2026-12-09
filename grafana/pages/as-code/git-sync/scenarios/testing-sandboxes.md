@@ -1,17 +1,17 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/git-sync/scenarios/testing-sandboxes.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/git-sync/scenarios/testing-sandboxes.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/git-sync/scenarios/testing-sandboxes.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/git-sync/scenarios/testing-sandboxes.md)
 
 # Testing sandboxes with Git Sync
 
 Use a sandbox branch that users can push to directly, without opening a pull request for every change. A sandbox branch is a low-friction space for short-lived projects and experimentation, while keeping every dashboard version-controlled in Git. When work is ready, you promote it to the `main` branch.
 
-A sandbox is a branch in the same repository, synced to Grafana with the [`write` workflow](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-code/#configuration-parameters) enabled. With the `write` workflow, saving a dashboard commits directly to the sandbox branch, so the editing experience feels close to using Grafana without Git Sync. The difference is that Git Sync still commits every change to Git, so you don't lose any work and Git keeps the full history.
+A sandbox is a branch in the same repository, synced to Grafana with the [`write` workflow](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-code/#configuration-parameters) enabled. With the `write` workflow, saving a dashboard commits directly to the sandbox branch, so the editing experience feels close to using Grafana without Git Sync. The difference is that Git Sync still commits every change to Git, so you don't lose any work and Git keeps the full history.
 
 This scenario uses a single **shared** sandbox branch that everyone works in. A shared sandbox uses only one Repository connection regardless of how many users work in it, which keeps you well within your repository connection limit. If you need stricter isolation, you can instead give each user their own sandbox branch. Refer to [Individual or shared sandboxes](#individual-or-shared-sandboxes).
 
 Before you begin, ensure you have the following:
 
-- A Git repository hosted on a [compatible Git provider](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/usage-limits/#compatible-git-providers), with permission to create branches and branch protection rules.
-- A Grafana instance that meets the [Git Sync setup prerequisites](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-before/).
+- A Git repository hosted on a [compatible Git provider](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/usage-limits/#compatible-git-providers), with permission to create branches and branch protection rules.
+- A Grafana instance that meets the [Git Sync setup prerequisites](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-before/).
 
 ## Use it for
 
@@ -116,7 +116,7 @@ spec:
 
 > **Note**
 >
-> If you enable only the `write` workflow, saving a dashboard always commits directly to the sandbox branch. To also allow users to open pull requests from Grafana, add the `branch` workflow: `workflows: [write, branch]`. Refer to [Configuration parameters](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-code/#configuration-parameters) for details.
+> If you enable only the `write` workflow, saving a dashboard always commits directly to the sandbox branch. To also allow users to open pull requests from Grafana, add the `branch` workflow: `workflows: [write, branch]`. Refer to [Configuration parameters](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-code/#configuration-parameters) for details.
 
 ## How it works
 
@@ -128,7 +128,7 @@ spec:
 
 ## Individual or shared sandboxes
 
-You can share a sandbox with everyone or scope it to a single user. Each sandbox is a branch synced through its own Repository connection, so your repository connection limit shapes the choice: 1 on Grafana Cloud Free, 10 on other Grafana Cloud tiers, and 10 by default on self-managed Grafana, where you can change it with `max_repositories`. On Grafana Cloud Free, the sandbox uses your only connection, so you can't also sync `main` in the same stack. Refer to [Usage and performance limitations](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/usage-limits/) for details.
+You can share a sandbox with everyone or scope it to a single user. Each sandbox is a branch synced through its own Repository connection, so your repository connection limit shapes the choice: 1 on Grafana Cloud Free, 10 on other Grafana Cloud tiers, and 10 by default on self-managed Grafana, where you can change it with `max_repositories`. On Grafana Cloud Free, the sandbox uses your only connection, so you can't also sync `main` in the same stack. Refer to [Usage and performance limitations](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/usage-limits/) for details.
 
 - **Shared sandbox (recommended)**: Use a single branch, such as `sandbox`, synced through one Repository connection that all users share. This uses only one connection regardless of how many users work in it, so it scales to any number of users. Separate users' work with subfolders (for example, `alice/`, `bob/`) if you want some organization within the shared branch. The trade-off is less isolation, since everyone commits to the same branch. This is the setup described above.
 - **Individual sandboxes**: Give each user their own branch, such as `sandbox/alice` and `sandbox/bob`, each synced through a separate Repository connection. This provides the most isolation, but every sandbox consumes one of your connections, so per-user sandboxes don't scale to many users. Reserve them for a small number of active users or short-lived projects, and delete the branch and its connection when you finish the work to free the connection.
@@ -181,7 +181,7 @@ When a production instance syncs `main`, treat the sandbox as the development st
 2. Promote approved dashboards to `main` using a pull request (Option 1) or by copying files into the `main` path.
 3. The production instance syncing `main` updates automatically.
 
-This mirrors the [development and production environments](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/scenarios/dev-prod/) scenario, with the sandbox branch acting as the development stage.
+This mirrors the [development and production environments](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/scenarios/dev-prod/) scenario, with the sandbox branch acting as the development stage.
 
 ### Option 4: Promote from the Grafana UI
 
@@ -198,8 +198,8 @@ After promotion, you can delete short-lived sandbox branches, or keep a long-liv
 
 Refer to the following documents to learn more:
 
-- [Git Sync for development and production environments](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/scenarios/dev-prod/)
-- [Git Sync key concepts](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/key-concepts/)
-- [Configure Git Sync as code](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-code/)
-- [Manage provisioned dashboards](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/provisioned-dashboards/)
-- [Usage and performance limitations](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/usage-limits/)
+- [Git Sync for development and production environments](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/scenarios/dev-prod/)
+- [Git Sync key concepts](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/key-concepts/)
+- [Configure Git Sync as code](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-code/)
+- [Manage provisioned dashboards](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/provisioned-dashboards/)
+- [Usage and performance limitations](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/usage-limits/)

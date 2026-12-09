@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/setup-grafana/configure-grafana/configure-tracing/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/setup-grafana/configure-grafana/configure-tracing/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/setup-grafana/configure-grafana/configure-tracing/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/setup-grafana/configure-grafana/configure-tracing/index.md)
 
 # Configure profiling and tracing to troubleshoot Grafana
 
@@ -113,6 +113,6 @@ To turn it on, set a `path` in the `[tracing.opentelemetry.file]` section. Grafa
 path = /var/lib/grafana/traces/capture.json
 ```
 
-For the available options, refer to [`[tracing.opentelemetry.file]`](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#tracingopentelemetryfile) in the configuration reference.
+For the available options, refer to [`[tracing.opentelemetry.file]`](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#tracingopentelemetryfile) in the configuration reference.
 
 To view the captured file, open Grafana, go to **Explore**, select a Tempo data source, and select **Import trace**.

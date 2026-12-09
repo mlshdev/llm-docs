@@ -1,8 +1,8 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/set-up/provision-alerting-resources/gcx-provisioning/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/set-up/provision-alerting-resources/gcx-provisioning/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/set-up/provision-alerting-resources/gcx-provisioning/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/set-up/provision-alerting-resources/gcx-provisioning/index.md)
 
 # Use gcx to manage alerting resources
 
-[gcx](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/) is a command-line interface (CLI) that you and coding agents can use to manage Grafana resources. It provides two ways to manage alerting resources:
+[gcx](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/) is a command-line interface (CLI) that you and coding agents can use to manage Grafana resources. It provides two ways to manage alerting resources:
 
 - [`gcx alert`](#manage-resources-with-gcx-alert) commands to inspect and manage alerting resources, such as contact points, notification policies, and templates. Use them, from the CLI or with a coding agent, to check the state of your alert rules, review alert instances and history, make one-off changes, and manage resources that `gcx resources` doesn't support, such as contact points.
 
@@ -10,9 +10,9 @@
 
 ## Before you begin
 
-1. [Install `gcx`](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/installation/).
+1. [Install `gcx`](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/installation/).
 
-2. [Authenticate `gcx`](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/authentication/) with the preferred method for your Grafana instance.
+2. [Authenticate `gcx`](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/authentication/) with the preferred method for your Grafana instance.
 
 3. To check which configuration `gcx` uses, run:
 
@@ -26,19 +26,19 @@ Use `gcx alert` to inspect and manage alerting resources. Each resource type has
 
 | Resource                                                                                                                                | Purpose                                                         | Operations                                            |
 | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- | ----------------------------------------------------- |
-| [contact-points](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-contact-points)               | Manage contact points                                           | `list`, `get`, `create`, `update`, `delete`, `export` |
-| [groups](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-groups)                               | Inspect Grafana-managed alert rule groups (read-only)           | `list`, `get`, `status`                               |
-| [instances](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-instances)                         | List alert instances (read-only)                                | `list`                                                |
-| [mute-timings](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-mute-timings)                   | Manage mute timings                                             | `list`, `get`, `create`, `update`, `delete`, `export` |
-| [notification-history](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-notification-history)   | Inspect delivered alert notifications (read-only)               | `list`, `list-alerts`                                 |
-| [notification-policies](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-notification-policies) | Manage the notification policy tree                             | `get`, `set`, `reset`, `export`                       |
-| [routing-trees](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-routing-trees)                 | Manage notification routing trees, including the default tree   | `list`, `get`, `create`, `update`, `delete`           |
-| [ruler](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-ruler)                                 | Manage data source-managed (Mimir and Loki) rules               | `groups`, `namespaces`                                |
-| [rules](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-rules)                                 | Inspect Grafana-managed alert rule state and health (read-only) | `list`, `get`                                         |
-| [state-history](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-state-history)                 | Query alert rule state transitions (read-only)                  | `list`                                                |
-| [template-groups](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-template-groups)             | Manage native notification template groups                      | `list`, `get`, `create`, `update`, `delete`           |
-| [templates](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-templates)                         | Manage notification templates                                   | `list`, `get`, `upsert`, `delete`                     |
-| [time-intervals](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-time-intervals)               | Manage notification time intervals                              | `list`, `get`, `create`, `update`, `delete`           |
+| [contact-points](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-contact-points)               | Manage contact points                                           | `list`, `get`, `create`, `update`, `delete`, `export` |
+| [groups](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-groups)                               | Inspect Grafana-managed alert rule groups (read-only)           | `list`, `get`, `status`                               |
+| [instances](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-instances)                         | List alert instances (read-only)                                | `list`                                                |
+| [mute-timings](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-mute-timings)                   | Manage mute timings                                             | `list`, `get`, `create`, `update`, `delete`, `export` |
+| [notification-history](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-notification-history)   | Inspect delivered alert notifications (read-only)               | `list`, `list-alerts`                                 |
+| [notification-policies](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-notification-policies) | Manage the notification policy tree                             | `get`, `set`, `reset`, `export`                       |
+| [routing-trees](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-routing-trees)                 | Manage notification routing trees, including the default tree   | `list`, `get`, `create`, `update`, `delete`           |
+| [ruler](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-ruler)                                 | Manage data source-managed (Mimir and Loki) rules               | `groups`, `namespaces`                                |
+| [rules](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-rules)                                 | Inspect Grafana-managed alert rule state and health (read-only) | `list`, `get`                                         |
+| [state-history](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-state-history)                 | Query alert rule state transitions (read-only)                  | `list`                                                |
+| [template-groups](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-template-groups)             | Manage native notification template groups                      | `list`, `get`, `create`, `update`, `delete`           |
+| [templates](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-templates)                         | Manage notification templates                                   | `list`, `get`, `upsert`, `delete`                     |
+| [time-intervals](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-time-intervals)               | Manage notification time intervals                              | `list`, `get`, `create`, `update`, `delete`           |
 
 > **Note**
 >
@@ -56,7 +56,7 @@ Use `gcx alert` to inspect and manage alerting resources. Each resource type has
 
 Use the operations available for each resource type to create, read, update, or delete resources. The following examples use contact points:
 
-- [**Create**](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-contact-points-create) a contact point from a file. For example, save the following definition as `contact-point.yaml`:
+- [**Create**](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-contact-points-create) a contact point from a file. For example, save the following definition as `contact-point.yaml`:
 
   ```yaml
   name: team-webhook
@@ -71,7 +71,7 @@ Use the operations available for each resource type to create, read, update, or 
   gcx alert contact-points create --filename contact-point.yaml
   ```
 
-- [**List**](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-contact-points-list) contact points to verify that the new one exists:
+- [**List**](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-contact-points-list) contact points to verify that the new one exists:
 
   ```bash
   gcx alert contact-points list
@@ -87,19 +87,19 @@ Use the operations available for each resource type to create, read, update, or 
   └──────-───────────┴─────────────────┴──────────┴─────────────┘
   ```
 
-- [**Get**](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-contact-points-get) an existing contact point and save it to a file for editing. Use `-o` (`--output`) to choose the output format, `json` or `yaml`:
+- [**Get**](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-contact-points-get) an existing contact point and save it to a file for editing. Use `-o` (`--output`) to choose the output format, `json` or `yaml`:
 
   ```bash
   gcx alert contact-points get <UID> -o yaml > contact-point.yaml
   ```
 
-- [**Update**](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-contact-points-update) a contact point. Edit the file and run `update` with the contact point `UID`:
+- [**Update**](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-contact-points-update) a contact point. Edit the file and run `update` with the contact point `UID`:
 
   ```bash
   gcx alert contact-points update <UID> --filename contact-point.yaml
   ```
 
-- [**Delete**](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-contact-points-delete) a contact point by its `UID`:
+- [**Delete**](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-contact-points-delete) a contact point by its `UID`:
 
   ```bash
   gcx alert contact-points delete <UID>
@@ -109,8 +109,8 @@ Use the operations available for each resource type to create, read, update, or 
 
 Some operations replace or update existing data:
 
-- [`gcx alert notification-policies set`](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-notification-policies-set) replaces the entire notification policy tree. Export the current tree before you run it.
-- [`gcx alert templates upsert`](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-templates-upsert) creates a template or updates it if a template with the same name exists.
+- [`gcx alert notification-policies set`](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-notification-policies-set) replaces the entire notification policy tree. Export the current tree before you run it.
+- [`gcx alert templates upsert`](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/cli-reference/#gcx-alert-templates-upsert) creates a template or updates it if a template with the same name exists.
 
 ### Export resources for provisioning
 
@@ -120,7 +120,7 @@ Use `export` to save existing resources in the Grafana provisioning format:
 gcx alert contact-points export --format yaml > contact-points.yaml
 ```
 
-Use the `yaml` format with [file provisioning](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning/) or `hcl` with [Terraform](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/terraform-provisioning/).
+Use the `yaml` format with [file provisioning](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning/) or `hcl` with [Terraform](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/terraform-provisioning/).
 
 ### Disable updates in the Grafana UI
 

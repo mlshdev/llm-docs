@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/_index.md)
 
 # Grafana Alerting
 
@@ -21,9 +21,9 @@ To see alert rules and their current state, explore the alert rules on Grafana P
 
 ## Explore
 
-- [Introduction](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/): Learn more about the fundamentals and available features that help you create, manage, and respond to alerts; and improve your team's ability to resolve issues quickly.
-- [Configure alert rules](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/): Create, manage, view, and adjust alert rules to alert on your metrics data or log entries from multiple data sources — no matter where your data is stored.
-- [Configure notifications](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/): Choose how, when, and where to send your alert notifications.
-- [Monitor alerts](https://grafana.com/docs/grafana/v13.3/alerting/monitor-status/): Monitor, respond to, and triage issues within your services.
-- [Additional configuration](https://grafana.com/docs/grafana/v13.3/alerting/set-up/): Use advanced configuration to customize your alerting setup and improve security, scalability, and automation in complex environments.
-- [Best practices](https://grafana.com/docs/grafana/v13.3/alerting/best-practices/): Get practical guidance for handling common alert issues, and explore examples for creating both basic and advanced alerts.
+- [Introduction](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/): Learn more about the fundamentals and available features that help you create, manage, and respond to alerts; and improve your team's ability to resolve issues quickly.
+- [Configure alert rules](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/): Create, manage, view, and adjust alert rules to alert on your metrics data or log entries from multiple data sources — no matter where your data is stored.
+- [Configure notifications](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/): Choose how, when, and where to send your alert notifications.
+- [Monitor alerts](https://grafana.com/docs/grafana/v13.4/alerting/monitor-status/): Monitor, respond to, and triage issues within your services.
+- [Additional configuration](https://grafana.com/docs/grafana/v13.4/alerting/set-up/): Use advanced configuration to customize your alerting setup and improve security, scalability, and automation in complex environments.
+- [Best practices](https://grafana.com/docs/grafana/v13.4/alerting/best-practices/): Get practical guidance for handling common alert issues, and explore examples for creating both basic and advanced alerts.

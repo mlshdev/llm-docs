@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/apis.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/apis.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/apis.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/apis.md)
 
 # The new HTTP API structure in Grafana
 
@@ -8,7 +8,7 @@
 
 This document explains how Grafana structures the `/apis` HTTP APIs, which use a Kubernetes-style API layer with a standardized structure and consistent versioning. Read on to understand request paths, versions, namespaces, and common response fields when you migrate from legacy `/api` endpoints or work with new APIs.
 
-For information about a specific API, refer to its doc. You can find them in [List of available HTTP APIs](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api#list-of-available-http-apis).
+For information about a specific API, refer to its doc. You can find them in [List of available HTTP APIs](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api#list-of-available-http-apis).
 
 ## Before you begin
 
@@ -22,7 +22,7 @@ Before you begin, ensure you have the following:
 
 Grafana 13 deprecates legacy API endpoints (`/api`) in favor of a new generation of improved APIs (`/apis`). **Legacy APIs are not being disabled for the moment**. Removal of legacy APIs is planned for a future major release, and any breaking changes will be announced well in advance to avoid disruptions.
 
-For more information, refer to [Migrate to the new APIs](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis-migration).
+For more information, refer to [Migrate to the new APIs](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis-migration).
 
 ## API structure
 
@@ -117,11 +117,13 @@ You can find the instance ID in the following places:
 
 ### Resource (`<resource>`)
 
-The resource is the type you want to interact with. Common examples include the following:
+The resource is the type of object you want to interact with. Common examples include the following:
 
 - **Dashboards:** Use `dashboards`.
 - **Playlists:** Use `playlists`.
 - **Folders:** Use `folders`.
+
+For more information, refer to [Resources in Grafana](https://grafana.com/docs/grafana/v13.4/as-code/resources/).
 
 ### Kind (`<kind>`)
 
@@ -154,6 +156,10 @@ You would use the following API call:
 
 `GET /apis/dashboard.grafana.app/v1/namespaces/default/dashboards/production-overview`
 
+### Spec
+
+The spec field describes the desired state of the resource. Its structure depends on the resource type and API version. Refer to the Swagger or OpenAPI documentation for the exact schema for a resource's spec.
+
 ### Metadata
 
 The metadata section contains information about the resource instance.
@@ -181,28 +187,36 @@ Updates to metadata or status don't affect this value.
 
 The time the object was created, formatted as an RFC 3339 UTC timestamp (for example, `2026-01-23T22:06:40Z`).
 
+#### Labels
+
+An optional map of key-value pairs for organizing and selecting resources.
+
 #### Annotations
 
-A map of key-value pairs.
+A map of key-value pairs with additional information.
 
 Common annotations include:
 
 - **`grafana.app/createdBy` and `grafana.app/updatedBy`:** Identify who created or last updated the resource. Use the format `<USER_TYPE>:<UID>`, for example `user:u000000839`.
 - **`grafana.app/folder`:** If the resource supports folders, this contains the folder UID that the object belongs to.
 - **`grafana.app/updatedTimestamp`:** Stores the last update time as an RFC 3339 UTC timestamp, for example `2026-01-23T05:17:31Z`.
+- **`grafana.app/managedBy` and `grafana.app/managerId`:** Identify the tool that manages the resource, such as Git Sync or Terraform. Refer to [Annotations for managed resources](#annotations-for-managed-resources).
 
-#### Labels
+#### Annotations for managed resources
 
-An optional map of key-value pairs for organizing and selecting resources.
+*Managed resources* are resources created with as code tools, such as Git Sync, Terraform, or `kubectl`. Grafana records the tool that manages them, and where their definition comes from, with the following annotations:
 
-### Spec
+- **`grafana.app/managedBy` and `grafana.app/managerId`:** Identify the kind of tool that manages the resource and the instance of that tool.
+- **`grafana.app/managerAllowsEdits`:** Allows requesters other than the manager to edit the resource.
+- **`grafana.app/managerSuspended`:** Pauses reconciliation from the manager without removing it.
+- **`grafana.app/sourcePath`, `grafana.app/sourceChecksum`, and `grafana.app/sourceTimestamp`:** Record the file a resource definition comes from, and when it last changed.
 
-The spec field describes the desired state of the resource. Its structure depends on the resource type and API version. Refer to the Swagger or OpenAPI documentation for the exact schema for a resource's spec.
+Grafana derives most of these annotations. For the accepted values, the rules for setting and changing them, and the deprecated `grafana.app/repo*` annotations, refer to [Work with managed resources](https://grafana.com/docs/grafana/v13.4/as-code/resources/manage-resources/#annotations-reference).
 
 ## Related resources
 
 Use the following resources to keep working with Grafana APIs:
 
-- **Migration guide:** Refer to [Migrate to the new APIs](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis-migration).
-- **HTTP API reference:** Refer to [HTTP API reference](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/).
+- **Migration guide:** Refer to [Migrate to the new APIs](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis-migration).
+- **HTTP API reference:** Refer to [HTTP API reference](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/).
 - **Swagger UI:** Open the `/swagger` page in your Grafana instance to inspect endpoint schemas and try requests.

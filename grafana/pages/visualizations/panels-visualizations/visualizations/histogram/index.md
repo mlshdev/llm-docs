@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/panels-visualizations/visualizations/histogram/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/panels-visualizations/visualizations/histogram/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/visualizations/histogram/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/visualizations/histogram/index.md)
 
 # Histogram
 
@@ -16,7 +16,7 @@ You can use a histogram visualization if you need to:
 
 ## Configure a histogram visualization
 
-After you've created a [dashboard](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/create-dashboard/), the following video shows you how to configure a histogram visualization:
+After you've created a [dashboard](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/create-dashboard/), the following video shows you how to configure a histogram visualization:
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=QfJ480j9-KM)
 
@@ -63,6 +63,29 @@ The data is converted as follows:
 
 ![A histogram visualization showing the male height and weight distribution](https://grafana.com/static/img/docs/histogram-panel/histogram-example-height-weight.png)
 
+## Cross-filter from a histogram bar
+
+In histograms, you can apply dashboard cross-filters directly from the visualization.
+Cross-filtering requires a **Group by** variable and a data source that supports dashboard filters, such as Prometheus or Loki.
+
+To enable cross-filtering, follow these steps:
+
+1. Add a field override for the x-axis field, and select **Standard options > Cross-filter**.
+
+2. Toggle on the **Cross-filter** switch.
+
+3. Click the series that has the value you want to filter to display the filter control.
+
+4. In the tooltip, click **Filter on this value** or **Filter out this value**.
+
+   A filter to include or exclude that field is added and displayed at the top of the dashboard.
+
+5. In the filter field at the top of the dashboard, do the following as needed:
+   - Change the operator to any of the following: `=~`, `!~`, `<`, `<=`, `>`, `>=`.
+   - Delete the filter.
+
+For more information, refer to [Cross-filtering](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/filter-group-by/#dashboard-drilldown-with-filters).
+
 ## Configuration options
 
 The following section describes the configuration options available in the panel editor pane for this visualization. These options are, as much as possible, ordered as they appear in Grafana.
@@ -70,14 +93,14 @@ The following section describes the configuration options available in the panel
 ### Panel options
 
 In the **Panel options** section of the panel editor pane, set options like the panel title, description, and show/hide rules.
-To learn more, refer to [Configure panel options](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/configure-panel-options/).
+To learn more, refer to [Configure panel options](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/configure-panel-options/).
 
 | Option                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Title                  | Text entered in this field appears at the top of your panel in the panel editor and in the dashboard. You can use [variables you have defined](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/) or [built-in variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/built-in-variables).                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| Description            | Add a description to a panel to share with users any important information about it, such as its purpose. Text entered in this field appears in a tooltip in the upper-left corner of the panel. Conversely, toggle on the **Use as subtitle** switch to display the description just below the panel title instead. You can use [variables you have defined](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/) or dashboard-scoped [built-in variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/built-in-variables) (such as `$__from`, `$__to`, `$__dashboard`, `$__org`, and `$__user`). Query-scoped global variables (such as `$__interval` and `$__interval_ms`) are not available in this field. |
+| Title                  | Text entered in this field appears at the top of your panel in the panel editor and in the dashboard. You can use [variables you have defined](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/) or [built-in variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/built-in-variables).                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| Description            | Add a description to a panel to share with users any important information about it, such as its purpose. Text entered in this field appears in a tooltip in the upper-left corner of the panel. Conversely, toggle on the **Use as subtitle** switch to display the description just below the panel title instead. You can use [variables you have defined](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/) or dashboard-scoped [built-in variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/built-in-variables) (such as `$__from`, `$__to`, `$__dashboard`, `$__org`, and `$__user`). Query-scoped global variables (such as `$__interval` and `$__interval_ms`) are not available in this field. |
 | Transparent background | Toggle this switch on and off to control whether or not the panel has the same background color as the dashboard.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| Panel links            | Add [links to the panel](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/manage-dashboard-links/#panel-links) to create shortcuts to other dashboards, panels, and external websites. Access panel links by clicking the icon next to the panel title.                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| Panel links            | Add [links to the panel](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/manage-dashboard-links/#panel-links) to create shortcuts to other dashboards, panels, and external websites. Access panel links by clicking the icon next to the panel title.                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | Repeat options         | Set whether to repeat the panel for each value in the selected variable.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | Show/hide rules        | Set whether to show or hide panels based on various rules.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 
@@ -107,7 +130,7 @@ Typically, this option would be used with an explicitly defined bucket size rath
 
 #### Gradient mode
 
-Set the mode of the gradient fill. Fill gradient is based on the line color. To change the color, use the standard [color scheme](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-standard-options/#color-scheme) field option.
+Set the mode of the gradient fill. Fill gradient is based on the line color. To change the color, use the standard [color scheme](https://grafana.com/docs/grafana/v13.4/panels-visualizations/configure-standard-options/#color-scheme) field option.
 
 Gradient display is influenced by the **Fill opacity** setting.
 
@@ -116,7 +139,7 @@ Choose from the following:
 - **None** - No gradient fill. This is the default setting.
 - **Opacity** - Transparency of the gradient is calculated based on the values on the Y-axis. The opacity of the fill is increasing with the values on the Y-axis.
 - **Hue** - Gradient color is generated based on the hue of the line color.
-- **Scheme** - The selected [color palette](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-standard-options/#color-scheme) is applied to the histogram bars.
+- **Scheme** - The selected [color palette](https://grafana.com/docs/grafana/v13.4/panels-visualizations/configure-standard-options/#color-scheme) is applied to the histogram bars.
 
 ### Tooltip options
 
@@ -149,7 +172,7 @@ When you set the **Tooltip mode** to **All**, the **Values sort order** option i
 
 ### Legend options
 
-Legend options control the series names and statistics that appear under or to the right of the graph. For more information about the legend, refer to [Configure a legend](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-legend/).
+Legend options control the series names and statistics that appear under or to the right of the graph. For more information about the legend, refer to [Configure a legend](https://grafana.com/docs/grafana/v13.4/panels-visualizations/configure-legend/).
 
 | Option     | Description                                                                                                                                                                                                                                                                                                                                        |
 | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -158,12 +181,12 @@ Legend options control the series names and statistics that appear under or to t
 | Placement  | Choose where to display the legend. **Bottom** places the legend below the graph. **Right** places the legend to the right of the graph.                                                                                                                                                                                                           |
 | Width      | Control how wide the legend is when placed on the right side of the visualization. The value may be a basic pixel width or a more complex [CSS width property](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/width) such as `max(200px, 20%)`. This option is only displayed if you set the legend placement to **Right**. |
 | Limit      | Limit how many series items are shown by default. The rest become expandable using a **Show all** link.                                                                                                                                                                                                                                            |
-| Values     | Choose which of the [standard calculations](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/calculation-types/) to show in the legend. You can have more than one.                                                                                                                                               |
+| Values     | Choose which of the [standard calculations](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/calculation-types/) to show in the legend. You can have more than one.                                                                                                                                               |
 | Overflow   | Control how overflow for long series names is handled. **Ellipsis** truncates the series names with "..." at the end. **Wrap** word-wraps the series names to multiple lines. This option is only displayed if you set the legend placement to **Right** and mode is **Table**.                                                                    |
 
 ### Standard options
 
-**Standard options** in the panel editor pane let you change how field data is displayed in your visualizations. When you set a standard option, the change is applied to all fields or series. For more granular control over the display of fields, refer to [Configure overrides](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-overrides/).
+**Standard options** in the panel editor pane let you change how field data is displayed in your visualizations. When you set a standard option, the change is applied to all fields or series. For more granular control over the display of fields, refer to [Configure overrides](https://grafana.com/docs/grafana/v13.4/panels-visualizations/configure-overrides/).
 
 | Option        | Description                                                                                                                                       |
 | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -175,7 +198,7 @@ Legend options control the series names and statistics that appear under or to t
 | Color scheme  | Set single or multiple colors for your entire visualization.                                                                                      |
 | No value      | Enter what Grafana should display if the field value is empty or null. The default value is a hyphen (-).                                         |
 
-To learn more, refer to [Configure standard options](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-standard-options/).
+To learn more, refer to [Configure standard options](https://grafana.com/docs/grafana/v13.4/panels-visualizations/configure-standard-options/).
 
 ### Data links and actions
 
@@ -192,7 +215,7 @@ For each data link, set the following options:
 - **URL**
 - **Open in new tab**
 
-To learn more, refer to [Configure data links and actions](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-data-links/).
+To learn more, refer to [Configure data links and actions](https://grafana.com/docs/grafana/v13.4/panels-visualizations/configure-data-links/).
 
 ### Value mappings
 
@@ -209,7 +232,7 @@ For each value mapping, set the following options:
 - **Color** (Optional)
 - **Icon** (Canvas only)
 
-To learn more, refer to [Configure value mappings](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-value-mappings/).
+To learn more, refer to [Configure value mappings](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/configure-value-mappings/).
 
 ### Thresholds
 
@@ -222,7 +245,7 @@ For each threshold, set the following options:
 | Value           | Set the value for each threshold.            |
 | Thresholds mode | Choose from **Absolute** and **Percentage**. |
 
-To learn more, refer to [Configure thresholds](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-thresholds/).
+To learn more, refer to [Configure thresholds](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/configure-thresholds/).
 
 ### Field overrides
 
@@ -238,4 +261,4 @@ Choose from the following override options:
 | Fields returned by query       | Select all fields returned by a specific query, such as A, B, or C.                                           |
 | Fields with values             | Select all fields returned by your defined reducer condition, such as **Min**, **Max**, **Count**, **Total**. |
 
-To learn more, refer to [Configure field overrides](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-overrides/).
+To learn more, refer to [Configure field overrides](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/configure-overrides/).

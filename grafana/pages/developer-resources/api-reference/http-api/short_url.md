@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/short_url.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/short_url.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/short_url.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/short_url.md)
 
 # Short URL HTTP API
 
@@ -6,9 +6,9 @@
 >
 > Available in Grafana 12.4 and later.
 >
-> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 >
-> The legacy [Short URL API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/api-legacy/short_url/) is still available, and removal will be announced well in advance to avoid disruptions. Refer to [Migrate from the legacy Short URL API](#migrate-from-the-legacy-short-url-api) to learn more about how both APIs match, and how to migrate.
+> The legacy [Short URL API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/short_url/) is still available, and removal will be announced well in advance to avoid disruptions. Refer to [Migrate from the legacy Short URL API](#migrate-from-the-legacy-short-url-api) to learn more about how both APIs match, and how to migrate.
 >
 > **This document may not contain the latest version of the API. For the most up-to-date list of available endpoints, refer to [shorturl.grafana.app/v1beta1](https://play.grafana.org/swagger?api=shorturl.grafana.app-v1beta1) in Swagger.**
 >
@@ -18,7 +18,7 @@ Use this API to create shortened URLs. A short URL represents a longer URL conta
 
 ## Requirements
 
-Short URLs don't use role-based access control. Any signed-in user, including users with the None role, can create, get, and resolve short URLs. Listing, updating, and deleting short URLs requires the Admin role. Listing is restricted to admins because it exposes every short URL in the organization. Updating and deleting are restricted because they can change or remove short URLs that other users created. For more information, refer to [Organization roles](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#organization-roles).
+Short URLs don't use role-based access control. Any signed-in user, including users with the None role, can create, get, and resolve short URLs. Listing, updating, and deleting short URLs requires the Admin role. Listing is restricted to admins because it exposes every short URL in the organization. Updating and deleting are restricted because they can change or remove short URLs that other users created. For more information, refer to [Organization roles](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#organization-roles).
 
 ## Endpoints
 
@@ -26,7 +26,7 @@ The following table lists the main endpoints. The Swagger documentation also inc
 
 **Base path:** `/apis/shorturl.grafana.app/v1beta1/namespaces/{namespace}/`
 
-Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 | Method | Summary                                     | Path                    |
 | ------ | ------------------------------------------- | ----------------------- |
@@ -45,7 +45,7 @@ Returns all short URLs in the organization. Use the `limit` query parameter to c
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Query parameters**:
 
@@ -105,7 +105,7 @@ Returns the short URL with the given name.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The unique identifier of the short URL. This is the `metadata.name` field in the short URL response.
 
 **Required permissions**: Any authenticated user.
@@ -149,18 +149,18 @@ Content-Type: application/json
 The response contains the following fields:
 
 - **metadata.name** – The unique identifier of the short URL.
-- **spec.path** – The path the short URL links to, relative to the Grafana [`root_url`](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#root_url).
+- **spec.path** – The path the short URL links to, relative to the Grafana [`root_url`](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#root_url).
 - **status.lastSeenAt** – The last time someone used the short URL, in milliseconds since the Unix epoch. The initial value is `0`.
 
 ## Resolve a short URL
 
 `GET /apis/shorturl.grafana.app/v1beta1/namespaces/{namespace}/shorturls/{name}/goto`
 
-Redirects to the full URL that the short URL links to. Grafana builds the full URL from its [`root_url`](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#root_url) and the `spec.path` of the short URL, and updates `status.lastSeenAt`.
+Redirects to the full URL that the short URL links to. Grafana builds the full URL from its [`root_url`](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#root_url) and the `spec.path` of the short URL, and updates `status.lastSeenAt`.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The unique identifier of the short URL.
 
 **Query parameters**:
@@ -218,7 +218,7 @@ Creates a short URL.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Required permissions**: Any authenticated user.
 
@@ -245,7 +245,7 @@ Authorization: Bearer <SERVICE_ACCOUNT_TOKEN>
 JSON body schema:
 
 - **metadata.name** – The unique identifier of the short URL. If you don't want to provide one, set `metadata.generateName` to the prefix you want, and Grafana generates the rest of the name.
-- **spec.path** – The path to shorten, relative to the Grafana [`root_url`](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#root_url). For example, `d/TxKARsmGz/new-dashboard` or `explore?from=123&to=456`.
+- **spec.path** – The path to shorten, relative to the Grafana [`root_url`](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#root_url). For example, `d/TxKARsmGz/new-dashboard` or `explore?from=123&to=456`.
 
 The path must be relative. Grafana rejects the following paths:
 
@@ -290,7 +290,7 @@ Replaces an existing short URL identified by name. Provide the full object, incl
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The unique identifier of the short URL.
 
 **Required permissions**: Admin role.
@@ -352,7 +352,7 @@ Deletes an existing short URL identified by name. This operation can't be revert
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The unique identifier of the short URL.
 
 **Required permissions**: Admin role.

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/azure-monitor/template-variables/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/azure-monitor/template-variables/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/azure-monitor/template-variables/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/azure-monitor/template-variables/index.md)
 
 # Azure Monitor template variables
 
@@ -6,34 +6,35 @@ Instead of hard-coding details such as resource group or resource name values in
 This helps you create more interactive, dynamic, and reusable dashboards.
 Grafana refers to such variables as template variables.
 
-For an introduction to templating and template variables, refer to the [Templating](https://grafana.com/docs/grafana/v13.3/dashboards/variables/) and [Add and manage variables](https://grafana.com/docs/grafana/v13.3/dashboards/variables/add-template-variables/).
+For an introduction to templating and template variables, refer to the [Templating](https://grafana.com/docs/grafana/v13.4/dashboards/variables/) and [Add and manage variables](https://grafana.com/docs/grafana/v13.4/dashboards/variables/add-template-variables/).
 
 ## Before you begin
 
-- Ensure you have [configured the Azure Monitor data source](https://grafana.com/docs/grafana/v13.3/datasources/azure-monitor/configure/).
+- Ensure you have [configured the Azure Monitor data source](https://grafana.com/docs/grafana/v13.4/datasources/azure-monitor/configure/).
 - If you want template variables to auto-populate subscriptions, set a **Default Subscription** in the data source configuration.
 
 ## Create a template variable
 
 To create a template variable for Azure Monitor:
 
-1. Navigate to the dashboard you want to update and click **Edit**.
-2. Click the **Add new element** icon (blue plus sign).
-3. Click **Variable**.
-4. Select **Query** as the variable type.
-5. Enter a **Name** for your variable (for example, `subscription`, `resourceGroup`, or `resource`).
-6. Select an option in the **Display** drop-down list to control where on the dashboard the variable is displayed.
-7. Click **Open variable editor** to open the **Query Variable** dialog box.
-8. In the **Data source** drop-down list, select your Azure Monitor data source.
-9. In the **Query Type** drop-down list, select the appropriate query type (refer to [Available query types](#available-query-types)).
-10. Configure any additional fields required by the selected query type.
-11. Click **Preview** to preview the variable values.
-12. Click **Close** to close the query variable editor dialog box.
-13. Configure display options such as **Multi-value**, **Include All value**, or **Allow custom values** as needed.
-14. Click **Save**.
-15. (Optional) Enter a description of the changes you've made.
-16. Click **Save**.
-17. Click **Exit edit**.
+1. Navigate to the dashboard you want to update.
+2. Select **Editing** in the dashboard mode drop-down list.
+3. Click the **Add new element** icon (blue plus sign).
+4. Click **Variable**.
+5. Select **Query** as the variable type.
+6. Enter a **Name** for your variable (for example, `subscription`, `resourceGroup`, or `resource`).
+7. Select an option in the **Display** drop-down list to control where on the dashboard the variable is displayed.
+8. Click **Open variable editor** to open the **Query Variable** dialog box.
+9. In the **Data source** drop-down list, select your Azure Monitor data source.
+10. In the **Query Type** drop-down list, select the appropriate query type (refer to [Available query types](#available-query-types)).
+11. Configure any additional fields required by the selected query type.
+12. Click **Preview** to preview the variable values.
+13. Click **Close** to close the query variable editor dialog box.
+14. Configure display options such as **Multi-value**, **Include All value**, or **Allow custom values** as needed.
+15. Click **Save**.
+16. (Optional) Enter a description of the changes you've made.
+17. Click **Save**.
+18. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Available query types
 
@@ -47,6 +48,8 @@ The Azure Monitor data source provides the following query types for template va
 | **Regions**             | Returns Azure regions available for the specified subscription.                                                                        |
 | **Resource Names**      | Returns resource names for a specified subscription, resource group, and namespace. Supports multi-value selection.                    |
 | **Metric Names**        | Returns available metric names for a specified resource.                                                                               |
+| **Dimensions**          | Returns the dimension names for a specified metric.                                                                                    |
+| **Dimension Values**    | Returns the values of a specified dimension. Values are queried for the dashboard time range.                                          |
 | **Workspaces**          | Returns Log Analytics workspaces for the specified subscription.                                                                       |
 | **Logs**                | Executes a KQL query and returns the results as variable values. Refer to [Create a Logs variable](#create-a-logs-variable).           |
 | **Custom Namespaces**   | Returns custom metric namespaces for a specified resource.                                                                             |
@@ -82,6 +85,8 @@ Cascading variables (also called dependent or chained variables) allow you to cr
 5. Select the appropriate **Namespace** for your resources (for example, `Microsoft.Compute/virtualMachines`).
 
 Now when you change the subscription, the resource group dropdown updates automatically, and when you change the resource group, the resource name dropdown updates.
+
+**Dimensions** and **Dimension Values** cascade the same way. Both require a subscription, resource group, namespace, resource, and metric name. **Custom Namespace** is optional. **Dimension Values** also requires a dimension name. For a dimension values variable, set **Refresh** to **On time range change**, because the values are queried for the dashboard time range.
 
 ## Create a Logs variable
 
@@ -164,7 +169,7 @@ You can enable **Multi-value** selection for **Resource Groups** and **Resource 
 
 ## Troubleshoot template variables
 
-If you encounter issues with template variables, try the following solutions. For additional troubleshooting, refer to the [Azure Monitor troubleshooting guide](https://grafana.com/docs/grafana/v13.3/datasources/azure-monitor/troubleshooting/#template-variable-errors).
+If you encounter issues with template variables, try the following solutions. For additional troubleshooting, refer to the [Azure Monitor troubleshooting guide](https://grafana.com/docs/grafana/v13.4/datasources/azure-monitor/troubleshooting/#template-variable-errors).
 
 ### Variable returns no values
 
@@ -179,7 +184,7 @@ If you encounter issues with template variables, try the following solutions. Fo
 
 ### Variables break after a Grafana upgrade
 
-If template variables return errors such as `Properties found in series but missing valueProp and textProp` after upgrading Grafana, this typically indicates a version-specific bug. Update to the latest patch release for your Grafana version. For Grafana Cloud, verify you're on the **stable** release channel. Refer to [Template variable errors](https://grafana.com/docs/grafana/v13.3/datasources/azure-monitor/troubleshooting/#template-variable-errors) for detailed solutions.
+If template variables return errors such as `Properties found in series but missing valueProp and textProp` after upgrading Grafana, this typically indicates a version-specific bug. Update to the latest patch release for your Grafana version. For Grafana Cloud, verify you're on the **stable** release channel. Refer to [Template variable errors](https://grafana.com/docs/grafana/v13.4/datasources/azure-monitor/troubleshooting/#template-variable-errors) for detailed solutions.
 
 ### Multi-value selection not working in queries
 

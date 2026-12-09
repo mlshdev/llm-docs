@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/examples/dynamic-thresholds.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/examples/dynamic-thresholds.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/examples/dynamic-thresholds.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/examples/dynamic-thresholds.md)
 
 # Example of dynamic thresholds per dimension
 
@@ -10,7 +10,7 @@ As your alerting setup grows, you may find that different targets require differ
 
 Instead of duplicating alert rules, you can assign a **different threshold value to each target**—while keeping the same condition. This simplifies alert maintenance.
 
-This example shows how to do that using [multi-dimensional alerts](https://grafana.com/docs/grafana/v13.3/alerting/examples/multi-dimensional-alerts/) and a [Math expression](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rules/queries-conditions/#math).
+This example shows how to do that using [multi-dimensional alerts](https://grafana.com/docs/grafana/v13.4/alerting/examples/multi-dimensional-alerts/) and a [Math expression](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rules/queries-conditions/#math).
 
 ## Example overview
 
@@ -29,7 +29,7 @@ But the team quickly finds that some services require stricter thresholds. For e
 
 You want to avoid creating one alert rule per service—this is harder to maintain.
 
-In Grafana Alerting, you can define one alert rule that monitors multiple similar components like this scenario. This is called [multi-dimensional alerts](https://grafana.com/docs/grafana/v13.3/alerting/examples/multi-dimensional-alerts/): one alert rule, many alert instances—**one per unique label set**.
+In Grafana Alerting, you can define one alert rule that monitors multiple similar components like this scenario. This is called [multi-dimensional alerts](https://grafana.com/docs/grafana/v13.4/alerting/examples/multi-dimensional-alerts/): one alert rule, many alert instances—**one per unique label set**.
 
 But there's an issue: Grafana supports only **one alert condition per rule**.
 
@@ -47,7 +47,7 @@ To evaluate per-service thresholds, you need a distinct threshold value for each
 
 ## Dynamic thresholds using a Math expression
 
-You can create a dynamic alert condition by operating on two queries with a [Math expression](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rules/queries-conditions/#math).
+You can create a dynamic alert condition by operating on two queries with a [Math expression](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rules/queries-conditions/#math).
 
 - `$A` for query results (e.g., `p95_api_latency`).
 - `$B` for per-service thresholds (from CSV data or another query).
@@ -95,7 +95,7 @@ The *Math* expression works as long as each series in `$A` can be matched with e
 
 ### Try it with TestData
 
-You can use the [TestData data source](https://grafana.com/docs/grafana/v13.3/datasources/testdata/) to replicate this example:
+You can use the [TestData data source](https://grafana.com/docs/grafana/v13.4/datasources/testdata/) to replicate this example:
 
 1. Add the **TestData** data source through the **Connections** menu.
 
@@ -136,7 +136,7 @@ You can use the [TestData data source](https://grafana.com/docs/grafana/v13.3/da
 
    The `value` column is a numeric value used for the alert comparison.
 
-   For details on CSV format requirements, see [table data examples](https://grafana.com/docs/grafana/v13.3/alerting/examples/table-data/).
+   For details on CSV format requirements, see [table data examples](https://grafana.com/docs/grafana/v13.4/alerting/examples/table-data/).
 
 2. Add a new **Reduce** expression (`$C`).
 
@@ -169,7 +169,7 @@ You can use the [TestData data source](https://grafana.com/docs/grafana/v13.3/da
 
 ## Dynamic thresholds using a SQL expression
 
-Instead of a Math expression, you can define dynamic thresholds with a [SQL expression](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/query-transform-data/sql-expressions/).
+Instead of a Math expression, you can define dynamic thresholds with a [SQL expression](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/query-transform-data/sql-expressions/).
 
 With SQL expressions, you don't need a second query for the thresholds. The SQL expression can compare each series against its own threshold and returns the alert condition result.
 
@@ -210,13 +210,13 @@ In this example:
 
 - The `service` column becomes the label of each alert instance and the `alert_result` column is the numeric output used as the **alert condition**.
 
-  > The output of the SQL expression must follow the [table data format](https://grafana.com/docs/grafana/v13.3/alerting/examples/table-data/): only one numeric column, which Grafana uses to evaluate the alert condition. You can return multiple non-numeric columns, each of which becomes a label of the alert instances.
+  > The output of the SQL expression must follow the [table data format](https://grafana.com/docs/grafana/v13.4/alerting/examples/table-data/): only one numeric column, which Grafana uses to evaluate the alert condition. You can return multiple non-numeric columns, each of which becomes a label of the alert instances.
 
   The SQL expression is the **alert condition**, so it sets the firing state when `alert_result` is `1`.
 
 ### Try it with TestData
 
-You can use the [TestData data source](https://grafana.com/docs/grafana/v13.3/datasources/testdata/) to replicate this example:
+You can use the [TestData data source](https://grafana.com/docs/grafana/v13.4/datasources/testdata/) to replicate this example:
 
 1. Add the **TestData** data source through the **Connections** menu.
 
@@ -306,7 +306,7 @@ In this example:
 
 ## Combine multiple conditions
 
-This example showed how to build a single alert rule with different thresholds per series using [multi-dimensional alerts](https://grafana.com/docs/grafana/v13.3/alerting/examples/multi-dimensional-alerts/).
+This example showed how to build a single alert rule with different thresholds per series using [multi-dimensional alerts](https://grafana.com/docs/grafana/v13.4/alerting/examples/multi-dimensional-alerts/).
 
 This approach scales well when monitoring similar components with distinct reliability goals. By aligning series from two queries, you can apply a dynamic threshold—one value per label set—without duplicating rules.
 

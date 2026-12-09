@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/monitor-status/view-alert-rules.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/monitor-status/view-alert-rules.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/monitor-status/view-alert-rules.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/monitor-status/view-alert-rules.md)
 
 # View alert rules
 
@@ -75,7 +75,7 @@ You can also change how the rule list is displayed using the **View as** option.
 
 ![View alert rule state and alert rule health in Grafana Alerting](https://grafana.com/media/docs/alerting/view-alert-rule-list-with-actions-2.png)
 
-For details on how rule states and alert instance states are displayed, refer to [View alert state](https://grafana.com/docs/grafana/v13.3/alerting/monitor-status/view-alert-state/).
+For details on how rule states and alert instance states are displayed, refer to [View alert state](https://grafana.com/docs/grafana/v13.4/alerting/monitor-status/view-alert-state/).
 
 ## View, compare and restore alert rules versions.
 

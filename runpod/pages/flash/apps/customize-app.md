@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [flash/apps/customize-app.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/flash/apps/customize-app.mdx)
+> Pinned source for Runpod main: [flash/apps/customize-app.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/flash/apps/customize-app.mdx)
 > Canonical documentation: https://docs.runpod.io/flash/apps/customize-app
 
 # Customize your Flash app

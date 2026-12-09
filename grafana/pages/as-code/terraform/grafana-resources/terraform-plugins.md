@@ -1,8 +1,12 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/terraform/terraform-plugins.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/terraform/terraform-plugins.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/terraform/grafana-resources/terraform-plugins.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/terraform/grafana-resources/terraform-plugins.md)
 
 # Install plugins in Grafana Cloud using Terraform
 
 This guide shows you how to install plugins in Grafana Cloud using Terraform. For more information about Grafana plugins, refer to the [Find and use Grafana plugins](https://grafana.com/docs/grafana-cloud/introduction/find-and-use-plugins/) documentation.
+
+> **Note**
+>
+> The Grafana Terraform provider is updated frequently. For the latest provider version and the complete reference for every resource and data source, refer to the [Grafana provider in the Terraform Registry](https://registry.terraform.io/providers/grafana/grafana/latest/docs).
 
 ## Before you begin
 
@@ -14,13 +18,13 @@ Before you begin, ensure you have the following:
 
 > **Note**
 >
-> Save all of the following Terraform configuration files in the same directory.
+> Save all the Terraform configuration files in the same directory.
 
 ## Configure the Grafana provider
 
 Use this Terraform configuration to set up the [Grafana provider](https://registry.terraform.io/providers/grafana/grafana/latest/docs) to provide the authentication required to manage plugin resources.
 
-1. Create a service account and token in Grafana. For more information on creating a service account and token, refer to [Service account tokens](https://grafana.com/docs/grafana/latest/administration/service-accounts/#service-account-tokens). You can also refer to [Creating and managing a Grafana Cloud stack using Terraform](https://grafana.com/docs/grafana/v13.3/as-code/terraform/terraform-cloud-stack/) to set up a service account and a token.
+1. Create a service account and token in Grafana. For more information on creating a service account and token, refer to [Service account tokens](https://grafana.com/docs/grafana/v13.4/administration/service-accounts/#service-account-tokens). You can also refer to [Creating and managing a Grafana Cloud stack using Terraform](https://grafana.com/docs/grafana/v13.4/as-code/terraform/terraform-cloud-stack/) to set up a service account and a token.
 
 2. Make sure that the token has the following permissions:
 

@@ -1,19 +1,19 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/git-sync/permissions-grafana.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/git-sync/permissions-grafana.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/git-sync/permissions-grafana.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/git-sync/permissions-grafana.md)
 
 # Git Sync permissions and access control
 
 For Git Sync to work correctly you need to configure permissions at two layers:
 
 - At the Grafana level for repository management and resource access, as described in this document.
-- At your Git provider level, to protect your repository. Refer to [Repository protection for Git Sync](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/permissions-git) for more information.
+- At your Git provider level, to protect your repository. Refer to [Repository protection for Git Sync](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/permissions-git) for more information.
 
 ## Grafana role-based permissions
 
 Git Sync integrates with the Grafana standard role-based permission model, which has three levels:
 
-1. **Organization-level:** Default permissions of the `Admin`, `Editor`, or `Viewer` role. Refer to [Roles and permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/) for more details.
-2. **Folder-level:** They also apply to all dashboards within it. Refer to [Folder permissions](https://grafana.com/docs/grafana/v13.3/dashboards/manage-dashboards/#folder-permissions) for more details.
-3. **Dashboard-level:** Refer to [Dashboard permissions](https://grafana.com/docs/grafana/v13.3/dashboards/manage-dashboards/#manage-dashboard-permissions) for more details.
+1. **Organization-level:** Default permissions of the `Admin`, `Editor`, or `Viewer` role. Refer to [Roles and permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/) for more details.
+2. **Folder-level:** They also apply to all dashboards within it. Refer to [Folder permissions](https://grafana.com/docs/grafana/v13.4/dashboards/manage-dashboards/#folder-permissions) for more details.
+3. **Dashboard-level:** Refer to [Dashboard permissions](https://grafana.com/docs/grafana/v13.4/dashboards/manage-dashboards/#manage-dashboard-permissions) for more details.
 
 > **Note**
 >
@@ -115,7 +115,7 @@ When Git Sync creates a provisioned folder, it assigns these default permissions
 
 ### Modify folder-level permissions
 
-Folder permissions in Grafana are attached to a folder's **UID**, not to its path in the Git repository. Git Sync stores this UID in the folder's `_folder.json` metadata file (in the `metadata.name` field). For the metadata file schema and why it exists, refer to [The Git Sync folder metadata file](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/use-git-sync/#the-git-sync-folder-metadata-file).
+Folder permissions in Grafana are attached to a folder's **UID**, not to its path in the Git repository. Git Sync stores this UID in the folder's `_folder.json` metadata file (in the `metadata.name` field). For the metadata file schema and why it exists, refer to [The Git Sync folder metadata file](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/use-git-sync/#the-git-sync-folder-metadata-file).
 
 Because permissions reference the folder UID, keep the following in mind:
 
@@ -126,15 +126,15 @@ Because permissions reference the folder UID, keep the following in mind:
 >
 > To safely modify permissions, each provisioned folder must include a `_folder.json` metadata file with the folder's UID. Without this file, the folder's UID is derived from its repository path, so folder permissions can be lost if the folder is moved to a different path in the Git repository.
 >
-> For folders created from the Grafana UI, the metadata file is added automatically. If your folder is missing the metadata file, the UI shows a warning with instructions on how to add it. Refer to [The Git Sync folder metadata file](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/use-git-sync/#the-git-sync-folder-metadata-file) for details about this file and why it exists.
+> For folders created from the Grafana UI, the metadata file is added automatically. If your folder is missing the metadata file, the UI shows a warning with instructions on how to add it. Refer to [The Git Sync folder metadata file](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/use-git-sync/#the-git-sync-folder-metadata-file) for details about this file and why it exists.
 
 You can set folder permissions manually or as code. In both cases, apply them only after Git Sync has created the folders.
 
 #### Set permissions manually
 
 - **Grafana UI**: Navigate to the folder and select **Folder actions > Manage permissions**. Add or edit permissions for roles, teams, or users.
-- **HTTP API**: Use the [Folder/Dashboard permissions API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/api-legacy/dashboard_permissions/). Reference the folder by the UID stored in its `_folder.json` file.
-- **RBAC (Enterprise/Cloud)**: Use [Role-Based Access Control](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/) for fine-grained permission management.
+- **HTTP API**: Use the [Folder/Dashboard permissions API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/dashboard_permissions/). Reference the folder by the UID stored in its `_folder.json` file.
+- **RBAC (Enterprise/Cloud)**: Use [Role-Based Access Control](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/) for fine-grained permission management.
 
 #### Set permissions with Terraform
 
@@ -169,7 +169,7 @@ Alternatively, use [`grafana_folder_permission`](https://registry.terraform.io/p
 
 ## Configure fine-grained access control (RBAC)
 
-If you're a Grafana Enterprise or Grafana Cloud user with RBAC enabled, Git Sync provides fine-grained permissions that allow more granular control over Git Sync operations. You can create custom roles that combine Git Sync permissions in different ways. Refer to [Role-Based Access Control](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/) documentation for instructions on creating and managing custom roles.
+If you're a Grafana Enterprise or Grafana Cloud user with RBAC enabled, Git Sync provides fine-grained permissions that allow more granular control over Git Sync operations. You can create custom roles that combine Git Sync permissions in different ways. Refer to [Role-Based Access Control](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/) documentation for instructions on creating and managing custom roles.
 
 ### How basic roles map to RBAC permissions
 
@@ -264,21 +264,32 @@ The `refs` subresource lists the repository's branches and commits, and two dist
 
 Because the `repositories` resource has no Editor tier (`repositories:read` is granted to Viewer and above, while `write`, `create`, and `delete` are admin-only), `refs` accepts either of these checks, and viewers satisfy neither.
 
-| Subresource                      | Purpose                                    | Required permission                                                     | Who can access it       |
-| -------------------------------- | ------------------------------------------ | ----------------------------------------------------------------------- | ----------------------- |
-| `files`                          | Read and write provisioned resource files  | Authenticated access, then standard `dashboards:*` / `folders:*` checks | All authenticated users |
-| `refs`                           | List repository branches and commits       | `provisioning.repositories:write` **or** `provisioning.jobs:create`     | Admins and Editors      |
-| `resources`, `history`, `status` | Repository management and inspection views | `provisioning.repositories:write`                                       | Admins only             |
+| Subresource                               | Purpose                                    | Required permission                                                     | Who can access it       |
+| ----------------------------------------- | ------------------------------------------ | ----------------------------------------------------------------------- | ----------------------- |
+| `files`                                   | Read and write provisioned resource files  | Authenticated access, then standard `dashboards:*` / `folders:*` checks | All authenticated users |
+| `refs`                                    | List repository branches and commits       | `provisioning.repositories:write` **or** `provisioning.jobs:create`     | Admins and Editors      |
+| `resources`, `stats`, `history`, `status` | Repository management and inspection views | `provisioning.repositories:write`                                       | Admins only             |
 
 > **Note**
 >
-> The management and inspection views (`resources`, `history`, `status`) are gated on `provisioning.repositories:write` rather than `repositories:read`, because there's no admin-only read action on the `repositories` resource. As a result, only users who can manage a repository can inspect its management views; Viewers and Editors can't access these views.
+> The management and inspection views (`resources`, `stats`, `history`, `status`) are gated on `provisioning.repositories:write` rather than `repositories:read`, because there's no admin-only read action on the `repositories` resource. As a result, only users who can manage a repository can inspect its management views; Viewers and Editors can't access these views.
+
+#### Repository statistics compared with namespace statistics
+
+Two endpoints under `/apis/provisioning.grafana.app/v0alpha1/namespaces/{namespace}` report resource counts, with different scopes and permissions:
+
+| Endpoint                        | Scope                                                                                | Required permission               |
+| ------------------------------- | ------------------------------------------------------------------------------------ | --------------------------------- |
+| `GET repositories/{name}/stats` | The named repository only                                                            | `provisioning.repositories:write` |
+| `GET stats`                     | The whole namespace: every repository, the namespace totals, and unmanaged resources | `provisioning.stats:read`         |
+
+`{name}` is the name of the `Repository` resource, which isn't the same as the name of the Git repository. Reading one repository's counts doesn't need `provisioning.stats:read`.
 
 ## Configure Git repository protection
 
 After you've configured your Grafana permissions, set up the appropriate permissions at your Git provider to write changes. Repository protection settings control write access, branch protection rules, and code review requirements.
 
-For detailed information about configuring repository write access and branch protection, refer to [Repository protection for Git Sync](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/permissions-git).
+For detailed information about configuring repository write access and branch protection, refer to [Repository protection for Git Sync](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/permissions-git).
 
 ## Troubleshoot permissions
 

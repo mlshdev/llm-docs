@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/git-sync/git-sync-setup/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/git-sync/git-sync-setup/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/git-sync/git-sync-setup/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/git-sync/git-sync-setup/_index.md)
 
 # Set up Git Sync
 
@@ -8,12 +8,12 @@
 
 To set up Git Sync and synchronize your Grafana dashboards and folders with a GitHub repository, follow these steps:
 
-1. Read [Before you begin](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-before/) carefully.
-2. Set up Git Sync [using the UI](#set-up-git-sync-using-the-ui), with [Terraform](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-terraform/), or [as code](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-code/).
+1. Read [Before you begin](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-before/) carefully.
+2. Set up Git Sync [using the UI](#set-up-git-sync-using-the-ui), with [Terraform](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-terraform/), or [as code](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-code/).
 3. After setup, [check your dashboards have been synced correctly](#check-your-dashboards-in-grafana).
-4. Optionally, you can also [extend Git Sync with webhooks and image rendering](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-extend/).
+4. Optionally, you can also [extend Git Sync with webhooks and image rendering](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-extend/).
 
-Alternatively, on-prem file provisioning in Grafana lets you include resources, including folders and dashboard JSON files, that are stored in a local file system. Refer to [Provision resources on-prem](https://grafana.com/docs/grafana/v13.3/as-code/provision-resources/) for more details.
+Alternatively, on-prem file provisioning in Grafana lets you include resources, including folders and dashboard JSON files, that are stored in a local file system. Refer to [Provision resources on-prem](https://grafana.com/docs/grafana/v13.4/as-code/provision-resources/) for more details.
 
 ## Set up Git Sync using the UI
 
@@ -29,15 +29,15 @@ To set up Git Sync from the Grafana UI, follow these steps:
 
 ## Select your provider
 
-Git Sync is available for any Git provider through a Pure Git repository type, and has specific enhanced integrations for GitHub, GitHub Enterprise, GitLab and Bitbucket. Refer to [Compatible providers](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/usage-limits#compatible-providers) for more details.
+Git Sync is available for any Git provider through a Pure Git repository type, and has specific enhanced integrations for GitHub, GitHub Enterprise, GitLab and Bitbucket. Refer to [Compatible providers](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/usage-limits#compatible-providers) for more details.
 
 Select any of these options to proceed:
 
-- [GitHub](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup#configure-with-github)
-- [GitHub Enterprise (Server and Cloud)](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup#configure-with-github-enterprise)
-- [GitLab](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup#configure-with-gitlab)
-- [Bitbucket](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup#configure-with-bitbucket)
-- [Pure Git](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup#configure-with-pure-git)
+- [GitHub](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup#configure-with-github)
+- [GitHub Enterprise (Server and Cloud)](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup#configure-with-github-enterprise)
+- [GitLab](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup#configure-with-gitlab)
+- [Bitbucket](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup#configure-with-bitbucket)
+- [Pure Git](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup#configure-with-pure-git)
 
 ### Configure with GitHub
 
@@ -54,8 +54,8 @@ If you want to configure Git Sync for public cloud GitHub, you can connect using
 For information on how to set up each method, refer to:
 
 - [Create a new fine-grained personal access token](https://github.com/settings/personal-access-tokens/new). You need a Personal Access Token from an **Admin** role to set up the repository. GitHub only grants the **Webhooks: Read and write** permission to repository admins, so tokens created by non-admin users can't manage the webhooks Git Sync relies on for instantaneous updates and pull request previews.
-- [Create a GitHub App](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-before/#create-a-github-app).
-- [Create an OAuth App](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-before/#create-an-oauth-app).
+- [Create a GitHub App](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-before/#create-a-github-app).
+- [Create an OAuth App](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-before/#create-an-oauth-app).
 
 #### Connect with a GitHub Personal Access Token
 
@@ -177,7 +177,7 @@ Select **Configure repository** to set up your provisioning folder.
 
 You can connect GitHub, GitHub Enterprise, GitLab, Bitbucket, and Pure Git repositories with an OAuth App. Grafana authorizes the app once and uses the resulting token for every repository that uses the connection.
 
-Before you begin, make sure that the [OAuth connection type is enabled](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-before/#enable-oauth-connection-types) for your provider, and [create an OAuth App](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-before/#create-an-oauth-app).
+Before you begin, make sure that the [OAuth connection type is enabled](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-before/#enable-oauth-connection-types) for your provider, and [create an OAuth App](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-before/#create-an-oauth-app).
 
 To connect with an OAuth App, select **Connect with OAuth App** as the authentication method:
 
@@ -212,7 +212,7 @@ Next, sync the external resources you specified in the previous step with your G
 
 To set up synchronization:
 
-1. Select whether you want to store synced resources in a **new folder or at root level** in Grafana. For more information on these options, refer to [Sync targets](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/key-concepts/#sync-targets). The UI provides information about the available resources you can sync.
+1. Select whether you want to store synced resources in a **new folder or at root level** in Grafana. For more information on these options, refer to [Sync targets](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/key-concepts/#sync-targets). The UI provides information about the available resources you can sync.
 2. Enter a **Display name** for your repository connection. All the synced resources from this Git Sync connection will appear under the this name in the Grafana UI.
 3. Click **Synchronize with external storage** to continue.
 4. You can repeat this process for up to 10 connections.
@@ -226,7 +226,7 @@ Select **Choose additional settings** to continue setup.
 To proceed with the sync:
 
 1. Review the known limitations.
-2. You may see the experimental checkbox **Migrate existing resources**, which allows you to migrate your unmanaged dashboards to the provisioned folder. If you don't, refer to [Export non-provisioned resources from Grafana](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/add-resources/) to learn how to migrate your existing resources.
+2. You may see the experimental checkbox **Migrate existing resources**, which allows you to migrate your unmanaged dashboards to the provisioned folder. If you don't, refer to [Export non-provisioned resources from Grafana](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/add-resources/) to learn how to migrate your existing resources.
 3. Click **Begin synchronization** to create the Git Sync connection. When the process is completed, you'll see a summary of the synced resources.
 
 Click **Choose additional settings** for the final configuration steps.
@@ -256,7 +256,7 @@ In the **Webhook options** menu, you can type in an URL to override the auto-det
 
 You can also check the **Disable webhook integration**. When checked, Grafana doesn't register or receive webhook events, and polls the repository on an interval instead. Use this when your Grafana instance is not reachable from the public internet.
 
-Git providers limit the amount of webhooks they allow in their repositories. Refer to [Webhook limits](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-extend#webhook-limits) for more information and to learn how to proceed if you reach these limits.
+Git providers limit the amount of webhooks they allow in their repositories. Refer to [Webhook limits](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-extend#webhook-limits) for more information and to learn how to proceed if you reach these limits.
 
 ### Signed commit options
 
@@ -320,7 +320,7 @@ Make sure that your synced dashboards are available at the location that you spe
 1. Go to **Dashboards**.
 2. Look for the name of the dashboard in the **Name** column.
 
-Now that your resources are synced, you can customize the name, change the branch, and create a pull request (PR) for it. Refer to [Manage provisioned repositories with Git Sync](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/use-git-sync/) for more information.
+Now that your resources are synced, you can customize the name, change the branch, and create a pull request (PR) for it. Refer to [Manage provisioned repositories with Git Sync](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/use-git-sync/) for more information.
 
 ## Update or delete your synced resources
 
@@ -340,8 +340,8 @@ You've successfully set up Git Sync to manage your Grafana dashboards through ve
 
 To learn more about using Git Sync refer to the following documents:
 
-- [Set up instantaneous pulling and dashboard previews in Pull Requests](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-extend)
-- [Work with provisioned repositories with Git Sync](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/use-git-sync/)
-- [Work with provisioned dashboards](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/provisioned-dashboards/)
-- [Add existing resources to your synced folder](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/add-resources/)
-- [Git Sync deployment scenarios](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/scenarios)
+- [Set up instantaneous pulling and dashboard previews in Pull Requests](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-extend)
+- [Work with provisioned repositories with Git Sync](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/use-git-sync/)
+- [Work with provisioned dashboards](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/provisioned-dashboards/)
+- [Add existing resources to your synced folder](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/add-resources/)
+- [Git Sync deployment scenarios](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/scenarios)

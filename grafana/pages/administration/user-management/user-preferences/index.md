@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/user-management/user-preferences/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/user-management/user-preferences/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/user-management/user-preferences/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/user-management/user-preferences/index.md)
 
 # Manage user preferences
 
@@ -34,10 +34,10 @@ Your profile includes your name, user name, and email address, which you can upd
 
 ## Edit your preferences
 
-You can choose the way you would like data to appear in Grafana, including the user interface theme, home dashboard, timezone, and first day of the week. You can set these preferences for your own account, for a team, for an organization, or Grafana-wide using configuration settings. Your user preferences take precedence over team, organization, and Grafana default preferences. For more information, see [Grafana preferences](https://grafana.com/docs/grafana/v13.3/administration/organization-preferences/).
+You can choose the way you would like data to appear in Grafana, including the user interface theme, home dashboard, timezone, and first day of the week. You can set these preferences for your own account, for a team, for an organization, or Grafana-wide using configuration settings. Your user preferences take precedence over team, organization, and Grafana default preferences. For more information, see [Grafana preferences](https://grafana.com/docs/grafana/v13.4/administration/organization-preferences/).
 
 - **Interface theme** determines whether Grafana appears in light mode or dark mode. You can also choose from several experimental modes. By default, the interface theme is set to dark mode. You can also [quickly view and change themes](#view-and-change-themes) using the **Change theme** option.
-- **Home dashboard** refers to the dashboard you see when you sign in to Grafana. By default, this is set to the Home dashboard.
+- **Home dashboard** replaces the Grafana home page with a dashboard of your choice. If you don't choose one, you see the dashboard your team or organization sets, or the instance default. Select **Grafana home** to skip team and organization dashboards and see the instance default. For the full order, refer to [How Grafana picks the home page](https://grafana.com/docs/grafana/v13.4/administration/organization-preferences/#how-grafana-picks-the-home-page).
 - **Timezone** is used by dashboards when you set time ranges, so that you view data in your timezone instead of UTC.
 - **Week start** is the first day of the week you want to use in dashboard time ranges, for example, `This week`.
 - **Language** determines the language used for parts of the Grafana interface.
@@ -82,7 +82,7 @@ Every user is a member of at least one organization. You can have different role
 2. Click the user icon in the top right corner of the page and select **Profile**.
 3. Scroll down to the Organizations section and review the following information:
    - **Name**: The name of the organizations of which you are a member.
-   - **Role**: The role to which you are assigned in the organization. For more information about roles and permissions, refer to [Organization users and permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#organization-users-and-permissions).
+   - **Role**: The role to which you are assigned in the organization. For more information about roles and permissions, refer to [Organization users and permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#organization-users-and-permissions).
    - **Current**: Grafana indicates the organization that you are currently signed into as *Current*. If you are a member of multiple organizations, you can click **Select** to switch to that organization.
 
 ## View your Grafana sessions

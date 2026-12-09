@@ -1,10 +1,10 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/setup-grafana/configure-access/configure-scim-provisioning/configure-scim-with-entraid/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/setup-grafana/configure-access/configure-scim-provisioning/configure-scim-with-entraid/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/setup-grafana/configure-access/configure-scim-provisioning/configure-scim-with-entraid/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/setup-grafana/configure-access/configure-scim-provisioning/configure-scim-with-entraid/_index.md)
 
 # Configure SCIM with Entra ID
 
 > **Note**
 >
-> Available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.3/introduction/grafana-enterprise/) and [Grafana Cloud](https://grafana.com/docs/grafana-cloud/).
+> Available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.4/introduction/grafana-enterprise/) and [Grafana Cloud](https://grafana.com/docs/grafana-cloud/).
 
 This guide explains how to configure SCIM provisioning with Entra ID to automate user and team management in Grafana.
 
@@ -12,9 +12,9 @@ This guide explains how to configure SCIM provisioning with Entra ID to automate
 >
 > **Important SAML and SCIM Configuration:**
 > When using SAML for authentication alongside SCIM provisioning with Entra ID, it is crucial to correctly align user identifiers.
-> For detailed information on why this is critical for security and how to configure it, refer to the main [SCIM provisioning documentation](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-scim-provisioning/).
+> For detailed information on why this is critical for security and how to configure it, refer to the main [SCIM provisioning documentation](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-scim-provisioning/).
 >
-> Refer to the [SAML authentication with Entra ID documentation](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/saml/configure-saml-with-azuread/) for specific instructions on how to configure SAML claims and Grafana SAML settings for your Entra ID SCIM setup.
+> Refer to the [SAML authentication with Entra ID documentation](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/saml/configure-saml-with-azuread/) for specific instructions on how to configure SAML claims and Grafana SAML settings for your Entra ID SCIM setup.
 
 ## Prerequisites
 

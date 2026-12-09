@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/mysql/troubleshooting/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/mysql/troubleshooting/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/mysql/troubleshooting/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/mysql/troubleshooting/index.md)
 
 # Troubleshoot MySQL data source issues
 
@@ -73,7 +73,7 @@ jsonData:
   tlsSkipVerify: true
 ```
 
-For all available TLS provisioning options, refer to the [TLS provisioning examples](https://grafana.com/docs/grafana/v13.3/datasources/mysql/configure/#mysql-provisioning-examples).
+For all available TLS provisioning options, refer to the [TLS provisioning examples](https://grafana.com/docs/grafana/v13.4/datasources/mysql/configure/#mysql-provisioning-examples).
 
 ### Connection reset by peer
 
@@ -392,7 +392,7 @@ The following issues don't produce specific error messages but are commonly enco
 
 > **Note**
 >
-> Query caching is available in Grafana Enterprise and Grafana Cloud. For more information, refer to [Query and resource caching](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/#query-and-resource-caching).
+> Query caching is available in Grafana Enterprise and Grafana Cloud. For more information, refer to [Query and resource caching](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/#query-and-resource-caching).
 
 ### An unexpected error happened
 

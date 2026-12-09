@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/influxdb/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/influxdb/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/influxdb/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/influxdb/_index.md)
 
 # InfluxDB data source
 
@@ -32,22 +32,22 @@ This data source supports the following InfluxDB products:
 
 The following documents help you set up and use the InfluxDB data source:
 
-- [Configure the InfluxDB data source](https://grafana.com/docs/grafana/v13.3/datasources/influxdb/configure/)
-- [InfluxDB query editor](https://grafana.com/docs/grafana/v13.3/datasources/influxdb/query-editor/)
-- [InfluxDB template variables](https://grafana.com/docs/grafana/v13.3/datasources/influxdb/template-variables/)
-- [InfluxDB annotations](https://grafana.com/docs/grafana/v13.3/datasources/influxdb/annotations/)
-- [InfluxDB alerting](https://grafana.com/docs/grafana/v13.3/datasources/influxdb/alerting/)
-- [Troubleshoot InfluxDB data source issues](https://grafana.com/docs/grafana/v13.3/datasources/influxdb/troubleshooting/)
+- [Configure the InfluxDB data source](https://grafana.com/docs/grafana/v13.4/datasources/influxdb/configure/)
+- [InfluxDB query editor](https://grafana.com/docs/grafana/v13.4/datasources/influxdb/query-editor/)
+- [InfluxDB template variables](https://grafana.com/docs/grafana/v13.4/datasources/influxdb/template-variables/)
+- [InfluxDB annotations](https://grafana.com/docs/grafana/v13.4/datasources/influxdb/annotations/)
+- [InfluxDB alerting](https://grafana.com/docs/grafana/v13.4/datasources/influxdb/alerting/)
+- [Troubleshoot InfluxDB data source issues](https://grafana.com/docs/grafana/v13.4/datasources/influxdb/troubleshooting/)
 
 ## Additional features
 
 After configuring the data source, you can:
 
-- Use [Explore](https://grafana.com/docs/grafana/v13.3/explore/) to query data without building a dashboard.
-- Add [transformations](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/transform-data/) to manipulate query results.
-- Configure [template variables](https://grafana.com/docs/grafana/v13.3/dashboards/variables/) for dynamic dashboards.
-- [Build dashboards](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/) to visualize your InfluxDB data.
-- Set up [alerting](https://grafana.com/docs/grafana/v13.3/alerting/) rules based on your InfluxDB query results.
+- Use [Explore](https://grafana.com/docs/grafana/v13.4/explore/) to query data without building a dashboard.
+- Add [transformations](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/transform-data/) to manipulate query results.
+- Configure [template variables](https://grafana.com/docs/grafana/v13.4/dashboards/variables/) for dynamic dashboards.
+- [Build dashboards](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/) to visualize your InfluxDB data.
+- Set up [alerting](https://grafana.com/docs/grafana/v13.4/alerting/) rules based on your InfluxDB query results.
 
 To see the InfluxDB data source in action, explore this demo dashboard on Grafana Play:
 
@@ -59,7 +59,7 @@ Starting with Grafana v13.2, the InfluxDB data source is a standalone plugin, pr
 
 To adjust this behavior:
 
-- **Opt out of auto-updates:** Set `preinstall_auto_update` to `false` in your [configuration file](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/).
+- **Opt out of auto-updates:** Set `preinstall_auto_update` to `false` in your [configuration file](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/).
 - **Update manually:** Update at any time from the **Administration > Plugins** page without restarting Grafana.
 
 The standalone plugin requires Grafana 12.3.0 or later. The InfluxDB data source bundled with Grafana 13.1 and earlier continues to work as before. Those versions are unaffected by this change.
@@ -68,7 +68,7 @@ The standalone plugin requires Grafana 12.3.0 or later. The InfluxDB data source
 >
 > Grafana recommends running plugin version 13.1.0 or later. Earlier versions could write API tokens to Grafana server logs in plain text at default log levels. If you've run an earlier version, treat your server logs as sensitive and rotate any tokens that may have been exposed.
 
-Users running Grafana 12.3.x through 13.1.x can install the standalone plugin from the plugin catalog if they want the latest features before upgrading to Grafana 13.2. To use the standalone plugin with these versions, add the following to your [configuration file](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/):
+Users running Grafana 12.3.x through 13.1.x can install the standalone plugin from the plugin catalog if they want the latest features before upgrading to Grafana 13.2. To use the standalone plugin with these versions, add the following to your [configuration file](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/):
 
 ```ini
 [plugin.influxdb]
@@ -125,7 +125,7 @@ On self-managed Grafana, you control the plugin version. To roll back after a pr
 
 You can query this data source from the command line and from AI coding agents using the Grafana CLI, `gcx`. `gcx` gives you and your agent structured, terminal-based access to your Grafana data sources, which is useful for automation and agent-driven investigations.
 
-`gcx` supports Grafana Cloud and Grafana OSS or Enterprise v12 and later. Before you query, install and authenticate `gcx`. Refer to the [`gcx` CLI documentation](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/) for installation, configuration, and the full command reference.
+`gcx` supports Grafana Cloud and Grafana OSS or Enterprise v12 and later. Before you query, install and authenticate `gcx`. Refer to the [`gcx` CLI documentation](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/) for installation, configuration, and the full command reference.
 
 For example, to query your InfluxDB data source, use the `gcx datasources influxdb` commands:
 

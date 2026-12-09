@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/queries.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/queries.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/queries.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/queries.md)
 
 # Queries HTTP API
 
@@ -6,13 +6,13 @@
 >
 > Available in Grafana 12.2 and later.
 >
-> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 >
-> The legacy [Query history API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/api-legacy/query_history/) is still available. This API is related to it, but it isn't a full replacement. Refer to [Differences from the legacy Query history API](#differences-from-the-legacy-query-history-api) to learn more about how both APIs match.
+> The legacy [Query history API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/query_history/) is still available. This API is related to it, but it isn't a full replacement. Refer to [Differences from the legacy Query history API](#differences-from-the-legacy-query-history-api) to learn more about how both APIs match.
 >
 > **This document may not contain the latest version of the API. For the most up-to-date list of available endpoints, refer to [queries.grafana.app/v1](https://play.grafana.org/swagger?api=queries.grafana.app-v1) in Swagger.**
 
-Use this API to manage [saved queries](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/query-transform-data/#saved-queries), also known as the query library. A saved query stores one or more data source queries with a title, description, and tags, so you and your team can reuse them in Explore and dashboards.
+Use this API to manage [saved queries](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/query-transform-data/#saved-queries), also known as the query library. A saved query stores one or more data source queries with a title, description, and tags, so you and your team can reuse them in Explore and dashboards.
 
 ## Before you begin
 
@@ -20,7 +20,7 @@ Saved queries are only available in Grafana Enterprise and Grafana Cloud.
 
 ## Requirements
 
-By default, users with the Viewer role can read saved queries, and users with the Editor role can also create, update, and delete them. For the related actions and fixed roles, refer to [RBAC role definitions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/rbac-fixed-basic-role-definitions/).
+By default, users with the Viewer role can read saved queries, and users with the Editor role can also create, update, and delete them. For the related actions and fixed roles, refer to [RBAC role definitions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/rbac-fixed-basic-role-definitions/).
 
 ## Endpoints
 
@@ -28,7 +28,7 @@ The following table lists the main endpoints. The Swagger documentation also inc
 
 **Base path:** `/apis/queries.grafana.app/v1/namespaces/{namespace}/`
 
-Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 | Method | Summary                                       | Path             |
 | ------ | --------------------------------------------- | ---------------- |
@@ -46,7 +46,7 @@ Returns the saved queries in the organization. Use the `limit` query parameter t
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Query parameters**:
 
@@ -129,7 +129,7 @@ Returns the saved query with the given name.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The unique identifier of the saved query. This is the `metadata.name` field in the saved query response.
 
 **Required permissions**: `queries:read`
@@ -196,7 +196,7 @@ Creates a saved query.
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Required permissions**: `queries:write`
 
@@ -302,7 +302,7 @@ Replaces an existing saved query identified by name. Provide the full object, in
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The unique identifier of the saved query.
 
 **Required permissions**: `queries:write`
@@ -401,7 +401,7 @@ Deletes an existing saved query identified by name. This operation can't be reve
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The unique identifier of the saved query.
 
 **Required permissions**: `queries:write`
@@ -453,7 +453,7 @@ The endpoints on this page return the following status codes:
 
 ## Differences from the legacy Query history API
 
-The Saved queries API and the legacy [Query history API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/api-legacy/query_history/) both store data source queries on the server, but they serve different purposes:
+The Saved queries API and the legacy [Query history API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/query_history/) both store data source queries on the server, but they serve different purposes:
 
 - **Query history** records the queries each user runs in Explore, so they can find them again later.
 - **Saved queries** are queries you choose to save, with a title, description, and tags, and share with your organization.

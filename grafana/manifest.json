@@ -6,35 +6,35 @@
   "title": "Grafana",
   "homepage": "https://grafana.com/docs/grafana/latest/",
   "repository": "grafana/grafana",
-  "tag": "v13.3.2",
-  "releaseId": 457138299,
-  "releasePublishedAt": "2026-11-24T17:58:42Z",
-  "sourceCommit": "b8e90ef2a99c8629339e7233a7a813456d87c075",
-  "documentCount": 689,
+  "tag": "v13.4.0",
+  "releaseId": 473940594,
+  "releasePublishedAt": "2026-12-08T15:30:18Z",
+  "sourceCommit": "4382f47d9e675888cc1d547a3c6dd559b255a358",
+  "documentCount": 701,
   "indexComplete": true,
   "corpusVolumes": [
     {
       "name": "llms-full.txt",
-      "byteLength": 554,
+      "byteLength": 555,
       "documentCount": 0,
-      "sha256": "bb0d3cc7b54d5dc00f4345d23e185d72c949fd554754ebef98211725639a439b"
+      "sha256": "1a99944f722e4a3642eeccb5cec5bc18497794f1158cccb8844f444e7f6aadb6"
     },
     {
       "name": "llms-full.001.txt",
-      "byteLength": 8383333,
+      "byteLength": 8382204,
       "documentCount": 648,
-      "sha256": "43d69a11d3d6d7c2f92af9337c90e807ab445729fcd88cafd0bfe6d09937b69e"
+      "sha256": "b92fd73c7462ecb07eccd45002ae6e3dfb444b35d67bbdb1a89808b9be748e68"
     },
     {
       "name": "llms-full.002.txt",
-      "byteLength": 660493,
-      "documentCount": 41,
-      "sha256": "41d8c8aa45c83b6f35dd694968ee48cbc17879033321836b0e6b715d55bba7e3"
+      "byteLength": 1012420,
+      "documentCount": 53,
+      "sha256": "6569ce0379a127b0d18e2f4a6cc3bd4209e90f2c050a6b7593496e80f333d041"
     }
   ],
-  "outputDigest": "f5ae179e2d82f42570d3edeb9ce01e42df5fd3f45b5b21d5869d613a50f132aa",
+  "outputDigest": "e6c356d785fc4d6084b0bacc64159ad5241a1a3f482fa88d2e0ae34d2fc1bdd1",
   "notes": [
-    "Page order, sections, and cross-references follow the Hugo weights of docs/sources at the release tag, resolved against https://grafana.com/docs/grafana/v13.3/.",
+    "Page order, sections, and cross-references follow the Hugo weights of docs/sources at the release tag, resolved against https://grafana.com/docs/grafana/v13.4/.",
     "Shared fragments referenced by `docs/shared` and `shared-snippet` are inlined into the pages that render them and are not published separately.",
     "Hugo shortcodes are expanded to plain Markdown; version placeholders are replaced with the pinned release version.",
     "Content that only exists as a website widget is omitted: `docs/ignore` blocks, the `docs/whats-new` release feed, and shared fragments owned by other Grafana products."

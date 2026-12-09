@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/data-source-management/teamlbac/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/data-source-management/teamlbac/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/data-source-management/teamlbac/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/data-source-management/teamlbac/_index.md)
 
 # Label-based access control (LBAC) for data sources
 
@@ -74,11 +74,11 @@ LBAC for data sources has the following limitations:
 
 To set up LBAC for data sources, refer to the guide for your data source:
 
-- **Loki:** [Configure LBAC for the Loki data source](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/teamlbac/configure-teamlbac-for-loki/)
-- **Prometheus:** [Configure LBAC for the Prometheus data source](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/teamlbac/configure-teamlbac-for-prometheus/)
-- **Tempo or Cloud Traces:** [Configure team LBAC for Tempo](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/teamlbac/configure-teamlbac-for-tempo/)
+- **Loki:** [Configure LBAC for the Loki data source](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/configure-teamlbac-for-loki/)
+- **Prometheus:** [Configure LBAC for the Prometheus data source](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/configure-teamlbac-for-prometheus/)
+- **Tempo or Cloud Traces:** [Configure team LBAC for Tempo](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/configure-teamlbac-for-tempo/)
 
-For guidance on writing rules for a supported data source, refer to [Create LBAC for data sources rules](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/teamlbac/create-teamlbac-rules/).
+For guidance on writing rules for a supported data source, refer to [Create LBAC for data sources rules](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/create-teamlbac-rules/).
 
 ## Provision LBAC rules
 
@@ -133,4 +133,4 @@ Replace the following placeholders:
 
 The `rules` argument maps each team's UID to a list of LBAC rule strings. Each string uses the same label or attribute selector syntax you use in the UI.
 
-To manage rules programmatically instead, use the [data source LBAC rules HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/api-legacy/datasource_lbac_rules/).
+To manage rules programmatically instead, use the [data source LBAC rules HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/datasource_lbac_rules/).

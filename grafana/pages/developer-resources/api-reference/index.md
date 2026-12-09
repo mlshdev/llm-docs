@@ -1,10 +1,10 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/_index.md)
 
 # Grafana APIs
 
 Refer to the following API reference guides:
 
-- [HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/): Every Grafana instance exposes an HTTP API, used by the Grafana frontend to manage resources like saving dashboards, creating users, updating data sources, deleting alerts, and more. You can use the HTTP API to programmatically access or manage resources from your Grafana instance.
-- [Grafana Cloud API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/cloud-api/): The Grafana Cloud API, also known as the Grafana.com API or GCOM API, allows you to interact with resources from your Grafana Cloud Stack programmatically.
-- [Tracing API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/tracing-api/): Tempo exposes an API for pushing and querying traces, and operating the cluster itself.
-- [Synthetic Monitoring API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/synthetic-monitoring-api/): The Grafana Cloud Synthetic Monitoring REST API provides programmatic access to Synthetic Monitoring resources.
+- [HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/): Every Grafana instance exposes an HTTP API, used by the Grafana frontend to manage resources like saving dashboards, creating users, updating data sources, deleting alerts, and more. You can use the HTTP API to programmatically access or manage resources from your Grafana instance.
+- [Grafana Cloud API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/cloud-api/): The Grafana Cloud API, also known as the Grafana.com API or GCOM API, allows you to interact with resources from your Grafana Cloud Stack programmatically.
+- [Tracing API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/tracing-api/): Tempo exposes an API for pushing and querying traces, and operating the cluster itself.
+- [Synthetic Monitoring API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/synthetic-monitoring-api/): The Grafana Cloud Synthetic Monitoring REST API provides programmatic access to Synthetic Monitoring resources.

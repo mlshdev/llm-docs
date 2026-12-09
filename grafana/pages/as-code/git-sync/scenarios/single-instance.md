@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/git-sync/scenarios/single-instance.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/git-sync/scenarios/single-instance.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/git-sync/scenarios/single-instance.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/git-sync/scenarios/single-instance.md)
 
 # Single instance Git Sync
 
@@ -6,8 +6,8 @@ Use a single Grafana instance synchronized with a Git repository. This is the fo
 
 Before you begin, ensure you have the following:
 
-- A Git repository hosted on a [compatible Git provider](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/usage-limits/#compatible-git-providers).
-- A Grafana instance that meets the [Git Sync setup prerequisites](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/set-up-before/).
+- A Git repository hosted on a [compatible Git provider](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/usage-limits/#compatible-git-providers).
+- A Grafana instance that meets the [Git Sync setup prerequisites](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/set-up-before/).
 
 ## Use it for
 
@@ -75,7 +75,7 @@ Dashboards
 ```
 
 - A folder titled `grafana-manifests` contains all synced dashboards. The folder takes its title from the Repository resource's **Display name**, or `spec.title` if you configure Git Sync as code. In the setup wizard, the display name defaults to the repository path, for example `your-org/grafana-manifests`. This example uses the shorter `grafana-manifests`.
-- If you choose folderless sync instead, Grafana doesn't create this folder and places the dashboards at the top level of **Dashboards**. Refer to [Sync targets](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/key-concepts/#sync-targets).
+- If you choose folderless sync instead, Grafana doesn't create this folder and places the dashboards at the top level of **Dashboards**. Refer to [Sync targets](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/key-concepts/#sync-targets).
 - Each JSON file becomes a dashboard, displayed in the folder with its title.
 - Users browse dashboards organized under this folder structure.
 
@@ -98,7 +98,7 @@ Git Sync keeps Grafana and Git synchronized in both directions:
 
 Refer to the following documents to learn more:
 
-- [Git Sync key concepts](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/key-concepts/)
-- [Set up Git Sync](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/git-sync-setup/)
-- [Git Sync for development and production environments](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/scenarios/dev-prod/)
-- [Usage and performance limitations](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/usage-limits/)
+- [Git Sync key concepts](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/key-concepts/)
+- [Set up Git Sync](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/git-sync-setup/)
+- [Git Sync for development and production environments](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/scenarios/dev-prod/)
+- [Usage and performance limitations](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/usage-limits/)

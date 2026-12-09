@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/resource-history.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/resource-history.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/resource-history.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/resource-history.md)
 
 # Resource History HTTP API
 
@@ -6,9 +6,9 @@
 >
 > Available in Grafana 12.0 and later.
 >
-> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 >
-> The legacy [Dashboard Versions API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/api-legacy/dashboard_versions/) is still available, and removal will be announced well in advance to avoid disruptions. Refer to [Migrate from the legacy Dashboard Versions API](#migrate-from-the-legacy-dashboard-versions-api) to learn more about how both APIs match, and how to migrate.
+> The legacy [Dashboard Versions API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/dashboard_versions/) is still available, and removal will be announced well in advance to avoid disruptions. Refer to [Migrate from the legacy Dashboard Versions API](#migrate-from-the-legacy-dashboard-versions-api) to learn more about how both APIs match, and how to migrate.
 >
 > **This document may not contain the latest version of the API. For the most up-to-date list of available endpoints, refer to the specification of each API in [Swagger](https://play.grafana.org/swagger).**
 
@@ -18,7 +18,7 @@ The new Grafana APIs track version history for resources. You can retrieve the h
 
 ## Requirements
 
-To read the history of a resource, you need permission to read that resource. For the permissions each resource requires, refer to the requirements on its API page, for example the [Dashboard API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/dashboard/#requirements).
+To read the history of a resource, you need permission to read that resource. For the permissions each resource requires, refer to the requirements on its API page, for example the [Dashboard API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/dashboard/#requirements).
 
 ## Endpoints
 
@@ -26,7 +26,7 @@ These are the available endpoints:
 
 **Base path:** `/apis/{group}/{version}/namespaces/{namespace}/`
 
-Replace `{group}` with the API group of the resource, for example `dashboard.grafana.app`, and `{version}` with the API version of the resource, for example `v1`. Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+Replace `{group}` with the API group of the resource, for example `dashboard.grafana.app`, and `{version}` with the API version of the resource, for example `v1`. Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 | Method | Summary                                                     | Path                                                                                       |
 | ------ | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
@@ -43,7 +43,7 @@ Lists the version history of a specific resource. This uses the standard List en
 
 - `{group}`: The API group of the resource. For example, `dashboard.grafana.app`.
 - `{version}`: The API version of the resource. For example, `v1`.
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{resource}`: The resource type, in plural. For example, `dashboards`.
 
 **Query parameters**:
@@ -137,7 +137,7 @@ Each item in the `items` array represents a historical version of the resource. 
 - **`metadata.creationTimestamp`**: When the resource was first created. This value is the same in every version.
 - **`metadata.annotations.grafana.app/updatedTimestamp`**: When this specific version was saved. The first version doesn't have this annotation, so use `metadata.creationTimestamp` instead.
 - **`metadata.annotations.grafana.app/updatedBy`**: The user who saved this version, in the format `<user-type>:<uid>`.
-- **`metadata.annotations.grafana.app/message`**: An optional commit message set during the update. You can set this annotation when [updating a resource](https://grafana.com/docs/grafana/v13.3/developers/http_api/dashboard/#update-dashboard).
+- **`metadata.annotations.grafana.app/message`**: An optional commit message set during the update. You can set this annotation when [updating a resource](https://grafana.com/docs/grafana/v13.4/developers/http_api/dashboard/#update-dashboard).
 - **`spec`**: The full resource spec as it existed at that version.
 
 ## Pagination
@@ -185,7 +185,7 @@ Authorization: Bearer <SERVICE_ACCOUNT_TOKEN>
 
 ### Example response
 
-This returns the complete resource as it existed at that version. For an example of a dashboard response, refer to [Get Dashboard](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/dashboard/#get-dashboard).
+This returns the complete resource as it existed at that version. For an example of a dashboard response, refer to [Get Dashboard](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/dashboard/#get-dashboard).
 
 ## Status codes
 
@@ -202,7 +202,7 @@ The endpoints on this page return the following status codes:
 
 ## Migrate from the legacy Dashboard Versions API
 
-This API replaces the legacy [Dashboard Versions API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/api-legacy/dashboard_versions/) (`/api/dashboards/uid/:uid/versions`). The legacy API only works with dashboards, while this API works with any resource on a stable API version.
+This API replaces the legacy [Dashboard Versions API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/dashboard_versions/) (`/api/dashboards/uid/:uid/versions`). The legacy API only works with dashboards, while this API works with any resource on a stable API version.
 
 The following table describes how the legacy endpoints map to this API:
 

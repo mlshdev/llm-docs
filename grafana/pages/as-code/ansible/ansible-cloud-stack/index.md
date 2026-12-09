@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/ansible/ansible-cloud-stack/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/ansible/ansible-cloud-stack/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/ansible/ansible-cloud-stack/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/ansible/ansible-cloud-stack/index.md)
 
 # Create and manage your Grafana Cloud stack using Ansible
 
@@ -262,4 +262,4 @@ To learn more about managing Grafana with Infrastructure as code:
 - [Ansible playbook best practices](https://docs.ansible.com/ansible/latest/user_guide/playbooks_best_practices.html)
 - [Grafana API documentation](https://grafana.com/docs/grafana/latest/developer-resources/api-reference/http-api/)
 - [Grafana Cloud API documentation](https://grafana.com/docs/grafana-cloud/developer-resources/api-reference/)
-- [Infrastructure as Code with Terraform](https://grafana.com/docs/grafana/v13.3/as-code/terraform/)
+- [Infrastructure as Code with Terraform](https://grafana.com/docs/grafana/v13.4/as-code/terraform/)

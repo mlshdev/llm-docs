@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/git-sync/provisioned-dashboards.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/git-sync/provisioned-dashboards.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/git-sync/provisioned-dashboards.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/git-sync/provisioned-dashboards.md)
 
 # Work with provisioned dashboards in Git Sync
 
@@ -7,6 +7,8 @@
 > Git Sync functionalities are constantly evolving. [Contact Grafana](https://grafana.com/help/) for support or to report any issues you encounter and help us improve this feature.
 
 Using provisioning, you can choose to store your dashboard JSON files in either Git repositories using Git Sync or a local path, and manage them through the Grafana interface. Dashboards and folders synchronized using Git Sync or a local path are referred to as *provisioned* resources. **Git Sync is the recommended method for provisioning your dashboards**.
+
+Because Git Sync keeps these resources in sync with the repository after it creates them, they're also *managed* by Git Sync. To learn how provisioned and managed resources differ, refer to [Provisioned and managed resources](https://grafana.com/docs/grafana/v13.4/as-code/resources/#provisioned-and-managed-resources).
 
 ## Manage dashboards provisioned with Git Sync
 
@@ -18,7 +20,7 @@ Using Git Sync, you can manage your dashboards in the UI and synchronize them wi
   - Use pull requests to review changes to dashboards.
   - Preview the changes before merging.
 
-Refer to [Key concepts](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/key-concepts) for more details.
+Refer to [Key concepts](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/key-concepts) for more details.
 
 ## Create a new dashboard
 
@@ -31,15 +33,15 @@ You have the following options to add new dashboards in your Git Sync connection
 - Create them directly within Git Sync-managed folders in the Grafana UI
 - Add them by committing JSON files to your Git repository
 
-If you want to add an existing dashboard to your provisioned resources, refer to [Add non-provisioned resources from Grafana](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/add-resources/).
+If you want to add an existing dashboard to your provisioned resources, refer to [Add non-provisioned resources from Grafana](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/add-resources/).
 
 ### Add a new dashboard from the Grafana UI
 
 To add a new dashboard from the Grafana UI:
 
 1. On the **Dashboards** tab, click on **New** on the top right corner and chose one of these options:
-   - **New dashboard**. When you create a new dashboard in a provisioned folder associated with a Git repository, you follow the same process you use for any new dashboard. Refer to [Create a dashboard](http://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/create-dashboard/) for more information.
-   - **Import dashboard**. Refer to [Add a dashboard using Import dashboards](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/add-resources/dashboards-copy/#add-a-dashboard-using-import-dashboards) for more details.
+   - **New dashboard**. When you create a new dashboard in a provisioned folder associated with a Git repository, you follow the same process you use for any new dashboard. Refer to [Create a dashboard](http://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/create-dashboard/) for more information.
+   - **Import dashboard**. Refer to [Add a dashboard using Import dashboards](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/add-resources/dashboards-copy/#add-a-dashboard-using-import-dashboards) for more details.
    - **Use template**. Create a dashboard using a Grafana template.
 
 After you create the dashboard, follow these steps:
@@ -183,4 +185,4 @@ Follow these recommendations when working with provisioned dashboards:
 - **Review the Events tab**: Monitor sync status to ensure changes are applied correctly.
 - **Add a folder README**: Document each folder's contents with a `README.md` so your teammates can find the right dashboard quickly. Use additional documents for runbooks, architectural diagrams, or onboarding guidelines that belong next to the dashboards.
 
-Refer to [Work with provisioned repositories](https://grafana.com/docs/grafana/v13.3/as-code/git-sync/use-git-sync) for general guidance about using Git Sync.
+Refer to [Work with provisioned repositories](https://grafana.com/docs/grafana/v13.4/as-code/git-sync/use-git-sync) for general guidance about using Git Sync.

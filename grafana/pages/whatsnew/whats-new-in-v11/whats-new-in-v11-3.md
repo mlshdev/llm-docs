@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-3.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-3.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-3.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-3.md)
 
 # What’s new in Grafana v11.3
 
@@ -6,7 +6,7 @@ Welcome to Grafana 11.3! Scenes-powered dashboards are now generally available a
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=a0rdRbYPCls)
 
-For even more detail about all the changes in this release, refer to the [changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md). For the specific steps we recommend when you upgrade to v11.3, check out our [Upgrade Guide](https://grafana.com/docs/grafana/v13.3/upgrade-guide/upgrade-v11/upgrade-v11.3/).
+For even more detail about all the changes in this release, refer to the [changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md). For the specific steps we recommend when you upgrade to v11.3, check out our [Upgrade Guide](https://grafana.com/docs/grafana/v13.4/upgrade-guide/upgrade-v11/upgrade-v11.3/).
 
 ## Scenes-powered Dashboards are generally available
 
@@ -40,7 +40,7 @@ For configuring controls outside of playlist playback, you can use the following
 
 ### Known limitations
 
-- The [variable usage check](https://grafana.com/docs/grafana/v13.3/dashboards/variables/inspect-variable/) is not yet available.
+- The [variable usage check](https://grafana.com/docs/grafana/v13.4/dashboards/variables/inspect-variable/) is not yet available.
 
 - Editing a panel:
   - The **Library panels** tab is not available anymore. You can replace a library panel from the panel menu.
@@ -53,7 +53,7 @@ If you want to learn more, in detail, about all the improvements we've made, don
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=kcKwBhvrsHc)
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/dashboards/)
+[Documentation](https://grafana.com/docs/grafana/v13.4/dashboards/)
 
 ## Additional dashboard and visualization improvements
 
@@ -67,7 +67,7 @@ When the **Cell inspect value** switch is toggled on, clicking the inspect icon 
 
 ![Inspect value drawer opened to Plain text tab](https://grafana.com/media/docs/grafana/panels-visualizations/screenshot-cell-inspect-11.3.png)
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/table/#cell-value-inspect)
+[Documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/table/#cell-value-inspect)
 
 ### Canvas actions
 
@@ -93,7 +93,7 @@ You can also hide names in each bar gauge, since they are redundant to the legen
 
 ![Bar gauge legend](https://grafana.com/media/docs/grafana/panels-visualizations/screenshot-bargauge-legend1-11.3.png)
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/bar-gauge/#legend-options)
+[Documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/bar-gauge/#legend-options)
 
 ### Apply the same binary transformation to all the number fields in a given table at once
 
@@ -103,7 +103,7 @@ When you set up a binary operation using the **Add field from calculation** tran
 
 ![Binary operation calculation being applied to all number fields](https://grafana.com/media/docs/grafana/transformations/screenshot-grafana-11-3-all-number-fields-binary-operation.png)
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/transform-data/#add-field-from-calculation)
+[Documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/transform-data/#add-field-from-calculation)
 
 ### Actions for visualizations
 
@@ -138,7 +138,7 @@ With **Explore Logs** you can visualize and explore your logs to troubleshoot wi
 
 While **Explore Logs** is [GA in cloud](https://grafana.com/blog/2024/09/24/queryless-metrics-logs-traces-profiles/#explore-logs) and installed there by default already, with Grafana v11.3.0 it will be automatically installed on your Open Source or Enterprise instance as well. This will let you use Explore Logs alongside **Explore Metrics** without needing to install it manually.
 
-This is configured by the [`preinstall` configuration parameter](https://github.com/grafana/grafana/blob/9ece88d5852dceb90f83271e66902eece24f908f/conf/defaults.ini#L1748) in your Grafana configuration. For more information about Explore logs, refer to [the documentation](https://grafana.com/docs/grafana/v13.3/explore/simplified-exploration/logs/).
+This is configured by the [`preinstall` configuration parameter](https://github.com/grafana/grafana/blob/9ece88d5852dceb90f83271e66902eece24f908f/conf/defaults.ini#L1748) in your Grafana configuration. For more information about Explore logs, refer to [the documentation](https://grafana.com/docs/grafana/v13.4/explore/simplified-exploration/logs/).
 
 ## Correlations
 
@@ -152,7 +152,7 @@ With this feature, users can now link to third party web-based software based on
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=KuVlzjaVc0Y)
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/administration/correlations/)
+[Documentation](https://grafana.com/docs/grafana/v13.4/administration/correlations/)
 
 ## Alerting
 
@@ -170,7 +170,7 @@ To use this feature, enable the `alertingQueryAndExpressionsStepMode` feature to
 
 ![Image shows the alert creation form in simple mode](https://grafana.com/media/docs/alerting/screenshot-simple-query-form-v11.3.png)
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/create-grafana-managed-rule/)
+[Documentation](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/create-grafana-managed-rule/)
 
 ### Role-based access control for notifications in Alerting
 
@@ -188,7 +188,7 @@ Create recording rules for Grafana-managed alert rules to calculate frequently n
 
 In Grafana OSS and Enterprise, you can create both Grafana-managed and data source-managed recording rules if you enable the `grafanaManagedRecordingRules` feature flag.
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/create-mimir-loki-managed-recording-rule/)
+[Documentation](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/create-mimir-loki-managed-recording-rule/)
 
 ## Data sources
 
@@ -208,9 +208,9 @@ For more information, refer to the [GitHub data source documentation](https://gr
 
 Grafana admins struggle to effectively communicate important updates and maintenance information to their users through traditional channels like email and Slack. Now you can display customizable banners within the Grafana interface to ensure critical information is visible and timely. This ensures that all users are immediately informed of important updates, maintenance schedules, compliance info, or other crucial messages, reducing the likelihood of missed communications and enhancing overall user awareness and engagement.
 
-By default, only organization administrators can create announcement banners. You can customize who can create announcement banners with [Role-based access control](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/).
+By default, only organization administrators can create announcement banners. You can customize who can create announcement banners with [Role-based access control](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/).
 
-To use the Announcement banner in self-managed Grafana, turn on the `notificationBanner` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/) in Grafana v11.3 or newer and navigate in your Grafana instance to Admin > General > Announcement Banner
+To use the Announcement banner in self-managed Grafana, turn on the `notificationBanner` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/) in Grafana v11.3 or newer and navigate in your Grafana instance to Admin > General > Announcement Banner
 
 ![Announcement banner configuration page](https://grafana.com/media/docs/grafana/grafana-announcement-banner.png)
 
@@ -222,7 +222,7 @@ To use the Announcement banner in self-managed Grafana, turn on the `notificatio
 
 You can now create subfolders within folders where you have Edit or Admin rights without needing any additional permissions. This enables users and teams to fully manage their folder and dashboard hierarchy, and allows you to keep your instance secure by granting users the minimum necessary set of permissions.
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/dashboards/manage-dashboards/#create-a-dashboard-folder)
+[Documentation](https://grafana.com/docs/grafana/v13.4/dashboards/manage-dashboards/#create-a-dashboard-folder)
 
 ## Plugins
 
@@ -254,7 +254,7 @@ To use LDAP in the UI, enable the feature toggle `ssoSettingsLDAP`.
 
 [Documentation](https://grafana.com/developers/plugin-tools/reference-plugin-json#roles)
 
-We're excited to announce that plugins can now leverage [Grafana's role based access control](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/#about-rbac) to define their own roles and permissions in order to control access to their routes.
+We're excited to announce that plugins can now leverage [Grafana's role based access control](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/#about-rbac) to define their own roles and permissions in order to control access to their routes.
 
 To define roles and their default assignments, plugin developers need to add a `roles` section to their `plugin.json` file. Grafana will automatically register these roles and assign them to the corresponding basic roles: `Viewer`, `Editor`, `Admin`, and `Grafana Admin`.
 

@@ -1,8 +1,8 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/build-dashboards/create-dashboard-url-variables/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/build-dashboards/create-dashboard-url-variables/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/build-dashboards/create-dashboard-url-variables/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/build-dashboards/create-dashboard-url-variables/index.md)
 
 # Dashboard URL variables
 
-Dashboard URL [variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/) allow you to provide more context when you share a dashboard URL.
+Dashboard URL [variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/) allow you to provide more context when you share a dashboard URL.
 
 For example, you could share a basic URL to your dashboard that looks like this:
 
@@ -52,7 +52,7 @@ Filters automatically query your data source for available dimensions and lets u
 This allows you to quickly apply filters dashboard-wide to all metric queries that use the specified data source.
 The group by function allows you to then group data by keys, letting you split it up.
 
-For more information, refer to [Filter and Group by documentation](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/filter-group-by).
+For more information, refer to [Filter and Group by documentation](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/filter-group-by).
 
 To pass a filter as a query parameter, use the variable syntax to pass the filter. Then provide the key, operator, and value as a pipe-separated list.
 
@@ -95,4 +95,4 @@ When you create dashboard links the dashboard settings, you can have current das
 
 ![Dashboard link page with variables option selected](https://grafana.com/media/docs/grafana/dashboards/screenshot-dashboard-link-variables-11.1.png)
 
-For steps to add variables to dashboard links, refer to [Manage dashboard links](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/manage-dashboard-links/).
+For steps to add variables to dashboard links, refer to [Manage dashboard links](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/manage-dashboard-links/).

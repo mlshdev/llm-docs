@@ -1,8 +1,8 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/jaeger/troubleshooting/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/jaeger/troubleshooting/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/jaeger/troubleshooting/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/jaeger/troubleshooting/index.md)
 
 # Troubleshoot Jaeger data source issues
 
-This document provides solutions to common issues you may encounter when configuring or using the Jaeger data source. For configuration instructions, refer to [Configure the Jaeger data source](https://grafana.com/docs/grafana/v13.3/datasources/jaeger/configure/).
+This document provides solutions to common issues you may encounter when configuring or using the Jaeger data source. For configuration instructions, refer to [Configure the Jaeger data source](https://grafana.com/docs/grafana/v13.4/datasources/jaeger/configure/).
 
 ## Connection errors
 

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/panels-visualizations/query-transform-data/transform-data/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/panels-visualizations/query-transform-data/transform-data/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/query-transform-data/transform-data/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/query-transform-data/transform-data/index.md)
 
 # Transform data
 
@@ -33,7 +33,7 @@ The order in which Grafana applies transformations directly impacts the results.
 
 ## Dashboard variables in transformations
 
-All text input fields in transformations accept [variable syntax](https://grafana.com/docs/grafana/v13.3/dashboards/variables/):
+All text input fields in transformations accept [variable syntax](https://grafana.com/docs/grafana/v13.4/dashboards/variables/):
 
 ![Transformation with a mock variable in a text field](https://grafana.com/media/docs/grafana/panels-visualizations/screenshot-transformation-variables-v11.6.png)
 
@@ -46,8 +46,8 @@ For an example, refer to [Use a dashboard variable](#use-a-dashboard-variable) i
 The following steps guide you in adding a transformation to data. This documentation does not include steps for each type of transformation. For a complete list of transformations, refer to [Transformation functions](#transformation-functions).
 
 1. Navigate to the panel where you want to add one or more transformations.
-2. Hover over any part of the panel to display the actions menu on the top right corner.
-3. Click the menu and select **Edit**.
+2. Hover over any part of the panel to display the actions tooltip.
+3. Click the **Edit visualization** icon.
 4. In the query editor sidebar, click the plus icon next to **Transformations**.
 5. In the editor pane, search for or browse to a transformation and click it.
    The transformation appears as a card in the sidebar, and its options open in the editor pane. For more information about how to configure a transformation, refer to [Transformation functions](#transformation-functions).
@@ -269,11 +269,11 @@ This transformation has the following options:
   - **Numeric** - attempts to make the values numbers
   - **String** - will make the values strings
   - **Time** - attempts to parse the values as time
-    - The input will be parsed according to the [Moment.js parsing format](https://momentjs.com/docs/#/parsing/)
-    - It will parse the numeric input as a Unix epoch timestamp in milliseconds.
-      You must multiply your input by 1000 if it's in seconds.
-    - Will show an option to specify a DateFormat as input by a string like yyyy-mm-dd or DD MM YYYY hh:mm:ss
-    - The **Timezone** option determines how Grafana interprets input strings without timezone information. If not set, Grafana uses the browser timezone or your configured default timezone.
+    - **Input format** - Specify a DateFormat as input by a string like yyyy-mm-dd or DD MM YYYY hh:mm:ss.
+      - The input will be parsed according to the [Moment.js parsing format](https://momentjs.com/docs/#/parsing/)
+      - With no **Input format** set, numeric input is read as a Unix epoch timestamp in milliseconds. You must multiply your input by 1000 if your data is in seconds.
+      - Set **Input format** to `X` for Unix seconds or `x` for Unix milliseconds. When set to `X`, Grafana automatically converts seconds to milliseconds, so don't multiply your input by 1000.
+    - **Timezone** - Set how Grafana interprets input strings without timezone information. If not set, Grafana uses the browser timezone or your configured default timezone.
   - **Boolean** - will make the values booleans
   - **Enum** - will make the values enums
     - Will show a table to manage the enums

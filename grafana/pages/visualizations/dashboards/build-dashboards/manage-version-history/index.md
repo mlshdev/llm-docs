@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/build-dashboards/manage-version-history/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/build-dashboards/manage-version-history/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/build-dashboards/manage-version-history/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/build-dashboards/manage-version-history/index.md)
 
 # Manage dashboard version history
 
@@ -6,13 +6,13 @@ Whenever you save a version of your dashboard, a copy of that version is saved s
 
 ![Dashboards versions list](https://grafana.com/media/docs/grafana/dashboards/screenshot-dashboard-version-list-11.2.png)
 
-The dashboard version history feature lets you compare dashboards and restore previously saved dashboard versions. Grafana saves 20 versions by default. To change this limit, configure the [`[dashboards] versions_to_keep`](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#dashboards) setting.
+The dashboard version history feature lets you compare dashboards and restore previously saved dashboard versions. Grafana saves 20 versions by default. To change this limit, configure the [`[dashboards] versions_to_keep`](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#dashboards) setting.
 
 ## Compare two dashboard versions
 
 To compare two dashboard versions, follow these steps:
 
-1. Click **Edit**.
+1. Select **Editing** in the dashboard mode drop-down list.
 2. In the toolbar, click the **Dashboard options** icon.
 3. In the sidebar, click **View all settings**.
 4. Go to the **Versions** tab.
@@ -20,7 +20,8 @@ To compare two dashboard versions, follow these steps:
 6. Click **Compare versions** to view the diff between the two versions.
 7. Review the text descriptions of the differences between the versions.
 8. (Optional) Expand the **View JSON diff** section of the page to see the diff of the raw JSON that represents your dashboard.
-9. When you've finished comparing versions, click **Back** and **Exit edit**.
+9. When you've finished comparing versions, click **Back to dashboard**.
+10. Select **Viewing** in the dashboard mode drop-down list.
 
 When you're comparing versions, if one of the versions you've selected is the latest version, a button to restore the previous version is also displayed, so you can restore a version from the compare view:
 
@@ -30,7 +31,7 @@ When you're comparing versions, if one of the versions you've selected is the la
 
 To restore to a previously saved dashboard version, follow these steps:
 
-1. Click **Edit**.
+1. Select **Editing** in the dashboard mode drop-down list.
 2. Click the **Dashboard options** icon.
 3. In the sidebar, click **View all settings**.
 4. Go to the **Versions** tab.

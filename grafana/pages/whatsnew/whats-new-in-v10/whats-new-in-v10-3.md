@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-3.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-3.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-3.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/whatsnew/whats-new-in-v10/whats-new-in-v10-3.md)
 
 # What’s new in Grafana v10.3
 
@@ -31,7 +31,7 @@ We've added two format options to the report creation form:
 - **Include table data as PDF appendix** - Adds an appendix to your dashboard PDF.
 - **Attach a separate PDF of table data** - Generates a separate PDF file for your table panel data.
 
-To try out this feature, enable the `pdfTables` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/) or contact Grafana Support to have it enabled in on your Grafana Cloud stack.
+To try out this feature, enable the `pdfTables` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/) or contact Grafana Support to have it enabled in on your Grafana Cloud stack.
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=1fzQQI8O838)
 
@@ -57,7 +57,7 @@ By selecting the **Window functions** mode and using **Mean** as the calculation
 
 The **Window functions** mode also supports moving variance and moving standard deviation calculations if you need to analyze the volatility of your metric.
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/transform-data/#add-field-from-calculation)
+[Documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/transform-data/#add-field-from-calculation)
 
 #### Trend lines\*
 
@@ -75,11 +75,11 @@ The transformation currently supports linear regression and polynomial regressio
 
 Canvas visualizations now support panning and zooming. This allows you to both create and navigate more complex designs.
 
-To enable this feature, you must first enable the `canvasPanelPanZoom` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/).
+To enable this feature, you must first enable the `canvasPanelPanZoom` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/).
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=CF-HFkcytRA)
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/canvas/)
+[Documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/canvas/)
 
 ### Improved tooltips in visualizations\*
 
@@ -87,7 +87,7 @@ To enable this feature, you must first enable the `canvasPanelPanZoom` [feature 
 
 We've introduced enhanced tooltips as part of our standardization initiative, unifying the tooltip architecture for a consistent user experience across panels. Packed with features like color indicators, time uniformity, and improved support for long labels, these tooltips go beyond a cosmetic redesign, bringing fundamental changes to elevate your data visualization experience. Stay tuned for more updates!
 
-To try out the new tooltips, enable the `newVizTooltips` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/). Enhanced tooltips have been implemented for the following visualizations:
+To try out the new tooltips, enable the `newVizTooltips` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/). Enhanced tooltips have been implemented for the following visualizations:
 
 - Time series
 - Trend
@@ -108,7 +108,7 @@ To try out the new tooltips, enable the `newVizTooltips` [feature toggle](https:
 
 *Generally available in all editions of Grafana*
 
-You can now plot enum values in your time series and state timeline visualizations. This feature is useful when you want to visualize the state of a system, such as the status of a service or the health of a device. For example, you can use this feature to visualize the status of a service as `ON`, `STANDBY`, or `OFF`. To display enum values you can [use the convert field transform](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/transform-data/#convert-field-type).
+You can now plot enum values in your time series and state timeline visualizations. This feature is useful when you want to visualize the state of a system, such as the status of a service or the health of a device. For example, you can use this feature to visualize the status of a service as `ON`, `STANDBY`, or `OFF`. To display enum values you can [use the convert field transform](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/transform-data/#convert-field-type).
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=FG0hBFfgpps)
 
@@ -120,7 +120,7 @@ You can now view percent change in stat visualizations. This makes it easier to 
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=mB9FU0myZo8)
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/stat/#show-percent-change)
+[Documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/stat/#show-percent-change)
 
 #### Apply data transformations to annotations
 
@@ -185,7 +185,7 @@ Note: in order to determine that there is a profile for a given span and render 
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=AG8VzfFMLxo)
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/datasources/tempo/configure-tempo-data-source/#trace-to-profiles)
+[Documentation](https://grafana.com/docs/grafana/v13.4/datasources/tempo/configure-tempo-data-source/#trace-to-profiles)
 
 ### FlameGraph: Collapsing similar items in the graph\*
 
@@ -335,4 +335,4 @@ When anonymous access has been enabled, any device which accesses Grafana in the
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=B72X3_9e-ds)
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/grafana/)
+[Documentation](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/grafana/)

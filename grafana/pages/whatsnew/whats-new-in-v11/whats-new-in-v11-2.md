@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-2.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-2.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-2.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/whatsnew/whats-new-in-v11/whats-new-in-v11-2.md)
 
 # What’s new in Grafana v11.2
 
@@ -6,7 +6,7 @@ Welcome to Grafana 11.2! We've made a number of improvements in this release, in
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=s6IYpILVDSM)
 
-For even more detail about all the changes in this release, refer to the [changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md). For the specific steps we recommend when you upgrade to v11.2, check out our [Upgrade Guide](https://grafana.com/docs/grafana/v13.3/upgrade-guide/upgrade-v11/upgrade-v11.2/).
+For even more detail about all the changes in this release, refer to the [changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md). For the specific steps we recommend when you upgrade to v11.2, check out our [Upgrade Guide](https://grafana.com/docs/grafana/v13.4/upgrade-guide/upgrade-v11/upgrade-v11.2/).
 
 ## Grafana Cloud Migration Assistant is in public preview
 
@@ -26,7 +26,7 @@ Ready to make the move? Explore our [migration guide](https://grafana.com/docs/g
 
 As Grafana keeps growing, we have had feedback that it can be hard to find the pages you are looking for in the navigation. That is why we have added a new section to the navigation called 'Bookmarks', so you can easily access all of your favourite pages at the top of the navigation.
 
-This feature is being rolled out across Grafana Cloud now. To use Bookmarks in self-managed Grafana, turn on the `pinNavItems` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/feature-toggles/) in Grafana v11.2 or newer.
+This feature is being rolled out across Grafana Cloud now. To use Bookmarks in self-managed Grafana, turn on the `pinNavItems` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/feature-toggles/) in Grafana v11.2 or newer.
 
 ![Bookmark pages in the Grafana nav bar for quick access](https://grafana.com/media/docs/grafana/grafana-nav-bookmarks.png)
 
@@ -48,7 +48,7 @@ Template variables are now supported for the **Limit**, **Sort by**, **Filter da
 
 We're excited to announce the new **Transpose** transformation, which allows you to pivot the data frame, converting rows into columns and columns into rows. This feature is particularly useful for data sources that don't support pivot queries, enabling more flexible and insightful data visualizations.
 
-For more information, refer to the [documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/transform-data/#transpose).
+For more information, refer to the [documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/transform-data/#transpose).
 
 ![Transpose transformation in action](https://grafana.com/media/docs/grafana/transformations/screenshot-grafana-11-2-transpose-transformation.png)
 
@@ -58,19 +58,19 @@ This feature is [a community contribution](https://github.com/grafana/grafana/pu
 
 We're excited to announce that the **Group to nested tables** transformation is now generally available! Easily group your table data by specified fields and perform calculations on each group. With this transformation, you can enhance the depth and utility of your table visualizations.
 
-See [the documentation for more information](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/transform-data/#group-to-nested-tables).
+See [the documentation for more information](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/transform-data/#group-to-nested-tables).
 
 [Group to nested tables transformation](https://grafana.com/media/docs/grafana/screen-recording-10-4-table-group-to-nested-table-transformation.mp4)
 
 **Format string is now generally available**
 
-The **Format string** transformation is now generally available! Use this transformation to customize the output of a string field. From formatting your string data to upper, lower, title case, and more, this transformation provides a convenient way to standardize and tailor the presentation of string data for better visualization and analysis. See [the documentation for more information](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/transform-data/#format-string).
+The **Format string** transformation is now generally available! Use this transformation to customize the output of a string field. From formatting your string data to upper, lower, title case, and more, this transformation provides a convenient way to standardize and tailor the presentation of string data for better visualization and analysis. See [the documentation for more information](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/transform-data/#format-string).
 
 **New cumulative and window calculations available in Add field from calculation**
 
 The **Add field from calculation** transformation now supports both cumulative and window calculations. The cumulative function calculates on the current row and all preceding rows. You can calculate the total or the mean of your data up to and including the current row. With the window function you can calculate the mean, standard deviation, or variance on a specified set (window) of your data. The window can either be trailing or centered. With a trailing window the current row will be the last row in the window. With a centered window the window will be centered on the current row.
 
-See [the documentation for more information](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/transform-data/#add-field-from-calculation).
+See [the documentation for more information](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/transform-data/#add-field-from-calculation).
 
 ### Improvements in canvas visualizations
 
@@ -92,7 +92,7 @@ As part of this improvement, we've also added the ability to control the order i
 
 In future releases, we'll add one-click functionality to data links in other Grafana visualizations.
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/canvas/#data-links)
+[Documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/canvas/#data-links)
 
 ### State timeline supports pagination
 
@@ -110,7 +110,7 @@ This feature is [a community contribution](https://github.com/grafana/grafana/pu
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=mgkjWJvYoHk)
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/state-timeline/#page-size-enable-pagination)
+[Documentation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/state-timeline/#page-size-enable-pagination)
 
 ## Alerting
 
@@ -124,11 +124,11 @@ An alert event is displayed each time an alert instance changes its state over a
 
 For Grafana Enterprise and OSS users:
 
-To try out the new alert history page, enable the `alertingCentralAlertHistory` feature toggle and [configure Loki annotations](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-alert-state-history/).
+To try out the new alert history page, enable the `alertingCentralAlertHistory` feature toggle and [configure Loki annotations](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-alert-state-history/).
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=0fNtby8ieEw)
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/alerting/manage-notifications/view-state-health/)
+[Documentation](https://grafana.com/docs/grafana/v13.4/alerting/manage-notifications/view-state-health/)
 
 ## Explore
 
@@ -152,7 +152,7 @@ Explore now supports forward direction search for Loki logs searches. This allow
 
 To use this feature, select **Forward** for the **Direction** option. Note that in the screenshot above, logs are rendered beginning from the starting time period of the query, not the end.
 
-[Documentation](https://grafana.com/docs/grafana/v13.3/datasources/loki/query-editor/)
+[Documentation](https://grafana.com/docs/grafana/v13.4/datasources/loki/query-editor/)
 
 ## Data sources
 
@@ -166,7 +166,7 @@ This feature introduces an account drop-down for selecting one or all of your so
 
 For more complex queries that are not covered by the options in the builder you can switch to the manual Code editor and edit the query.
 
-To set up cross-account querying for AWS Cloudwatch Plugin, see instructions [here](https://grafana.com/docs/grafana/v13.3/datasources/aws-cloudwatch/query-editor/#cross-account-observability).
+To set up cross-account querying for AWS Cloudwatch Plugin, see instructions [here](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/query-editor/#cross-account-observability).
 
 ### Zendesk data source for Grafana
 
@@ -212,7 +212,7 @@ This is a longstanding feature request from the community. We collaborated with 
 
 For Generic OAuth and Okta, you can configure the claim (using the `org_attribute_path` setting) that contains the organizations which the user belongs to. Other OAuth providers use the same attribute for organization mapping that is used for group mapping: Entra ID (previously Azure AD), GitLab and Google use the current user’s Groups, and GitHub uses the user’s Teams.
 
-To configure organization mapping for your instance, please check the documentation for the OAuth provider you are using in the [Grafana documentation](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/). You can find an example of how to configure organization mapping on each OAuth provider page under the **Org roles mapping example** section.
+To configure organization mapping for your instance, please check the documentation for the OAuth provider you are using in the [Grafana documentation](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/). You can find an example of how to configure organization mapping on each OAuth provider page under the **Org roles mapping example** section.
 
 ### Better SAML integration for Azure AD
 
@@ -222,13 +222,13 @@ When setting up Grafana with Azure AD using the SAML protocol, the Azure AD Grap
 
 With Grafana 11.2, we offer a mechanism for setting up an application as a Service Account in Azure AD and retrieving information from Graph API.
 
-Please refer to our [documentation](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/saml/#configure-a-graph-api-application-in-azure-ad) on how to set up an Azure AD registered application for this setup.
+Please refer to our [documentation](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/saml/#configure-a-graph-api-application-in-azure-ad) on how to set up an Azure AD registered application for this setup.
 
 ### API support for LDAP configuration
 
 *Available in public preview in all editions of Grafana*
 
-[The SSO settings API](https://grafana.com/docs/grafana/v13.3/developers/http_api/sso-settings/) has been updated to include support for LDAP settings. This feature is experimental behind the feature flag `ssoSettingsLDAP`.
+[The SSO settings API](https://grafana.com/docs/grafana/v13.4/developers/http_api/sso-settings/) has been updated to include support for LDAP settings. This feature is experimental behind the feature flag `ssoSettingsLDAP`.
 
 You will soon be able to configure LDAP from the UI and Terraform.
 

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/ai-tools/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/ai-tools/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/ai-tools/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/ai-tools/_index.md)
 
 # AI tools in Grafana OSS
 
@@ -18,9 +18,9 @@ If you're a self-managed Grafana user, you have the following AI tools available
 
 ## Explore
 
-- [Grafana Assistant](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-assistant/): Install Grafana Assistant in self-managed Grafana and connect it to a Grafana Cloud stack.
-- [MCP server](https://grafana.com/docs/grafana/v13.3/ai-tools/mcp/): Connect AI assistants and LLM clients to Grafana using the Model Context Protocol.
-- [gcx](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/): Use `gcx`, a command-line tool you can run yourself or hand to an AI agent, to authenticate, manage multiple environments, and perform administrative tasks from the terminal.
+- [Grafana Assistant](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-assistant/): Install Grafana Assistant in self-managed Grafana and connect it to a Grafana Cloud stack.
+- [MCP server](https://grafana.com/docs/grafana/v13.4/ai-tools/mcp/): Connect AI assistants and LLM clients to Grafana using the Model Context Protocol.
+- [gcx](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/): Use `gcx`, a command-line tool you can run yourself or hand to an AI agent, to authenticate, manage multiple environments, and perform administrative tasks from the terminal.
 
 ## Side-by-side comparison
 

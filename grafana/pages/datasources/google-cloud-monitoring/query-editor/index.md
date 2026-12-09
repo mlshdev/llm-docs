@@ -1,9 +1,9 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/google-cloud-monitoring/query-editor/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/google-cloud-monitoring/query-editor/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/google-cloud-monitoring/query-editor/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/google-cloud-monitoring/query-editor/index.md)
 
 # Google Cloud Monitoring query editor
 
 This topic explains querying specific to the Google Cloud Monitoring data source.
-For general documentation on querying data sources in Grafana, refer to [Query and transform data](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/).
+For general documentation on querying data sources in Grafana, refer to [Query and transform data](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/).
 
 ## Query types
 
@@ -131,7 +131,7 @@ The default values for "cloud monitoring auto" are:
 
 The other automatic option is "grafana auto", which automatically sets the Group By time depending on the time range chosen and width of the time series panel.
 
-For more information about "grafana auto", refer to [Interval variable](https://grafana.com/docs/grafana/v13.3/dashboards/variables/add-template-variables/#add-an-interval-variable).
+For more information about "grafana auto", refer to [Interval variable](https://grafana.com/docs/grafana/v13.4/dashboards/variables/add-template-variables/#add-an-interval-variable).
 
 You can also choose fixed time intervals to group by, like `1h` or `1d`.
 

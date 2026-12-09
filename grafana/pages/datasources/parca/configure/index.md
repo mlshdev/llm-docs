@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/parca/configure/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/parca/configure/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/parca/configure/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/parca/configure/index.md)
 
 # Configure the Parca data source
 
@@ -63,7 +63,7 @@ docker run -d \
   grafana/grafana:latest
 ```
 
-The plugin directory path is set by the `plugins` configuration option. If you've changed it, use your configured path instead. For more information, refer to [Configure Grafana](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#plugins).
+The plugin directory path is set by the `plugins` configuration option. If you've changed it, use your configured path instead. For more information, refer to [Configure Grafana](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#plugins).
 
 ### Allow the unsigned plugin
 
@@ -86,7 +86,7 @@ When Grafana loads an unsigned plugin, it writes a warning to the server log:
 WARN[...] Permitting unsigned plugin. This is not recommended   pluginId=parca
 ```
 
-For more information, refer to [Plugin signatures](https://grafana.com/docs/grafana/v13.3/administration/plugin-management/plugin-sign/) and the [`allow_loading_unsigned_plugins` option](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#allow_loading_unsigned_plugins).
+For more information, refer to [Plugin signatures](https://grafana.com/docs/grafana/v13.4/administration/plugin-management/plugin-sign/) and the [`allow_loading_unsigned_plugins` option](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#allow_loading_unsigned_plugins).
 
 ### Verify the data source loaded
 
@@ -96,7 +96,7 @@ To confirm Grafana loaded the Parca data source:
 2. Click **Add new connection**.
 3. Type `Parca` in the search bar.
 
-If **Parca** doesn't appear, check the Grafana server log for plugin loading errors. Refer to [Troubleshoot Parca data source issues](https://grafana.com/docs/grafana/v13.3/datasources/parca/troubleshooting/#installation-issues).
+If **Parca** doesn't appear, check the Grafana server log for plugin loading errors. Refer to [Troubleshoot Parca data source issues](https://grafana.com/docs/grafana/v13.4/datasources/parca/troubleshooting/#installation-issues).
 
 ### Migrate from the bundled data source
 
@@ -205,12 +205,12 @@ Click **Save & test** to verify that Grafana can connect to your Parca instance.
 
 **Data source is working**.
 
-If the test fails, verify that the URL is correct and that your Parca instance is running and accessible from the Grafana server. For more help, refer to [Troubleshoot Parca data source issues](https://grafana.com/docs/grafana/v13.3/datasources/parca/troubleshooting/).
+If the test fails, verify that the URL is correct and that your Parca instance is running and accessible from the Grafana server. For more help, refer to [Troubleshoot Parca data source issues](https://grafana.com/docs/grafana/v13.4/datasources/parca/troubleshooting/).
 
 ## Provision the data source
 
 You can define the data source in YAML files as part of the Grafana provisioning system.
-For more information, refer to [Provisioning Grafana](https://grafana.com/docs/grafana/v13.3/administration/provisioning/#data-sources).
+For more information, refer to [Provisioning Grafana](https://grafana.com/docs/grafana/v13.4/administration/provisioning/#data-sources).
 
 Provisioning doesn't install the data source. Install it first, as described in [Install the data source](#install-the-data-source), or Grafana fails to provision it because the `parca` plugin ID isn't registered.
 
@@ -292,4 +292,4 @@ Replace the following:
 
 ## Next steps
 
-- [Query profiling data with the Parca query editor](https://grafana.com/docs/grafana/v13.3/datasources/parca/query-editor/)
+- [Query profiling data with the Parca query editor](https://grafana.com/docs/grafana/v13.4/datasources/parca/query-editor/)

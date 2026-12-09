@@ -1,9 +1,9 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/variables/add-template-variables.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/variables/add-template-variables.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/variables/add-template-variables.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/variables/add-template-variables.md)
 
 # Add variables
 
 You can create your own variables within any dashboard, and these variables are specific to the dashboard in which you create them.
-For information on variables that you can use across dashboards, refer to the [Cross-dashboard variables documentation](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/cross-dashboard-variables/).
+For information on variables that you can use across dashboards, refer to the [Cross-dashboard variables documentation](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/cross-dashboard-variables/).
 
 The following table lists the types of variables you can create:
 
@@ -22,7 +22,7 @@ The following table lists the types of variables you can create:
 > In Grafana 13.1, **Ad hoc filters** were renamed **Filter and Group by** and extended by adding grouping for Prometheus and Loki data sources.
 > However, in the dashboard schema, they're still referred to as `"kind": "AdhocVariable"`.
 >
-> For information on the **Filter and Group by** feature, refer to the [documentation](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/filter-group-by/).
+> For information on the **Filter and Group by** feature, refer to the [documentation](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/filter-group-by/).
 
 ## Enter general options for any variable
 
@@ -30,7 +30,7 @@ To create a variable, follow these steps:
 
 1. Navigate to the dashboard you want to update.
 
-2. Click **Edit**.
+2. Select **Editing** in the dashboard mode drop-down list.
 
 3. Click the plus sign **Add new element** icon in the sidebar and select **Variable**.
 
@@ -82,7 +82,7 @@ Query expressions can contain references to other variables and in effect create
 
 > **Note**
 >
-> Query expressions are different for each data source. For more information, refer to the documentation for your [data source](https://grafana.com/docs/grafana/v13.3/datasources/).
+> Query expressions are different for each data source. For more information, refer to the documentation for your [data source](https://grafana.com/docs/grafana/v13.4/datasources/).
 
 1. [Enter general options](#enter-general-options-for-any-variable).
 
@@ -92,9 +92,9 @@ Query expressions can contain references to other variables and in effect create
 
    | Option             | Description                                                                                                                                                                                                                                                                                                                                |
    | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-   | Target data source | Select a data source in the drop-down list. You can also click **Open advanced data source picker** to see more options, including adding a data source (Admins only). For more information about data sources, refer to [Add a data source](https://grafana.com/docs/grafana/v13.3/datasources/#add-a-data-source).                       |
+   | Target data source | Select a data source in the drop-down list. You can also click **Open advanced data source picker** to see more options, including adding a data source (Admins only). For more information about data sources, refer to [Add a data source](https://grafana.com/docs/grafana/v13.4/datasources/#add-a-data-source).                       |
    | Query type         | If applicable, select an option in the drop-down list and fill in the query fields accordingly. For more information, refer to the [Query type](#query-type) section following these steps.                                                                                                                                                |
-   | Regex              | (Optional) Type a regular expression in the field to filter or capture specific parts of the names returned by your data source query. To see examples, refer to [Filter variables with a regular expression](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/advanced-variables/#filter-variables-with-regex). |
+   | Regex              | (Optional) Type a regular expression in the field to filter or capture specific parts of the names returned by your data source query. To see examples, refer to [Filter variables with a regular expression](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/advanced-variables/#filter-variables-with-regex). |
    | Apply regex to     | Select **Variable value** or **Display text** to choose where the regular expression pattern is applied. The default is **Variable value**.                                                                                                                                                                                                |
    | Sort               | Select the sort order for values to display in the drop-down list. The default option, **Disabled**, means that the order of options returned by your data source query is used.                                                                                                                                                           |
 
@@ -123,7 +123,7 @@ Query expressions can contain references to other variables and in effect create
 
 11. Enter an optional description of your changes and click **Save**.
 
-12. Click **Exit edit**.
+12. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Query type
 
@@ -145,7 +145,7 @@ If you need more room in a single input field query editor, then hover your curs
 
 Use a *custom* variable for a value that doesn't change, such as a number or a string.
 
-For example, if you have server names or region names that never change, then you might want to create them as custom variables rather than query variables. Because they don't change, you might use them in [chained variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/advanced-variables/#chained-variables) rather than other query variables. That would reduce the number of queries Grafana must send when you update chained variables.
+For example, if you have server names or region names that never change, then you might want to create them as custom variables rather than query variables. Because they don't change, you might use them in [chained variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/advanced-variables/#chained-variables) rather than other query variables. That would reduce the number of queries Grafana must send when you update chained variables.
 
 1. [Enter general options](#enter-general-options-for-any-variable).
 
@@ -153,7 +153,7 @@ For example, if you have server names or region names that never change, then yo
 
 3. Configure one of the following options:
    - **CSV** - Enter a flat list of values for the variable in a comma-separated list. You can include numbers, strings, or key/value pairs separated by a space and a colon. For example, `key1 : value1,key2 : value2`.
-   - **JSON** - Provide a JSON array of objects where each object can have any number of properties that you can reference. For more information refer, to [Configure multi-property variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/advanced-variables/#multi-property-variables).
+   - **JSON** - Provide a JSON array of objects where each object can have any number of properties that you can reference. For more information refer, to [Configure multi-property variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/advanced-variables/#multi-property-variables).
 
 4. Click **Preview** to test the variable.
 
@@ -170,7 +170,7 @@ For example, if you have server names or region names that never change, then yo
 
 9. Enter an optional description of your changes and click **Save**.
 
-10. Click **Exit edit**.
+10. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Add a textbox variable {#add-a-text-box-variable}
 
@@ -188,7 +188,7 @@ For more information about cardinality, refer to [What are cardinality spikes an
 
 4. Enter an optional description of your changes and click **Save**.
 
-5. Click **Exit edit**.
+5. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Add a constant variable
 
@@ -202,13 +202,13 @@ Constant variables are useful when you have complex values that you need to incl
 
 2. Under **Constant options**, enter the variable value in the **Value** field.
 
-   You can enter letters, numbers, and symbols. You can even use wildcards if you use [raw format](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/variable-syntax/#raw).
+   You can enter letters, numbers, and symbols. You can even use wildcards if you use [raw format](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/variable-syntax/#raw).
 
 3. Click **Save** in the top-right corner.
 
 4. Enter an optional description of your changes and click **Save**.
 
-5. Click **Exit edit**.
+5. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Add a data source variable
 
@@ -229,7 +229,7 @@ Constant variables are useful when you have complex values that you need to incl
 
 5. Enter an optional description of your changes and click **Save**.
 
-6. Click **Exit edit**.
+6. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Add an interval variable
 
@@ -252,7 +252,7 @@ You can use an interval variable as a parameter to group by time (for InfluxDB),
 
 4. Enter an optional description of your changes and click **Save**.
 
-5. Click **Exit edit**.
+5. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Interval variable examples
 
@@ -291,7 +291,7 @@ groupByNode(summarize(movingAverage(apps.$app.$server.counters.requests.count, 5
 
 4. Enter an optional description of your changes and click **Save**.
 
-5. Click **Exit edit**.
+5. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Switch variable examples
 
@@ -361,7 +361,7 @@ Automatic escaping and formatting can cause problems and it can be tricky to gra
 If you don't want Grafana to do this automatic regular expression escaping and formatting, then you must do one of the following:
 
 - Turn off the **Multi-value** or **Include All option** options.
-- Use the [raw variable format](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/variable-syntax/#raw).
+- Use the [raw variable format](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/variable-syntax/#raw).
 
 ### Include All option
 

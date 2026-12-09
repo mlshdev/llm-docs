@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/data-source-management/teamlbac/configure-teamlbac-for-prometheus/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/data-source-management/teamlbac/configure-teamlbac-for-prometheus/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/data-source-management/teamlbac/configure-teamlbac-for-prometheus/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/data-source-management/teamlbac/configure-teamlbac-for-prometheus/index.md)
 
 # Configure LBAC for a Prometheus data source
 
@@ -35,7 +35,7 @@ Grafana recommends that you remove all permissions for roles and teams that don'
 5. Navigate to data source permissions.
    - Go to the **Permissions** tab of the newly created Prometheus data source. Here, you find the LBAC for data sources rules section.
 
-For more information on how to set up LBAC for data sources rules for a Prometheus data source, refer to [Create LBAC for data sources rules for the Prometheus data source](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/teamlbac/create-teamlbac-rules/).
+For more information on how to set up LBAC for data sources rules for a Prometheus data source, refer to [Create LBAC for data sources rules for the Prometheus data source](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/create-teamlbac-rules/).
 
 ## Grafana Enterprise
 
@@ -75,11 +75,11 @@ Grafana recommends that you remove all permissions for roles and teams that don'
 3. Navigate to data source permissions.
    - Go to the **Permissions** tab of the newly created Prometheus data source. Here, you find the LBAC for data sources rules section.
 
-For more information on how to set up LBAC for data sources rules for a Prometheus data source, refer to [Create LBAC for data sources rules for the Prometheus data source](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/teamlbac/create-teamlbac-rules/).
+For more information on how to set up LBAC for data sources rules for a Prometheus data source, refer to [Create LBAC for data sources rules for the Prometheus data source](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/create-teamlbac-rules/).
 
 ## Examples of LBAC rules
 
-An LBAC rule is a `logql` query that filters metrics based on labels. Each rule operates independently as its own filter, separate from other rules within a team. The following examples show common patterns. For more detail, refer to [Create LBAC for data sources rules for the Prometheus data source](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/teamlbac/create-teamlbac-rules/).
+An LBAC rule is a `logql` query that filters metrics based on labels. Each rule operates independently as its own filter, separate from other rules within a team. The following examples show common patterns. For more detail, refer to [Create LBAC for data sources rules for the Prometheus data source](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/create-teamlbac-rules/).
 
 ### Single rule
 
@@ -120,5 +120,5 @@ Users on multiple teams receive access based on all the combined rules assigned 
 
 ## Related resources
 
-- [LBAC for data sources overview](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/teamlbac/) explains how LBAC works, which data sources are supported, and current limitations.
-- [Create LBAC for data sources rules for a supported data source](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/teamlbac/create-teamlbac-rules/) explains how to define and manage rules.
+- [LBAC for data sources overview](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/) explains how LBAC works, which data sources are supported, and current limitations.
+- [Create LBAC for data sources rules for a supported data source](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/create-teamlbac-rules/) explains how to define and manage rules.

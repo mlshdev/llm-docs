@@ -1,14 +1,14 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/fundamentals/alert-rule-evaluation/alert-rule-state-and-health.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/fundamentals/alert-rule-evaluation/alert-rule-state-and-health.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/fundamentals/alert-rule-evaluation/alert-rule-state-and-health.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/fundamentals/alert-rule-evaluation/alert-rule-state-and-health.md)
 
 # Alert rule state and health
 
-Each alert rule can generate one or more alert instances—one alert instance for each series or dimension, as shown in the [multi-dimensional alert example](https://grafana.com/docs/grafana/v13.3/alerting/best-practices/multi-dimensional-alerts/).
+Each alert rule can generate one or more alert instances—one alert instance for each series or dimension, as shown in the [multi-dimensional alert example](https://grafana.com/docs/grafana/v13.4/alerting/best-practices/multi-dimensional-alerts/).
 
 Each alert instance of the same alert rule represents a different target and can be in a different state; for example, one alert instance may be **Normal** while another is **Alerting**.
 
 ![Multi dimensional alert rule. The alert rule state and alert rule health are determined by the state of the alert instances.](https://grafana.com/media/docs/alerting/alert-rule-example-multiple-alert-instances.png)
 
-The alert rule state and alert rule health are determined by the [state of the alert instances](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rule-evaluation/nodata-and-error-states/#alert-instance-states).
+The alert rule state and alert rule health are determined by the [state of the alert instances](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rule-evaluation/nodata-and-error-states/#alert-instance-states).
 
 ## Alert rule states
 

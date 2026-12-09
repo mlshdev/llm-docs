@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/set-up/performance-limitations/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/set-up/performance-limitations/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/set-up/performance-limitations/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/set-up/performance-limitations/index.md)
 
 # Performance considerations and limitations
 
@@ -78,9 +78,9 @@ To prevent this, Grafana can limit the number of query evaluation results a sing
 query evaluation returned too many results: 12345 (limit: 10000)
 ```
 
-The alert rule enters the [Error state](https://grafana.com/docs/grafana/v13.3/alerting/fundamentals/alert-rule-evaluation/nodata-and-error-states/) and produces no alert instances for that evaluation until you reduce its result set below the limit.
+The alert rule enters the [Error state](https://grafana.com/docs/grafana/v13.4/alerting/fundamentals/alert-rule-evaluation/nodata-and-error-states/) and produces no alert instances for that evaluation until you reduce its result set below the limit.
 
-In self-managed Grafana, set this limit using the [`alerting_rule_evaluation_results`](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana#alerting_rule_evaluation_results) option in the `[quota]` section. The default is `-1` (unlimited). In Grafana Cloud, Grafana Labs manages this limit.
+In self-managed Grafana, set this limit using the [`alerting_rule_evaluation_results`](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana#alerting_rule_evaluation_results) option in the `[quota]` section. The default is `-1` (unlimited). In Grafana Cloud, Grafana Labs manages this limit.
 
 To resolve the error, reduce the cardinality of the rule's result set:
 

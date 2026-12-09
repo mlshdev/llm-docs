@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/aws-cloudwatch/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/aws-cloudwatch/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/aws-cloudwatch/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/aws-cloudwatch/_index.md)
 
 # Amazon CloudWatch data source
 
@@ -20,13 +20,13 @@ Grafana includes native support for the Amazon CloudWatch plugin, so there's no 
 
 The following documents will help you get started working with the CloudWatch data source:
 
-- [Configure the CloudWatch data source](https://grafana.com/docs/grafana/v13.3/datasources/aws-cloudwatch/configure/)
-- [CloudWatch query editor](https://grafana.com/docs/grafana/v13.3/datasources/aws-cloudwatch/query-editor/)
-- [Templates and variables](https://grafana.com/docs/grafana/v13.3/datasources/aws-cloudwatch/template-variables/)
-- [Configure AWS authentication](https://grafana.com/docs/grafana/v13.3/datasources/aws-cloudwatch/aws-authentication/)
-- [CloudWatch annotations](https://grafana.com/docs/grafana/v13.3/datasources/aws-cloudwatch/annotations/)
-- [CloudWatch alerting](https://grafana.com/docs/grafana/v13.3/datasources/aws-cloudwatch/alerting/)
-- [Troubleshoot CloudWatch issues](https://grafana.com/docs/grafana/v13.3/datasources/aws-cloudwatch/troubleshooting/)
+- [Configure the CloudWatch data source](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/configure/)
+- [CloudWatch query editor](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/query-editor/)
+- [Templates and variables](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/template-variables/)
+- [Configure AWS authentication](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/aws-authentication/)
+- [CloudWatch annotations](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/annotations/)
+- [CloudWatch alerting](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/alerting/)
+- [Troubleshoot CloudWatch issues](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/troubleshooting/)
 
 ## Import pre-configured dashboards
 
@@ -56,12 +56,12 @@ To customize one of these dashboards, Grafana recommends saving it under a diffe
 
 After installing and configuring the Amazon CloudWatch data source, you can:
 
-- Create a wide variety of [visualizations](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/)
-- Configure and use [templates and variables](https://grafana.com/docs/grafana/v13.3/dashboards/variables/)
-- Add [transformations](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/transform-data/)
-- Add [annotations](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/annotate-visualizations/)
-- Set up [alerting](https://grafana.com/docs/grafana/v13.3/alerting/)
-- Optimize performance with [query caching](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/#query-and-resource-caching)
+- Create a wide variety of [visualizations](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/)
+- Configure and use [templates and variables](https://grafana.com/docs/grafana/v13.4/dashboards/variables/)
+- Add [transformations](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/transform-data/)
+- Add [annotations](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/annotate-visualizations/)
+- Set up [alerting](https://grafana.com/docs/grafana/v13.4/alerting/)
+- Optimize performance with [query caching](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/#query-and-resource-caching)
 
 ## Control pricing
 
@@ -93,7 +93,7 @@ For more information, refer to the AWS documentation for [Service Quotas](https:
 
 The CloudWatch plugin enables you to monitor and troubleshoot applications across multiple regional accounts. Using cross-account observability, you can seamlessly search, visualize and analyze metrics and logs without worrying about account boundaries.
 
-To use this feature, configure a monitoring and source account in the [AWS console under CloudWatch Settings](https://aws.amazon.com/blogs/aws/new-amazon-cloudwatch-cross-account-observability/), and then add the necessary IAM permissions. Refer to [Permissions reference](https://grafana.com/docs/grafana/v13.3/datasources/aws-cloudwatch/configure/#permissions-reference) for the cross-account observability actions.
+To use this feature, configure a monitoring and source account in the [AWS console under CloudWatch Settings](https://aws.amazon.com/blogs/aws/new-amazon-cloudwatch-cross-account-observability/), and then add the necessary IAM permissions. Refer to [Permissions reference](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/configure/#permissions-reference) for the cross-account observability actions.
 
 [//]: # "Shared note: querying a data source with the gcx Grafana CLI."
 
@@ -133,7 +133,7 @@ To use this feature, configure a monitoring and source account in the [AWS conso
 
 You can query this data source from the command line and from AI coding agents using the Grafana CLI, `gcx`. `gcx` gives you and your agent structured, terminal-based access to your Grafana data sources, which is useful for automation and agent-driven investigations.
 
-`gcx` supports Grafana Cloud and Grafana OSS or Enterprise v12 and later. Before you query, install and authenticate `gcx`. Refer to the [`gcx` CLI documentation](https://grafana.com/docs/grafana/v13.3/ai-tools/grafana-cli/gcx/) for installation, configuration, and the full command reference.
+`gcx` supports Grafana Cloud and Grafana OSS or Enterprise v12 and later. Before you query, install and authenticate `gcx`. Refer to the [`gcx` CLI documentation](https://grafana.com/docs/grafana/v13.4/ai-tools/grafana-cli/gcx/) for installation, configuration, and the full command reference.
 
 For example, to explore and query your CloudWatch data source, use the `gcx datasources cloudwatch` commands:
 
@@ -159,5 +159,5 @@ Replace *`<DATASOURCE_UID>`* with the UID of your CloudWatch data source. You ca
 ## Related resources
 
 - [Amazon CloudWatch documentation](https://docs.aws.amazon.com/cloudwatch/)
-- [Troubleshoot CloudWatch issues](https://grafana.com/docs/grafana/v13.3/datasources/aws-cloudwatch/troubleshooting/)
+- [Troubleshoot CloudWatch issues](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/troubleshooting/)
 - [Grafana community forum](https://community.grafana.com/)

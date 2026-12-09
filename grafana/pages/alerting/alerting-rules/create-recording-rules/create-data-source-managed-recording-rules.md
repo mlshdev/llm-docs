@@ -1,8 +1,8 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/alerting-rules/create-recording-rules/create-data-source-managed-recording-rules.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/alerting-rules/create-recording-rules/create-data-source-managed-recording-rules.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/alerting-rules/create-recording-rules/create-data-source-managed-recording-rules.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/alerting-rules/create-recording-rules/create-data-source-managed-recording-rules.md)
 
 # Create data source-managed recording rules
 
-[Recording rules](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/create-recording-rules/) allow you to periodically pre-compute frequently used or computationally expensive queries, saving the results as a new time series metric.
+[Recording rules](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/create-recording-rules/) allow you to periodically pre-compute frequently used or computationally expensive queries, saving the results as a new time series metric.
 
 Alert rules and dashboards can then query the new metric resulting from the recording rule. This is faster than querying real-time data and can help to reduce system load.
 

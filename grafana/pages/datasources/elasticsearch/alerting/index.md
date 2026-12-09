@@ -1,10 +1,10 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/elasticsearch/alerting/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/elasticsearch/alerting/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/elasticsearch/alerting/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/elasticsearch/alerting/index.md)
 
 # Elasticsearch alerting
 
 You can use Grafana Alerting with Elasticsearch to create alerts based on your Elasticsearch data. This allows you to monitor metrics, detect anomalies, and receive notifications when specific conditions are met.
 
-For general information about Grafana Alerting, refer to [Grafana Alerting](https://grafana.com/docs/grafana/v13.3/alerting/).
+For general information about Grafana Alerting, refer to [Grafana Alerting](https://grafana.com/docs/grafana/v13.4/alerting/).
 
 ## Before you begin
 
@@ -50,7 +50,7 @@ To create an alert rule using Elasticsearch:
 8. Configure notifications and labels.
 9. Click **Save rule**.
 
-For detailed instructions, refer to [Create a Grafana-managed alert rule](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/create-grafana-managed-rule/).
+For detailed instructions, refer to [Create a Grafana-managed alert rule](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/create-grafana-managed-rule/).
 
 ## Example alert queries
 

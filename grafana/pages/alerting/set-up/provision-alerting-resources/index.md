@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/set-up/provision-alerting-resources/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/set-up/provision-alerting-resources/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/set-up/provision-alerting-resources/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/set-up/provision-alerting-resources/_index.md)
 
 # Provision Alerting resources
 
@@ -12,31 +12,33 @@ You cannot edit imported alerting resources in the Grafana UI in the same way as
 
 Choose from the options below to import (or provision) your Grafana Alerting resources.
 
-1. [Use configuration files to provision your alerting resources](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/file-provisioning/), such as alert rules and contact points, through files on disk.
+1. [Use configuration files to provision your alerting resources](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/file-provisioning/), such as alert rules and contact points, through files on disk.
 
    > **Note**
    >
    > - You cannot edit provisioned resources from files in the Grafana UI.
    >   - Provisioning with configuration files is not available in Grafana Cloud.
 
-2. Use [Terraform to provision alerting resources](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/terraform-provisioning/).
+2. Use [Terraform to provision alerting resources](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/terraform-provisioning/).
 
-3. Use [`gcx`](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/gcx-provisioning/) to provision or to manage individual alerting resources from the command line.
+3. Use [`gcx`](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/gcx-provisioning/) to provision or to manage individual alerting resources from the command line.
 
    > **Note**
    >
    > - Resources provisioned with `gcx resources push` cannot be edited in the Grafana UI.
    >   - Resources that you write with `gcx alert` are editable in the Grafana UI by default.
 
-4. Use the [new HTTP APIs](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/http-apis-provisioning/) (`/apis`) or the legacy [Alerting provisioning HTTP API](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/http-api-provisioning/) to manage alerting resources.
+4. Use the [new HTTP APIs](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/http-apis-provisioning/) (`/apis`) or the legacy [Alerting provisioning HTTP API](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/http-api-provisioning/) to manage alerting resources.
+
+If you manage a large number of alerting resources, refer to [Avoid API rate limits when provisioning alerting resources](https://grafana.com/docs/grafana/v13.4/alerting/guides/provisioning-rate-limits/) to keep your tooling under the API rate limits.
 
 ## Export alerting resources
 
 You can export both manually created and provisioned alerting resources. You can also edit and export an alert rule without applying the changes.
 
-You can also export resources from the command line with [`gcx`](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/gcx-provisioning/#export-resources-for-provisioning).
+You can also export resources from the command line with [`gcx`](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/gcx-provisioning/#export-resources-for-provisioning).
 
-For detailed instructions on the various export options, refer to [Export alerting resources](https://grafana.com/docs/grafana/v13.3/alerting/set-up/provision-alerting-resources/export-alerting-resources/).
+For detailed instructions on the various export options, refer to [Export alerting resources](https://grafana.com/docs/grafana/v13.4/alerting/set-up/provision-alerting-resources/export-alerting-resources/).
 
 ## View provisioned alerting resources
 

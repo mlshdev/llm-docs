@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/setup-grafana/sign-in-to-grafana.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/setup-grafana/sign-in-to-grafana.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/setup-grafana/sign-in-to-grafana.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/setup-grafana/sign-in-to-grafana.md)
 
 # Sign in to Grafana
 
@@ -6,13 +6,13 @@ This topic describes how to sign in to Grafana.
 
 ## Before you begin
 
-- [Install Grafana](https://grafana.com/docs/grafana/v13.3/setup-grafana/installation/)
+- [Install Grafana](https://grafana.com/docs/grafana/v13.4/setup-grafana/installation/)
 
 ## Steps
 
 To sign in to Grafana for the first time, follow these steps:
 
-1. Open your web browser and go to root URL specified in [Grafana configuration file](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/).
+1. Open your web browser and go to root URL specified in [Grafana configuration file](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/).
 
    Unless you have configured Grafana differently, it is set to use `http://localhost:3000` by default.
 

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/fundamentals/getting-started/first-dashboards/get-started-grafana-ms-sql-server.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/fundamentals/getting-started/first-dashboards/get-started-grafana-ms-sql-server.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/fundamentals/getting-started/first-dashboards/get-started-grafana-ms-sql-server.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/fundamentals/getting-started/first-dashboards/get-started-grafana-ms-sql-server.md)
 
 # Get started with Grafana and MS SQL Server
 
@@ -87,6 +87,6 @@ Optionally, play around this dashboard and customize it to:
 
 Now that you have gained some idea of using the pre-packaged MS SQL data source and some test data, the next step is to setup your own instance of MS SQL Server database and data your development or sandbox area.
 
-To fetch data from your own instance of MS SQL Server, add the data source using instructions in Step 4 of this topic. In Grafana [Explore](https://grafana.com/docs/grafana/v13.3/fundamentals/getting-started/explore/) build queries to experiment with the metrics you want to monitor.
+To fetch data from your own instance of MS SQL Server, add the data source using instructions in Step 4 of this topic. In Grafana [Explore](https://grafana.com/docs/grafana/v13.4/fundamentals/getting-started/explore/) build queries to experiment with the metrics you want to monitor.
 
-Once you have a curated list of queries, create [dashboards](https://grafana.com/docs/grafana/v13.3/fundamentals/getting-started/dashboards/) to render metrics from the SQL Server database. For troubleshooting, user permissions, known issues, and query examples, refer to [Using Microsoft SQL Server in Grafana](https://grafana.com/docs/grafana/v13.3/fundamentals/getting-started/datasources/mssql/).
+Once you have a curated list of queries, create [dashboards](https://grafana.com/docs/grafana/v13.4/fundamentals/getting-started/dashboards/) to render metrics from the SQL Server database. For troubleshooting, user permissions, known issues, and query examples, refer to [Using Microsoft SQL Server in Grafana](https://grafana.com/docs/grafana/v13.4/fundamentals/getting-started/datasources/mssql/).

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/panels-visualizations/configure-thresholds/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/panels-visualizations/configure-thresholds/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/configure-thresholds/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/configure-thresholds/index.md)
 
 # Configure thresholds
 
@@ -26,19 +26,19 @@ You can also use thresholds to:
 
 You can set thresholds in the following visualizations:
 
-- [Bar chart](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/bar-chart/)
-- [Bar gauge](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/bar-gauge/)
-- [Candlestick](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/candlestick/)
-- [Canvas](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/canvas/)
-- [Gauge](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/gauge/)
-- [Geomap](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/geomap/)
-- [Histogram](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/histogram/)
-- [Stat](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/stat/)
-- [State timeline](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/state-timeline/)
-- [Status history](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/status-history/)
-- [Table](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/table/)
-- [Time series](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/time-series/)
-- [Trend](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/trend/)
+- [Bar chart](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/bar-chart/)
+- [Bar gauge](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/bar-gauge/)
+- [Candlestick](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/candlestick/)
+- [Canvas](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/canvas/)
+- [Gauge](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/gauge/)
+- [Geomap](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/geomap/)
+- [Histogram](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/histogram/)
+- [Stat](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/stat/)
+- [State timeline](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/state-timeline/)
+- [Status history](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/status-history/)
+- [Table](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/table/)
+- [Time series](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/time-series/)
+- [Trend](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/trend/)
 
 ## Default thresholds
 
@@ -120,8 +120,8 @@ Set if and how thresholds are shown with the following options.
 You can add as many thresholds to a visualization as you want. Grafana automatically sorts thresholds values from highest to lowest.
 
 1. Navigate to the panel you want to update.
-2. Hover over any part of the panel you want to work on to display the menu on the top right corner.
-3. Click the menu and select **Edit**.
+2. Hover over any part of the panel you want to work on to display the actions tooltip.
+3. Click the **Edit visualization** icon.
 4. Scroll to the **Thresholds** section or enter `thresholds` in the search bar at the top of the panel edit pane.
 5. Click **+ Add threshold**.
 6. Enter a new threshold value or use the up and down arrows at the right side of the field to increase or decrease the value incrementally.
@@ -130,6 +130,7 @@ You can add as many thresholds to a visualization as you want. Grafana automatic
 9. Under **Show thresholds**, set how the threshold is displayed or turn it off.
 10. Click **Save** in the top-right corner.
 11. Enter an optional description of your changes and click **Save**.
-12. Click **Back** and then **Exit edit**.
+12. Click **Back**.
+13. Select **Viewing** in the dashboard mode drop-down list.
 
 To delete a threshold, navigate to the panel that contains the threshold and click the trash icon next to the threshold you want to remove.

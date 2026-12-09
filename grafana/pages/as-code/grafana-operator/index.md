@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/grafana-operator/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/grafana-operator/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/grafana-operator/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/grafana-operator/_index.md)
 
 # Grafana Operator and Grafana Crossplane provider
 
@@ -29,8 +29,8 @@ For other installation methods, refer to the [Grafana Operator Installation](htt
 
 Use the following guides to use the Grafana Operator to manage your Grafana instance:
 
-- [Manage data sources, and dashboards with folders using the Grafana Operator](https://grafana.com/docs/grafana/v13.3/as-code/grafana-operator/operator-dashboards-folders-datasources/) describes how to add a folders, data sources, and dashboards using the Grafana Operator.
-- [Manage Dashboards with GitOps Using ArgoCD](https://grafana.com/docs/grafana/v13.3/as-code/grafana-operator/manage-dashboards-argocd/) describes how to create and manage dashboards using ArgoCD and Grafana Operator.
+- [Manage data sources, and dashboards with folders using the Grafana Operator](https://grafana.com/docs/grafana/v13.4/as-code/grafana-operator/operator-dashboards-folders-datasources/) describes how to add a folders, data sources, and dashboards using the Grafana Operator.
+- [Manage Dashboards with GitOps Using ArgoCD](https://grafana.com/docs/grafana/v13.4/as-code/grafana-operator/manage-dashboards-argocd/) describes how to create and manage dashboards using ArgoCD and Grafana Operator.
 
 ## Grafana Crossplane provider
 

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/configure-notifications/inhibition-rules.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/configure-notifications/inhibition-rules.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/configure-notifications/inhibition-rules.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/configure-notifications/inhibition-rules.md)
 
 # Configure inhibition rules
 
@@ -12,17 +12,17 @@ For example, if a node is down (the **source**), you can inhibit all alerts for 
 
 > **Note**
 >
-> Inhibition rules are assigned to a [specific Alertmanager](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/#alertmanager-architecture) and only suppress notifications for alerts managed by that Alertmanager.
+> Inhibition rules are assigned to a [specific Alertmanager](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/#alertmanager-architecture) and only suppress notifications for alerts managed by that Alertmanager.
 
 > **Caution**
 >
 > Inhibition rules are intended for compatibility with configurations imported from Prometheus Alertmanager or Mimir. They have no dedicated management UI in Grafana by design.
 >
-> If not carefully configured, inhibition rules can silently suppress alerts and make issues harder to detect. Consider [silences](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/create-silence/) or [mute timings](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/mute-timings/) for most suppression use cases.
+> If not carefully configured, inhibition rules can silently suppress alerts and make issues harder to detect. Consider [silences](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/create-silence/) or [mute timings](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/mute-timings/) for most suppression use cases.
 
 ## Inhibition rules vs silences
 
-Both inhibition rules and [silences](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/create-silence/) suppress alert notifications. The key difference is that inhibition rules suppress alerts automatically based on the presence of another alert, while silences suppress alerts for a fixed time window regardless of other alerts.
+Both inhibition rules and [silences](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/create-silence/) suppress alert notifications. The key difference is that inhibition rules suppress alerts automatically based on the presence of another alert, while silences suppress alerts for a fixed time window regardless of other alerts.
 
 |              | Inhibition rule                               | Silence                                |
 | ------------ | --------------------------------------------- | -------------------------------------- |
@@ -44,7 +44,7 @@ The API resource is:
 >
 > The inhibition rules API is in beta (`v1beta1`) and is subject to change.
 
-Inhibition rules are also supported in the Prometheus Alertmanager. Refer to [Configure Alertmanager](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-alertmanager/) to set up an external Alertmanager.
+Inhibition rules are also supported in the Prometheus Alertmanager. Refer to [Configure Alertmanager](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-alertmanager/) to set up an external Alertmanager.
 
 ## Inhibition rule schema
 
@@ -100,6 +100,12 @@ In this example:
 - The *source* matcher selects `critical` alerts. When one fires, the rule becomes active.
 - The *target* matcher selects `warning` alerts. The rule suppresses these while the source alert fires.
 - The `equal` field ensures suppression only applies when source and target share the same `cluster` and `namespace` label values.
+
+## Evaluation order of source and target alerts
+
+An inhibition rule only suppresses a target alert if the source alert is already firing when the target alert is notified. If the target alert rule is evaluated before the source alert rule, the target alert can be sent before the source alert fires.
+
+To avoid this, use a [rule sequence](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/rule-sequences/) to evaluate the alert rule that inhibits before the alert rules that it might inhibit. List the source alert rule first in `spec.alertingRules`.
 
 ## Inhibition rules and managed routes
 

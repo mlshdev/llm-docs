@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/create-reports/report-settings/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/create-reports/report-settings/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/create-reports/report-settings/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/create-reports/report-settings/index.md)
 
 # Reporting settings
 
@@ -12,7 +12,7 @@ This opens the **Report template settings** drawer, where you can make changes.
 >
 > The redesigned reporting experience, including the report settings drawer, is generally available in [Grafana Cloud](https://grafana.com/docs/grafana-cloud/).
 >
-> In self-managed Grafana, enable the `newShareReportDrawer` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#feature_toggles) in your Grafana configuration file.
+> In self-managed Grafana, enable the `newShareReportDrawer` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#feature_toggles) in your Grafana configuration file.
 
 You can also navigate these settings from the **Schedule report** drawer that opens when you create a report directly from a dashboard.
 
@@ -37,9 +37,9 @@ The options in this section control the branding and theming of the report attac
 
 > **Note**
 >
-> The PDF header options are available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.3/introduction/grafana-enterprise/) and [Grafana Cloud](https://grafana.com/docs/grafana-cloud/).
+> The PDF header options are available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.4/introduction/grafana-enterprise/) and [Grafana Cloud](https://grafana.com/docs/grafana-cloud/).
 >
-> In self-managed Grafana Enterprise, enable the `reportingHeaderSettings` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#feature_toggles) in your Grafana configuration file.
+> In self-managed Grafana Enterprise, enable the `reportingHeaderSettings` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#feature_toggles) in your Grafana configuration file.
 
 The PDF header repeats at the top of every page of the report PDF.
 In the **PDF** section, use the following switches to choose what it contains:
@@ -61,9 +61,9 @@ They also apply to the PDFs you generate with **Preview PDF** during report crea
 
 > **Note**
 >
-> The PDF footer options are available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.3/introduction/grafana-enterprise/), as well as in [Grafana Cloud](https://grafana.com/docs/grafana-cloud/).
+> The PDF footer options are available in [Grafana Enterprise](https://grafana.com/docs/grafana/v13.4/introduction/grafana-enterprise/), as well as in [Grafana Cloud](https://grafana.com/docs/grafana-cloud/).
 >
-> In self-managed Grafana Enterprise, enable the `reportingFooterSettings` [feature toggle](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#feature_toggles) in your Grafana configuration file.
+> In self-managed Grafana Enterprise, enable the `reportingFooterSettings` [feature toggle](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#feature_toggles) in your Grafana configuration file.
 
 The PDF footer repeats at the bottom of every page of the report PDF.
 By default, it shows the page number on the left and your company logo on the right.
@@ -148,7 +148,7 @@ It always prints a page number and the company logo.
 ### Embedded Image
 
 - **Theme** - Theme of the dashboard image embedded in the email.
-  If **Current** is selected, the image in the report is in the instance theme of the report creator. If the report creator doesn't have a theme set, then the team, organization, or server theme is used. For more information refer to [Change Grafana UI theme](https://grafana.com/docs/grafana/v13.3/administration/organization-preferences/#change-grafana-ui-theme).
+  If **Current** is selected, the image in the report is in the instance theme of the report creator. If the report creator doesn't have a theme set, then the team, organization, or server theme is used. For more information refer to [Change Grafana UI theme](https://grafana.com/docs/grafana/v13.4/administration/organization-preferences/#change-grafana-ui-theme).
   Defaults to **Dark**.
 
 ## Email branding

@@ -1,14 +1,14 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/aws-cloudwatch/annotations/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/aws-cloudwatch/annotations/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/aws-cloudwatch/annotations/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/aws-cloudwatch/annotations/index.md)
 
 # Amazon CloudWatch annotations
 
-[Annotations](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/annotate-visualizations/) overlay rich event information on top of graphs. With the Amazon CloudWatch data source, annotations are based on [CloudWatch alarm history](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html). Each alarm history item within the dashboard time range—such as a state change, configuration update, or action—becomes an annotation, so you can correlate alarm activity with the rest of your dashboard data.
+[Annotations](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/annotate-visualizations/) overlay rich event information on top of graphs. With the Amazon CloudWatch data source, annotations are based on [CloudWatch alarm history](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html). Each alarm history item within the dashboard time range—such as a state change, configuration update, or action—becomes an annotation, so you can correlate alarm activity with the rest of your dashboard data.
 
 ## Before you begin
 
 Before you create CloudWatch annotations, ensure you have:
 
-- A [configured Amazon CloudWatch data source](https://grafana.com/docs/grafana/v13.3/datasources/aws-cloudwatch/configure/).
+- A [configured Amazon CloudWatch data source](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/configure/).
 - One or more CloudWatch alarms in the AWS account and region you want to query.
 - IAM permissions to describe alarms and alarm history. Refer to [Required permissions](#required-permissions).
 
@@ -26,9 +26,9 @@ Each annotation includes the alarm name as its title, the alarm history item typ
 To add a CloudWatch annotation to a dashboard:
 
 1. Open the dashboard where you want to add annotations.
-2. Click **Edit**, then click **Settings** in the top navigation.
-3. Select the **Annotations** tab.
-4. Click **Add annotation query**.
+2. Select **Editing** in the dashboard mode drop-down list.
+3. Click the **Add new element** icon (plus sign).
+4. Click **Annotation query**.
 5. Enter a **Name** for the annotation, for example, `CloudWatch alarms`.
 6. Select your **Amazon CloudWatch** data source.
 7. Configure the query fields described in the following sections.
@@ -86,7 +86,7 @@ Annotation queries require the following CloudWatch API actions in the IAM polic
 }
 ```
 
-The metrics IAM policy on the [configure page](https://grafana.com/docs/grafana/v13.3/datasources/aws-cloudwatch/configure/#iam-policy-examples) already includes these actions.
+The metrics IAM policy on the [configure page](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/configure/#iam-policy-examples) already includes these actions.
 
 ## Troubleshoot annotations
 
@@ -105,6 +105,6 @@ If annotations don't appear as expected, try the following solutions.
 
 ## Related resources
 
-- [Annotate visualizations](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/annotate-visualizations/)
-- [Amazon CloudWatch query editor](https://grafana.com/docs/grafana/v13.3/datasources/aws-cloudwatch/query-editor/)
-- [Configure the Amazon CloudWatch data source](https://grafana.com/docs/grafana/v13.3/datasources/aws-cloudwatch/configure/)
+- [Annotate visualizations](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/annotate-visualizations/)
+- [Amazon CloudWatch query editor](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/query-editor/)
+- [Configure the Amazon CloudWatch data source](https://grafana.com/docs/grafana/v13.4/datasources/aws-cloudwatch/configure/)

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-slack.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-slack.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-slack.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-slack.md)
 
 # Configure Slack for Alerting
 
@@ -16,7 +16,7 @@ There are two ways of integrating Slack into Grafana Alerting.
 
 Note that you can only setup one Slack channel per contact point.
 
-You can customize the `title` and `body` of the Slack message using [notification templates](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/template-notifications/); however, you cannot modify its visual appearance with custom blocks. Additional optional settings are available to customize bot appearance, mentions, and message formatting. Refer to the [Optional settings](#optional-settings) section for more details.
+You can customize the `title` and `body` of the Slack message using [notification templates](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/template-notifications/); however, you cannot modify its visual appearance with custom blocks. Additional optional settings are available to customize bot appearance, mentions, and message formatting. Refer to the [Optional settings](#optional-settings) section for more details.
 
 ## Before you begin
 
@@ -92,7 +92,7 @@ You can automatically mention users, groups, or the entire channel when notifica
 
 ### Customize message content
 
-You can customize the notification message using [notification templates](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/template-notifications/):
+You can customize the notification message using [notification templates](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/template-notifications/):
 
 | Option    | Description                                                                                                                                        |
 | --------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |

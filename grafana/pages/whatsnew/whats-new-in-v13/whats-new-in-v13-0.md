@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/whatsnew/whats-new-in-v13/whats-new-in-v13-0.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/whatsnew/whats-new-in-v13/whats-new-in-v13-0.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/whatsnew/whats-new-in-v13/whats-new-in-v13-0.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/whatsnew/whats-new-in-v13/whats-new-in-v13-0.md)
 
 # What’s new in Grafana v13.0
 
@@ -10,8 +10,8 @@ And that’s not all. There is a lot more to discover in Grafana 13, from the ne
 
 [Watch the video on YouTube](https://www.youtube.com/watch?v=OYd0ahylGGI)
 
-For even more detail about all the changes in this release, refer to the [changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md). For the specific steps we recommend when you upgrade to v13.0, check out our [Upgrade Guide](https://grafana.com/docs/grafana/v13.3/upgrade-guide/upgrade-v13/upgrade-v13.0/).
+For even more detail about all the changes in this release, refer to the [changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md). For the specific steps we recommend when you upgrade to v13.0, check out our [Upgrade Guide](https://grafana.com/docs/grafana/v13.4/upgrade-guide/upgrade-v13/upgrade-v13.0/).
 
 ## Breaking changes in Grafana v13.0
 
-For Grafana v13.0, we've also provided a list of [breaking changes](https://grafana.com/docs/grafana/v13.3/whatsnew/whats-new-in-v13/whats-new-in-v13-0/#breaking-changes) to help you upgrade with greater confidence.
+For Grafana v13.0, we've also provided a list of [breaking changes](https://grafana.com/docs/grafana/v13.4/whatsnew/whats-new-in-v13/whats-new-in-v13-0/#breaking-changes) to help you upgrade with greater confidence.

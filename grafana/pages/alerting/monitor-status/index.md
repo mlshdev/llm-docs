@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/monitor-status/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/monitor-status/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/monitor-status/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/monitor-status/_index.md)
 
 # Monitor alerts
 
@@ -10,14 +10,13 @@ The **History** page includes separate tabs for alert state changes and sent not
 
 ![History page in Grafana Alerting](https://grafana.com/media/docs/alerting/alert-history-page.png)
 
-The previous sections explain how to [configure alert rules](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/) and [configure notifications](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/) to generate alerts and send their notifications.
+The previous sections explain how to [configure alert rules](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/) and [configure notifications](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/) to generate alerts and send their notifications.
 
 This section focuses on finding and understanding the state of your alert rules, alert instances, and their notifications. For more details, refer to:
 
-- [Alerts overview page](https://grafana.com/docs/grafana/v13.3/alerting/monitor-status/alerts-page/)
-- [View alert rules](https://grafana.com/docs/grafana/v13.3/alerting/monitor-status/view-alert-rules/)
-- [View alert state](https://grafana.com/docs/grafana/v13.3/alerting/monitor-status/view-alert-state/)
-- [View alert state history](https://grafana.com/docs/grafana/v13.3/alerting/monitor-status/view-alert-state-history/)
-- [View active notifications](https://grafana.com/docs/grafana/v13.3/alerting/monitor-status/view-active-notifications/)
-- [View notification history](https://grafana.com/docs/grafana/v13.3/alerting/monitor-status/view-notification-history/)
-- [Declare incidents from firing alerts](https://grafana.com/docs/grafana/v13.3/alerting/monitor-status/declare-incident-from-alert/)
+- [Alerts overview page](https://grafana.com/docs/grafana/v13.4/alerting/monitor-status/alerts-page/)
+- [View alert rules](https://grafana.com/docs/grafana/v13.4/alerting/monitor-status/view-alert-rules/)
+- [View alert state](https://grafana.com/docs/grafana/v13.4/alerting/monitor-status/view-alert-state/)
+- [View alert state history](https://grafana.com/docs/grafana/v13.4/alerting/monitor-status/view-alert-state-history/)
+- [View active notifications](https://grafana.com/docs/grafana/v13.4/alerting/monitor-status/view-active-notifications/)
+- [View notification history](https://grafana.com/docs/grafana/v13.4/alerting/monitor-status/view-notification-history/)

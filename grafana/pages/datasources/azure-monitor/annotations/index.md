@@ -1,8 +1,8 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/datasources/azure-monitor/annotations/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/datasources/azure-monitor/annotations/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/datasources/azure-monitor/annotations/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/azure-monitor/annotations/index.md)
 
 # Azure Monitor annotations
 
-[Annotations](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/annotate-visualizations/) overlay rich event information on top of graphs. You can use Azure Monitor Log Analytics queries to create annotations that mark important events, deployments, alerts, or other significant occurrences on your dashboards.
+[Annotations](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/annotate-visualizations/) overlay rich event information on top of graphs. You can use Azure Monitor Log Analytics queries to create annotations that mark important events, deployments, alerts, or other significant occurrences on your dashboards.
 
 ## Before you begin
 
@@ -14,26 +14,27 @@
 
 To add an Azure Monitor annotation to a dashboard:
 
-1. Navigate to the dashboard you want to update and click **Edit**.
-2. Click the **Add new element** icon (blue plus sign).
-3. Click **Annotation query**.
-4. Enter a name for the annotation query.
-5. If you don't want to use the annotation query right away, clear the **Enabled** checkbox.
-6. Select a color for the annotation event markers.
-7. Select an option in the **Show annotation controls in** drop-down list to control where on the dashboard the annotation is displayed.
-8. Select an option in the **Show in** drop-down list to control the panels in which the annotation is displayed.
-9. Click **Open query editor** to open the **Annotation Query** dialog box.
-10. Select your **Azure Monitor** data source from the **Data source** drop-down list.
-11. Choose the **Logs** service.
-12. Select a **Resource** (Log Analytics workspace or Application Insights resource).
-13. Write a KQL query that returns the annotation data.
-14. Configure the annotation query and field mappings.
-15. (Optional) Click **Test annotation query** to ensure that the query is working properly.
-16. Click **Close** when you've completed the query setup.
-17. Click **Save**.
-18. (Optional) Enter a description of the changes you've made.
-19. Click **Save**.
-20. Click **Exit edit**.
+1. Navigate to the dashboard you want to update.
+2. Select **Editing** in the dashboard mode drop-down list.
+3. Click the **Add new element** icon (blue plus sign).
+4. Click **Annotation query**.
+5. Enter a name for the annotation query.
+6. If you don't want to use the annotation query right away, clear the **Enabled** checkbox.
+7. Select a color for the annotation event markers.
+8. Select an option in the **Show annotation controls in** drop-down list to control where on the dashboard the annotation is displayed.
+9. Select an option in the **Show in** drop-down list to control the panels in which the annotation is displayed.
+10. Click **Open query editor** to open the **Annotation Query** dialog box.
+11. Select your **Azure Monitor** data source from the **Data source** drop-down list.
+12. Choose the **Logs** service.
+13. Select a **Resource** (Log Analytics workspace or Application Insights resource).
+14. Write a KQL query that returns the annotation data.
+15. Configure the annotation query and field mappings.
+16. (Optional) Click **Test annotation query** to ensure that the query is working properly.
+17. Click **Close** when you've completed the query setup.
+18. Click **Save**.
+19. (Optional) Enter a description of the changes you've made.
+20. Click **Save**.
+21. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Query requirements
 

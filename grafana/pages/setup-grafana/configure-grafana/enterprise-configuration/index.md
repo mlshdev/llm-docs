@@ -1,8 +1,8 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/setup-grafana/configure-grafana/enterprise-configuration/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/setup-grafana/configure-grafana/enterprise-configuration/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/setup-grafana/configure-grafana/enterprise-configuration/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/setup-grafana/configure-grafana/enterprise-configuration/index.md)
 
 # Configure Grafana Enterprise
 
-This page describes Grafana Enterprise-specific configuration options that you can specify in a `.ini` configuration file or using environment variables. Refer to [Configuration](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/) for more information about available configuration options.
+This page describes Grafana Enterprise-specific configuration options that you can specify in a `.ini` configuration file or using environment variables. Refer to [Configuration](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/) for more information about available configuration options.
 
 ## \[enterprise]
 
@@ -31,7 +31,7 @@ automatically. Defaults to `true`.
 
 ### license\_validation\_type
 
-When set to `aws`, Grafana will validate its license status with Amazon Web Services (AWS) instead of with Grafana Labs. Only use this setting if you purchased an Enterprise license from AWS Marketplace. Defaults to empty, which means that by default Grafana Enterprise will validate using a license issued by Grafana Labs. For details about licenses issued by AWS, refer to [Activate a Grafana Enterprise license purchased through AWS Marketplace](https://grafana.com/docs/grafana/v13.3/administration/enterprise-licensing/activate-aws-marketplace-license/).
+When set to `aws`, Grafana will validate its license status with Amazon Web Services (AWS) instead of with Grafana Labs. Only use this setting if you purchased an Enterprise license from AWS Marketplace. Defaults to empty, which means that by default Grafana Enterprise will validate using a license issued by Grafana Labs. For details about licenses issued by AWS, refer to [Activate a Grafana Enterprise license purchased through AWS Marketplace](https://grafana.com/docs/grafana/v13.4/administration/enterprise-licensing/activate-aws-marketplace-license/).
 
 ## \[white\_labeling]
 
@@ -74,7 +74,7 @@ List the link IDs to use here. Grafana will look for matching link configuration
 
 ## \[usage\_insights.export]
 
-By [exporting usage logs](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-security/export-logs/), you can directly query them and create dashboards of the information that matters to you most, such as dashboard errors, most active organizations, or your top-10 most-used queries.
+By [exporting usage logs](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-security/export-logs/), you can directly query them and create dashboards of the information that matters to you most, such as dashboard errors, most active organizations, or your top-10 most-used queries.
 
 ### enabled
 
@@ -194,7 +194,7 @@ Allowed domains to receive reports. Use an asterisk (`*`) to allow all domains. 
 
 ## \[auditing]
 
-[Auditing](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-security/audit-grafana/) allows you to track important changes to your Grafana instance. By default, audit logs are logged to file but the auditing feature also supports sending logs directly to Loki.
+[Auditing](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-security/audit-grafana/) allows you to track important changes to your Grafana instance. By default, audit logs are logged to file but the auditing feature also supports sending logs directly to Loki.
 
 ### enabled
 
@@ -460,7 +460,7 @@ This value is `true` by default.
 
 > **Note**
 >
-> This setting enables the caching feature, but it does not turn on query caching for any data source. To turn on query caching for a data source, update the setting on the data source configuration page. For more information, refer to the [query caching docs](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/#enable-and-configure-query-caching).
+> This setting enables the caching feature, but it does not turn on query caching for any data source. To turn on query caching for a data source, update the setting on the data source configuration page. For more information, refer to the [query caching docs](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/#enable-and-configure-query-caching).
 
 ### ttl
 

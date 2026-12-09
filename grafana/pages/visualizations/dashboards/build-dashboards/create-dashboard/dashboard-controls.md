@@ -1,10 +1,12 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls.md)
 
 # Dashboard controls
 
 In the **Dashboard controls** section of the sidebar, you can add variables, annotation queries, dashboard links, and controls to filter and group data, without leaving the dashboard.
 
 ![Dashboard controls in the Dashboard options sidebar view](https://grafana.com/media/docs/grafana/dashboards/screenshot-dashboard-controls-v13.1.png)
+
+When you add a filter, variable, annotation query, or link, the sidebar opens with the configuration options for the new control.
 
 ## Add filters and group by controls
 
@@ -52,7 +54,7 @@ To add filters and group by controls, follow these steps:
 
 1. Navigate to the dashboard you want to update.
 
-2. Click **Edit**.
+2. Select **Editing** in the dashboard mode drop-down list.
 
 3. Click the **Add new element** icon (blue plus sign).
 
@@ -89,7 +91,7 @@ To add filters and group by controls, follow these steps:
 
 11. Enter an optional description of your dashboard changes, and then click **Save**.
 
-12. Click **Exit edit**.
+12. Select **Viewing** in the dashboard mode drop-down list.
 
 Now you can filter and group data on the dashboard.
 
@@ -123,12 +125,12 @@ To enable this functionality, you need to add an override for every field by whi
 In the override:
 
 - Select a field name.
-- Add the **Standard options > Filter from values** override property.
-- Enable the **Filter from values** switch to allow viewers to update dashboard filters by interacting with the panel.
+- Add the **Standard options > Cross-filter** override property.
+- Enable the **Cross-filter** switch to allow viewers to update dashboard filters by interacting with the panel.
 
 You can also do this programmatically by returning the data frame with the appropriate `filterable` property on the desired fields.
 
-For provisioned dashboards, **Filter from values** uses the JSON property ID `filterable`.
+For provisioned dashboards, **Cross-filter** uses the JSON property ID `filterable`.
 For example, add the following override to the panel's `fieldConfig.overrides` array to enable filtering from the `service` field:
 
 ```json
@@ -175,6 +177,11 @@ If one of the panels in the dashboard using that data source doesn't include tha
 
 ![Table, filtered and bar chart returning no results](https://grafana.com/media/docs/grafana/panels-visualizations/screenshot-adhoc-filter-no-data-v12.2.png)
 
+From the filter field at the top of the dashboard, you can do the following as needed:
+
+- Change the operator to any of the following: `=~`, `!~`, `<`, `<=`, `>`, `>=`.
+- Delete the filter.
+
 For some visualizations, if your query doesn't include some type of data grouping, you might need to group the data first.
 For more information, refer to [Group from the panel](#group-from-the-panel).
 
@@ -202,7 +209,7 @@ To use filters on data from an unsupported data source, follow these steps:
 
 1. Navigate to the dashboard with the panel with the data you want to filter.
 
-2. Click **Edit** in top-right corner of the dashboard.
+2. Select **Editing** in the dashboard mode drop-down list.
 
 3. Click the **Add new element** icon and click or drag a panel onto the dashboard.
 
@@ -226,12 +233,14 @@ To use filters on data from an unsupported data source, follow these steps:
 
 9. Enter an optional description of your changes and click **Save**.
 
-10. Click **Back** and then **Exit edit**.
+10. Click **Back**.
+
+11. Select **Viewing** in the dashboard mode drop-down list.
 
 Now you can filter the data from the source panel by way of the Dashboard data source.
 Add as many panels as you need.
 
-For more detailed information on the **Filter and Group by** option, refer to the full [Filter and group by controls documentation](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/filter-group-by/).
+For more detailed information on the **Filter and Group by** option, refer to the full [Filter and group by controls documentation](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/filter-group-by/).
 
 ## Add variables
 
@@ -240,7 +249,7 @@ To add a variable, follow these steps:
 # Add variables
 
 You can create your own variables within any dashboard, and these variables are specific to the dashboard in which you create them.
-For information on variables that you can use across dashboards, refer to the [Cross-dashboard variables documentation](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/cross-dashboard-variables/).
+For information on variables that you can use across dashboards, refer to the [Cross-dashboard variables documentation](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/cross-dashboard-variables/).
 
 The following table lists the types of variables you can create:
 
@@ -259,7 +268,7 @@ The following table lists the types of variables you can create:
 > In Grafana 13.1, **Ad hoc filters** were renamed **Filter and Group by** and extended by adding grouping for Prometheus and Loki data sources.
 > However, in the dashboard schema, they're still referred to as `"kind": "AdhocVariable"`.
 >
-> For information on the **Filter and Group by** feature, refer to the [documentation](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/filter-group-by/).
+> For information on the **Filter and Group by** feature, refer to the [documentation](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/filter-group-by/).
 
 ## Enter general options for any variable
 
@@ -267,7 +276,7 @@ To create a variable, follow these steps:
 
 1. Navigate to the dashboard you want to update.
 
-2. Click **Edit**.
+2. Select **Editing** in the dashboard mode drop-down list.
 
 3. Click the plus sign **Add new element** icon in the sidebar and select **Variable**.
 
@@ -319,7 +328,7 @@ Query expressions can contain references to other variables and in effect create
 
 > **Note**
 >
-> Query expressions are different for each data source. For more information, refer to the documentation for your [data source](https://grafana.com/docs/grafana/v13.3/datasources/).
+> Query expressions are different for each data source. For more information, refer to the documentation for your [data source](https://grafana.com/docs/grafana/v13.4/datasources/).
 
 1. [Enter general options](#enter-general-options-for-any-variable).
 
@@ -329,9 +338,9 @@ Query expressions can contain references to other variables and in effect create
 
    | Option             | Description                                                                                                                                                                                                                                                                                                                                |
    | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-   | Target data source | Select a data source in the drop-down list. You can also click **Open advanced data source picker** to see more options, including adding a data source (Admins only). For more information about data sources, refer to [Add a data source](https://grafana.com/docs/grafana/v13.3/datasources/#add-a-data-source).                       |
+   | Target data source | Select a data source in the drop-down list. You can also click **Open advanced data source picker** to see more options, including adding a data source (Admins only). For more information about data sources, refer to [Add a data source](https://grafana.com/docs/grafana/v13.4/datasources/#add-a-data-source).                       |
    | Query type         | If applicable, select an option in the drop-down list and fill in the query fields accordingly. For more information, refer to the [Query type](#query-type) section following these steps.                                                                                                                                                |
-   | Regex              | (Optional) Type a regular expression in the field to filter or capture specific parts of the names returned by your data source query. To see examples, refer to [Filter variables with a regular expression](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/advanced-variables/#filter-variables-with-regex). |
+   | Regex              | (Optional) Type a regular expression in the field to filter or capture specific parts of the names returned by your data source query. To see examples, refer to [Filter variables with a regular expression](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/advanced-variables/#filter-variables-with-regex). |
    | Apply regex to     | Select **Variable value** or **Display text** to choose where the regular expression pattern is applied. The default is **Variable value**.                                                                                                                                                                                                |
    | Sort               | Select the sort order for values to display in the drop-down list. The default option, **Disabled**, means that the order of options returned by your data source query is used.                                                                                                                                                           |
 
@@ -360,7 +369,7 @@ Query expressions can contain references to other variables and in effect create
 
 11. Enter an optional description of your changes and click **Save**.
 
-12. Click **Exit edit**.
+12. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Query type
 
@@ -382,7 +391,7 @@ If you need more room in a single input field query editor, then hover your curs
 
 Use a *custom* variable for a value that doesn't change, such as a number or a string.
 
-For example, if you have server names or region names that never change, then you might want to create them as custom variables rather than query variables. Because they don't change, you might use them in [chained variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/advanced-variables/#chained-variables) rather than other query variables. That would reduce the number of queries Grafana must send when you update chained variables.
+For example, if you have server names or region names that never change, then you might want to create them as custom variables rather than query variables. Because they don't change, you might use them in [chained variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/advanced-variables/#chained-variables) rather than other query variables. That would reduce the number of queries Grafana must send when you update chained variables.
 
 1. [Enter general options](#enter-general-options-for-any-variable).
 
@@ -390,7 +399,7 @@ For example, if you have server names or region names that never change, then yo
 
 3. Configure one of the following options:
    - **CSV** - Enter a flat list of values for the variable in a comma-separated list. You can include numbers, strings, or key/value pairs separated by a space and a colon. For example, `key1 : value1,key2 : value2`.
-   - **JSON** - Provide a JSON array of objects where each object can have any number of properties that you can reference. For more information refer, to [Configure multi-property variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/advanced-variables/#multi-property-variables).
+   - **JSON** - Provide a JSON array of objects where each object can have any number of properties that you can reference. For more information refer, to [Configure multi-property variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/advanced-variables/#multi-property-variables).
 
 4. Click **Preview** to test the variable.
 
@@ -407,7 +416,7 @@ For example, if you have server names or region names that never change, then yo
 
 9. Enter an optional description of your changes and click **Save**.
 
-10. Click **Exit edit**.
+10. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Add a textbox variable {#add-a-text-box-variable}
 
@@ -425,7 +434,7 @@ For more information about cardinality, refer to [What are cardinality spikes an
 
 4. Enter an optional description of your changes and click **Save**.
 
-5. Click **Exit edit**.
+5. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Add a constant variable
 
@@ -439,13 +448,13 @@ Constant variables are useful when you have complex values that you need to incl
 
 2. Under **Constant options**, enter the variable value in the **Value** field.
 
-   You can enter letters, numbers, and symbols. You can even use wildcards if you use [raw format](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/variable-syntax/#raw).
+   You can enter letters, numbers, and symbols. You can even use wildcards if you use [raw format](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/variable-syntax/#raw).
 
 3. Click **Save** in the top-right corner.
 
 4. Enter an optional description of your changes and click **Save**.
 
-5. Click **Exit edit**.
+5. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Add a data source variable
 
@@ -466,7 +475,7 @@ Constant variables are useful when you have complex values that you need to incl
 
 5. Enter an optional description of your changes and click **Save**.
 
-6. Click **Exit edit**.
+6. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Add an interval variable
 
@@ -489,7 +498,7 @@ You can use an interval variable as a parameter to group by time (for InfluxDB),
 
 4. Enter an optional description of your changes and click **Save**.
 
-5. Click **Exit edit**.
+5. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Interval variable examples
 
@@ -528,7 +537,7 @@ groupByNode(summarize(movingAverage(apps.$app.$server.counters.requests.count, 5
 
 4. Enter an optional description of your changes and click **Save**.
 
-5. Click **Exit edit**.
+5. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Switch variable examples
 
@@ -598,7 +607,7 @@ Automatic escaping and formatting can cause problems and it can be tricky to gra
 If you don't want Grafana to do this automatic regular expression escaping and formatting, then you must do one of the following:
 
 - Turn off the **Multi-value** or **Include All option** options.
-- Use the [raw variable format](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/variable-syntax/#raw).
+- Use the [raw variable format](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/variable-syntax/#raw).
 
 ### Include All option
 
@@ -625,20 +634,20 @@ In order to have custom regular expression, globs, or Lucene syntax in the **Cus
 
 1. Complete the variable configuration. For more detailed configuration information, click the one of the following links to complete the steps for adding your selected variable type:
 
-- [Query](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/add-template-variables/#add-a-query-variable)
-- [Custom](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/add-template-variables/#add-a-custom-variable)
-- [Textbox](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/add-template-variables/#add-a-text-box-variable)
-- [Constant](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/add-template-variables/#add-a-constant-variable)
-- [Data source](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/add-template-variables/#add-a-data-source-variable)
-- [Interval](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/add-template-variables/#add-an-interval-variable)
-- [Switch](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/add-template-variables/#add-a-switch-variable)
+- [Query](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/add-template-variables/#add-a-query-variable)
+- [Custom](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/add-template-variables/#add-a-custom-variable)
+- [Textbox](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/add-template-variables/#add-a-text-box-variable)
+- [Constant](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/add-template-variables/#add-a-constant-variable)
+- [Data source](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/add-template-variables/#add-a-data-source-variable)
+- [Interval](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/add-template-variables/#add-an-interval-variable)
+- [Switch](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/add-template-variables/#add-a-switch-variable)
 
 1. Click **Save**.
 2. (Optional) Enter a description of the changes you've made.
 3. Click **Save**.
-4. Click **Exit edit**.
+4. Select **Viewing** in the dashboard mode drop-down list.
 
-For more detailed information on variables, refer to the full [Variables documentation](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/add-template-variables/).
+For more detailed information on variables, refer to the full [Variables documentation](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/add-template-variables/).
 
 ## Add annotation queries
 
@@ -662,7 +671,7 @@ You can annotate visualizations in three ways:
 
 In the first two cases, you're creating new annotations, while in the last you're querying existing annotations from data sources. The built-in annotation query also supports this.
 
-This page explains the first and third options; for information about using the HTTP API, refer to [Annotations API](https://grafana.com/docs/grafana/v13.3/developers/http_api/annotations/).
+This page explains the first and third options; for information about using the HTTP API, refer to [Annotations API](https://grafana.com/docs/grafana/v13.4/developers/http_api/annotations/).
 
 Annotations are supported for the following visualization types:
 
@@ -730,7 +739,7 @@ To add an annotation query to a dashboard, follow these steps:
 
 1. Navigate to the dashboard you want to update.
 
-2. Click **Edit**.
+2. Select **Editing** in the dashboard mode drop-down list.
 
 3. Click the **Add new element** icon (blue plus sign).
 
@@ -760,12 +769,12 @@ To add an annotation query to a dashboard, follow these steps:
 
 1. To add a query, do one of the following:
 
-   - Click **Open query editor** to open the **Annotation Query** dialog box, select an option in the **Data source** drop-down list, and write or construct a query. The annotation query options are different for each data source. For information about annotations in a specific data source, refer to the specific [data source](https://grafana.com/docs/grafana/v13.3/datasources/) topic. Proceed to the next step.
-   - Click **Use saved query** to open the **Saved queries** drawer. Choose a [saved query](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/query-transform-data/#saved-queries) to reuse, click **Select query**, and proceed to step 13.
+   - Click **Open query editor** to open the **Annotation Query** dialog box, select an option in the **Data source** drop-down list, and write or construct a query. The annotation query options are different for each data source. For information about annotations in a specific data source, refer to the specific [data source](https://grafana.com/docs/grafana/v13.4/datasources/) topic. Proceed to the next step.
+   - Click **Use saved query** to open the **Saved queries** drawer. Choose a [saved query](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/query-transform-data/#saved-queries) to reuse, click **Select query**, and proceed to step 13.
 
    > **Note**
    >
-   > [Saved queries](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/query-transform-data/#saved-queries) is only available on Grafana Enterprise and Grafana Cloud.
+   > [Saved queries](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/query-transform-data/#saved-queries) is only available on Grafana Enterprise and Grafana Cloud.
 
 2. (Optional) Click **Test annotation query** to ensure that the query is working properly.
 
@@ -777,7 +786,16 @@ To add an annotation query to a dashboard, follow these steps:
 
 6. Click **Save**.
 
-7. Click **Exit edit**.
+7. Select **Viewing** in the dashboard mode drop-down list.
+
+### Add annotation queries to rows and tabs
+
+If your dashboard groups panels into rows or tabs, you can add an annotation query to a row or tab instead of to the whole dashboard.
+The annotation query applies only to the panels in that grouping, and it can use the grouping's section-level variables.
+The annotation toggle is displayed at the top of the row or tab, after the section-level variables.
+
+To add an annotation query to a row or tab, select the row or tab before you add the query.
+For full directions, refer to [Section-level annotations](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-groupings/#section-level-annotations).
 
 ### Saved queries
 
@@ -791,9 +809,9 @@ It also helps you avoid having several users build the same queries for the same
 
 Saved queries are supported in:
 
-- [Dashboards](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/create-dashboard/#create-a-dashboard)
-- [Explore](https://grafana.com/docs/grafana/v13.3/visualizations/explore/query-editor/)
-- [Annotations](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/annotate-visualizations/#add-new-annotation-queries)
+- [Dashboards](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/create-dashboard/#create-a-dashboard)
+- [Explore](https://grafana.com/docs/grafana/v13.4/visualizations/explore/query-editor/)
+- [Annotations](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/annotate-visualizations/#add-annotation-queries)
 
 Learn more about saved queries:
 
@@ -833,7 +851,7 @@ You can apply all the same search, filter, and sort options in the **Starred que
 >
 > When you select a query with a Loki, Mimir, Tempo, or Pyroscope data source, the **Saved queries** dialog box displays a **Drilldown** button.
 > Click the button to open the associated Drilldown app, while maintaining the context of the query.
-> Learn more about these apps in the [Drilldown documentation](https://grafana.com/docs/grafana/v13.3/visualizations/simplified-exploration/).
+> Learn more about these apps in the [Drilldown documentation](https://grafana.com/docs/grafana/v13.4/visualizations/simplified-exploration/).
 
 #### Roles, permissions, and RBAC
 
@@ -867,7 +885,7 @@ However, the substitutions only apply to the query when it's reused, and the ori
 #### Manage saved queries as code
 
 You can manage saved queries as code with the Grafana Terraform provider, which lets you version-control your query library and keep it consistent across instances.
-For more information, refer to [Manage saved queries using Terraform](https://grafana.com/docs/grafana/v13.3/as-code/terraform/manage-saved-queries/).
+For more information, refer to [Manage saved queries using Terraform](https://grafana.com/docs/grafana/v13.4/as-code/terraform/grafana-resources/manage-saved-queries/).
 
 #### Known limitations
 
@@ -884,7 +902,7 @@ To add annotations directly to the dashboard, this query must be enabled.
 
 To confirm if the built-in query is enabled, take the following steps:
 
-1. Click **Edit** in the top-right corner of the dashboard.
+1. Select **Editing** in the dashboard mode drop-down list.
 
 2. Click the **Dashboard options** icon in the toolbar.
 
@@ -902,7 +920,7 @@ To confirm if the built-in query is enabled, take the following steps:
 
 8. Enter an optional description of your changes and click **Save**.
 
-9. Click **Exit edit**.
+9. Select **Viewing** in the dashboard mode drop-down list.
 
 When you copy a dashboard using the **Save As** feature it gets a new dashboard id, so annotations created on the source dashboard is no longer be visible on the copy. You can still show them if you add a new **Annotation Query** and filter by tags. However, this only works if the annotations on the source dashboard had tags to filter by.
 
@@ -940,18 +958,18 @@ Toggle the **Advanced** switch and use [Cron syntax](https://en.wikipedia.org/wi
 
 ![Time region query with cron syntax](https://grafana.com/media/docs/grafana/dashboards/screenshot-annotations-cron-option-v11.6.png)
 
-For more detailed information about annotations, refer to the full [Annotations documentation](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/annotate-visualizations/).
+For more detailed information about annotations, refer to the full [Annotations documentation](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/annotate-visualizations/).
 
 ## Add links
 
-For more detailed information on dashboard links, refer to the full [Dashboard links documentation](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/manage-dashboard-links/).
+For more detailed information on dashboard links, refer to the full [Dashboard links documentation](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/manage-dashboard-links/).
 
 ### Add links to dashboards
 
 To add a link to another dashboard at the top of your current dashboard, follow these steps:
 
 1. Navigate to the dashboard you want to update.
-2. Click **Edit**.
+2. Select **Editing** in the dashboard mode drop-down list.
 3. Click the **Add new element** icon (blue plus sign).
 4. Click **Link**.
 
@@ -970,7 +988,7 @@ The next step is to figure out which link type is right for your workflow. Even 
 - If the link relates to most if not all of the panels in the dashboard, use [dashboard links](#dashboard-links).
 - If you want to drill down into specific panels, use [panel links](#panel-links).
 - If you want to link to an external site, you can use either a dashboard link or a panel link.
-- If you want to drill down into a specific series, or even a single measurement, use [data links](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-data-links/).
+- If you want to drill down into a specific series, or even a single measurement, use [data links](https://grafana.com/docs/grafana/v13.4/panels-visualizations/configure-data-links/).
 
 ## Controlling time range using the URL
 
@@ -982,7 +1000,7 @@ To control the time range of a panel or dashboard, you can provide query paramet
 
 ## Dashboard links
 
-When you create a dashboard link, you can include the time range and current template variables to directly jump to the same context in another dashboard. This way, you don’t have to worry whether the person you send the link to is looking at the right data. For other types of links, refer to [Data link variables](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-data-links/#data-link-variables).
+When you create a dashboard link, you can include the time range and current template variables to directly jump to the same context in another dashboard. This way, you don’t have to worry whether the person you send the link to is looking at the right data. For other types of links, refer to [Data link variables](https://grafana.com/docs/grafana/v13.4/panels-visualizations/configure-data-links/#data-link-variables).
 
 Dashboard links can also be used as shortcuts to external systems, such as submitting [a GitHub issue with the current dashboard name](https://github.com/grafana/grafana/issues/new?title=Dashboard%3A%20HTTP%20Requests).
 
@@ -997,7 +1015,7 @@ After you've added a dashboard link, it appears in the upper right corner of you
 
 To add a link to another dashboard at the top of your current dashboard, follow these steps:
 
-1. In the dashboard you want to link, click **Edit**.
+1. In the dashboard you want to link, select **Editing** in the dashboard mode drop-down list.
 2. In the toolbar, click the **Dashboard options** icon.
 3. In the sidebar, click **View all settings**.
 4. Go to the **Links** tab and then click **Add dashboard link**. If the dashboard already has links, click **New link**.
@@ -1011,7 +1029,7 @@ The default link type is **Dashboards**.
 2. Set link options:
    - **Show as dropdown** – If you are linking to lots of dashboards, then you probably want to select this option and add an optional title to the dropdown. Otherwise, Grafana displays the dashboard links side by side across the top of your dashboard.
    - **Include current time range** – Select this option to include the dashboard time range in the link. When the user clicks the link, the linked dashboard opens with the indicated time range already set. **Example:** <https://play.grafana.org/d/000000010/annotations?orgId=1&from=now-3h&to=now>
-   - **Include current template variable values** – Select this option to include template variables currently used as query parameters in the link. When the user clicks the link, any matching templates in the linked dashboard are set to the values from the link. For more information, see [Dashboard URL variables](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/create-dashboard-url-variables/).
+   - **Include current template variable values** – Select this option to include template variables currently used as query parameters in the link. When the user clicks the link, any matching templates in the linked dashboard are set to the values from the link. For more information, see [Dashboard URL variables](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/create-dashboard-url-variables/).
    - **Open link in new tab** – Select this option if you want the dashboard link to open in a new tab or window.
    - **Show in controls menu** – Select this option to display the link in the dashboard controls menu instead of at the top of the dashboard. The dashboard controls menu appears as a button in the dashboard toolbar.
 
@@ -1021,12 +1039,14 @@ The default link type is **Dashboards**.
 
 5. Click **Save**.
 
-6. Click **Back** and **Exit edit**.
+6. Click **Back**.
+
+7. Select **Viewing** in the dashboard mode drop-down list.
 
 > **Tip**
 >
 > To add links without leaving the dashboard, click the **Add new element** icon in the dashboard toolbar, and select **Link**.
-> For more information, refer to the [Dashboard controls documentation](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls/).
+> For more information, refer to the [Dashboard controls documentation](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls/).
 
 ### Add a URL link to a dashboard
 
@@ -1036,7 +1056,7 @@ You can even control the time range to ensure the user is zoomed in on the right
 
 To add a URL link to your dashboard, follow these steps:
 
-1. In the dashboard you want to link, click **Edit**.
+1. In the dashboard you want to link, select **Editing** in the dashboard mode drop-down list.
 
 2. In the toolbar, click the **Dashboard options** icon.
 
@@ -1064,13 +1084,15 @@ To add a URL link to your dashboard, follow these steps:
 
 11. Enter an optional description of your changes and click **Save**.
 
-12. Click **Back** and then **Exit edit**.
+12. Click **Back**.
+
+13. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Update a dashboard link
 
 To edit, duplicate, or delete dashboard link, follow these steps:
 
-1. In the dashboard you want to link, click **Edit**.
+1. In the dashboard you want to link, select **Editing** in the dashboard mode drop-down list.
 
 2. In the toolbar, click the **Dashboard options** icon.
 
@@ -1087,7 +1109,9 @@ To edit, duplicate, or delete dashboard link, follow these steps:
 
 7. Enter an optional description of your changes and click **Save**.
 
-8. Click **Back** and then **Exit edit**.
+8. Click **Back**.
+
+9. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Panel links
 
@@ -1099,9 +1123,9 @@ Click the icon next to the panel title to see available panel links.
 
 ### Add a panel link
 
-1. Hover over any part of the panel to which you want to add the link to display the actions menu on the top right corner.
+1. Hover over any part of the panel to which you want to add the link to display the actions tooltip.
 
-2. Click the menu and select **Edit**.
+2. Click the **Edit visualization** icon.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -1125,13 +1149,15 @@ Click the icon next to the panel title to see available panel links.
 
 10. Enter an optional description of your changes and click **Save**.
 
-11. Click **Back** and then **Exit edit**.
+11. Click **Back**.
+
+12. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Update a panel link
 
-1. Hover over any part of the panel to display the actions menu on the top right corner.
+1. Hover over any part of the panel to display the actions tooltip.
 
-2. Click the menu and select **Edit**.
+2. Click the **Edit visualization** icon.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -1149,13 +1175,15 @@ Click the icon next to the panel title to see available panel links.
 
 9. Enter an optional description of your changes and click **Save**.
 
-10. Click **Back** and then **Exit edit**.
+10. Click **Back**.
+
+11. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Delete a panel link
 
-1. Hover over any part of the panel to display the actions menu on the top right corner.
+1. Hover over any part of the panel to display the actions tooltip.
 
-2. Click the menu and select **Edit**.
+2. Click the **Edit visualization** icon.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -1169,15 +1197,17 @@ Click the icon next to the panel title to see available panel links.
 
 7. Enter an optional description of your changes and click **Save**.
 
-8. Click **Back** and then **Exit edit**.
+8. Click **Back**.
 
-9. Click **Save**.
+9. Select **Viewing** in the dashboard mode drop-down list.
 
-10. (Optional) Enter a description of the changes you've made.
+10. Click **Save**.
 
-11. Click **Save**.
+11. (Optional) Enter a description of the changes you've made.
 
-12. Click **Exit edit**.
+12. Click **Save**.
+
+13. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Add a URL link to a dashboard
 
@@ -1188,7 +1218,7 @@ You can even control the time range to ensure the user is zoomed in on the right
 To add a URL link to your dashboard, follow these steps:
 
 1. Navigate to the dashboard you want to update.
-2. Click **Edit**.
+2. Select **Editing** in the dashboard mode drop-down list.
 3. Click the **Add new element** icon (blue plus sign).
 4. Click **Link**.
 
@@ -1207,7 +1237,7 @@ The next step is to figure out which link type is right for your workflow. Even 
 - If the link relates to most if not all of the panels in the dashboard, use [dashboard links](#dashboard-links).
 - If you want to drill down into specific panels, use [panel links](#panel-links).
 - If you want to link to an external site, you can use either a dashboard link or a panel link.
-- If you want to drill down into a specific series, or even a single measurement, use [data links](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-data-links/).
+- If you want to drill down into a specific series, or even a single measurement, use [data links](https://grafana.com/docs/grafana/v13.4/panels-visualizations/configure-data-links/).
 
 ## Controlling time range using the URL
 
@@ -1219,7 +1249,7 @@ To control the time range of a panel or dashboard, you can provide query paramet
 
 ## Dashboard links
 
-When you create a dashboard link, you can include the time range and current template variables to directly jump to the same context in another dashboard. This way, you don’t have to worry whether the person you send the link to is looking at the right data. For other types of links, refer to [Data link variables](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-data-links/#data-link-variables).
+When you create a dashboard link, you can include the time range and current template variables to directly jump to the same context in another dashboard. This way, you don’t have to worry whether the person you send the link to is looking at the right data. For other types of links, refer to [Data link variables](https://grafana.com/docs/grafana/v13.4/panels-visualizations/configure-data-links/#data-link-variables).
 
 Dashboard links can also be used as shortcuts to external systems, such as submitting [a GitHub issue with the current dashboard name](https://github.com/grafana/grafana/issues/new?title=Dashboard%3A%20HTTP%20Requests).
 
@@ -1234,7 +1264,7 @@ After you've added a dashboard link, it appears in the upper right corner of you
 
 To add a link to another dashboard at the top of your current dashboard, follow these steps:
 
-1. In the dashboard you want to link, click **Edit**.
+1. In the dashboard you want to link, select **Editing** in the dashboard mode drop-down list.
 2. In the toolbar, click the **Dashboard options** icon.
 3. In the sidebar, click **View all settings**.
 4. Go to the **Links** tab and then click **Add dashboard link**. If the dashboard already has links, click **New link**.
@@ -1248,7 +1278,7 @@ The default link type is **Dashboards**.
 2. Set link options:
    - **Show as dropdown** – If you are linking to lots of dashboards, then you probably want to select this option and add an optional title to the dropdown. Otherwise, Grafana displays the dashboard links side by side across the top of your dashboard.
    - **Include current time range** – Select this option to include the dashboard time range in the link. When the user clicks the link, the linked dashboard opens with the indicated time range already set. **Example:** <https://play.grafana.org/d/000000010/annotations?orgId=1&from=now-3h&to=now>
-   - **Include current template variable values** – Select this option to include template variables currently used as query parameters in the link. When the user clicks the link, any matching templates in the linked dashboard are set to the values from the link. For more information, see [Dashboard URL variables](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/create-dashboard-url-variables/).
+   - **Include current template variable values** – Select this option to include template variables currently used as query parameters in the link. When the user clicks the link, any matching templates in the linked dashboard are set to the values from the link. For more information, see [Dashboard URL variables](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/create-dashboard-url-variables/).
    - **Open link in new tab** – Select this option if you want the dashboard link to open in a new tab or window.
    - **Show in controls menu** – Select this option to display the link in the dashboard controls menu instead of at the top of the dashboard. The dashboard controls menu appears as a button in the dashboard toolbar.
 
@@ -1258,12 +1288,14 @@ The default link type is **Dashboards**.
 
 5. Click **Save**.
 
-6. Click **Back** and **Exit edit**.
+6. Click **Back**.
+
+7. Select **Viewing** in the dashboard mode drop-down list.
 
 > **Tip**
 >
 > To add links without leaving the dashboard, click the **Add new element** icon in the dashboard toolbar, and select **Link**.
-> For more information, refer to the [Dashboard controls documentation](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls/).
+> For more information, refer to the [Dashboard controls documentation](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls/).
 
 ### Add a URL link to a dashboard
 
@@ -1273,7 +1305,7 @@ You can even control the time range to ensure the user is zoomed in on the right
 
 To add a URL link to your dashboard, follow these steps:
 
-1. In the dashboard you want to link, click **Edit**.
+1. In the dashboard you want to link, select **Editing** in the dashboard mode drop-down list.
 
 2. In the toolbar, click the **Dashboard options** icon.
 
@@ -1301,13 +1333,15 @@ To add a URL link to your dashboard, follow these steps:
 
 11. Enter an optional description of your changes and click **Save**.
 
-12. Click **Back** and then **Exit edit**.
+12. Click **Back**.
+
+13. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Update a dashboard link
 
 To edit, duplicate, or delete dashboard link, follow these steps:
 
-1. In the dashboard you want to link, click **Edit**.
+1. In the dashboard you want to link, select **Editing** in the dashboard mode drop-down list.
 
 2. In the toolbar, click the **Dashboard options** icon.
 
@@ -1324,7 +1358,9 @@ To edit, duplicate, or delete dashboard link, follow these steps:
 
 7. Enter an optional description of your changes and click **Save**.
 
-8. Click **Back** and then **Exit edit**.
+8. Click **Back**.
+
+9. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Panel links
 
@@ -1336,9 +1372,9 @@ Click the icon next to the panel title to see available panel links.
 
 ### Add a panel link
 
-1. Hover over any part of the panel to which you want to add the link to display the actions menu on the top right corner.
+1. Hover over any part of the panel to which you want to add the link to display the actions tooltip.
 
-2. Click the menu and select **Edit**.
+2. Click the **Edit visualization** icon.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -1362,13 +1398,15 @@ Click the icon next to the panel title to see available panel links.
 
 10. Enter an optional description of your changes and click **Save**.
 
-11. Click **Back** and then **Exit edit**.
+11. Click **Back**.
+
+12. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Update a panel link
 
-1. Hover over any part of the panel to display the actions menu on the top right corner.
+1. Hover over any part of the panel to display the actions tooltip.
 
-2. Click the menu and select **Edit**.
+2. Click the **Edit visualization** icon.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -1386,13 +1424,15 @@ Click the icon next to the panel title to see available panel links.
 
 9. Enter an optional description of your changes and click **Save**.
 
-10. Click **Back** and then **Exit edit**.
+10. Click **Back**.
+
+11. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Delete a panel link
 
-1. Hover over any part of the panel to display the actions menu on the top right corner.
+1. Hover over any part of the panel to display the actions tooltip.
 
-2. Click the menu and select **Edit**.
+2. Click the **Edit visualization** icon.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -1406,20 +1446,25 @@ Click the icon next to the panel title to see available panel links.
 
 7. Enter an optional description of your changes and click **Save**.
 
-8. Click **Back** and then **Exit edit**.
+8. Click **Back**.
 
-9. Click **Save**.
+9. Select **Viewing** in the dashboard mode drop-down list.
 
-10. (Optional) Enter a description of the changes you've made.
+10. Click **Save**.
 
-11. Click **Save**.
+11. (Optional) Enter a description of the changes you've made.
 
-12. Click **Exit edit**.
+12. Click **Save**.
+
+13. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Manage dashboard controls
 
 After you add dashboard controls, you can manage them from the dashboard options.
-In this view, the sidebar includes collapsible sections for filters, variables, annotations, and links, including hidden controls that aren't otherwise visible on the dashboard:
+You can also hover your cursor over a control on the dashboard to display the actions tooltip, and then click the settings icon, for example **Variable settings**, to open that control in the sidebar.
+The tooltip also appears when keyboard focus moves onto the control.
+
+In the dashboard options view, the sidebar includes collapsible sections for filters, variables, annotations, and links, including hidden controls that aren't otherwise visible on the dashboard:
 
 ![Dashboard controls in the Dashboard options sidebar view](https://grafana.com/media/docs/grafana/dashboards/screenshot-dashboard-controls-mgmt-v13.1.png)
 
@@ -1447,4 +1492,4 @@ To manage dashboard controls, follow these steps:
 
 7. Click **Save**.
 
-8. Click **Exit edit**.
+8. Select **Viewing** in the dashboard mode drop-down list.

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [public-endpoints/models/kling-v2-6-motion-control.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/public-endpoints/models/kling-v2-6-motion-control.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/kling-v2-6-motion-control.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/public-endpoints/models/kling-v2-6-motion-control.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/kling-v2-6-motion-control
 
 # Kling v2.6 Motion Control

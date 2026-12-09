@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/build-dashboards/manage-dashboard-links/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/build-dashboards/manage-dashboard-links/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/build-dashboards/manage-dashboard-links/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/build-dashboards/manage-dashboard-links/index.md)
 
 # Manage dashboard links
 
@@ -15,7 +15,7 @@ The next step is to figure out which link type is right for your workflow. Even 
 - If the link relates to most if not all of the panels in the dashboard, use [dashboard links](#dashboard-links).
 - If you want to drill down into specific panels, use [panel links](#panel-links).
 - If you want to link to an external site, you can use either a dashboard link or a panel link.
-- If you want to drill down into a specific series, or even a single measurement, use [data links](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-data-links/).
+- If you want to drill down into a specific series, or even a single measurement, use [data links](https://grafana.com/docs/grafana/v13.4/panels-visualizations/configure-data-links/).
 
 ## Controlling time range using the URL
 
@@ -27,7 +27,7 @@ To control the time range of a panel or dashboard, you can provide query paramet
 
 ## Dashboard links
 
-When you create a dashboard link, you can include the time range and current template variables to directly jump to the same context in another dashboard. This way, you don’t have to worry whether the person you send the link to is looking at the right data. For other types of links, refer to [Data link variables](https://grafana.com/docs/grafana/v13.3/panels-visualizations/configure-data-links/#data-link-variables).
+When you create a dashboard link, you can include the time range and current template variables to directly jump to the same context in another dashboard. This way, you don’t have to worry whether the person you send the link to is looking at the right data. For other types of links, refer to [Data link variables](https://grafana.com/docs/grafana/v13.4/panels-visualizations/configure-data-links/#data-link-variables).
 
 Dashboard links can also be used as shortcuts to external systems, such as submitting [a GitHub issue with the current dashboard name](https://github.com/grafana/grafana/issues/new?title=Dashboard%3A%20HTTP%20Requests).
 
@@ -42,7 +42,7 @@ After you've added a dashboard link, it appears in the upper right corner of you
 
 To add a link to another dashboard at the top of your current dashboard, follow these steps:
 
-1. In the dashboard you want to link, click **Edit**.
+1. In the dashboard you want to link, select **Editing** in the dashboard mode drop-down list.
 2. In the toolbar, click the **Dashboard options** icon.
 3. In the sidebar, click **View all settings**.
 4. Go to the **Links** tab and then click **Add dashboard link**. If the dashboard already has links, click **New link**.
@@ -56,7 +56,7 @@ The default link type is **Dashboards**.
 2. Set link options:
    - **Show as dropdown** – If you are linking to lots of dashboards, then you probably want to select this option and add an optional title to the dropdown. Otherwise, Grafana displays the dashboard links side by side across the top of your dashboard.
    - **Include current time range** – Select this option to include the dashboard time range in the link. When the user clicks the link, the linked dashboard opens with the indicated time range already set. **Example:** <https://play.grafana.org/d/000000010/annotations?orgId=1&from=now-3h&to=now>
-   - **Include current template variable values** – Select this option to include template variables currently used as query parameters in the link. When the user clicks the link, any matching templates in the linked dashboard are set to the values from the link. For more information, see [Dashboard URL variables](https://grafana.com/docs/grafana/v13.3/dashboards/build-dashboards/create-dashboard-url-variables/).
+   - **Include current template variable values** – Select this option to include template variables currently used as query parameters in the link. When the user clicks the link, any matching templates in the linked dashboard are set to the values from the link. For more information, see [Dashboard URL variables](https://grafana.com/docs/grafana/v13.4/dashboards/build-dashboards/create-dashboard-url-variables/).
    - **Open link in new tab** – Select this option if you want the dashboard link to open in a new tab or window.
    - **Show in controls menu** – Select this option to display the link in the dashboard controls menu instead of at the top of the dashboard. The dashboard controls menu appears as a button in the dashboard toolbar.
 
@@ -66,12 +66,14 @@ The default link type is **Dashboards**.
 
 5. Click **Save**.
 
-6. Click **Back** and **Exit edit**.
+6. Click **Back**.
+
+7. Select **Viewing** in the dashboard mode drop-down list.
 
 > **Tip**
 >
 > To add links without leaving the dashboard, click the **Add new element** icon in the dashboard toolbar, and select **Link**.
-> For more information, refer to the [Dashboard controls documentation](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls/).
+> For more information, refer to the [Dashboard controls documentation](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls/).
 
 ### Add a URL link to a dashboard
 
@@ -81,7 +83,7 @@ You can even control the time range to ensure the user is zoomed in on the right
 
 To add a URL link to your dashboard, follow these steps:
 
-1. In the dashboard you want to link, click **Edit**.
+1. In the dashboard you want to link, select **Editing** in the dashboard mode drop-down list.
 
 2. In the toolbar, click the **Dashboard options** icon.
 
@@ -109,13 +111,15 @@ To add a URL link to your dashboard, follow these steps:
 
 11. Enter an optional description of your changes and click **Save**.
 
-12. Click **Back** and then **Exit edit**.
+12. Click **Back**.
+
+13. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Update a dashboard link
 
 To edit, duplicate, or delete dashboard link, follow these steps:
 
-1. In the dashboard you want to link, click **Edit**.
+1. In the dashboard you want to link, select **Editing** in the dashboard mode drop-down list.
 
 2. In the toolbar, click the **Dashboard options** icon.
 
@@ -132,7 +136,9 @@ To edit, duplicate, or delete dashboard link, follow these steps:
 
 7. Enter an optional description of your changes and click **Save**.
 
-8. Click **Back** and then **Exit edit**.
+8. Click **Back**.
+
+9. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Panel links
 
@@ -144,9 +150,9 @@ Click the icon next to the panel title to see available panel links.
 
 ### Add a panel link
 
-1. Hover over any part of the panel to which you want to add the link to display the actions menu on the top right corner.
+1. Hover over any part of the panel to which you want to add the link to display the actions tooltip.
 
-2. Click the menu and select **Edit**.
+2. Click the **Edit visualization** icon.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -170,13 +176,15 @@ Click the icon next to the panel title to see available panel links.
 
 10. Enter an optional description of your changes and click **Save**.
 
-11. Click **Back** and then **Exit edit**.
+11. Click **Back**.
+
+12. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Update a panel link
 
-1. Hover over any part of the panel to display the actions menu on the top right corner.
+1. Hover over any part of the panel to display the actions tooltip.
 
-2. Click the menu and select **Edit**.
+2. Click the **Edit visualization** icon.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -194,13 +202,15 @@ Click the icon next to the panel title to see available panel links.
 
 9. Enter an optional description of your changes and click **Save**.
 
-10. Click **Back** and then **Exit edit**.
+10. Click **Back**.
+
+11. Select **Viewing** in the dashboard mode drop-down list.
 
 ### Delete a panel link
 
-1. Hover over any part of the panel to display the actions menu on the top right corner.
+1. Hover over any part of the panel to display the actions tooltip.
 
-2. Click the menu and select **Edit**.
+2. Click the **Edit visualization** icon.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -214,4 +224,6 @@ Click the icon next to the panel title to see available panel links.
 
 7. Enter an optional description of your changes and click **Save**.
 
-8. Click **Back** and then **Exit edit**.
+8. Click **Back**.
+
+9. Select **Viewing** in the dashboard mode drop-down list.

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/cloud-api/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/cloud-api/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/cloud-api/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/cloud-api/_index.md)
 
 # Grafana Cloud API
 
@@ -8,7 +8,7 @@ Below is the list of approved, static endpoints and calls for general use. Any o
 
 > **Note**
 >
-> If you need to manage or access resources from your Grafana instance—such as dashboards, alerts, data sources, users, and more—refer to the [HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/) instead.
+> If you need to manage or access resources from your Grafana instance—such as dashboards, alerts, data sources, users, and more—refer to the [HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/) instead.
 
 ## Authentication
 
@@ -64,13 +64,13 @@ POST https://www.grafana.com/api/v1/accesspolicies
 
 #### Request body
 
-\| Name          | Type         | Description                                                                                                                                                                                  | Required |
+\| Name | Type | Description | Required |
 \| ------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | --- | --- |
-\| `name`        | String       | Name of the access policy. It must be 1-255 characters long. Characters can only include lowercase letters from the English alphabet (a-z), numbers (0-9), hyphens (-) and underscores (\_). | Yes      |
-\| `displayName` | String       | Display name of the access policy, visible in the UI. Set to `name` if not provided. It must be 1-255 characters long.                                                                       | No       |     | No  |
-\| `scopes`      | List\[String] | List of [**scopes**](https://grafana.com/docs/grafana-cloud/account-management/authentication-and-permissions/access-policies/#scopes).                                                      | Yes      |
-\| `realms`      | List\[Realm]  | List of [**realms**](https://grafana.com/docs/grafana-cloud/account-management/authentication-and-permissions/access-policies/#realms).                                                      | Yes      |
-\| `conditions`  | Conditions   | A set of criteria that is used to restrict access of the access policy and tokens.                                                                                                           | No       |
+\| `name` | String | Name of the access policy. It must be 1-255 characters long. Characters can only include lowercase letters from the English alphabet (a-z), numbers (0-9), hyphens (-) and underscores (\_). | Yes |
+\| `displayName` | String | Display name of the access policy, visible in the UI. Set to `name` if not provided. It must be 1-255 characters long. | No | | No |
+\| `scopes` | List\[String] | List of [**scopes**](https://grafana.com/docs/grafana-cloud/account-management/authentication-and-permissions/access-policies/#scopes). | Yes |
+\| `realms` | List\[Realm] | List of [**realms**](https://grafana.com/docs/grafana-cloud/account-management/authentication-and-permissions/access-policies/#realms). | Yes |
+\| `conditions` | Conditions | A set of criteria that is used to restrict access of the access policy and tokens. | No |
 
 **Realm**
 
@@ -314,13 +314,13 @@ POST https://www.grafana.com/api/v1/accesspolicies/{accessPolicyId}
 
 The request body specifies the revised access policy.
 
-\| Name          | Type         | Description                                                                                                                                                        | Required |
+\| Name | Type | Description | Required |
 \| ------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | --- | --- |
-\| `displayName` | String       | Display name of the access policy, visible in the UI. It must be 1-255 characters long.                                                                            | No       |     | No  |
-\| `scopes`      | List\[String] | List of [**scopes**](https://grafana.com/docs/grafana-cloud/account-management/authentication-and-permissions/access-policies/#scopes).                            | Yes      |
-\| `realms`      | List\[Realm]  | List of [**realms**](https://grafana.com/docs/grafana-cloud/account-management/authentication-and-permissions/access-policies/#realms).                            | Yes      |
-\| `conditions`  | Conditions   | A set of criteria that is used to restrict access of the access policy and tokens. Providing an empty object `{}` results in the complete removal of `conditions`. | No       |
-\| `status`      | String       | The status of the access policy. Must be `active` or `inactive`.                                                                                                   | No       |
+\| `displayName` | String | Display name of the access policy, visible in the UI. It must be 1-255 characters long. | No | | No |
+\| `scopes` | List\[String] | List of [**scopes**](https://grafana.com/docs/grafana-cloud/account-management/authentication-and-permissions/access-policies/#scopes). | Yes |
+\| `realms` | List\[Realm] | List of [**realms**](https://grafana.com/docs/grafana-cloud/account-management/authentication-and-permissions/access-policies/#realms). | Yes |
+\| `conditions` | Conditions | A set of criteria that is used to restrict access of the access policy and tokens. Providing an empty object `{}` results in the complete removal of `conditions`. | No |
+\| `status` | String | The status of the access policy. Must be `active` or `inactive`. | No |
 
 **Realm**
 

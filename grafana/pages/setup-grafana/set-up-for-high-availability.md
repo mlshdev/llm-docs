@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/setup-grafana/set-up-for-high-availability.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/setup-grafana/set-up-for-high-availability.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/setup-grafana/set-up-for-high-availability.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/setup-grafana/set-up-for-high-availability.md)
 
 # Set up Grafana for high availability
 
@@ -24,29 +24,36 @@ Before you complete the following tasks, configure a MySQL or Postgres database 
 
 ## Configure multiple Grafana servers to use the same database
 
-Once you have a Postgres or MySQL database available, you can configure your multiple Grafana instances to use a shared backend database. Grafana has default and custom configuration files, and you can update the database settings by updating your custom configuration file as described in the [\[database\]](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#database). Once configured to use a shared database, your multiple Grafana instances will persist all long-term data in that database.
+Once you have a Postgres or MySQL database available, you can configure your multiple Grafana instances to use a shared backend database. Grafana has default and custom configuration files, and you can update the database settings by updating your custom configuration file as described in the [\[database\]](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#database). Once configured to use a shared database, your multiple Grafana instances will persist all long-term data in that database.
 
 ## Grafana Enterprise only: License your Grafana servers
 
 If you're using Grafana Enterprise:
 
 1. Get a license token in the name of your cluster's shared hostname.
-2. Edit the [`root_url`](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#root_url) setting in each node's `grafana.ini` configuration file to reflect the cluster's shared hostname.
-3. Install the license key as normal. For more information on installing your license key, refer to [Add your license to a Grafana instance](https://grafana.com/docs/grafana/v13.3/administration/enterprise-licensing/#step-2-add-your-license-to-a-grafana-instance).
+2. Edit the [`root_url`](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#root_url) setting in each node's `grafana.ini` configuration file to reflect the cluster's shared hostname.
+3. Install the license key as normal. For more information on installing your license key, refer to [Add your license to a Grafana instance](https://grafana.com/docs/grafana/v13.4/administration/enterprise-licensing/#step-2-add-your-license-to-a-grafana-instance).
 
 ## Alerting high availability
 
 Grafana Alerting provides a high availability mode. It preserves the semantics of legacy dashboard alerting by executing all alerts on every server and by sending notifications only once per alert. Load distribution between servers is not supported at this time.
 
-For further information and instructions on setting up alerting high availability, refer to [Enable alerting high availability](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-high-availability/).
+For further information and instructions on setting up alerting high availability, refer to [Enable alerting high availability](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-high-availability/).
 
 **Legacy dashboard alerts**
 
 Legacy Grafana Alerting supports a limited form of high availability. In this model, alert notifications are deduplicated when running multiple servers. This means all alerts are executed on every server, but alert notifications are only sent once per alert. Grafana does not support load distribution between servers.
 
+## Unified storage watches
+
+By default, each Grafana server polls the shared database to learn about the changes that the other servers write.
+On large clusters, this polling adds significant load to the database.
+In Grafana 13.4 and later, you can turn on an embedded NATS message bus so that the servers notify each other of their writes instead.
+For more information, refer to [Set up NATS for high availability](https://grafana.com/docs/grafana/v13.4/setup-grafana/set-up-nats-for-high-availability/).
+
 ## Grafana Live
 
-Grafana Live works with limitations in highly available setup. For details, refer to the [Configure Grafana Live HA setup](https://grafana.com/docs/grafana/v13.3/setup-grafana/set-up-grafana-live/#configure-grafana-live-ha-setup).
+Grafana Live works with limitations in highly available setup. For details, refer to the [Configure Grafana Live HA setup](https://grafana.com/docs/grafana/v13.4/setup-grafana/set-up-grafana-live/#configure-grafana-live-ha-setup).
 
 ## User sessions
 

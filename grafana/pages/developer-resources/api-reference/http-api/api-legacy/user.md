@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/api-legacy/user.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/api-legacy/user.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/api-legacy/user.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/api-legacy/user.md)
 
 # User API
 
@@ -8,25 +8,25 @@
 >
 > **This change doesn't disrupt or break your current setup**. Legacy APIs are not being disabled and remain fully accessible and operative, but `/api` routes will no longer be updated.
 >
-> To learn more refer to the [new API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> To learn more refer to the [new API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 The User API is a special, instance-wide endpoint that lists users across every organization on all its Grafana instances.
 
-**This API does not work in Grafana Cloud**.
+**The instance-wide endpoints don't work in Grafana Cloud**. The [Get teams for user](#get-teams-for-user) endpoint supports current-organization reads with `org.users:read` permission.
 
 ## Permissions
 
-To use these API endpoints you must have the Grafana server administrator permissions.
+To use the instance-wide API endpoints you must have the Grafana server administrator permissions.
 
-In Grafana OSS, the default `admin` user has permissions to use these API endpoints. If you're running Grafana Enterprise, for some endpoints you'll need to have specific permissions. Refer to [Role-based access control permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/custom-role-actions-scopes/) for more information.
+In Grafana OSS, the default `admin` user has permissions to use these API endpoints. If you're running Grafana Enterprise, for some endpoints you'll need to have specific permissions. Refer to [Role-based access control permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/custom-role-actions-scopes/) for more information.
 
-Because Grafana Cloud stacks are multi-tenant, **no Grafana Cloud account is allowed to call these endpoints**. That level of access is reserved only for Grafana platform operators. If you're a Grafana Cloud user, refer to the [Organization HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/http_api/api-legacy/org/) instead.
+Because Grafana Cloud stacks are multi-tenant, **no Grafana Cloud account is allowed to call the instance-wide endpoints**. That level of access is reserved only for Grafana platform operators. If you're a Grafana Cloud user, refer to the [Organization HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/org/) or [Get teams for user](#get-teams-for-user) for current-organization team memberships.
 
 ## Authentication
 
-**You need basic authentication to use this API**, you can't authenticate with service account tokens. Service accounts are limited to an organization and an organization role, and can't be granted [Grafana server administrator permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#grafana-server-administrators).
+**You need basic authentication to use the instance-wide endpoints**, you can't authenticate with service account tokens. Service accounts are limited to an organization and an organization role, and can't be granted [Grafana server administrator permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#grafana-server-administrators).
 
-Alternatively, you can use the [Organization HTTP API](https://grafana.com/docs/grafana/v13.3/developers/http_api/org/#current-organization-api) with service account tokens to manage users in a specific organization
+Alternatively, you can use the [Organization HTTP API](https://grafana.com/docs/grafana/v13.4/developers/http_api/org/#current-organization-api) with service account tokens to manage users in a specific organization
 
 ## Search users
 
@@ -330,14 +330,20 @@ Content-Type: application/json
 
 `GET /api/users/:id/teams`
 
+Returns the user's team memberships in your current organization. The `:id` parameter accepts a user ID or UID.
+
 **Required permissions**
 
 See note in the [introduction](#user-api) for an explanation.
 
-| Action     | Scope           |
-| ---------- | --------------- |
-| users:read | global.users:\* |
-| teams:read | teams:\*        |
+You need either `org.users:read` in your current organization or `users:read` scoped to the target user.
+Results are filtered by your `teams:read` permissions.
+
+| Action         | Scope                                    |
+| -------------- | ---------------------------------------- |
+| org.users:read | No scope; alternative to users:read      |
+| users:read     | global.users:\* or global.users:id:\<id> |
+| teams:read     | teams:\* or teams:id:\<id>               |
 
 **Example Request**:
 
@@ -348,7 +354,7 @@ Content-Type: application/json
 Authorization: Basic YWRtaW46YWRtaW4=
 ```
 
-Requires basic authentication and that the authenticated user is a Grafana Admin.
+The example uses basic authentication. Organization readers can also use an authenticated session or a service account token with the required permissions.
 
 **Example Response**:
 

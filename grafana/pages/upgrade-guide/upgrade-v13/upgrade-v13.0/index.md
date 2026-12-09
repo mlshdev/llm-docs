@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/upgrade-guide/upgrade-v13/upgrade-v13.0/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/upgrade-guide/upgrade-v13/upgrade-v13.0/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/upgrade-guide/upgrade-v13/upgrade-v13.0/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/upgrade-guide/upgrade-v13/upgrade-v13.0/index.md)
 
 # Upgrade to Grafana v13.0
 
@@ -9,9 +9,9 @@ In addition to common tasks you should complete for all versions of Grafana, the
 
 > **Note**
 >
-> There might be breaking changes in some releases. We outline all these changes in the [What's New](https://grafana.com/docs/grafana/v13.3/whatsnew/) document.
+> There might be breaking changes in some releases. We outline all these changes in the [What's New](https://grafana.com/docs/grafana/v13.4/whatsnew/) document.
 
-For versions of Grafana prior to v9.2, we published additional information in the [Release Notes](https://grafana.com/docs/grafana/v13.3/release-notes/).
+For versions of Grafana prior to v9.2, we published additional information in the [Release Notes](https://grafana.com/docs/grafana/v13.4/release-notes/).
 
 When available, we list all changes with links to pull requests or issues in the [Changelog](https://github.com/grafana/grafana/blob/main/CHANGELOG.md).
 
@@ -32,7 +32,7 @@ The Grafana configuration files are located in the following directories:
 - Default configuration: `$WORKING_DIR/defaults.ini` (Don't change this file)
 - Custom configuration: `$WORKING_DIR/custom.ini`
 
-For more information on where to find configuration files, refer to [Configuration file location](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#configuration-file-location).
+For more information on where to find configuration files, refer to [Configuration file location](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#configuration-file-location).
 
 > **Note**
 >
@@ -92,7 +92,7 @@ restore:
 
 ## Upgrade Grafana
 
-The following sections provide instructions for how to upgrade Grafana based on your installation method. For more information on where to find configuration files, refer to [Configuration file location](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#configuration-file-location).
+The following sections provide instructions for how to upgrade Grafana based on your installation method. For more information on where to find configuration files, refer to [Configuration file location](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#configuration-file-location).
 
 ### Debian
 
@@ -150,7 +150,7 @@ To upgrade Grafana installed using RPM or YUM complete the following steps:
    This enables you to upgrade Grafana without the risk of losing your configuration changes.
 
 2. Perform one of the following steps based on your installation.
-   - If you [downloaded an RPM package](https://grafana.com/grafana/download) to install Grafana, then complete the steps documented in [Install Grafana on Red Hat, RHEL, or Fedora](https://grafana.com/docs/grafana/v13.3/setup-grafana/installation/redhat-rhel-fedora/) or [Install Grafana on SUSE or openSUSE](https://grafana.com/docs/grafana/v13.3//setup-grafana/installation/suse-opensuse/) to upgrade Grafana.
+   - If you [downloaded an RPM package](https://grafana.com/grafana/download) to install Grafana, then complete the steps documented in [Install Grafana on Red Hat, RHEL, or Fedora](https://grafana.com/docs/grafana/v13.4/setup-grafana/installation/redhat-rhel-fedora/) or [Install Grafana on SUSE or openSUSE](https://grafana.com/docs/grafana/v13.4//setup-grafana/installation/suse-opensuse/) to upgrade Grafana.
 
    - If you used the Grafana YUM repository, run the following command:
 
@@ -168,7 +168,7 @@ To upgrade Grafana installed using RPM or YUM complete the following steps:
 
 To upgrade Grafana running in a Docker container, complete the following steps:
 
-1. Use Grafana [environment variables](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#override-configuration-with-environment-variables) to save your custom configurations; this is the recommended method. Alternatively, you can view your configuration files manually by accessing the deployed container.
+1. Use Grafana [environment variables](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#override-configuration-with-environment-variables) to save your custom configurations; this is the recommended method. Alternatively, you can view your configuration files manually by accessing the deployed container.
 
    This enables you to upgrade Grafana without the risk of losing your configuration changes.
 
@@ -260,11 +260,11 @@ Finally you can continue your upgrade to Grafana 13.
 
 ### Legacy `/api` endpoints are now deprecated
 
-Grafana is migrating existing APIs to the new `/apis` model, a Kubernetes-style API layer which follows a standardized API structure alongside consistent API versioning. Refer to the [New API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis) documentation for more details.
+Grafana is migrating existing APIs to the new `/apis` model, a Kubernetes-style API layer which follows a standardized API structure alongside consistent API versioning. Refer to the [New API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis) documentation for more details.
 
 **Legacy APIs are not being disabled for the moment**. Removal of legacy APIs is planned for a future major release, and any breaking changes will be announced well in advance to avoid disruptions.
 
-For more information and migration guidance, refer to [Migrate to the new APIs](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis-migration).
+For more information and migration guidance, refer to [Migrate to the new APIs](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis-migration).
 
 ### Deprecated data source APIs disabled
 
@@ -293,7 +293,7 @@ After upgrading, the plugin no longer works for rendering screenshots or schedul
 #### Migration
 
 Deploy the image renderer as a separate service alongside Grafana.
-For setup instructions, refer to [Set up image rendering](https://grafana.com/docs/grafana/v13.3/setup-grafana/image-rendering/#set-up-image-rendering).
+For setup instructions, refer to [Set up image rendering](https://grafana.com/docs/grafana/v13.4/setup-grafana/image-rendering/#set-up-image-rendering).
 
 ### Image Renderer default authentication changed to JWTs
 
@@ -303,7 +303,7 @@ The Image Renderer previously authenticated with Grafana using opaque tokens sto
 
 After upgrading to Grafana v13.0, if you use the Image Renderer, you must set a `[rendering]renderer_token` in your Grafana configuration file to a value that isn't empty or the default value (`-`), and configure the Image Renderer with the same token value. Restart your Grafana instance for the changes to take effect.
 
-For more information, refer to the [Image Renderer security configuration documentation](https://grafana.com/docs/grafana/v13.3/setup-grafana/image-rendering/#security).
+For more information, refer to the [Image Renderer security configuration documentation](https://grafana.com/docs/grafana/v13.4/setup-grafana/image-rendering/#security).
 
 #### Reverting to the previous behavior
 
@@ -418,4 +418,4 @@ You manage custom RBAC roles through Terraform, the API, or provisioning, and th
 
 If a role is stuck because Grafana refuses to update or delete it, the role may contain a deprecated permission that must be removed before Terraform or API updates can succeed. Contact Grafana support for assistance.
 
-For detailed examples and troubleshooting, refer to [RBAC behavior changes with Grafana 13](https://grafana.com/docs/grafana/v13.3/whatsnew/whats-new-in-v13/whats-new-in-v13-0/#rbac-behavior-changes-with-grafana-13).
+For detailed examples and troubleshooting, refer to [RBAC behavior changes with Grafana 13](https://grafana.com/docs/grafana/v13.4/whatsnew/whats-new-in-v13/whats-new-in-v13-0/#rbac-behavior-changes-with-grafana-13).

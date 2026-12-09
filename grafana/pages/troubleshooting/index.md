@@ -1,24 +1,24 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/troubleshooting/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/troubleshooting/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/troubleshooting/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/troubleshooting/_index.md)
 
 # Troubleshooting
 
 This page lists some tools and advice to help troubleshoot common Grafana issues.
 
-- [Generate diagnostic bundle](https://grafana.com/docs/grafana/v13.3/troubleshooting/generate-diagnostic-bundle/): Generate a data source diagnostic bundle and send it to Grafana Labs Support for troubleshooting.
-- [HAR captures](https://grafana.com/docs/grafana/v13.3/troubleshooting/har-captures/): Generate a HAR capture to send to Grafana Labs support for troubleshooting.
-- [Send panel to Grafana Support](https://grafana.com/docs/grafana/v13.3/troubleshooting/send-panel-to-grafana-support/): Send a panel to Grafana Labs support for troubleshooting.
+- [Generate diagnostic bundle](https://grafana.com/docs/grafana/v13.4/troubleshooting/generate-diagnostic-bundle/): Generate a data source diagnostic bundle and send it to Grafana Labs Support for troubleshooting.
+- [HAR captures](https://grafana.com/docs/grafana/v13.4/troubleshooting/har-captures/): Generate a HAR capture to send to Grafana Labs support for troubleshooting.
+- [Send panel to Grafana Support](https://grafana.com/docs/grafana/v13.4/troubleshooting/send-panel-to-grafana-support/): Send a panel to Grafana Labs support for troubleshooting.
 
 ## Troubleshoot transformations
 
 The order of transformations matters. If the final data output from multiple transformations looks wrong, try changing the transformation order. Each transformation transforms data returned by the previous transformation, not the original raw data.
 
-For more information, refer to [Debug a transformation](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/query-transform-data/transform-data/#debug-a-transformation).
+For more information, refer to [Debug a transformation](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/query-transform-data/transform-data/#debug-a-transformation).
 
 ## Troubleshoot with logs
 
 If you encounter an error or problem, then you can check the Grafana server log. Usually located at `/var/log/grafana/grafana.log` on Unix systems or in `<grafana_install_dir>/data/log` on other platforms and manual installations.
 
-You can enable more logging by changing log level in the Grafana configuration file. For more information, refer to [the `gcx` Grafana CLI](https://grafana.com/docs/grafana/latest/as-code/observability-as-code/grafana-cli/gcx/) and the [log section in Configuration](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#log).
+You can enable more logging by changing log level in the Grafana configuration file. For more information, refer to [the `gcx` Grafana CLI](https://grafana.com/docs/grafana/latest/as-code/observability-as-code/grafana-cli/gcx/) and the [log section in Configuration](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#log).
 
 ## Text is missing when rendering server-side images (RPM-based Linux)
 
@@ -34,7 +34,7 @@ sudo yum install urw-fonts
 
 ## Troubleshoot backend performance
 
-If you're experiencing backend performance problems, such as high memory or CPU usage, please refer to [Configure profiling and tracing to troubleshoot Grafana](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/configure-tracing/).
+If you're experiencing backend performance problems, such as high memory or CPU usage, please refer to [Configure profiling and tracing to troubleshoot Grafana](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/configure-tracing/).
 
 ## More help
 

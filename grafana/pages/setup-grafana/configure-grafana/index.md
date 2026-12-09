@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/setup-grafana/configure-grafana/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/setup-grafana/configure-grafana/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/setup-grafana/configure-grafana/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/setup-grafana/configure-grafana/_index.md)
 
 # Configure Grafana
 
@@ -8,18 +8,18 @@ Grafana has default and custom configuration files.
 
 You can customize your Grafana instance by modifying the custom configuration file or by using environment variables.
 
-- To see the list of settings for a Grafana instance, refer to [View server settings](https://grafana.com/docs/grafana/v13.3/administration/stats-and-license#view-server-settings).
+- To see the list of settings for a Grafana instance, refer to [View server settings](https://grafana.com/docs/grafana/v13.4/administration/stats-and-license#view-server-settings).
 - After you add custom options, [uncomment](#remove-comments-in-the-ini-files) the relevant sections of the configuration file and restart Grafana for your changes to take effect.
 
 > **Note**
 >
-> For basic configuration provisioning refer to [Provision Grafana](https://grafana.com/docs/grafana/v13.3/administration/provisioning).
+> For basic configuration provisioning refer to [Provision Grafana](https://grafana.com/docs/grafana/v13.4/administration/provisioning).
 
 ## Authentication settings stored in the database take precedence
 
-Grafana stores SAML, OAuth, and LDAP settings in its database when you configure them through the [SSO Settings API](https://grafana.com/docs/grafana/v13.3/developers/http_api/sso-settings/), the SAML or OAuth UI, Terraform, or [settings updates at runtime](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/settings-updates-at-runtime/). Stored values override this file, and nothing in the UI or the file says so, which most often surprises people during credential rotation.
+Grafana stores SAML, OAuth, and LDAP settings in its database when you configure them through the [SSO Settings API](https://grafana.com/docs/grafana/v13.4/developers/http_api/sso-settings/), the SAML or OAuth UI, Terraform, or [settings updates at runtime](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/settings-updates-at-runtime/). Stored values override this file, and nothing in the UI or the file says so, which most often surprises people during credential rotation.
 
-If a change to this file appears to have no effect, refer to [Check for stored settings](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/settings-updates-at-runtime/#check-for-stored-settings).
+If a change to this file appears to have no effect, refer to [Check for stored settings](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/settings-updates-at-runtime/#check-for-stored-settings).
 
 ## Configuration file location
 
@@ -36,7 +36,7 @@ This path is specified in the Grafana init.d script using `--config` option.
 
 ### Docker
 
-Refer to [Configure a Grafana Docker image](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-docker/) for information about environmental variables, persistent storage, and building custom Docker images.
+Refer to [Configure a Grafana Docker image](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-docker/) for information about environmental variables, persistent storage, and building custom Docker images.
 
 ### Windows
 
@@ -149,7 +149,7 @@ The `vault` provider lets manage your secrets with [Hashicorp Vault](https://www
 >
 > The `vault` provider is only available in Grafana Enterprise.
 >
-> For more information, refer to [Integrate Grafana with Hashicorp Vault](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-security/configure-database-encryption/integrate-with-hashicorp-vault).
+> For more information, refer to [Integrate Grafana with Hashicorp Vault](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-security/configure-database-encryption/integrate-with-hashicorp-vault).
 
 ## Configuration options
 
@@ -202,7 +202,7 @@ Override log path using the command line argument `cfg:default.paths.logs`:
 
 #### `plugins`
 
-Directory where Grafana automatically scans and looks for plugins. For information about manually or automatically installing plugins, refer to [Install Grafana plugins](https://grafana.com/docs/grafana/v13.3/administration/plugin-management/#install-grafana-plugins).
+Directory where Grafana automatically scans and looks for plugins. For information about manually or automatically installing plugins, refer to [Install Grafana plugins](https://grafana.com/docs/grafana/v13.4/administration/plugin-management/#install-grafana-plugins).
 
 **macOS:** By default, the Mac plugin location is: `/usr/local/var/lib/grafana/plugins`.
 
@@ -212,11 +212,11 @@ Directory where Grafana looks for the plugins that ship with the Grafana distrib
 
 The Debian and RPM packages install these plugins under `/var/lib/grafana/plugins-bundled` so that Grafana can update them, and the `grafana-server` systemd unit passes a matching `cfg:default.paths.bundled_plugins` argument. If you override this option, or you edit the systemd unit, keep the two values in step. When they disagree, Grafana finds no bundled plugins and the data sources they provide stop working.
 
-Grafana downloads any missing bundled plugin from `grafana.com` on startup, so a mismatch is easy to miss on a host with internet access. On an air-gapped host, this directory decides whether the bundled data sources work at all. For information about installing plugins yourself, refer to [Install Grafana plugins](https://grafana.com/docs/grafana/v13.3/administration/plugin-management/#install-grafana-plugins).
+Grafana downloads any missing bundled plugin from `grafana.com` on startup, so a mismatch is easy to miss on a host with internet access. On an air-gapped host, this directory decides whether the bundled data sources work at all. For information about installing plugins yourself, refer to [Install Grafana plugins](https://grafana.com/docs/grafana/v13.4/administration/plugin-management/#install-grafana-plugins).
 
 #### `provisioning`
 
-Directory that contains [provisioning](https://grafana.com/docs/grafana/v13.3/administration/provisioning/) configuration files that Grafana applies on startup.
+Directory that contains [provisioning](https://grafana.com/docs/grafana/v13.4/administration/provisioning/) configuration files that Grafana applies on startup.
 Dashboards are reloaded when the JSON files change.
 
 <hr />
@@ -489,9 +489,165 @@ Set to `true` to add metrics and tracing for database queries. The default value
 
 <hr />
 
+### `[unified_storage]`
+
+Controls unified resource storage in Grafana.
+
+#### `key_path_reconciliation_enabled`
+
+Enables a background job that fills missing `key_path` values in `resource_history` rows written by older Grafana instances during a rolling upgrade. The default value is `true`.
+
+This setting applies only when you enable the SQL KV storage backend with `[unified_storage] enable_sqlkv_backend = true`. It has no effect on file or remote storage backends.
+
+The job starts after startup migrations complete, with one instance reconciling at a time. It processes up to 100 rows per batch, with a one-second pause between batches. After it finds no missing paths, it waits one hour before checking again. If it encounters an error or another instance is reconciling, it retries after one minute.
+
+Search checks for affected indexes every five minutes. As with imports, clock skew or concurrent index builds can leave search stale until another rebuild.
+
+You can optionally set this value to `false` after all Grafana instances that write to the database have been upgraded and a subsequent pass logs `Key path reconciliation succeeded; no missing key paths remain`. Keep the job enabled until the upgrade finishes, even if an earlier pass reports success.
+
+<hr />
+
+### `[nats]`
+
+Configures the NATS message bus that Grafana instances use to notify each other of unified storage changes, so that watches don't poll the database.
+The bus is available in Grafana 13.4 and later, and it's off by default.
+In a high availability cluster on MySQL or PostgreSQL, `enabled = true` and an open `cluster_port` between the instances are enough to cluster.
+For a guide to setting it up in a high availability cluster, refer to [Set up NATS for high availability](https://grafana.com/docs/grafana/v13.4/setup-grafana/set-up-nats-for-high-availability/).
+
+#### `enabled`
+
+Set to `true` to turn on the NATS message bus.
+Grafana then publishes a notification for each unified storage write and, unless you set `notifier = false`, serves unified storage watches from the bus.
+The default value is `false`.
+
+#### `mode`
+
+Either `embedded` or `external`.
+In `embedded` mode, each Grafana instance runs a NATS server inside the Grafana process, and the instances of a cluster connect to each other.
+In `external` mode, Grafana connects to the NATS servers in `client_urls`.
+The default value is `embedded`.
+
+#### `client_urls`
+
+Comma-separated list of NATS server URLs to connect to, for example `tls://nats-1.example.internal:4222,tls://nats-2.example.internal:4222`.
+Required in `external` mode.
+
+#### `listen_address`
+
+The address that the embedded server binds `cluster_port` to.
+Grafana only opens `cluster_port` when instances can find each other through a MySQL or PostgreSQL database, or when you set `listen_address`.
+If empty, Grafana binds `0.0.0.0`, so that instances on other hosts can connect.
+To secure the connections between instances, refer to [Encrypt traffic between instances](https://grafana.com/docs/grafana/v13.4/setup-grafana/set-up-nats-for-high-availability/#encrypt-traffic-between-instances).
+The default value is empty.
+
+#### `cluster_port`
+
+The port that embedded servers use to connect to each other.
+A single instance on SQLite doesn't open it.
+Allow inbound TCP traffic on this port from the other Grafana instances.
+The default value is `6222`.
+
+#### `advertise_address`
+
+The host name or IP address that other instances dial to reach this instance's `cluster_port`, without a port.
+If empty and `listen_address` is a specific address, Grafana advertises `listen_address`.
+If empty and the cluster port listens on a wildcard address such as `0.0.0.0`, Grafana advertises the first IPv4 address of a network interface that's up and isn't a loopback interface, and logs it at startup.
+Set it when that picks the wrong network, for example on hosts with several network interfaces, behind network address translation, or for IPv6.
+
+#### `cluster_tls_cert_path`
+
+Path to the PEM-encoded certificate that this instance presents to its peers on `cluster_port`.
+Setting `cluster_tls_cert_path`, `cluster_tls_key_path`, and `cluster_tls_ca_path` turns on mutual TLS between embedded servers.
+Set all three together, on every instance.
+
+The certificate must allow both server and client authentication, and its subject alternative names must match the host that the instance advertises.
+Grafana checks the files every 15 seconds and loads changed certificates without a restart.
+
+#### `cluster_tls_key_path`
+
+Path to the PEM-encoded private key for `cluster_tls_cert_path`.
+The key must not be protected by a passphrase.
+
+#### `cluster_tls_ca_path`
+
+Path to the PEM-encoded CA certificates that verify the certificates of peers.
+The file can contain several CA certificates, for example while you rotate the CA.
+
+#### `notifier`
+
+Controls whether unified storage watches use the bus instead of polling the database.
+If empty, it follows `enabled`.
+Set it to `false` to publish notifications but keep polling, for example during a staged rollout.
+Refer to [Turn on NATS in a running cluster](https://grafana.com/docs/grafana/v13.4/setup-grafana/set-up-nats-for-high-availability/#turn-on-nats-in-a-running-cluster).
+
+#### `notifier_watch_max_age`
+
+The maximum duration of a watch served from the bus, after which Grafana ends it so that its client lists again.
+Only applies when `enabled` and `notifier` are both `true`.
+A value of `0` turns off expiry.
+If empty, it's `1h` while `notifier` is on, and `0` otherwise.
+Refer to [What changes when you turn on NATS](https://grafana.com/docs/grafana/v13.4/setup-grafana/set-up-nats-for-high-availability/#what-changes-when-you-turn-on-nats).
+
+#### `tls_enabled`
+
+Set to `true` to use TLS for the connection to the NATS servers in `external` mode.
+The `tls_*` settings don't apply in `embedded` mode, where Grafana connects inside the process.
+To encrypt traffic between embedded servers, use the `cluster_tls_*` settings.
+The default value is `false`.
+
+#### `tls_ca_cert_path`
+
+Path to the CA certificate that verifies the external NATS servers.
+
+#### `tls_cert_path`
+
+Path to the client certificate, if the external NATS servers require client certificates.
+
+#### `tls_key_path`
+
+Path to the private key for `tls_cert_path`.
+
+#### `tls_server_name`
+
+The server name to verify in the certificates of the external NATS servers, if it differs from the host in `client_urls`.
+
+#### `tls_insecure_skip_verify`
+
+Set to `true` to skip the verification of the external NATS servers' certificates.
+Only use it for testing.
+The default value is `false`.
+
+#### `auth_mode`
+
+How Grafana authenticates to external NATS servers.
+One of `none`, `token`, or `credentials`.
+With `token`, Grafana presents `token`.
+With `credentials`, Grafana presents a NATS credentials file.
+The default value is `none`.
+
+#### `token`
+
+The token that Grafana presents when `auth_mode = token`.
+
+#### `credentials_file`
+
+Path to the NATS credentials file (`.creds`) that Grafana presents when `auth_mode = credentials`.
+
+#### `publisher_credentials_file`
+
+Path to a credentials file for publishing only, if publishing and subscribing use different identities.
+If empty, Grafana uses `credentials_file`.
+
+#### `subscriber_credentials_file`
+
+Path to a credentials file for subscribing only, if publishing and subscribing use different identities.
+If empty, Grafana uses `credentials_file`.
+
+<hr />
+
 ### `[remote_cache]`
 
-Caches authentication tokens and other temporary authentication-related data in the configured database, Redis, or Memcached. This setting doesn't configure [Query Caching in Grafana Enterprise](https://grafana.com/docs/grafana/v13.3/administration/data-source-management/#query-and-resource-caching).
+Caches authentication tokens and other temporary authentication-related data in the configured database, Redis, or Memcached. This setting doesn't configure [Query Caching in Grafana Enterprise](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/#query-and-resource-caching).
 
 > **Note**
 >
@@ -585,6 +741,10 @@ Limits the amount of bytes that Grafana reads from responses of outgoing HTTP re
 #### `row_limit`
 
 Limits the number of rows that Grafana processes from SQL data sources. Default is `1000000`.
+
+#### `series_limit`
+
+Limits the number of series that Grafana processes from one Prometheus query. A query that returns more series fails with an error. Default is `0`, which means no limit.
 
 #### `user_agent`
 
@@ -902,7 +1062,7 @@ This also limits the refresh interval options in Explore.
 
 #### `default_home_dashboard_path`
 
-Path to a custom default home dashboard. If this value is empty, Grafana uses the unified homepage.
+Path to a custom default home dashboard. Grafana shows this dashboard to users who have no home dashboard preference at the user, team, or organization level, and to users who select **Grafana home** in that preference. If [`home_page`](#homepage) is also set, `home_page` takes precedence. If this value is empty, Grafana shows the Grafana home page.
 
 Grafana no longer ships a bundled `home.json`. Replacing `public/dashboards/home.json` on disk is not supported. If you previously customized home that way, set this option to the path of your JSON file.
 
@@ -912,7 +1072,7 @@ The file may contain either a classic dashboard JSON or a Kubernetes-format dash
 
 The `preload` value given to newly created dashboards. When `true`, a new dashboard starts with all panels loading as soon as it opens, instead of lazy loading them as they scroll into view. Default is `false`.
 
-The value is written into the dashboard when it is created, so authors can change it in dashboard settings afterwards and their choice wins.
+The value is written into the dashboard when it is created, so authors can change it in dashboard settings afterwards and their choice takes precedence.
 
 This setting only applies to dashboards created after you set it. Existing dashboards keep whatever `preload` value they already have, so turning it on never changes how they behave. It applies to dashboards created in the UI; dashboards created through the API or provisioning use the `preload` value in the payload.
 
@@ -936,6 +1096,12 @@ Increasing this value allows processing more dashboards in each cleanup cycle bu
 <hr />
 
 ### `[folder]`
+
+#### `pending_deletion_resource_enabled`
+
+Mounts the internal `PendingFolderDeletion` API at `folder.grafana.app/v1alpha1`. Default is `false`. This process-global setting requires a restart. It doesn't enable pending-deletion writers or recovery, and access remains restricted to authorized internal services.
+
+Pending entries use `<folder.metadata.name>-<folder.metadata.uid>` as their name: the exact folder API name followed by its Kubernetes incarnation UID, not its display title. Recording rejects names outside Grafana's supported character set (ASCII letters, digits, `-`, `_`, `:`, and `.`) and names longer than 253 bytes without altering them. `spec.folderName` and `spec.folderUID` retain the two original values separately.
 
 #### `deleted_resource_cleanup_interval`
 
@@ -976,7 +1142,7 @@ For SQL data sources (MySql, Postgres, MSSQL) you can override the default maxim
 Set to `false` to prohibit users from being able to sign up or create user accounts.
 Default is `false`.
 A Grafana Admin can still create users.
-For more information about creating a user, refer to [Add a user](https://grafana.com/docs/grafana/v13.3/administration/user-management/server-user-management/#add-a-user).
+For more information about creating a user, refer to [Add a user](https://grafana.com/docs/grafana/v13.4/administration/user-management/server-user-management/#add-a-user).
 
 #### `allow_org_create`
 
@@ -1034,7 +1200,7 @@ The default is `en-US`.
 
 #### `home_page`
 
-Path to a custom home page. Users are only redirected to this when no home dashboard UID is configured. It should match a frontend route and contain a leading slash.
+Path to a custom home page, for example `/a/my-app/home`. It must match a frontend route and start with a slash. Grafana redirects users here when they have no home dashboard preference at the user, team, or organization level, and when they select **Grafana home** in that preference. This option wins over [`default_home_dashboard_path`](#defaulthomedashboardpath). For the full order, refer to [How Grafana picks the home page](https://grafana.com/docs/grafana/v13.4/administration/organization-preferences/#how-grafana-picks-the-home-page).
 
 #### `External user management`
 
@@ -1046,7 +1212,7 @@ If you manage users externally you can replace the user invite button for organi
 >
 > This option is deprecated - assign your viewers as editors, if you are using RBAC assign the data sources explorer role to your users.
 
-Viewers can access and use [Explore](https://grafana.com/docs/grafana/v13.3/explore/) and perform temporary edits on panels in dashboards they have access to. They cannot save their changes. Default is `false`.
+Viewers can access and use [Explore](https://grafana.com/docs/grafana/v13.4/explore/) and perform temporary edits on panels in dashboards they have access to. They cannot save their changes. Default is `false`.
 
 #### `user_invite_max_lifetime_duration`
 
@@ -1078,13 +1244,13 @@ This is a comma-separated list of usernames. Users specified here are hidden in 
 
 The maximum number of days a new service account token can be valid for. When set, Grafana rejects new tokens that have no expiration date or that expire later than this limit. Existing tokens aren't affected. By default, there is no limit.
 
-For more information, refer to [Service account token expiration dates](https://grafana.com/docs/grafana/v13.3/administration/service-accounts/#service-account-token-expiration-dates).
+For more information, refer to [Service account token expiration dates](https://grafana.com/docs/grafana/v13.4/administration/service-accounts/#service-account-token-expiration-dates).
 
 <hr>
 
 ### `[auth]`
 
-Grafana provides many ways to authenticate users. Refer to the Grafana [Authentication overview](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/) and other authentication documentation for detailed instructions on how to set up and configure authentication.
+Grafana provides many ways to authenticate users. Refer to the Grafana [Authentication overview](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/) and other authentication documentation for detailed instructions on how to set up and configure authentication.
 
 #### `login_cookie_name`
 
@@ -1293,25 +1459,25 @@ Set to `true` to enable the use of managed service accounts for plugin authentic
 
 ### `[auth.anonymous]`
 
-Refer to [Anonymous authentication](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/grafana/#anonymous-authentication) for detailed instructions.
+Refer to [Anonymous authentication](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/grafana/#anonymous-authentication) for detailed instructions.
 
 <hr />
 
 ### `[auth.github]`
 
-Refer to [GitHub OAuth2 authentication](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/github/) for detailed instructions.
+Refer to [GitHub OAuth2 authentication](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/github/) for detailed instructions.
 
 <hr />
 
 ### `[auth.gitlab]`
 
-Refer to [GitLab OAuth 2.0 authentication](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/gitlab/) for detailed instructions.
+Refer to [GitLab OAuth 2.0 authentication](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/gitlab/) for detailed instructions.
 
 <hr />
 
 ### `[auth.google]`
 
-Refer to [Google OAuth2 authentication](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/google/) for detailed instructions.
+Refer to [Google OAuth2 authentication](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/google/) for detailed instructions.
 
 <hr />
 
@@ -1329,37 +1495,37 @@ Legacy key names, still in the configuration file so they work in environment va
 
 ### `[auth.azuread]`
 
-Refer to [Entra ID OAuth2 authentication](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/azuread/) for detailed instructions.
+Refer to [Entra ID OAuth2 authentication](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/azuread/) for detailed instructions.
 
 <hr />
 
 ### `[auth.okta]`
 
-Refer to [Okta OAuth2 authentication](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/okta/) for detailed instructions.
+Refer to [Okta OAuth2 authentication](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/okta/) for detailed instructions.
 
 <hr />
 
 ### `[auth.generic_oauth]`
 
-Refer to [Generic OAuth authentication](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/generic-oauth/) for detailed instructions.
+Refer to [Generic OAuth authentication](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/generic-oauth/) for detailed instructions.
 
 <hr />
 
 ### `[auth.basic]`
 
-Refer to [Basic authentication](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/#basic-authentication) for detailed instructions.
+Refer to [Basic authentication](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/#basic-authentication) for detailed instructions.
 
 <hr />
 
 ### `[auth.proxy]`
 
-Refer to [Auth proxy authentication](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/auth-proxy/) for detailed instructions.
+Refer to [Auth proxy authentication](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/auth-proxy/) for detailed instructions.
 
 <hr />
 
 ### `[auth.ldap]`
 
-Refer to [LDAP authentication](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/ldap/) for detailed instructions.
+Refer to [LDAP authentication](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/ldap/) for detailed instructions.
 
 ### `[aws]`
 
@@ -1522,7 +1688,7 @@ Disabled by default, needs to be explicitly enabled.
 
 ### `[auth.jwt]`
 
-Refer to [JWT authentication](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-access/configure-authentication/jwt/) for more information.
+Refer to [JWT authentication](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/configure-authentication/jwt/) for more information.
 
 <hr />
 
@@ -1624,7 +1790,7 @@ Options are `debug`, `info`, `warn`, `error`. `critical` is an alias for `error`
 Optional settings to set different levels for specific loggers.
 For example: `filters = sqlstore:debug`
 
-You can use multiple filters with a comma-seperated list:
+You can use multiple filters with a comma-separated list:
 For example: `filters = sqlstore:debug,plugins:info`
 
 The equivalent for a `docker-compose.yaml` looks like this:
@@ -1831,7 +1997,7 @@ Limit the number of query evaluation results per alert rule. If the condition qu
 
 ### `[unified_alerting]`
 
-For more information about the Grafana alerts, refer to [Grafana Alerting](https://grafana.com/docs/grafana/v13.3/alerting/).
+For more information about the Grafana alerts, refer to [Grafana Alerting](https://grafana.com/docs/grafana/v13.4/alerting/).
 
 #### `enabled`
 
@@ -1883,7 +2049,7 @@ or a list of comma-separated addresses if using Redis Cluster/Sentinel.
 
 > **Note**
 >
-> For more information on Redis, refer to [Enable alerting high availability using Redis](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-high-availability/#enable-alerting-high-availability-using-redis).
+> For more information on Redis, refer to [Enable alerting high availability using Redis](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-high-availability/#enable-alerting-high-availability-using-redis).
 
 #### `ha_redis_cluster_mode_enabled`
 
@@ -2012,7 +2178,7 @@ Enable single-node evaluation mode for alerting in high availability. When enabl
 
 Requires high availability clustering to be configured (either Memberlist or Redis).
 
-For more information, refer to [Single-node evaluation mode](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-high-availability/#single-node-evaluation-mode).
+For more information, refer to [Single-node evaluation mode](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-high-availability/#single-node-evaluation-mode).
 
 #### `ha_single_evaluation_alert_broadcast_queue_size`
 
@@ -2104,7 +2270,7 @@ The default value is `false`.
 
 ### `[unified_alerting.screenshots]`
 
-For more information about screenshots, refer to [Images in notifications](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/template-notifications/images-in-notifications/).
+For more information about screenshots, refer to [Images in notifications](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/template-notifications/images-in-notifications/).
 
 #### `capture`
 
@@ -2148,15 +2314,15 @@ For example: `disabled_labels=grafana_folder`
 
 ### `[unified_alerting.state_history]`
 
-This section configures where Grafana Alerting writes alert state history. Refer to [Configure alert state history](https://grafana.com/docs/grafana/v13.3/alerting/set-up/configure-alert-state-history/) for end-to-end setup and examples.
+This section configures where Grafana Alerting writes alert state history. Refer to [Configure alert state history](https://grafana.com/docs/grafana/v13.4/alerting/set-up/configure-alert-state-history/) for end-to-end setup and examples.
 
 #### `enabled `
 
-Enables recording alert state history. Default is `false`.
+Enables recording alert state history. Default is `true`.
 
 #### `backend `
 
-Select the backend used to store alert state history. Supported values: `loki`, `prometheus`, `multiple`.
+Select the backend used to store alert state history. Supported values: `loki`, `prometheus`, `annotations`, `multiple`.
 
 #### `loki_remote_url `
 
@@ -2186,11 +2352,11 @@ Used only when `backend = multiple`. Comma-separated list of secondary backends 
 
 ### `[unified_alerting.state_history.annotations]`
 
-This section controls retention of annotations automatically created while evaluating alert rules when alerting state history backend is configured to be annotations (see setting \[unified\_alerting.state\_history].backend)
+This section controls retention of annotations automatically created while evaluating alert rules when alerting state history backend is configured to be `annotations` (see setting \[unified\_alerting.state\_history].backend)
 
 #### `max_age`
 
-Configures for how long alert annotations are stored. Default is 0, which keeps them forever. This setting should be expressed as an duration. Ex 6h (hours), 10d (days), 2w (weeks), 1M (month).
+Configures for how long alert annotations are stored. Default is 0, which keeps them forever. This setting should be expressed as a duration. Ex 6h (hours), 10d (days), 2w (weeks), 1M (month).
 
 #### `max_annotations_to_keep`
 
@@ -2200,7 +2366,7 @@ Configures max number of alert annotations that Grafana stores. Default value is
 
 ### `[unified_alerting.prometheus_conversion]`
 
-This section applies only to rules imported as Grafana-managed rules. For more information about the import process, refer to [Import data source-managed rules to Grafana-managed rules](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/alerting-migration/).
+This section applies only to rules imported as Grafana-managed rules. For more information about the import process, refer to [Import data source-managed rules to Grafana-managed rules](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/alerting-migration/).
 
 #### `rule_query_offset`
 
@@ -2225,6 +2391,10 @@ Set the maximum size, in bytes (estimated from label names and values), of a sin
 #### `max_write_concurrency`
 
 Set the maximum number of requests of a split recording rule write that may be in flight at once. This setting has no effect unless `max_write_batch_size` is set. The default value of `0` uses the client default. The value must be between `0` and `32`.
+
+#### `max_tracked_series`
+
+Set the maximum number of series that Grafana remembers for stale markers across all recording rules. After the limit is reached, Grafana still evaluates and writes every series, but new series get no stale marker, and Grafana logs a warning. One million series take roughly 1.2 to 1.5 GiB of memory, which is an estimate. The limit is shared by all organizations and is first come, first served. Set it to `0` for no limit. The default value is `1000000`.
 
 <hr>
 
@@ -2266,7 +2436,7 @@ Configures max number of API annotations that Grafana keeps. Default value is 0,
 
 ### `[annotations.app_platform]`
 
-Configures the new annotations API, which is served at `/apis/annotation.grafana.app`. For more information, refer to the [Annotations HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/annotations/).
+Configures the new annotations API, which is served at `/apis/annotation.grafana.app`. For more information, refer to the [Annotations HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/annotations/).
 
 #### `enabled`
 
@@ -2283,7 +2453,7 @@ This setting doesn't delete stored annotations. To configure how long Grafana st
 
 ### `[explore]`
 
-For more information about this feature, refer to [Explore](https://grafana.com/docs/grafana/v13.3/explore/).
+For more information about this feature, refer to [Explore](https://grafana.com/docs/grafana/v13.4/explore/).
 
 #### `enabled`
 
@@ -2356,7 +2526,7 @@ A negative value such as `-1` disables expiry.
 
 ### `[metrics]`
 
-For detailed instructions, refer to [Internal Grafana metrics](https://grafana.com/docs/grafana/v13.3/setup-grafana/set-up-grafana-monitoring/).
+For detailed instructions, refer to [Internal Grafana metrics](https://grafana.com/docs/grafana/v13.4/setup-grafana/set-up-grafana-monitoring/).
 
 #### `enabled`
 
@@ -2428,7 +2598,12 @@ Set via environment variable: `GF_GRAFANA_COM_PROXY_TOKEN`.
 
 ### `[tracing.jaeger]`
 
-\[Deprecated - use `tracing.opentelemetry.jaeger` or `tracing.opentelemetry.otlp` instead]
+> **Warning**
+>
+> This section is deprecated and will be removed in Grafana 14.
+> Use [`[tracing.opentelemetry.otlp]`](#tracingopentelemetryotlp) to send traces instead.
+> Jaeger accepts OTLP natively, so set `address` to the OTLP gRPC port of your Jaeger collector, by default `4317`.
+> Set `sampler_type`, `sampler_param`, and `sampling_server_url` in [`[tracing.opentelemetry]`](#tracingopentelemetry), and use `custom_attributes` there in place of `always_included_tag`.
 
 Configure a Jaeger client in Grafana for distributed tracing.
 
@@ -2536,6 +2711,12 @@ Use a sampling server that supports the Jaeger remote sampling API, such as `jae
 
 ### `[tracing.opentelemetry.jaeger]`
 
+> **Warning**
+>
+> This section is deprecated and will be removed in Grafana 14.
+> Use [`[tracing.opentelemetry.otlp]`](#tracingopentelemetryotlp) instead.
+> Jaeger accepts OTLP natively, so set `address` to the OTLP gRPC port of your Jaeger collector, by default `4317`.
+
 Configure Grafana with a Jaeger client for distributed tracing.
 
 #### `address`
@@ -2545,6 +2726,10 @@ The `<HOST>:<PORT>` destination for reporting spans. For example, `localhost:142
 #### `propagation`
 
 The propagation specifies the text map propagation format. The values `jaeger` and `w3c` are supported. Add a comma (`,`) between values to specify multiple formats (for example, `"jaeger,w3c"`). The default value is `w3c`.
+
+> **Note**
+>
+> The `jaeger` value is deprecated and will be removed in Grafana 14. Use `w3c`.
 
 <hr>
 
@@ -2562,6 +2747,10 @@ The propagation specifies the text map propagation format.
 The values `jaeger` and `w3c` are supported.
 Add a comma (`,`) between values to specify multiple formats (for example, `"jaeger,w3c"`).
 The default value is `w3c`.
+
+> **Note**
+>
+> The `jaeger` value is deprecated and will be removed in Grafana 14. Use `w3c`.
 
 #### `insecure`
 
@@ -2841,7 +3030,7 @@ Grafana still authenticates its own requests to plugins.
 
 Enter a comma-separated list of plugin identifiers to identify plugins to load even if they are unsigned. Plugins with modified signatures are never loaded.
 
-We do *not* recommend using this option. For more information, refer to [Plugin signatures](https://grafana.com/docs/grafana/v13.3/administration/plugin-management/#plugin-signatures).
+We do *not* recommend using this option. For more information, refer to [Plugin signatures](https://grafana.com/docs/grafana/v13.4/administration/plugin-management/#plugin-signatures).
 
 #### `plugin_admin_enabled`
 
@@ -2849,7 +3038,7 @@ Available to Grafana administrators only, enables installing, uninstalling, and 
 Set to `true` by default.
 Setting it to `false` hides the controls.
 
-For more information, refer to [Plugin catalog](https://grafana.com/docs/grafana/v13.3/administration/plugin-management/#access-the-plugin-catalog).
+For more information, refer to [Plugin catalog](https://grafana.com/docs/grafana/v13.4/administration/plugin-management/#access-the-plugin-catalog).
 
 #### `plugin_admin_external_manage_enabled`
 
@@ -2940,7 +3129,7 @@ Set this option to `false` to disable automatic renewal network requests.
 
 The `max_connections` option specifies the maximum number of connections to the Grafana Live WebSocket endpoint per Grafana server instance. Default is `100`.
 
-Refer to [Grafana Live configuration documentation](https://grafana.com/docs/grafana/v13.3/setup-grafana/set-up-grafana-live/) if you specify a number higher than default since this can require some operating system and infrastructure tuning.
+Refer to [Grafana Live configuration documentation](https://grafana.com/docs/grafana/v13.4/setup-grafana/set-up-grafana-live/) if you specify a number higher than default since this can require some operating system and infrastructure tuning.
 
 0 disables Grafana Live, -1 means unlimited connections.
 
@@ -2965,7 +3154,7 @@ allowed_origins = "https://*.example.com"
 
 The high availability (HA) engine name for Grafana Live. By default, it's not set. The only possible value is `redis`.
 
-For more information, refer to the [Configure Grafana Live HA setup](https://grafana.com/docs/grafana/v13.3/setup-grafana/set-up-grafana-live/#configure-grafana-live-ha-setup).
+For more information, refer to the [Configure Grafana Live HA setup](https://grafana.com/docs/grafana/v13.4/setup-grafana/set-up-grafana-live/#configure-grafana-live-ha-setup).
 
 #### `ha_engine_address`
 
@@ -3014,6 +3203,18 @@ If you want to allow an internal or self-hosted Git server, such as an on-premis
 
 This field is empty by default.
 
+#### `bootstrap_path`
+
+Directory that Grafana registers a local repository over at startup, so the files you mount there can declare the instance's own repositories and connections. Add repositories, connections, dashboards, and folders to that directory to provision them on startup.
+
+You can't edit this repository's configuration, because it comes from this setting, but you can edit the resources it provisions. The setting requires the `local` repository type, and it forbids the `instance` sync target.
+
+The value must be a path that a local repository can read. Grafana doesn't start when the path contains a traversal (`..`) or a hidden component, or when it's the filesystem root.
+
+Emptying this setting deletes the repository that an earlier run registered and everything that repository provisioned.
+
+This field is empty by default.
+
 #### `min_sync_interval`
 
 The minimum sync interval that you can set for a repository. Indicates how often the controller will check for changes in the repository that were not propagated by a webhook. The minimum value is `10s`. Default is `10s`.
@@ -3026,7 +3227,7 @@ Supported types: `local`, `git`, `github`. Grafana Enterprise additionally suppo
 
 #### `connection_types`
 
-List of enabled connection types, separated by `|`. When empty, defaults are applied by each subsystem.
+List of enabled connection types, separated by `|`. When empty, Grafana enables all supported connection types.
 
 Supported types: `github`, `githubOAuth`, and `gitOAuth`. Grafana Enterprise additionally supports `githubEnterprise`, `githubEnterpriseOAuth`, `bitbucketOAuth`, and `gitlabOAuth`.
 
@@ -3037,6 +3238,10 @@ Maximum number of repositories allowed. Default is `10`. Set to `0` for unlimite
 #### `max_resources_per_repository`
 
 Maximum number of resources (dashboards, folders, etc.) allowed per repository. Default is `0`, which means unlimited.
+
+#### `max_job_body_size`
+
+Maximum size, in bytes, of the request body when you create a provisioning job, for example a pull or migrate job. Requests above this size are rejected with `413 Request Entity Too Large`. A value of `0` or less uses the default (150KiB).
 
 #### `public_root_url`
 
@@ -3079,13 +3284,13 @@ If `true`, propagate the tracing context to the plugin backend and enable tracin
 
 If `true`, load the standalone (external) version of a core plugin instead of the core version.
 For most plugins this requires the standalone plugin to be installed. Some plugins, such as
-[canvas](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/visualizations/canvas/), default to `true` and are bundled with Grafana.
+[canvas](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/visualizations/canvas/), default to `true` and are bundled with Grafana.
 
 <hr>
 
 ### `[plugin.grafana-image-renderer]`
 
-For more information, refer to [Image rendering](https://grafana.com/docs/grafana/v13.3/setup-grafana/image-rendering/).
+For more information, refer to [Image rendering](https://grafana.com/docs/grafana/v13.4/setup-grafana/image-rendering/).
 
 #### `rendering_timezone`
 
@@ -3192,7 +3397,7 @@ Change the listening port of the gRPC server. Default port is `0` and uses a por
 
 ### `[enterprise]`
 
-For more information about Grafana Enterprise, refer to [Grafana Enterprise](https://grafana.com/docs/grafana/v13.3/introduction/grafana-enterprise/).
+For more information about Grafana Enterprise, refer to [Grafana Enterprise](https://grafana.com/docs/grafana/v13.4/introduction/grafana-enterprise/).
 
 <hr>
 
@@ -3260,7 +3465,7 @@ This section controls system-wide defaults for the time picker, such as the defa
 
 Set the default set of quick relative offset time ranges that show up in the right column of the time picker. Each configuration entry must have a `from`, `to`, and `display` field. Any configuration for this field must be in valid JSON format made up of a list of quick range configurations.
 
-The `from` and `to` fields should be valid relative time ranges. For more information the relative time formats, refer to [Time units and relative ranges.](https://grafana.com/docs/grafana/v13.3/dashboards/use-dashboards/#time-units-and-relative-ranges). The `from` field is required, but omitting `to` will result in the `from` value being used in both fields.
+The `from` and `to` fields should be valid relative time ranges. For more information the relative time formats, refer to [Time units and relative ranges.](https://grafana.com/docs/grafana/v13.4/dashboards/use-dashboards/#time-units-and-relative-ranges). The `from` field is required, but omitting `to` will result in the `from` value being used in both fields.
 
 If no configuration is provided, the default time ranges will be used.
 
@@ -3329,7 +3534,7 @@ Set this to `false` to disable loading other custom base maps and hide them in t
 
 ### `[rbac]`
 
-Refer to [Role-based access control](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/access-control/) for more information.
+Refer to [Role-based access control](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/access-control/) for more information.
 
 #### `plugins_cleanup`
 
@@ -3354,7 +3559,7 @@ Format: `<pageUrl> = <sectionId> <sortWeight>`
 
 ### `[public_dashboards]`
 
-This section configures the [shared dashboards](https://grafana.com/docs/grafana/v13.3/dashboards/share-dashboards-panels/shared-dashboards/) feature.
+This section configures the [shared dashboards](https://grafana.com/docs/grafana/v13.4/dashboards/share-dashboards-panels/shared-dashboards/) feature.
 
 #### `enabled`
 

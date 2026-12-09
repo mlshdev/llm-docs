@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/fundamentals/notifications/contact-points.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/fundamentals/notifications/contact-points.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/fundamentals/notifications/contact-points.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/fundamentals/notifications/contact-points.md)
 
 # Contact points
 
@@ -34,4 +34,4 @@ For example, a contact point could contain a PagerDuty integration; an email and
 
 Each contact point integration can also define the notification message to be sent, which can use the predefined message, a custom message, or notification templates.
 
-For a complete list of supported integrations and more details about contact points, refer to [Configure contact points](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/manage-contact-points).
+For a complete list of supported integrations and more details about contact points, refer to [Configure contact points](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/manage-contact-points).

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/load-balancing/overview.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/serverless/load-balancing/overview.mdx)
+> Pinned source for Runpod main: [serverless/load-balancing/overview.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/serverless/load-balancing/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/load-balancing/overview
 
 # Overview

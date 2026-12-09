@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/panels-visualizations/configure-overrides/index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/panels-visualizations/configure-overrides/index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/configure-overrides/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/configure-overrides/index.md)
 
 # Configure field overrides
 
@@ -16,22 +16,22 @@ After you've set them, your overrides appear in both the **All** and **Overrides
 
 You can configure field overrides for the following visualizations:
 
-- [Bar chart](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/bar-chart/)
-- [Bar gauge](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/bar-gauge/)
-- [Candlestick](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/candlestick/)
-- [Canvas](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/canvas/)
-- [Gauge](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/gauge/)
-- [Geomap](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/geomap/)
-- [Heatmap](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/heatmap/)
-- [Histogram](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/histogram/)
-- [Pie chart](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/pie-chart/)
-- [Stat](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/stat/)
-- [State timeline](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/state-timeline/)
-- [Status history](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/status-history/)
-- [Table](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/table/)
-- [Time series](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/time-series/)
-- [Trend](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/trend/)
-- [XY chart](https://grafana.com/docs/grafana/v13.3/panels-visualizations/visualizations/xy-chart/)
+- [Bar chart](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/bar-chart/)
+- [Bar gauge](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/bar-gauge/)
+- [Candlestick](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/candlestick/)
+- [Canvas](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/canvas/)
+- [Gauge](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/gauge/)
+- [Geomap](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/geomap/)
+- [Heatmap](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/heatmap/)
+- [Histogram](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/histogram/)
+- [Pie chart](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/pie-chart/)
+- [Stat](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/stat/)
+- [State timeline](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/state-timeline/)
+- [Status history](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/status-history/)
+- [Table](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/table/)
+- [Time series](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/time-series/)
+- [Trend](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/trend/)
+- [XY chart](https://grafana.com/docs/grafana/v13.4/panels-visualizations/visualizations/xy-chart/)
 
 ## Override rules
 
@@ -43,7 +43,7 @@ Select a field from the list of all available fields. Properties you add to this
 
 ### Fields with name matching regex
 
-Specify fields to override with a regular expression. Properties you add to this type of rule are applied to all fields where the field name matches the regular expression. This override doesn't rename the field; to do this, use the [Rename by regex transformation](https://grafana.com/docs/grafana/v13.3/panels-visualizations/query-transform-data/transform-data/#rename-by-regex).
+Specify fields to override with a regular expression. Properties you add to this type of rule are applied to all fields where the field name matches the regular expression. This override doesn't rename the field; to do this, use the [Rename by regex transformation](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/transform-data/#rename-by-regex).
 
 ### Fields with type
 
@@ -134,8 +134,8 @@ The temperature fields are displaying correctly, but the humidity has incorrect 
 To add a field override, follow these steps:
 
 1. Navigate to the panel to which you want to add the data link.
-2. Hover over any part of the panel to display the menu icon in the upper-right corner.
-3. Click the menu icon and select **Edit** to open the panel editor.
+2. Hover over any part of the panel to display the actions tooltip.
+3. Click the **Edit visualization** icon to open the panel editor.
 4. At the bottom of the panel editor pane, click **Add field override**.
 5. Select the fields to which the override will be applied:
    - **Fields with name**
@@ -149,15 +149,16 @@ To add a field override, follow these steps:
 9. Add as many overrides as you need.
 10. When you're finished, click **Save** in the top-right corner.
 11. Enter an optional description of your changes and click **Save**.
-12. Click **Back** and then **Exit edit**.
+12. Click **Back**.
+13. Select **Viewing** in the dashboard mode drop-down list.
 
 ## Edit a field override
 
 To edit a field override, follow these steps:
 
 1. Navigate to the panel to which you want to add the data link.
-2. Hover over any part of the panel to display the menu icon in the upper-right corner.
-3. Click the menu icon and select **Edit** to open the panel editor.
+2. Hover over any part of the panel to display the actions tooltip.
+3. Click the **Edit visualization** icon to open the panel editor.
 4. In the panel editor pane, click the **Overrides** tab.
 5. Locate the override you want to change.
 6. Perform any of the following tasks:
@@ -166,6 +167,7 @@ To edit a field override, follow these steps:
    - Delete an override entirely by clicking the trash icon at the top-right corner.
 7. Click **Save** in the top-right corner.
 8. Enter an optional description of your changes and click **Save**.
-9. Click **Back** and then **Exit edit**.
+9. Click **Back**.
+10. Select **Viewing** in the dashboard mode drop-down list.
 
 The changes you make take effect immediately.

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [hub/revenue-sharing.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/hub/revenue-sharing.mdx)
+> Pinned source for Runpod main: [hub/revenue-sharing.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/hub/revenue-sharing.mdx)
 > Canonical documentation: https://docs.runpod.io/hub/revenue-sharing
 
 # Revenue sharing

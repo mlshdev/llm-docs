@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/pricing.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/serverless/pricing.mdx)
+> Pinned source for Runpod main: [serverless/pricing.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/serverless/pricing.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/pricing
 
 # Pricing
@@ -47,7 +47,9 @@ A worker that has scaled down, shown as **Idle** in the console, is not billed. 
 
 ## Account limits
 
-**Spend limit**: Default limit of $80/hour across all resources. [Contact support](https://www.runpod.io/contact) to increase.
+**Spend limit**: Default limit of $80/hour across all resources. A paid [usage tier](https://docs.runpod.io/accounts-billing/usage-tiers) raises it, or [contact support](https://www.runpod.io/contact) to increase.
+
+**Concurrency limits**: Your [usage tier](https://docs.runpod.io/accounts-billing/usage-tiers) limits how many GPUs and vCPUs you can run at once across Pods and Serverless.
 
 ## Billing support
 

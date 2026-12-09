@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/api-legacy/team.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/api-legacy/team.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/api-legacy/team.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/api-legacy/team.md)
 
 # Team API
 
@@ -8,7 +8,7 @@
 >
 > **This change doesn't disrupt or break your current setup**. Legacy APIs are not being disabled and remain fully accessible and operative, but `/api` routes will no longer be updated.
 >
-> To learn more refer to the [new API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> To learn more refer to the [new API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 This API can be used to manage Teams and Team Memberships.
 
@@ -441,7 +441,7 @@ Status Codes:
 
 > **Note**
 >
-> This endpoint is deprecated. Use the [Preferences HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/preferences/) with the `team-<TEAM_UID>` name instead. To learn how the legacy endpoints map to the new ones, refer to [Migrate from the legacy Preferences API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/preferences/#migrate-from-the-legacy-preferences-api).
+> This endpoint is deprecated. Use the [Preferences HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/preferences/) with the `team-<TEAM_UID>` name instead. To learn how the legacy endpoints map to the new ones, refer to [Migrate from the legacy Preferences API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/preferences/#migrate-from-the-legacy-preferences-api).
 
 `GET /api/teams/:teamId/preferences`
 
@@ -480,7 +480,7 @@ Content-Type: application/json
 
 > **Note**
 >
-> This endpoint is deprecated. Use the [Preferences HTTP API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/preferences/) with the `team-<TEAM_UID>` name instead. To learn how the legacy endpoints map to the new ones, refer to [Migrate from the legacy Preferences API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/preferences/#migrate-from-the-legacy-preferences-api).
+> This endpoint is deprecated. Use the [Preferences HTTP API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/preferences/) with the `team-<TEAM_UID>` name instead. To learn how the legacy endpoints map to the new ones, refer to [Migrate from the legacy Preferences API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/preferences/#migrate-from-the-legacy-preferences-api).
 
 `PUT /api/teams/:teamId/preferences`
 
@@ -512,7 +512,7 @@ JSON Body Schema:
 
 - **theme** - One of: `light`, `dark`, or an empty string for the default theme
 - **homeDashboardId** - Deprecated. Use `homeDashboardUID` instead.
-- **homeDashboardUID** - The `:uid` of a dashboard
+- **homeDashboardUID** - The `:uid` of a dashboard, or the reserved value `global-home` to show the instance default home instead of the organization's dashboard. An empty string clears the preference so the organization's dashboard applies.
 - **timezone** - One of: `utc`, `browser`, or an empty string for the default
 
 Omitting a key will cause the current value to be replaced with the system default value.

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/alerting/configure-notifications/template-notifications/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/alerting/configure-notifications/template-notifications/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/alerting/configure-notifications/template-notifications/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/configure-notifications/template-notifications/_index.md)
 
 # Template notifications
 
@@ -19,7 +19,7 @@ However, there are limitations. You cannot:
 
 In Grafana Cloud, you can create up to 30 notification templates by default. Template changes can take 1 to 2 minutes to take effect while a background job synchronizes them with storage.
 
-Here's an [example](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/template-notifications/examples/) that displays the summary and description annotations for each alert in the notification:
+Here's an [example](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/template-notifications/examples/) that displays the summary and description annotations for each alert in the notification:
 
 ```go
 {{ define "custom.alerts" -}}
@@ -53,7 +53,7 @@ The notification message would look like this:
 >
 > Avoid adding extra information about alert instances in notification templates, as this information will only be visible in the notification message.
 >
-> Instead, you should [use annotations or labels](https://grafana.com/docs/grafana/v13.3/alerting/alerting-rules/templates/) to add information directly to the alert, ensuring it's also visible in the alert state and alert history within Grafana. You can then print the new alert annotation or label in notification templates.
+> Instead, you should [use annotations or labels](https://grafana.com/docs/grafana/v13.4/alerting/alerting-rules/templates/) to add information directly to the alert, ensuring it's also visible in the alert state and alert history within Grafana. You can then print the new alert annotation or label in notification templates.
 
 #### Select a notification template for a contact point
 
@@ -89,9 +89,9 @@ To use AI to create your template, follow these steps:
 
 For further details on how to write notification templates, refer to:
 
-- [Select, create, and preview a notification template](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/template-notifications/manage-notification-templates/)
-- [Notification template reference](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/template-notifications/reference/)
-- [Notification template examples](https://grafana.com/docs/grafana/v13.3/alerting/configure-notifications/template-notifications/examples/)
+- [Select, create, and preview a notification template](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/template-notifications/manage-notification-templates/)
+- [Notification template reference](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/template-notifications/reference/)
+- [Notification template examples](https://grafana.com/docs/grafana/v13.4/alerting/configure-notifications/template-notifications/examples/)
 
 > **Tip**
 >

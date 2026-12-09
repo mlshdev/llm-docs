@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/setup-grafana/set-up-https.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/setup-grafana/set-up-https.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/setup-grafana/set-up-https.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/setup-grafana/set-up-https.md)
 
 # Set up Grafana HTTPS for secure web traffic
 
@@ -214,7 +214,7 @@ To adjust permissions, perform the following steps:
 
 ## Configure Grafana HTTPS and restart Grafana
 
-In this section you edit the `grafana.ini` file so that it includes the certificate you created. If you need help identifying where to find this file, or what each key means, refer to [Configuration file location](https://grafana.com/docs/grafana/v13.3/setup-grafana/configure-grafana/#configuration-file-location).
+In this section you edit the `grafana.ini` file so that it includes the certificate you created. If you need help identifying where to find this file, or what each key means, refer to [Configuration file location](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#configuration-file-location).
 
 To configure Grafana HTTPS and restart Grafana, complete the following steps.
 
@@ -236,7 +236,7 @@ To configure Grafana HTTPS and restart Grafana, complete the following steps.
 
 2. Optional. From Grafana v11.2, edit the `cert_pass` configuration option with the decryption password if you are using encrypted certificates.
 
-3. [Restart the Grafana server](https://grafana.com/docs/grafana/v13.3/setup-grafana/start-restart-grafana/#linux) using `systemd`, `init.d`, or the binary as appropriate for your environment.
+3. [Restart the Grafana server](https://grafana.com/docs/grafana/v13.4/setup-grafana/start-restart-grafana/#linux) using `systemd`, `init.d`, or the binary as appropriate for your environment.
 
 ## Troubleshooting
 

@@ -1,12 +1,16 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/as-code/terraform/manage-saved-queries.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/as-code/terraform/manage-saved-queries.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/as-code/terraform/grafana-resources/manage-saved-queries.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/terraform/grafana-resources/manage-saved-queries.md)
 
 # Manage saved queries using Terraform
 
-This guide shows you how to manage [saved queries](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/query-transform-data/#saved-queries), also known as the query library, using the [Grafana Terraform provider](https://registry.terraform.io/providers/grafana/grafana/latest/docs). Managing saved queries as code lets you version-control your query library and keep it consistent across Grafana instances.
+This guide shows you how to manage [saved queries](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/query-transform-data/#saved-queries), also known as the query library, using the [Grafana Terraform provider](https://registry.terraform.io/providers/grafana/grafana/latest/docs). Managing saved queries as code lets you version-control your query library and keep it consistent across Grafana instances.
 
 > **Note**
 >
 > Saved queries are only available on Grafana Enterprise and Grafana Cloud.
+
+> **Note**
+>
+> The Grafana Terraform provider is updated frequently. For the latest provider version and the complete reference for every resource and data source, refer to the [Grafana provider in the Terraform Registry](https://registry.terraform.io/providers/grafana/grafana/latest/docs).
 
 ## Before you begin
 
@@ -14,7 +18,7 @@ Before you begin, ensure you have the following:
 
 - A Grafana Enterprise or Grafana Cloud instance. For more information on setting up a Grafana Cloud account, refer to [Get started](https://grafana.com/docs/grafana-cloud/get-started/).
 - Terraform installed on your machine. For more information on how to install Terraform, refer to the [Terraform install documentation](https://developer.hashicorp.com/terraform/install).
-- A service account token with the **Writer** role for saved queries. For more information, refer to [Roles, permissions, and RBAC](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/query-transform-data/#roles-permissions-and-rbac) and [Service account tokens](https://grafana.com/docs/grafana/v13.3/administration/service-accounts/#service-account-tokens).
+- A service account token with the **Writer** role for saved queries. For more information, refer to [Roles, permissions, and RBAC](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/query-transform-data/#roles-permissions-and-rbac) and [Service account tokens](https://grafana.com/docs/grafana/v13.4/administration/service-accounts/#service-account-tokens).
 
 ## Configure the Grafana provider
 
@@ -31,15 +35,21 @@ terraform {
 }
 
 provider "grafana" {
-  url  = "<Grafana-URL>"
-  auth = "<Service-account-token>"
+  url  = "<GRAFANA_URL>"
+  auth = "<SERVICE_ACCOUNT_TOKEN>"
+
+  # Required in Grafana Cloud. Remove for Grafana Enterprise.
+  stack_id = <STACK_ID>
 }
 ```
 
-Replace the following field values:
+Replace the following placeholders:
 
-- `Grafana-URL` with the URL of your Grafana instance, for example `https://my-stack.grafana.net/`
-- `Service-account-token` with the service account token that you created
+- *`<GRAFANA_URL>`* is the URL of your Grafana instance, for example `https://my-stack.grafana.net/`.
+- *`<SERVICE_ACCOUNT_TOKEN>`* is the service account token that you created.
+- *`<STACK_ID>`* is your numeric Grafana Cloud stack ID, for example `123456`.
+
+Saved queries are App Platform resources. In Grafana Cloud, the provider needs `stack_id` to send requests to your stack. Otherwise, Terraform fails with an `HTTP 403 - Forbidden` error. To learn more, refer to [Configure the Grafana provider for App Platform resources in Grafana Cloud](https://grafana.com/docs/grafana/v13.4/as-code/terraform/grafana-resources/terraform-app-platform-resources/).
 
 ## Create a saved query resource
 
@@ -99,4 +109,4 @@ terraform import grafana_apps_queries_query_v1.example example-saved-query
 
 In this guide, you learned how to create and import saved queries using Terraform.
 
-To learn more about saved queries, refer to [Saved queries](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/query-transform-data/#saved-queries).
+To learn more about saved queries, refer to [Saved queries](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/query-transform-data/#saved-queries).

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/visualizations/dashboards/variables/_index.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/visualizations/dashboards/variables/_index.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/variables/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/variables/_index.md)
 
 # Variables
 
@@ -23,20 +23,21 @@ This reduces dashboard duplication and maintenance.
 You can use variables in:
 
 - Data source queries
-- [Panel repeating options](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/configure-panel-options/#configure-repeating-panels)
-- [Dashboard and panel links](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/manage-dashboard-links/)
+- [Panel repeating options](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/configure-panel-options/#configure-repeating-panels)
+- [Dashboard and panel links](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/manage-dashboard-links/)
 - Titles
 - Descriptions
-- [Transformations](https://grafana.com/docs/grafana/v13.3/visualizations/panels-visualizations/query-transform-data/transform-data/)
+- [Some panel options](#variables-in-panel-options), such as **Min**, **Max**, **Unit**, and thresholds
+- [Transformations](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/query-transform-data/transform-data/)
 
 To work with variables, you typically do the following:
 
 1. Choose the type of variable that matches the value you want viewers to control.
 2. Add the variable to the dashboard.
-3. Use the variable in queries, titles, links, or other dashboard fields.
+3. Use the variable in queries, titles, links, panel options, or other dashboard fields.
 4. Manage the variable order, dependencies, and URL behavior as the dashboard grows.
 
-To see variable settings, click **Edit** in the top-right corner of the dashboard, click the **Dashboard options** icon in the toolbar, and expand the **Variables** section.
+To see variable settings, select **Editing** in the dashboard mode drop-down list, click the **Dashboard options** icon in the toolbar, and expand the **Variables** section.
 
 [Templating - Interactive dashboard in Grafana Play](https://play.grafana.org/goto/B9Xog68Hg?orgId=1)
 
@@ -45,10 +46,10 @@ To see variable settings, click **Edit** in the top-right corner of the dashboar
 Grafana supports two broad kinds of variables:
 
 - **User-defined variables**: Variables that you define and configure. Use these variables when viewers need to choose values such as a server, data source, region, environment, or interval. These fall into two categories:
-  - **Dashboard-scoped variables**: Variables that you create within a dashboard. For configuration steps, refer to [Add variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/add-template-variables/).
-  - **Cross-dashboard variables**: Variables already defined by your organization that you can use across dashboards either globally or by folder. For configuration steps, refer to [Cross-dashboard variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/cross-dashboard-variables/).
+  - **Dashboard-scoped variables**: Variables that you create within a dashboard. For configuration steps, refer to [Add variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/add-template-variables/).
+  - **Cross-dashboard variables**: Variables already defined by your organization that you can use across dashboards either globally or by folder. For configuration steps, refer to [Cross-dashboard variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/cross-dashboard-variables/).
 
-- **Built-in variables**: Built-in variables that Grafana provides automatically, such as the current time range, dashboard name, organization, or signed-in user. For the full reference, refer to [Built-in variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/built-in-variables/).
+- **Built-in variables**: Built-in variables that Grafana provides automatically, such as the current time range, dashboard name, organization, or signed-in user. For the full reference, refer to [Built-in variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/built-in-variables/).
 
 ## Variable types
 
@@ -65,7 +66,34 @@ Choose a variable type based on how you want Grafana to get the value and how us
 | Filters       | Viewers need dashboard-wide key/value filters for supported data sources.                                             |
 | Switch        | Viewers need to toggle between two configured values.                                                                 |
 
-For the complete list of variable settings and type-specific steps, refer to [Add variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/add-template-variables/).
+For the complete list of variable settings and type-specific steps, refer to [Add variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/add-template-variables/).
+
+## Variables in panel options
+
+> **Public preview**
+>
+> Variables in panel options is in public preview. Enable it with the `grafana.panelOptionInterpolation` feature toggle.
+
+You can use variables in field options that have a number field, and in the text options listed in this section.
+Field options are the options in **Standard options** and the options that a visualization applies to each field, such as axis settings.
+Most panel-wide options, such as legend, tooltip, and text size settings, don't accept variables, even if they have a number field.
+Some visualizations support variables in specific options, which their documentation describes.
+Options that you set with a drop-down list, radio buttons, a switch, or a slider don't accept variables either.
+
+The following panel options accept variables:
+
+- **Numeric field options:** Field options with a number field, such as **Min**, **Max**, **Decimals**, and the axis **Soft min** and **Soft max**.
+- **Unit:** The unit of a field, including custom units.
+- **Thresholds:** The value of each threshold step.
+- **Value mappings:** The display text of each mapping. The value, range, or regular expression that a mapping matches doesn't accept variables.
+- **Display name:** The name of a field or series, which appears in legends, tooltips, table headers, and stat titles.
+- **Axis label:** The text next to a chart axis.
+
+You can also use variables in these options in field overrides, so a variable can control an option for specific fields or series.
+
+> **Note**
+>
+> The variable input for numeric field options and **Unit** is only available in dashboards that use the [v2 schema](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/view-dashboard-json-model/).
 
 ## Template variables {#templates}
 
@@ -87,7 +115,7 @@ The following image shows a panel in edit mode using the query:
 
 ### Variables in URLs
 
-By default, Grafana syncs variable values to the URL using [query parameter syntax](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/variable-syntax/#query-parameters), `var-<varname>=value`.
+By default, Grafana syncs variable values to the URL using [query parameter syntax](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/variable-syntax/#query-parameters), `var-<varname>=value`.
 For example:
 
 ```text
@@ -104,7 +132,7 @@ This is useful when you want to keep URLs clean, prevent users from overriding a
 >
 > Constant variables have `skipUrlSync` set to `true` by default, because their value is fixed and shouldn't be changed through the URL.
 
-For more information about URL variables, shared links, time ranges, and filters, refer to [Create dashboard URL variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/build-dashboards/create-dashboard-url-variables/).
+For more information about URL variables, shared links, time ranges, and filters, refer to [Create dashboard URL variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/build-dashboards/create-dashboard-url-variables/).
 
 ## Additional examples
 
@@ -118,17 +146,17 @@ The following dashboards in Grafana Play provide examples of template variables:
 
 Use the following topics based on what you want to do next:
 
-- To create dashboard-specific variables, refer to [Add variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/add-template-variables/).
-- To use built-in variables for time ranges, users, organizations, or query intervals, refer to [Built-in variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/built-in-variables/).
-- To configure chained variables, multi-property variables, or regular expression filtering, refer to [Advanced variable usage](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/advanced-variables/).
-- To control how Grafana interpolates variable values, refer to [Variable syntax](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/variable-syntax/).
-- To reorder, clone, delete, or inspect variable dependencies, refer to [Manage and inspect variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/inspect-variable/).
+- To create dashboard-specific variables, refer to [Add variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/add-template-variables/).
+- To use built-in variables for time ranges, users, organizations, or query intervals, refer to [Built-in variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/built-in-variables/).
+- To configure chained variables, multi-property variables, or regular expression filtering, refer to [Advanced variable usage](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/advanced-variables/).
+- To control how Grafana interpolates variable values, refer to [Variable syntax](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/variable-syntax/).
+- To reorder, clone, delete, or inspect variable dependencies, refer to [Manage and inspect variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/inspect-variable/).
 
 The following pages contain the full variables documentation:
 
-- [Add variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/add-template-variables/)
-- [Cross-dashboard variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/cross-dashboard-variables/)
-- [Built-in variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/built-in-variables/)
-- [Advanced variable configurations](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/advanced-variables/)
-- [Variable syntax](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/variable-syntax/)
-- [Manage and inspect variables](https://grafana.com/docs/grafana/v13.3/visualizations/dashboards/variables/inspect-variable/)
+- [Add variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/add-template-variables/)
+- [Cross-dashboard variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/cross-dashboard-variables/)
+- [Built-in variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/built-in-variables/)
+- [Advanced variable configurations](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/advanced-variables/)
+- [Variable syntax](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/variable-syntax/)
+- [Manage and inspect variables](https://grafana.com/docs/grafana/v13.4/visualizations/dashboards/variables/inspect-variable/)

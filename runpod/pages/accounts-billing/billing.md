@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [accounts-billing/billing.mdx](https://github.com/runpod/docs/blob/6080a679b0568200bbc47c1c8b25e265bf40004e/accounts-billing/billing.mdx)
+> Pinned source for Runpod main: [accounts-billing/billing.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/accounts-billing/billing.mdx)
 > Canonical documentation: https://docs.runpod.io/accounts-billing/billing
 
 # Billing overview
@@ -80,7 +80,11 @@ If your card is declined, see [Manage payment card declines](https://docs.runpod
 
 Runpod accounts have a default spend limit of $80 per hour across all resources. This limit protects your account from unexpected charges due to misconfigured workloads or runaway processes.
 
-Spending limits increase automatically over time based on your account history. If you need a higher limit immediately, [contact support](https://www.runpod.io/contact) with details about your use case.
+Moving to a paid [usage tier](https://docs.runpod.io/accounts-billing/usage-tiers) raises your spend limit to at least $100 per hour on the $250 usage tier and $200 per hour on the $750 usage tier. If you need a higher limit, [contact support](https://www.runpod.io/contact) with details about your use case.
+
+## Usage tiers
+
+Your account has limits on how many GPUs, vCPUs, and other resources you can run at once. Your usage tier sets those limits. A paid usage tier is a monthly prepayment that comes back in full as credit, and it raises your limits. See [Usage tiers](https://docs.runpod.io/accounts-billing/usage-tiers) for the limits and how to change your tier.
 
 ## Pricing by product
 

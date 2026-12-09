@@ -1,14 +1,14 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/administration/service-accounts/migrate-api-keys.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/administration/service-accounts/migrate-api-keys.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/administration/service-accounts/migrate-api-keys.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/service-accounts/migrate-api-keys.md)
 
 # Migrate API keys to service account tokens
 
 > **Note**
 >
-> API keys are deprecated. [Service accounts](https://grafana.com/docs/grafana/v13.3/administration/service-accounts/) now replace API keys for authenticating with the **HTTP APIs** and interacting with Grafana.
+> API keys are deprecated. [Service accounts](https://grafana.com/docs/grafana/v13.4/administration/service-accounts/) now replace API keys for authenticating with the **HTTP APIs** and interacting with Grafana.
 
 API keys specify a role—either **Admin**, **Editor**, or **Viewer**—that determine the permissions associated with interacting with Grafana.
 
-Compared to API keys, service accounts have limited scopes that provide more security. For more information on the benefits of service accounts, refer to [service account benefits](https://grafana.com/docs/grafana/v13.3/administration/service-accounts/#service-account-benefits).
+Compared to API keys, service accounts have limited scopes that provide more security. For more information on the benefits of service accounts, refer to [service account benefits](https://grafana.com/docs/grafana/v13.4/administration/service-accounts/#service-account-benefits).
 
 When you migrate an API key to a service account, a service account is created with a service account token. Your existing API key—now migrated to a service account token—will continue working as before.
 
@@ -26,7 +26,7 @@ To follow these instructions, you need at least one of the following:
 - Editor permissions
 - Service account writer
 
-For more information about permissions, refer to [Roles and permissions](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/).
+For more information about permissions, refer to [Roles and permissions](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/).
 
 #### Steps
 
@@ -47,7 +47,7 @@ To migrate a single API key to a service account, complete the following steps:
 
 ## Migrate API keys using the HTTP API
 
-This section shows you how to programmatically migrate API keys to Grafana service accounts using the HTTP API. For API additional information, refer to [Service account HTTP APIs](https://grafana.com/docs/grafana/v13.3/developers/http_api/serviceaccount/).
+This section shows you how to programmatically migrate API keys to Grafana service accounts using the HTTP API. For API additional information, refer to [Service account HTTP APIs](https://grafana.com/docs/grafana/v13.4/developers/http_api/serviceaccount/).
 
 #### Before you begin
 

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.3.2: [docs/sources/developer-resources/api-reference/http-api/stars.md](https://github.com/grafana/grafana/blob/b8e90ef2a99c8629339e7233a7a813456d87c075/docs/sources/developer-resources/api-reference/http-api/stars.md)
+> Pinned source for Grafana v13.4.0: [docs/sources/developer-resources/api-reference/http-api/stars.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/developer-resources/api-reference/http-api/stars.md)
 
 # Collections HTTP API
 
@@ -6,9 +6,9 @@
 >
 > Available in Grafana 13.0 and later.
 >
-> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+> This API complies with the new Grafana API structure. To learn more refer to documentation about the [API structure in Grafana](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 >
-> This API replaces the legacy `POST` and `DELETE` `/api/user/stars/dashboard/uid/{dashboard_uid}` endpoints of the [User API](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/api-legacy/user/#star-a-dashboard). They're deprecated but still available, and removal will be announced well in advance to avoid disruptions. Refer to [Migration steps](#migration-steps) to learn more about how both APIs match, and how to migrate.
+> This API replaces the legacy `POST` and `DELETE` `/api/user/stars/dashboard/uid/{dashboard_uid}` endpoints of the [User API](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/api-legacy/user/#star-a-dashboard). They're deprecated but still available, and removal will be announced well in advance to avoid disruptions. Refer to [Migration steps](#migration-steps) to learn more about how both APIs match, and how to migrate.
 >
 > **This document may not contain the latest version of the API. For the most up-to-date list of available endpoints, refer to [collections.grafana.app/v1alpha1](https://play.grafana.org/swagger?api=collections.grafana.app-v1alpha1) in Swagger.**
 >
@@ -20,7 +20,7 @@ The Collections API, `/apis/collections.grafana.app/*`, is designed to group Gra
 
 ## Requirements
 
-Stars belong to individual users. You can read and change only your own stars, and users with the Admin role can access the stars of any user in the organization. For more information, refer to [Organization roles](https://grafana.com/docs/grafana/v13.3/administration/roles-and-permissions/#organization-roles).
+Stars belong to individual users. You can read and change only your own stars, and users with the Admin role can access the stars of any user in the organization. For more information, refer to [Organization roles](https://grafana.com/docs/grafana/v13.4/administration/roles-and-permissions/#organization-roles).
 
 ## Endpoints
 
@@ -28,7 +28,7 @@ These are the available endpoints:
 
 **Base path:** `/apis/collections.grafana.app/v1alpha1/namespaces/{namespace}/`
 
-Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+Replace `{namespace}` with your namespace. To learn which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 | Method | Summary                                 | Path                                      | Replaced endpoint                              |
 | ------ | --------------------------------------- | ----------------------------------------- | ---------------------------------------------- |
@@ -53,7 +53,7 @@ Stars a resource for the signed-in user. One endpoint shape covers every starrab
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The name of the `Stars` resource of the signed-in user, in the format `user-{user_uid}`. For example, `user-a1b2c3d4`. Organization administrators can also use the `Stars` resource of another user in the organization.
   - `{user_uid}` is the signed-in user's UID, not their username or numeric ID. Look this up from the UID field returned by GET /api/user. Refer to [Migration steps](#migration-steps) for more details.
 - `{group}`: The API group of the resource, in the format `<RESOURCE>.grafana.app`. For example, `dashboard.grafana.app` or `folder.grafana.app`.
@@ -88,7 +88,7 @@ Unstars a resource for the signed-in user. `{group}`, `{kind}`, and `{id}` ident
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The name of the `Stars` resource of the signed-in user, in the format `user-{user_uid}`. For example, `user-a1b2c3d4`. Organization administrators can also use the `Stars` resource of another user in the organization.
   - `{user_uid}` is the signed-in user's UID, not their username or numeric ID. Look this up from the UID field returned by GET /api/user. Refer to [Migration steps](#migration-steps) for more details.
 - `{group}`: The API group of the resource, in the format `<RESOURCE>.grafana.app`. For example, `dashboard.grafana.app` or `folder.grafana.app`.
@@ -131,7 +131,7 @@ Lists `Stars` resources. Each `Stars` resource contains the starred resources of
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Query parameters**:
 
@@ -196,7 +196,7 @@ Returns the `Stars` resource with the given name, which contains all the resourc
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The name of the `Stars` resource of the signed-in user, in the format `user-{user_uid}`. For example, `user-a1b2c3d4`.
 
 ### Example request
@@ -246,7 +246,7 @@ Creates the `Stars` resource of a user. To add a single resource to an existing 
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 
 **Request body**:
 
@@ -316,7 +316,7 @@ Replaces the `Stars` resource with the given name. The list in `spec.resource` r
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The name of the `Stars` resource of the signed-in user, in the format `user-{user_uid}`. For example, `user-a1b2c3d4`.
 
 **Request body**:
@@ -368,7 +368,7 @@ Updates only the fields you provide. Use a JSON merge patch with the `applicatio
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The name of the `Stars` resource of the signed-in user, in the format `user-{user_uid}`. For example, `user-a1b2c3d4`.
 
 ### Example request
@@ -406,7 +406,7 @@ Deletes the `Stars` resource with the given name, which removes all the stars of
 
 **Path parameters**:
 
-- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.3/developer-resources/api-reference/http-api/apis/).
+- `{namespace}`: To learn more about which namespace to use, refer to the [API overview](https://grafana.com/docs/grafana/v13.4/developer-resources/api-reference/http-api/apis/).
 - `{name}`: The name of the `Stars` resource of the signed-in user, in the format `user-{user_uid}`. For example, `user-a1b2c3d4`.
 
 ### Example request
