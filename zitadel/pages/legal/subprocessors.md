@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/legal/subprocessors.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/legal/subprocessors.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/legal/subprocessors.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/legal/subprocessors.mdx)
 > Canonical documentation: https://zitadel.com/docs/legal/subprocessors
 
 Last updated on December 5, 2025.

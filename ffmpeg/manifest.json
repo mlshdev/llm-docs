@@ -8,20 +8,20 @@
   "repository": "FFmpeg/FFmpeg",
   "tag": "master",
   "branch": "master",
-  "sourceCommittedAt": "2026-12-09T03:14:38Z",
-  "documentationDigest": "f1ebccee5aad3a93316b9f83322b88b8245b45ef07b19f48a6470e10c1fa5418",
-  "sourceCommit": "e9abcb89f6b9742694020a1bc3fecc6c22f59ba1",
+  "sourceCommittedAt": "2026-12-04T10:14:48Z",
+  "documentationDigest": "541b934d6b790ae69df5c8e738cf013f01eba94157c5db13a0f482ed8e849eaa",
+  "sourceCommit": "3166f4523bb7c31e18fdcc498d41fc5c284a21ab",
   "documentCount": 33,
   "indexComplete": true,
   "corpusVolumes": [
     {
       "name": "llms-full.txt",
-      "byteLength": 2058917,
+      "byteLength": 2059801,
       "documentCount": 33,
-      "sha256": "66e93a09b3c330b6cbb3bb3bb0028c24920d27a3376fc99c7a4cabfe78a1da57"
+      "sha256": "f5489c6f7f2269b962093bf2508a624088a25b6ba13dca5dcf19301ff3a20907"
     }
   ],
-  "outputDigest": "96e6355003a2b916c2b0f191387bac4da7350c482e795cdb851a4a8108e7b89d",
+  "outputDigest": "43894b11ca2f3b11e822b767c099c24444a491d68734210639e6ed36a687bb6b",
   "notes": [
     "FFmpeg tracks master because its GitHub mirror does not publish GitHub releases.",
     "Primary Texinfo manuals and their checked-in includes are converted without executing Make, Texinfo, or FFmpeg binaries.",

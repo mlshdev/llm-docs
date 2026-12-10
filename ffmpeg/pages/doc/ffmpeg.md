@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg.texi](https://github.com/FFmpeg/FFmpeg/blob/e9abcb89f6b9742694020a1bc3fecc6c22f59ba1/doc/ffmpeg.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg.texi](https://github.com/FFmpeg/FFmpeg/blob/3166f4523bb7c31e18fdcc498d41fc5c284a21ab/doc/ffmpeg.texi)
 
 # Synopsis
 
@@ -1915,12 +1915,17 @@ option.
 
 - -qscale\[:*stream\_specifier*] *q* (*output,per-stream*)
   Use fixed quality scale (VBR). The meaning of *q*/*qscale* is
-  codec-dependent.
-  If *qscale* is used without a *stream\_specifier* then it applies only
-  to the video stream, this is to maintain compatibility with previous behavior
-  and as specifying the same codec specific value to 2 different codecs that is
-  audio and video generally is not what is intended when no stream\_specifier is
-  used.
+  codec-dependent. With MPEG-2 nonlinear quantization, `-q:v` selects
+  the nearest quantizer step to the requested linear-equivalent quality.
+  Set `qmax` to 28 or less to enable nonlinear quantization.
+  `qmin` and `qmax` bound the initial code; VBV retries can use
+  codes up to 31.
+
+If *qscale* is used without a *stream\_specifier* then it applies only
+to the video stream, this is to maintain compatibility with previous behavior
+and as specifying the same codec specific value to 2 different codecs that is
+audio and video generally is not what is intended when no stream\_specifier is
+used.
 
 <a id="filteroption"></a>
 

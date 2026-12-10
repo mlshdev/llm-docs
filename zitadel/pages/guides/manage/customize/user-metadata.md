@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/guides/manage/customize/user-metadata.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/guides/manage/customize/user-metadata.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/guides/manage/customize/user-metadata.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/guides/manage/customize/user-metadata.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/manage/customize/user-metadata
 
 This guide shows you how to request metadata from a user.
@@ -82,7 +82,7 @@ So the value `MTIzNA` decodes to `1234`.
 You might want to include metadata directly into the ID Token.
 For that you need to enable "User Info inside ID Token" in your application's settings.
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/console_projects_application_token_settings.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/console_projects_application_token_settings.png)
 
 Now request a new token from ZITADEL by logging in with the user that has metadata attached.
 Make sure you log into the correct client/application where you enabled the settings.

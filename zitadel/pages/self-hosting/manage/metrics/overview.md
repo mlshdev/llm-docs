@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/self-hosting/manage/metrics/overview.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/self-hosting/manage/metrics/overview.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/self-hosting/manage/metrics/overview.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/self-hosting/manage/metrics/overview.mdx)
 > Canonical documentation: https://zitadel.com/docs/self-hosting/manage/metrics/overview
 
 ## Metrics
@@ -52,6 +52,28 @@ If metrics were explicitly disabled in your configuration, re-enable them before
 - <https://github.com/zitadel/zitadel/blob/main/cmd/defaults.yaml>
 
 Refer to the configuration documentation for details on enabling or adjusting metrics behavior.
+
+### Dropping metrics
+
+To reduce the number of exported time series, list the instrument names you don't need in `Instrumentation.Metric.DropInstruments`.
+Names may contain the wildcards `*` and `?`.
+Dropped instruments are neither recorded nor exported by any exporter.
+
+```yaml
+Instrumentation:
+  Metric:
+    DropInstruments:
+      - rpc.server.request.size
+      - rpc.server.response.size
+      - rpc.client.*
+```
+
+The same list can be set as a comma separated environment variable:
+`ZITADEL_INSTRUMENTATION_METRIC_DROPINSTRUMENTS=rpc.server.request.size,rpc.server.response.size`
+
+By default, `http.server.request.body.size` and `http.server.response.body.size` are dropped.
+A list you configure replaces the default, so include those two names if you want them to stay dropped,
+or set an empty list to export them.
 
 ## Next steps
 

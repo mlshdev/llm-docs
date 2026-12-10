@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [instant-clusters.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/instant-clusters.mdx)
+> Pinned source for Runpod main: [instant-clusters.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/instant-clusters.mdx)
 > Canonical documentation: https://docs.runpod.io/instant-clusters
 
 # Overview
@@ -14,7 +14,7 @@ Instant Clusters provide fully managed multi-node compute with high-performance 
 
 ## Get started
 
-For distributed inference across multiple nodes, follow the [Ray and vLLM deployment guide](https://docs.runpod.io/instant-clusters/ray-vllm).
+To run Ray workloads across multiple nodes, follow the [Ray Clusters quickstart](https://docs.runpod.io/instant-clusters/ray-quickstart).
 
 - [Deploy a Slurm cluster](https://docs.runpod.io/instant-clusters/slurm-clusters)
 
@@ -25,9 +25,9 @@ For distributed inference across multiple nodes, follow the [Ray and vLLM deploy
 - [Axolotl fine-tuning](https://docs.runpod.io/instant-clusters/axolotl)
 
   Fine-tune LLMs across multiple GPUs.
-- [Distributed inference with Ray and vLLM](https://docs.runpod.io/instant-clusters/ray-vllm)
+- [Deploy a Ray Cluster](https://docs.runpod.io/instant-clusters/ray-clusters)
 
-  Serve models across multiple nodes with Ray and vLLM.
+  Managed Ray for distributed GPU workloads.
 
 ## How it works
 

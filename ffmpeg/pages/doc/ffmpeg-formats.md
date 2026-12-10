@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/e9abcb89f6b9742694020a1bc3fecc6c22f59ba1/doc/ffmpeg-formats.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/3166f4523bb7c31e18fdcc498d41fc5c284a21ab/doc/ffmpeg-formats.texi)
 
 # Description
 
@@ -2098,6 +2098,8 @@ of the other conditions to apply.
 - encryption\_scheme *scheme*
   configure the encryption scheme, allowed values are `none`, and
   `cenc-aes-ctr`
+  The QuickTime `mov` muxer does not support `cenc-aes-ctr`.
+  The `hybrid_fragmented` flag is also incompatible with `cenc-aes-ctr`.
 
 - frag\_duration *duration*
   Create fragments that are *duration* microseconds long.

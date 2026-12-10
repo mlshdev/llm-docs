@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/serverless/pricing.mdx](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/guides/serverless/pricing.mdx)
+> Pinned source for Vast.ai main: [guides/serverless/pricing.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/guides/serverless/pricing.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/serverless/pricing
 
 # Pricing

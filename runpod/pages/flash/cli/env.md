@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [flash/cli/env.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/flash/cli/env.mdx)
+> Pinned source for Runpod main: [flash/cli/env.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/flash/cli/env.mdx)
 > Canonical documentation: https://docs.runpod.io/flash/cli/env
 
 # env

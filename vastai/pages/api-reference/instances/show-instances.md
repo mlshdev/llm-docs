@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v1/instances](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/api-reference/openapi.yaml%23get%20/api/v1/instances)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v1/instances](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/api-reference/openapi.yaml%23get%20/api/v1/instances)
 > Canonical documentation: https://docs.vast.ai/api-reference/instances/show-instances
 
 # show instances

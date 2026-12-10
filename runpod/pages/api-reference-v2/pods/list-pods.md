@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/pods/list-pods.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/api-reference-v2/pods/list-pods.mdx)
+> Pinned source for Runpod main: [api-reference-v2/pods/list-pods.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/api-reference-v2/pods/list-pods.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/pods/list-pods
 
 # List Pods
@@ -183,11 +183,18 @@ Follow `pagination.nextCursor` until `hasNextPage` is false.
                       - `variant 2` (null)
                   - `createdAt` (required; string; format: date-time)
                   - `startedAt` (required; format: date-time; nullable)
+                  - `stopAt` (required; format: date-time; nullable): When the pod will be stopped automatically. Null when no stop is scheduled. Every stop clears it.
+                  - `restarts` (required; object)
+                    - `policy` (required; string; enum: `ALWAYS`, `ON_FAILURE`, `NEVER`): What happens when the container's main process exits. - `ALWAYS` — restart after any exit, up to `restarts.max` times (default). - `ON_FAILURE` — restart only after a non-zero exit, up to `restarts.max` times. - `NEVER` — never restart. When the container exits and won't be restarted, the pod is stopped, or terminated if `restarts.terminateOnExit` is true. On most templates PID 1 is a start script, so your own script finishing doesn't exit the container, and exec'd commands never do.
+                    - `max` (required; nullable; minimum: `1`): Maximum number of times the pod is allowed to restart before being stopped (or terminated if `terminateOnExit` is `true`).
+                    - `terminateOnExit` (required; boolean): Terminate the pod instead of stopping it when the container exits and won't be restarted. Terminating deletes the pod, its container disk and its volume disk.
+                    - `count` (required; integer; read-only): Restarts the host has made under the restart policy since the container was last (re)started.
+                    - `lastExitCode` (required; nullable; read-only): Exit code of the container's most recent exit. Kept across stop and start. Null if the container has never exited.
         - `variant 2` (object): Mixin for cursor-paginated list responses. Compose it with `allOf` next to the resource's bare list schema so that a list shape shared with a non-paginated endpoint (e.g. a cluster's member pods) does not inherit a pagination block it cannot honour.
           - `pagination` (required; object): Cursor-pagination metadata, uniform across list endpoints. Every response carries it: follow `nextCursor` while `hasNextPage` is true to walk the full result set.
             - `nextCursor` (required; nullable): Pass as the `cursor` query parameter to fetch the next page. Null on the last page.
             - `hasNextPage` (required; boolean): Whether more items exist after this page.
-    - Example `pods`: `{"pods":[{"id":"7h9k2m4n6p","name":"pytorch-training","image":"runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404","args":"","disk":50,"ports":["8888/http","22/tcp"],"env":{"MODEL_NAME":"llama-3"},"registry":null,"status":"RUNNING","actions":["stop","restart","terminate"],"mounts":{"persistent":{"size":20,"path":"/workspace"}},"gpu":{"id":"NVIDIA GeForce RTX 4090","count":1,"vcpuCount":16,"memory":64},"cloud":"SECURE","dataCenterId":"US-KS-2","cudaVersion":"12.8","ssh":{"proxy":{"host":"ssh.runpod.io","port":22,"username":"7h9k2m4n6p-64411eb2","command":"ssh 7h9k2m4n6p-64411eb2@ssh.runpod.io"},"direct":null},"template":"9x4m2p7v","cost":0.44,"locked":false,"globalNetworking":{"enabled":false},"runtime":null,"createdAt":"2026-06-01T12:00:00Z","startedAt":"2026-06-01T12:02:00Z"}],"pagination":{"nextCursor":null,"hasNextPage":false}}`
+    - Example `pods`: `{"pods":[{"id":"7h9k2m4n6p","name":"pytorch-training","image":"runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404","args":"","disk":50,"ports":["8888/http","22/tcp"],"env":{"MODEL_NAME":"llama-3"},"registry":null,"status":"RUNNING","actions":["stop","restart","terminate"],"mounts":{"persistent":{"size":20,"path":"/workspace"}},"gpu":{"id":"NVIDIA GeForce RTX 4090","count":1,"vcpuCount":16,"memory":64},"cloud":"SECURE","dataCenterId":"US-KS-2","cudaVersion":"12.8","ssh":{"proxy":{"host":"ssh.runpod.io","port":22,"username":"7h9k2m4n6p-64411eb2","command":"ssh 7h9k2m4n6p-64411eb2@ssh.runpod.io"},"direct":null},"template":"9x4m2p7v","cost":0.44,"locked":false,"globalNetworking":{"enabled":false},"runtime":null,"createdAt":"2026-06-01T12:00:00Z","startedAt":"2026-06-01T12:02:00Z","stopAt":null,"restarts":{"policy":"ALWAYS","max":null,"terminateOnExit":false,"count":0,"lastExitCode":null}}],"pagination":{"nextCursor":null,"hasNextPage":false}}`
 - `401`: Authentication failed because the bearer token is missing, malformed, expired, or invalid.
   - Media type: `application/problem+json`
     - Schema (object)

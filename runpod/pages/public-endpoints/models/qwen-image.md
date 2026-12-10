@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [public-endpoints/models/qwen-image.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/public-endpoints/models/qwen-image.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/qwen-image.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/public-endpoints/models/qwen-image.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/qwen-image
 
 # Qwen Image

@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-protocols.texi](https://github.com/FFmpeg/FFmpeg/blob/e9abcb89f6b9742694020a1bc3fecc6c22f59ba1/doc/ffmpeg-protocols.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-protocols.texi](https://github.com/FFmpeg/FFmpeg/blob/3166f4523bb7c31e18fdcc498d41fc5c284a21ab/doc/ffmpeg-protocols.texi)
 
 # Description
 
@@ -2350,6 +2350,11 @@ which in some cases has to be provided by the caller.
 - key\_file, key=*filename*
   A file containing the private key for the certificate.
 
+- peer\_fp=*fingerprint*
+  Fail the handshake unless the SHA-256 fingerprint of the peer certificate
+  equals *fingerprint*, given as colon-separated hex bytes.
+  Supported with OpenSSL, GnuTLS and mbedTLS only.
+
 - listen=*1|0*
   If enabled, listen for connections on the provided port, and assume
   the server role in the handshake instead of the client role.
@@ -2427,6 +2432,11 @@ which in some cases has to be provided by the caller.
 
 - key\_file, key=*filename*
   A file containing the private key for the certificate.
+
+- peer\_fp=*fingerprint*
+  Fail the handshake unless the SHA-256 fingerprint of the peer certificate
+  equals *fingerprint*, given as colon-separated hex bytes.
+  Supported with OpenSSL, GnuTLS and mbedTLS only.
 
 - cert\_pem=*string*
   Certificate PEM string

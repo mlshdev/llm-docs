@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [host/upgrade-docker-and-packages.mdx](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/host/upgrade-docker-and-packages.mdx)
+> Pinned source for Vast.ai main: [host/upgrade-docker-and-packages.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/host/upgrade-docker-and-packages.mdx)
 > Canonical documentation: https://docs.vast.ai/host/upgrade-docker-and-packages
 
 # Upgrade Docker and System Packages

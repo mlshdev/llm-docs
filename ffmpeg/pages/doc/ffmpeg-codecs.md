@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/e9abcb89f6b9742694020a1bc3fecc6c22f59ba1/doc/ffmpeg-codecs.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/3166f4523bb7c31e18fdcc498d41fc5c284a21ab/doc/ffmpeg-codecs.texi)
 
 # Description
 
@@ -827,10 +827,10 @@ Possible values:
   Decode at 1= 1/2, 2=1/4, 3=1/8 resolutions.
 
 - mblmin *integer* (*encoding,video*)
-  Set min macroblock lagrange factor (VBR).
+  Set min macroblock lagrange factor (VBR). Zero selects an automatic limit.
 
 - mblmax *integer* (*encoding,video*)
-  Set max macroblock lagrange factor (VBR).
+  Set max macroblock lagrange factor (VBR). Zero selects an automatic limit.
 
 - skip\_loop\_filter *integer* (*decoding,video*)
 

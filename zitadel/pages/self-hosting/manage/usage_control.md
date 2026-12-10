@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/self-hosting/manage/usage_control.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/self-hosting/manage/usage_control.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/self-hosting/manage/usage_control.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/self-hosting/manage/usage_control.mdx)
 > Canonical documentation: https://zitadel.com/docs/self-hosting/manage/usage_control
 
 If you have a self-hosted ZITADEL environment, you can limit the usage of your [instances](https://zitadel.com/docs/concepts/structure/instance).

@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/workergroups](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/api-reference/openapi.yaml%23get%20/api/v0/workergroups)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/workergroups](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/api-reference/openapi.yaml%23get%20/api/v0/workergroups)
 > Canonical documentation: https://docs.vast.ai/api-reference/serverless/show-workergroup
 
 # show workergroup

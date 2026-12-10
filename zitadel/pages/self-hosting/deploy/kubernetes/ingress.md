@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/self-hosting/deploy/kubernetes/ingress.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/self-hosting/deploy/kubernetes/ingress.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/self-hosting/deploy/kubernetes/ingress.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/self-hosting/deploy/kubernetes/ingress.mdx)
 > Canonical documentation: https://zitadel.com/docs/self-hosting/deploy/kubernetes/ingress
 
 The chart creates standard [Kubernetes Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/) resources. There are separate Ingress resources for the Zitadel container and the Login container.

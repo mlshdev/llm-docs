@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/guides/integrate/authenticated-mongodb-charts.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/guides/integrate/authenticated-mongodb-charts.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/guides/integrate/authenticated-mongodb-charts.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/guides/integrate/authenticated-mongodb-charts.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/authenticated-mongodb-charts
 
 This integration guide shows how you can embed authenticated MongoDB Charts in your web application using ZITADEL as authentication provider.
@@ -18,7 +18,7 @@ You will need to provide some information about your app. We recommend creating 
 
 Your application settings should now look similar to this:
 
-![Create app in management console](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/integrations/mongodb-charts-app-create-light.png)
+![Create app in management console](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/integrations/mongodb-charts-app-create-light.png)
 
 ## Setup Custom JWT Provider for MongoDB Charts
 
@@ -33,7 +33,7 @@ Configure the following values:
 
 Your settings should look similar to this:
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/integrations/mongodb-charts-auth-provider-light.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/integrations/mongodb-charts-auth-provider-light.png)
 
 ## Embedding your Chart
 

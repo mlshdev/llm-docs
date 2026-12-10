@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [sdk/python/reference/show-instances-v1.mdx](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/sdk/python/reference/show-instances-v1.mdx)
+> Pinned source for Vast.ai main: [sdk/python/reference/show-instances-v1.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/sdk/python/reference/show-instances-v1.mdx)
 > Canonical documentation: https://docs.vast.ai/sdk/python/reference/show-instances-v1
 
 # VastAI.show_instances_v1

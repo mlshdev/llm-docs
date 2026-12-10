@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/pods/trigger-a-pod-state-transition.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/api-reference-v2/pods/trigger-a-pod-state-transition.mdx)
+> Pinned source for Runpod main: [api-reference-v2/pods/trigger-a-pod-state-transition.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/api-reference-v2/pods/trigger-a-pod-state-transition.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/pods/trigger-a-pod-state-transition
 
 # Trigger A Pod State Transition
@@ -44,7 +44,9 @@ not valid for the pod's current status returns `409`.
 - Media type: `application/json`
   - Schema (object)
     - `action` (required; string; enum: `start`, `stop`, `restart`, `terminate`): State transition to trigger on a pod.
+    - `stopAt` (string; format: date-time): When to stop the started pod automatically, in the future. Valid only with `"action": "start"`; a `start` without it starts the pod with no automatic stop. `restart` keeps the pod's current `stopAt`, and answers `409` if that is less than a minute away. If another request started the pod first, the answer is `409` and `stopAt` is not set; set it with `PATCH /v2/pods/{id}`.
   - Example `startPod`: `{"action":"start"}`
+  - Example `startPodWithStopAt`: `{"action":"start","stopAt":"2026-11-16T21:00:00Z"}`
 
 **Responses**
 
@@ -187,7 +189,14 @@ not valid for the pod's current status returns `409`.
               - `variant 2` (null)
           - `createdAt` (required; string; format: date-time)
           - `startedAt` (required; format: date-time; nullable)
-    - Example `pod`: `{"id":"7h9k2m4n6p","name":"pytorch-training","image":"runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404","args":"","disk":50,"ports":["8888/http","22/tcp"],"env":{"MODEL_NAME":"llama-3"},"registry":null,"status":"RUNNING","actions":["stop","restart","terminate"],"mounts":{"persistent":{"size":20,"path":"/workspace"}},"gpu":{"id":"NVIDIA GeForce RTX 4090","count":1,"vcpuCount":16,"memory":64},"cloud":"SECURE","dataCenterId":"US-KS-2","cudaVersion":"12.8","ssh":{"proxy":{"host":"ssh.runpod.io","port":22,"username":"7h9k2m4n6p-64411eb2","command":"ssh 7h9k2m4n6p-64411eb2@ssh.runpod.io"},"direct":{"host":"195.26.233.3","port":34446,"username":"root","command":"ssh root@195.26.233.3 -p 34446"}},"template":"9x4m2p7v","cost":0.44,"locked":false,"globalNetworking":{"enabled":false},"runtime":{"uptime":3600,"ports":[{"private":22,"public":34446,"type":"tcp","ip":"195.26.233.3"}]},"createdAt":"2026-06-01T12:00:00Z","startedAt":"2026-06-01T12:02:00Z"}`
+          - `stopAt` (required; format: date-time; nullable): When the pod will be stopped automatically. Null when no stop is scheduled. Every stop clears it.
+          - `restarts` (required; object)
+            - `policy` (required; string; enum: `ALWAYS`, `ON_FAILURE`, `NEVER`): What happens when the container's main process exits. - `ALWAYS` — restart after any exit, up to `restarts.max` times (default). - `ON_FAILURE` — restart only after a non-zero exit, up to `restarts.max` times. - `NEVER` — never restart. When the container exits and won't be restarted, the pod is stopped, or terminated if `restarts.terminateOnExit` is true. On most templates PID 1 is a start script, so your own script finishing doesn't exit the container, and exec'd commands never do.
+            - `max` (required; nullable; minimum: `1`): Maximum number of times the pod is allowed to restart before being stopped (or terminated if `terminateOnExit` is `true`).
+            - `terminateOnExit` (required; boolean): Terminate the pod instead of stopping it when the container exits and won't be restarted. Terminating deletes the pod, its container disk and its volume disk.
+            - `count` (required; integer; read-only): Restarts the host has made under the restart policy since the container was last (re)started.
+            - `lastExitCode` (required; nullable; read-only): Exit code of the container's most recent exit. Kept across stop and start. Null if the container has never exited.
+    - Example `pod`: `{"id":"7h9k2m4n6p","name":"pytorch-training","image":"runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404","args":"","disk":50,"ports":["8888/http","22/tcp"],"env":{"MODEL_NAME":"llama-3"},"registry":null,"status":"RUNNING","actions":["stop","restart","terminate"],"mounts":{"persistent":{"size":20,"path":"/workspace"}},"gpu":{"id":"NVIDIA GeForce RTX 4090","count":1,"vcpuCount":16,"memory":64},"cloud":"SECURE","dataCenterId":"US-KS-2","cudaVersion":"12.8","ssh":{"proxy":{"host":"ssh.runpod.io","port":22,"username":"7h9k2m4n6p-64411eb2","command":"ssh 7h9k2m4n6p-64411eb2@ssh.runpod.io"},"direct":{"host":"195.26.233.3","port":34446,"username":"root","command":"ssh root@195.26.233.3 -p 34446"}},"template":"9x4m2p7v","cost":0.44,"locked":false,"globalNetworking":{"enabled":false},"runtime":{"uptime":3600,"ports":[{"private":22,"public":34446,"type":"tcp","ip":"195.26.233.3"}]},"createdAt":"2026-06-01T12:00:00Z","startedAt":"2026-06-01T12:02:00Z","stopAt":null,"restarts":{"policy":"ALWAYS","max":null,"terminateOnExit":false,"count":0,"lastExitCode":null}}`
 - `204`: Only returned when `action=terminate`; response has no body.
   - Header `RateLimit` (string): Live quota state for the caller, per the IETF ratelimit-headers draft.
   - Header `RateLimit-Policy` (string): The quota policy behind `RateLimit`, per the IETF ratelimit-headers draft.

@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/self-hosting/manage/configure/configure.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/self-hosting/manage/configure/configure.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/self-hosting/manage/configure/configure.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/self-hosting/manage/configure/configure.mdx)
 > Canonical documentation: https://zitadel.com/docs/self-hosting/manage/configure/configure
 
 This guide assumes you are familiar with [running ZITADEL using the least amount of configuration possible](https://zitadel.com/docs/self-hosting/deploy/overview).
@@ -75,6 +75,17 @@ Instrumentation:
       BatchDuration: 1m # ZITADEL_INSTRUMENTATION_METRIC_EXPORTER_BATCHDURATION
       # Project ID for Google Cloud Trace exporter
       GoogleProjectID: "" # ZITADEL_INSTRUMENTATION_METRIC_EXPORTER_GOOGLEPROJECTID
+    # Names of metric instruments that are neither recorded nor exported, for example
+    # to reduce the volume sent to a metrics backend that bills per ingested sample.
+    # Names may contain the wildcards "*" (any sequence) and "?" (single character).
+    # Applies to all exporters, including the Prometheus endpoint.
+    # Example: ["rpc.server.request.size", "rpc.server.response.size", "rpc.client.*"]
+    # A configured list replaces this default, so repeat the default entries to keep them dropped.
+    # The HTTP body size histograms are dropped by default: they are split by method and status
+    # and use duration-shaped buckets, so they add many series and say little.
+    DropInstruments: # ZITADEL_INSTRUMENTATION_METRIC_DROPINSTRUMENTS (comma separated list)
+      - http.server.request.body.size
+      - http.server.response.body.size
   
   # Structured logging can print logs on standard error and/or export them using OTEL.
   Log:

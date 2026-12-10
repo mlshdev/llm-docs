@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/guides/integrate/token-introspection/index.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/guides/integrate/token-introspection/index.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/guides/integrate/token-introspection/index.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/guides/integrate/token-introspection/index.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/token-introspection
 
 Token introspection is the process of checking whether an access token is valid and can be used to access protected resources.

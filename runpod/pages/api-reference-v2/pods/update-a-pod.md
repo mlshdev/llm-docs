@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/pods/update-a-pod.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/api-reference-v2/pods/update-a-pod.mdx)
+> Pinned source for Runpod main: [api-reference-v2/pods/update-a-pod.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/api-reference-v2/pods/update-a-pod.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/pods/update-a-pod
 
 # Update A Pod
@@ -81,10 +81,22 @@ Returns `200` with the full updated pod.
               - `remove` (boolean): Unmount the volume. Cannot be combined with `path`.
         - `name` (string; minimum length: `1`)
         - `templateId` (string): ID of a pod template whose container settings are applied as if they were provided in this PATCH body (image, args, disk, ports, env, registry — mounts are not applied on update). Explicit body fields override the template's; `env` merges template and body per key (body wins) and, per PATCH semantics, replaces the pod's env. One-time application — no link to the template is retained. Must be one of your templates or a public template (unknown or inaccessible ID → 404); must not be a serverless template (→ 422).
+        - `stopAt` (format: date-time; nullable): Set, change or clear (`null`) the time the pod is stopped automatically. RFC 3339 with a timezone offset, in the future. Rejected on a stopped pod. `stopAt` and `restarts` never restart the pod. They are applied before the other fields; if the other fields then fail, the error says so and the lifecycle change stays.
+        - `restarts`: Fields inside are merged into the pod's current values. `null` resets `policy`, `max` and `terminateOnExit` to their defaults.
+          - anyOf:
+            - `variant 1` (object): A missing field is left unchanged. `null` resets a field to its default.
+              - `policy`: `null` resets to `ALWAYS`. `NEVER` also removes the cap.
+                - anyOf:
+                  - `variant 1` (string; enum: `ALWAYS`, `ON_FAILURE`, `NEVER`): What happens when the container's main process exits. - `ALWAYS` — restart after any exit, up to `restarts.max` times (default). - `ON_FAILURE` — restart only after a non-zero exit, up to `restarts.max` times. - `NEVER` — never restart. When the container exits and won't be restarted, the pod is stopped, or terminated if `restarts.terminateOnExit` is true. On most templates PID 1 is a start script, so your own script finishing doesn't exit the container, and exec'd commands never do.
+                  - `variant 2` (null)
+              - `max` (nullable; minimum: `1`; maximum: `2147483647`): `null` removes the cap. Not allowed when the resulting policy is `NEVER`. On its own, it applies to the pod's current policy.
+              - `terminateOnExit` (nullable): `null` resets to `false`.
+            - `variant 2` (null)
   - Example `renamePod`: `{"name":"renamed-training-pod"}`
   - Example `mountNetworkVolume`: `{"mounts":{"network":[{"volumeId":"vol_abc","path":"/datasets"}]}}`
   - Example `swapNetworkVolume`: `{"mounts":{"network":[{"volumeId":"vol_xyz","remove":true},{"volumeId":"vol_abc","path":"/workspace"}]}}`
   - Example `unmountNetworkVolume`: `{"mounts":{"network":[{"volumeId":"vol_xyz","remove":true}]}}`
+  - Example `delayStop`: `{"stopAt":"2026-11-16T22:00:00Z"}`
 
 **Responses**
 
@@ -227,7 +239,14 @@ Returns `200` with the full updated pod.
               - `variant 2` (null)
           - `createdAt` (required; string; format: date-time)
           - `startedAt` (required; format: date-time; nullable)
-    - Example `pod`: `{"id":"7h9k2m4n6p","name":"renamed-training-pod","image":"runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404","args":"","disk":50,"ports":["8888/http","22/tcp"],"env":{"MODEL_NAME":"llama-3"},"registry":null,"status":"RUNNING","actions":["stop","restart","terminate"],"mounts":{"persistent":{"size":20,"path":"/workspace"}},"gpu":{"id":"NVIDIA GeForce RTX 4090","count":1,"vcpuCount":16,"memory":64},"cloud":"SECURE","dataCenterId":"US-KS-2","cudaVersion":"12.8","ssh":{"proxy":{"host":"ssh.runpod.io","port":22,"username":"7h9k2m4n6p-64411eb2","command":"ssh 7h9k2m4n6p-64411eb2@ssh.runpod.io"},"direct":{"host":"195.26.233.3","port":34446,"username":"root","command":"ssh root@195.26.233.3 -p 34446"}},"template":"9x4m2p7v","cost":0.44,"locked":false,"globalNetworking":{"enabled":false},"runtime":{"uptime":3600,"ports":[{"private":22,"public":34446,"type":"tcp","ip":"195.26.233.3"}]},"createdAt":"2026-06-01T12:00:00Z","startedAt":"2026-06-01T12:02:00Z"}`
+          - `stopAt` (required; format: date-time; nullable): When the pod will be stopped automatically. Null when no stop is scheduled. Every stop clears it.
+          - `restarts` (required; object)
+            - `policy` (required; string; enum: `ALWAYS`, `ON_FAILURE`, `NEVER`): What happens when the container's main process exits. - `ALWAYS` — restart after any exit, up to `restarts.max` times (default). - `ON_FAILURE` — restart only after a non-zero exit, up to `restarts.max` times. - `NEVER` — never restart. When the container exits and won't be restarted, the pod is stopped, or terminated if `restarts.terminateOnExit` is true. On most templates PID 1 is a start script, so your own script finishing doesn't exit the container, and exec'd commands never do.
+            - `max` (required; nullable; minimum: `1`): Maximum number of times the pod is allowed to restart before being stopped (or terminated if `terminateOnExit` is `true`).
+            - `terminateOnExit` (required; boolean): Terminate the pod instead of stopping it when the container exits and won't be restarted. Terminating deletes the pod, its container disk and its volume disk.
+            - `count` (required; integer; read-only): Restarts the host has made under the restart policy since the container was last (re)started.
+            - `lastExitCode` (required; nullable; read-only): Exit code of the container's most recent exit. Kept across stop and start. Null if the container has never exited.
+    - Example `pod`: `{"id":"7h9k2m4n6p","name":"renamed-training-pod","image":"runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404","args":"","disk":50,"ports":["8888/http","22/tcp"],"env":{"MODEL_NAME":"llama-3"},"registry":null,"status":"RUNNING","actions":["stop","restart","terminate"],"mounts":{"persistent":{"size":20,"path":"/workspace"}},"gpu":{"id":"NVIDIA GeForce RTX 4090","count":1,"vcpuCount":16,"memory":64},"cloud":"SECURE","dataCenterId":"US-KS-2","cudaVersion":"12.8","ssh":{"proxy":{"host":"ssh.runpod.io","port":22,"username":"7h9k2m4n6p-64411eb2","command":"ssh 7h9k2m4n6p-64411eb2@ssh.runpod.io"},"direct":{"host":"195.26.233.3","port":34446,"username":"root","command":"ssh root@195.26.233.3 -p 34446"}},"template":"9x4m2p7v","cost":0.44,"locked":false,"globalNetworking":{"enabled":false},"runtime":{"uptime":3600,"ports":[{"private":22,"public":34446,"type":"tcp","ip":"195.26.233.3"}]},"createdAt":"2026-06-01T12:00:00Z","startedAt":"2026-06-01T12:02:00Z","stopAt":null,"restarts":{"policy":"ALWAYS","max":null,"terminateOnExit":false,"count":0,"lastExitCode":null}}`
 - `400`: The request could not be processed because it is malformed or conflicts with request rules.
   - Header `RateLimit` (string): Live quota state for the caller, per the IETF ratelimit-headers draft.
   - Header `RateLimit-Policy` (string): The quota policy behind `RateLimit`, per the IETF ratelimit-headers draft.

@@ -6,21 +6,21 @@
   "title": "ZITADEL",
   "homepage": "https://zitadel.com/docs",
   "repository": "zitadel/zitadel",
-  "tag": "v4.21.0",
-  "releaseId": 464712318,
-  "releasePublishedAt": "2026-12-01T12:03:57Z",
-  "sourceCommit": "09bc53d6b7ff8008fa412aa785abde111fe775dd",
+  "tag": "v4.22.0",
+  "releaseId": 475014015,
+  "releasePublishedAt": "2026-12-09T10:30:51Z",
+  "sourceCommit": "f880ef0fb5d9036863b7ff8215fbf01ee90db53f",
   "documentCount": 335,
   "indexComplete": true,
   "corpusVolumes": [
     {
       "name": "llms-full.txt",
-      "byteLength": 2878358,
+      "byteLength": 2880033,
       "documentCount": 335,
-      "sha256": "95a6991638f54592c2450f6c902d7e4fbc53ffad1e041e8834cf7da8082085a9"
+      "sha256": "fd7e62c536e8a7bcb2ca641dfcd2ab9391b6e043aa957d06581f4c74155ce7f5"
     }
   ],
-  "outputDigest": "29b7cbc920bd4e1590b3a115c525e5cea519d2504b8be97ab8ef1f00245a1831",
+  "outputDigest": "d528928a37a1db04e5917705ccce93578761b06c1519b64490cffe9793bc4811",
   "quarantined": [
     {
       "sourcePath": "apps/docs/content/apis/errors.mdx",

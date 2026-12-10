@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/self-hosting/manage/login-client.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/self-hosting/manage/login-client.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/self-hosting/manage/login-client.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/self-hosting/manage/login-client.mdx)
 > Canonical documentation: https://zitadel.com/docs/self-hosting/manage/login-client
 
 To enable your self-hosted Login UI to connect to the Zitadel API, it needs a token for a user with the IAM\_LOGIN\_CLIENT role.

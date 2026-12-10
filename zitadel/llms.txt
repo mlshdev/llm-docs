@@ -1,8 +1,8 @@
-# ZITADEL v4.21.0
+# ZITADEL v4.22.0
 
-> Documentation generated from the latest stable release of [zitadel/zitadel](https://github.com/zitadel/zitadel) and pinned to immutable source commit `09bc53d6b7ff8008fa412aa785abde111fe775dd`.
+> Documentation generated from the latest stable release of [zitadel/zitadel](https://github.com/zitadel/zitadel) and pinned to immutable source commit `f880ef0fb5d9036863b7ff8215fbf01ee90db53f`.
 
-- [Full documentation](llms-full.txt): Complete normalized corpus for ZITADEL v4.21.0.
+- [Full documentation](llms-full.txt): Complete normalized corpus for ZITADEL v4.22.0.
 - [Provenance manifest](manifest.json): Release, commit, document count, and generation notes.
 - Pages come from the Fumadocs content tree in apps/docs/content; underscore-prefixed partials are inlined into the pages that import them.
 - Interactive elements the site renders from JavaScript - framework pickers, benchmark charts, permission and PII tables, and React partials such as the quick start console walkthroughs - are omitted because they carry no static prose.
@@ -324,13 +324,13 @@
 - [Caches](pages/self-hosting/manage/cache.md): ZITADEL supports the use of a caches to speed up the lookup of frequently needed objects. As opposed to HTTP caches which might reside between ZITADEL and end-user applications, the cache build into ZITADEL uses active… (13852 bytes)
 - [Mirror data from cockroach to postgres](pages/self-hosting/manage/cli/mirror.md): The mirror command allows you to do database to database migrations. This functionality is useful to copy data from one database to another. (10577 bytes)
 - [ZITADEL Command Line Interface](pages/self-hosting/manage/cli/overview.md): This documentation serves as your guide to interacting with Zitadel through the command line interface (CLI). The Zitadel CLI empowers you to manage various aspects of your Zitadel system efficiently from your terminal. (1799 bytes)
-- [Self-Hosted ZITADEL Configuration: Runtime Settings & Environment Variables](pages/self-hosting/manage/configure/configure.md): This guide assumes you are familiar with running ZITADEL using the least amount of configuration possible. (167792 bytes)
+- [Self-Hosted ZITADEL Configuration: Runtime Settings & Environment Variables](pages/self-hosting/manage/configure/configure.md): This guide assumes you are familiar with running ZITADEL using the least amount of configuration possible. (168646 bytes)
 - [Configure ZITADEL](pages/self-hosting/manage/configure.md): Detailed configuration options for ZITADEL. (135 bytes)
 - [External ZITADEL Access](pages/self-hosting/manage/custom-domain.md): Also, ZITADEL has the concept of virtual instances. It uses a requests Host header to determine which virtual instance to use. This is useful for multi-tenancy and resource sharing, for example in SaaS scenarios. For mo… (3016 bytes)
 - [Database](pages/self-hosting/manage/database.md): PostgreSQL is the default database for ZITADEL due to its reliability, robustness, and adherence to SQL standards. It is well-suited for handling the complex data requirements of an identity management system. (5940 bytes)
 - [HTTP/2 Support in ZITADEL](pages/self-hosting/manage/http2.md): ZITADEL follows a strict API first approach and makes heavy use of the modern API framework called gRPC. Besides gRPC all APIs are also available in an openapi Rest fashion as well as in gRPC-web for compatibility towar… (1087 bytes)
 - [Connect your Self-Hosted Login UI to Zitadel](pages/self-hosting/manage/login-client.md): To enable your self-hosted Login UI to connect to the Zitadel API, it needs a token for a user with the IAM\LOGIN\CLIENT role. Place that service account in a dedicated organization for instance administrators and follo… (5557 bytes)
-- [Metrics](pages/self-hosting/manage/metrics/overview.md): ZITADEL exposes operational and performance metrics to support monitoring, alerting, and capacity planning. (2594 bytes)
+- [Metrics](pages/self-hosting/manage/metrics/overview.md): ZITADEL exposes operational and performance metrics to support monitoring, alerting, and capacity planning. (3415 bytes)
 - [Prometheus](pages/self-hosting/manage/metrics/prometheus.md): This page shows platform-agnostic ways to scrape ZITADEL metrics using: (14371 bytes)
 - [ZITADEL Production Setup](pages/self-hosting/manage/production.md): As soon as you successfully deployed ZITADEL as a proof of concept using one of our deployment guides, you are ready to configure ZITADEL for production usage. (14006 bytes)
 - [ZITADEL Production Checklist](pages/self-hosting/manage/productionchecklist.md): To apply best practices to your production setup we created a step by step checklist you may wish to follow. (4139 bytes)

@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [cli/two-factor-authentication.mdx](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/cli/two-factor-authentication.mdx)
+> Pinned source for Vast.ai main: [cli/two-factor-authentication.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/cli/two-factor-authentication.mdx)
 > Canonical documentation: https://docs.vast.ai/cli/two-factor-authentication
 
 # Two-Factor Authentication

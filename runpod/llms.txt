@@ -1,6 +1,6 @@
 # Runpod main
 
-> Documentation generated from the latest `main` branch commit of [runpod/docs](https://github.com/runpod/docs) and pinned to immutable source commit `26c3cd1cfa140abf25be88c24be9eac964d78558`.
+> Documentation generated from the latest `main` branch commit of [runpod/docs](https://github.com/runpod/docs) and pinned to immutable source commit `0772c9595262d8bca9b68a3a55c7f7742cccaccf`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for Runpod main.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -34,7 +34,7 @@
 - [Storage](pages/sdk/configuration/storage.md): Attach network volumes and global volumes to Runpod SDK resources with mounts, read volume paths in worker code, and avoid common storage mistakes. (4750 bytes)
 - [Configuration best practices](pages/sdk/configuration/best-practices.md): Recommended Runpod SDK resource settings for production, development, and cost control, including worker counts, idle timeouts, and GPU selection. (4759 bytes)
 - [Build an app](pages/sdk/apps/build-app.md): Build a Runpod SDK app step by step: run a function on a GPU, add a load-balanced HTTP service, share data between tasks, and deploy it. (7947 bytes)
-- [Dev sessions](pages/sdk/apps/dev-sessions.md): Use rp flash dev to run a Runpod SDK app against temporary endpoints, stream worker logs, re-run on code changes, and clean up when you finish. (5393 bytes)
+- [Dev sessions](pages/sdk/apps/dev-sessions.md): Use rp flash dev to run a Runpod SDK app against temporary endpoints, stream worker logs, re-run on code changes, and clean up when you finish. (5999 bytes)
 - [Apps and environments](pages/sdk/apps/apps-and-environments.md): Learn how Runpod SDK apps and environments organize deployments, and manage them with the rp flash app and rp flash env commands. (3213 bytes)
 - [Deploy an app](pages/sdk/apps/deploy.md): Deploy a Runpod SDK app with rp flash deploy: what goes into the build, ignore rules, size limits, Python versions, and how to call deployed resources. (8671 bytes)
 - [rp CLI reference](pages/sdk/cli.md): Reference for the rp CLI that ships with the runpod Python package: log in, scaffold apps, run live dev sessions, deploy, and manage SSH keys and Pods. (10675 bytes)
@@ -94,7 +94,7 @@
 - [Overview](pages/serverless/endpoints/overview.md): Deploy and manage Serverless endpoints using the Runpod console or REST API. Review configuration and operations guidance for Runpod Serverless. (6265 bytes)
 - [Send API requests](pages/serverless/endpoints/send-requests.md): Submit and manage jobs for your queue-based endpoints by sending HTTP requests. Review configuration and operations guidance for Runpod Serverless. (13532 bytes)
 - [Operation reference](pages/serverless/endpoints/operation-reference.md): Detailed API reference for all queue-based endpoint operations. Review configuration and operations guidance for Runpod Serverless. (18711 bytes)
-- [Endpoint settings](pages/serverless/endpoints/endpoint-configurations.md): Reference guide for all Serverless endpoint settings and parameters. Review configuration and operations guidance for Runpod Serverless. (11637 bytes)
+- [Endpoint settings](pages/serverless/endpoints/endpoint-configurations.md): Reference guide for all Serverless endpoint settings and parameters. Review configuration and operations guidance for Runpod Serverless. (11724 bytes)
 - [Rolling releases](pages/serverless/endpoints/rolling-releases.md): Understand how Runpod rolls out Serverless endpoint updates without downtime, including worker replacement, version tracking, and rollback behavior. (2784 bytes)
 - [Cached models](pages/serverless/endpoints/model-caching.md): Accelerate worker cold starts and reduce costs by using cached models. Review configuration and operations guidance for Runpod Serverless. (8537 bytes)
 - [Optimize your endpoints](pages/serverless/development/optimization.md): Implement strategies to reduce latency and cost for your Serverless endpoints. Review configuration and operations guidance for Runpod Serverless. (5560 bytes)
@@ -139,6 +139,7 @@
 - [Pricing](pages/pods/pricing.md): Explore pricing options for Pods, including on-demand pricing and storage costs. Review setup, configuration, and operations guidance for Runpod Pods. (3338 bytes)
 - [Choose a Pod](pages/pods/choose-a-pod.md): Select the right Pod by evaluating your resource requirements. Review setup, configuration, and operations guidance for Runpod Pods. (5186 bytes)
 - [Manage Pods](pages/pods/manage-pods.md): Create, start, stop, restart, and terminate Pods using the Runpod console or CLI. Review setup, configuration, and operations guidance for Runpod Pods. (8832 bytes)
+- [Control the Pod lifecycle](pages/pods/pod-lifecycle.md): Set a stop time and a restart policy on a Pod so it stops on its own, restarts after a crash, or ends when its job finishes. (18936 bytes)
 - [Maintenance, outages, and data safety](pages/pods/maintenance-and-outages.md): Understand how Runpod handles planned and unplanned maintenance and how to protect your data. See setup and usage details for Runpod Pods. (3577 bytes)
 - [Connection options](pages/pods/connect-to-a-pod.md): Explore Pod connection options, including the web terminal, SSH, JupyterLab, and VSCode/Cursor. See setup and usage details for Runpod Pods. (2941 bytes)
 - [Connect to a Pod with SSH](pages/pods/configuration/use-ssh.md): Manage Pods from your local machine using SSH. Review setup, configuration, storage, networking, and operations guidance for Runpod Pods. (9385 bytes)
@@ -161,18 +162,18 @@
 - [Storage full](pages/pods/troubleshooting/storage-full.md): Diagnose and resolve storage-full errors on Runpod Pods by checking disk usage, locating large files, and managing container or volume storage. (4061 bytes)
 - [502 errors](pages/pods/troubleshooting/troubleshooting-502-errors.md): Troubleshoot 502 errors on Runpod Pods by checking GPU attachment, application status, port configuration, logs, and template requirements. (2721 bytes)
 - [Run LLMs in JupyterLab with transformers](pages/tutorials/pods/run-your-first.md): Learn how to run inference on the SmolLM3 model in JupyterLab using the transformers library. Follow the implementation steps in this Runpod tutorial. (7485 bytes)
-- [Generate images with ComfyUI](pages/tutorials/pods/comfyui.md): Deploy ComfyUI on Runpod to create AI-generated images. Follow implementation steps, configuration guidance, and examples in this Runpod tutorial. (10682 bytes)
+- [Generate images with ComfyUI](pages/tutorials/pods/comfyui.md): Deploy ComfyUI on Runpod to create AI-generated images. Follow implementation steps, configuration guidance, and examples in this Runpod tutorial. (11399 bytes)
 - [Set up Ollama on a Pod](pages/tutorials/pods/run-ollama.md): Install and run Ollama on a Pod with HTTP API access. Follow implementation steps, configuration guidance, and examples in this Runpod tutorial. (2896 bytes)
 - [Build Docker images on Runpod with Bazel](pages/tutorials/pods/build-docker-images.md): Build and push Docker images from inside a Runpod Pod using Bazel. Follow the setup and implementation steps in this Runpod tutorial. (6170 bytes)
 - [Use private AWS ECR images](pages/tutorials/pods/use-private-ecr-images.md): Pull private AWS ECR container images into Runpod Pods by configuring cross-account delegation, IAM permissions, and registry authentication. (8946 bytes)
-- [List Pods](pages/api-reference-v2/pods/list-pods.md): List Pods owned by the authenticated Runpod user, with an option to include member Pods that belong to Runpod Clusters. (27909 bytes)
-- [Create A Pod](pages/api-reference-v2/pods/create-a-pod.md): Create a Runpod Pod with GPU or CPU compute, container or template settings, storage, networking, and deployment constraints. (51678 bytes)
-- [Get A Pod](pages/api-reference-v2/pods/get-a-pod.md): Retrieve a Runpod Pod by ID with its compute, container, storage, networking, lifecycle status, and connection details. (22638 bytes)
+- [List Pods](pages/api-reference-v2/pods/list-pods.md): List Pods owned by the authenticated Runpod user, with an option to include member Pods that belong to Runpod Clusters. (29570 bytes)
+- [Create A Pod](pages/api-reference-v2/pods/create-a-pod.md): Create a Runpod Pod with GPU or CPU compute, container or template settings, storage, networking, and deployment constraints. (54564 bytes)
+- [Get A Pod](pages/api-reference-v2/pods/get-a-pod.md): Retrieve a Runpod Pod by ID with its compute, container, storage, networking, lifecycle status, and connection details. (24243 bytes)
 - [Terminate A Pod](pages/api-reference-v2/pods/terminate-a-pod.md): Permanently terminate a Runpod Pod, release its compute, and understand what happens to persistent mounts, network volumes, and Cluster members. (6229 bytes)
-- [Update A Pod](pages/api-reference-v2/pods/update-a-pod.md): Update selected settings on an existing Runpod Pod while preserving omitted fields, with guidance on mutable fields and restart behavior. (34943 bytes)
+- [Update A Pod](pages/api-reference-v2/pods/update-a-pod.md): Update selected settings on an existing Runpod Pod while preserving omitted fields, with guidance on mutable fields and restart behavior. (38279 bytes)
 - [Stream Pod Logs](pages/api-reference-v2/pods/stream-pod-logs.md): Stream a Runpod Pod's container and system logs in real time as Server-Sent Events, with resumable reconnects via Last-Event-ID. (7011 bytes)
-- [Trigger A Pod State Transition](pages/api-reference-v2/pods/trigger-a-pod-state-transition.md): Start, stop, or restart a Runpod Pod by sending a supported state transition action and retrieving the Pod's updated lifecycle state. (29412 bytes)
-- [Run A Command In A Pod](pages/api-reference-v2/pods/run-a-command-in-a-pod.md): Run one command inside a running Runpod Pod's container and get its stdout, stderr, and exit code back, with no SSH setup. (16443 bytes)
+- [Trigger A Pod State Transition](pages/api-reference-v2/pods/trigger-a-pod-state-transition.md): Start, stop, or restart a Runpod Pod by sending a supported state transition action and retrieving the Pod's updated lifecycle state. (31524 bytes)
+- [Run A Command In A Pod](pages/api-reference-v2/pods/run-a-command-in-a-pod.md): Run one command inside a running Runpod Pod's container and get its stdout, stderr, and exit code back, with no SSH setup. (17376 bytes)
 - [List Queued Pods](pages/api-reference-v2/pods/list-queued-pods.md): List the Runpod Pods queued for deploy-when-available, with each one's status, the pod it created, and why any failed. (12872 bytes)
 - [Get A Queued Pod](pages/api-reference-v2/pods/get-a-queued-pod.md): Retrieve a queued Runpod Pod by ID to see whether it is still waiting for capacity, which pod it created, or why it failed. (10154 bytes)
 - [Cancel A Queued Pod](pages/api-reference-v2/pods/cancel-a-queued-pod.md): Cancel a queued Runpod Pod so it is no longer deployed when capacity opens. (5463 bytes)
@@ -183,7 +184,7 @@
 - [Network volumes](pages/storage/network-volumes.md): Persistent, portable storage for your AI workloads. Review configuration, access methods, and usage guidance for managing storage on Runpod. (7972 bytes)
 - [High-performance storage](pages/storage/high-performance-storage.md): Premium storage tier for demanding AI workloads with up to 3x throughput and 4x IOPS. Review configuration and usage guidance for Runpod storage. (5239 bytes)
 - [S3-compatible API](pages/storage/s3-api.md): Use Runpod's S3-compatible API to access and manage your network volumes. Review configuration and usage guidance for Runpod storage. (26928 bytes)
-- [Overview](pages/storage/globalvolume/overview.md): Create a Runpod global volume, attach it across data centers, and review the free 100 GB of storage, costs, and limitations. (9150 bytes)
+- [Overview](pages/storage/globalvolume/overview.md): Create a Runpod global volume, attach it across data centers, and review the free 100 GB of storage, costs, and limitations. (9311 bytes)
 - [Global volumes for Pods](pages/storage/globalvolume/globalvolume-pods.md): Attach a global volume to a GPU Pod for elastic, region-independent storage that persists across sessions. (2773 bytes)
 - [Global volumes for Serverless](pages/storage/globalvolume/globalvolume-serverless.md): Attach a global volume to a Serverless endpoint so workers share access to model weights and other read-heavy data across all data centers. (4219 bytes)
 - [External volumes](pages/storage/external-volumes.md): Mount your own S3-compatible bucket on Runpod Pods and Serverless endpoints as an external volume, without copying data or paying Runpod storage fees. (14331 bytes)
@@ -200,13 +201,16 @@
 
 ## Instant Clusters
 
-- [Overview](pages/instant-clusters.md): Fully managed compute clusters for multi-node training and AI inference. Review configuration and operations guidance for Runpod Clusters. (4556 bytes)
+- [Overview](pages/instant-clusters.md): Fully managed compute clusters for multi-node training and AI inference. Review configuration and operations guidance for Runpod Clusters. (4525 bytes)
 - [Configuration reference](pages/instant-clusters/configuration.md): Environment variables, network interfaces, and NCCL configuration for Clusters. Review configuration and operations guidance for Runpod Clusters. (6590 bytes)
 - [Slurm Clusters](pages/instant-clusters/slurm-clusters.md): Deploy Slurm Clusters on Runpod with zero configuration. Review setup, configuration, scaling, and operations guidance for Runpod Clusters. (4285 bytes)
+- [Ray Clusters](pages/instant-clusters/ray-clusters.md): Run Ray across multiple GPU nodes with Instant Clusters. Covers the Ray cluster image, environment variables, ports, dashboard access, and metrics. (19523 bytes)
 - [Scale an Instant Cluster](pages/instant-clusters/scale-clusters.md): Add pods to a running Cluster to increase GPU capacity. Review setup, configuration, scaling, and operations guidance for Runpod Clusters. (1796 bytes)
 - [Cluster observability](pages/instant-clusters/cluster-observability.md): Monitor Runpod Cluster training workloads in real time with built-in Grafana dashboards for GPU, CPU, memory, network, and storage metrics. (7226 bytes)
 - [Deploy an Instant Cluster with PyTorch](pages/instant-clusters/pytorch.md): Deploy a Runpod Cluster with PyTorch and configure distributed processing across multiple Pods for multi-GPU workloads. (8115 bytes)
 - [Deploy an Instant Cluster with Axolotl](pages/instant-clusters/axolotl.md): Deploy a Runpod Cluster with Axolotl and configure multi-GPU distributed training for fine-tuning large language models. (5411 bytes)
+- [Deploy your first Ray Cluster](pages/instant-clusters/ray-quickstart.md): Deploy a Ray Cluster on Runpod, run a Ray job across GPUs on multiple nodes, and watch GPU usage for every node in the Ray dashboard. (6380 bytes)
+- [Serve a model across a Ray Cluster with vLLM and LiteLLM](pages/instant-clusters/ray-litellm.md): Serve a large language model across multiple nodes with the Ray cluster inference image, then connect Claude Code or Pi to it through LiteLLM. (18539 bytes)
 - [Deploy Slurm on a Cluster (unmanaged)](pages/instant-clusters/slurm.md): Deploy and configure an unmanaged Runpod Cluster with Slurm to schedule distributed workloads across multiple GPU nodes. (5777 bytes)
 
 ## Hybrid Cloud (Beta)
@@ -227,6 +231,7 @@
 - [Post-paid billing](pages/accounts-billing/post-paid-billing.md): Learn how Runpod's enterprise post-paid billing works: usage is metered and invoiced in arrears at your contracted rates, with a different console experience. (4594 bytes)
 - [Sales tax on Runpod purchases](pages/accounts-billing/sales-tax.md): Understand how sales tax applies to Runpod purchases, what determines your rate, and how it appears on your receipts. (2082 bytes)
 - [Adding your tax ID](pages/accounts-billing/add-tax-id.md): Add or update the tax ID on your Runpod account through checkout or account settings, and review the supported countries. (1814 bytes)
+- [Delete your account](pages/accounts-billing/delete-account.md): Learn how to permanently delete a personal Runpod account, dissolve a team account, or find out what to do for organization accounts. (1737 bytes)
 
 ## Teams
 
@@ -265,11 +270,11 @@
 - [Migrate from Lambda to Runpod](pages/migrate/lambda.md): Move Lambda On-Demand Cloud instances, filesystems, firewall rules, and 1-Click Clusters to Runpod Pods, network volumes, and Instant Clusters. (74462 bytes)
 - [Migrate from CoreWeave to Runpod](pages/migrate/coreweave.md): Move Kubernetes GPU workloads, Slurm clusters, and object storage from CoreWeave to Runpod Pods, Serverless, and Instant Clusters. (95085 bytes)
 - [Migrate from Paperspace and DigitalOcean GPU to Runpod](pages/migrate/paperspace.md): Move Paperspace Machines, Notebooks, Deployments, and Workflows, and DigitalOcean GPU Droplets and Inference, to Runpod. (98183 bytes)
-- [Migrate from Modal to Runpod](pages/migrate/modal.md): Move Modal Functions, Clses, web endpoints, Volumes, and Secrets to the Runpod SDK and Serverless, with before and after code. (100573 bytes)
+- [Migrate from Modal to Runpod](pages/migrate/modal.md): Move Modal Functions, Clses, web endpoints, Volumes, and Secrets to the Runpod SDK and Serverless, with before and after code. (100567 bytes)
 - [Migrate from Replicate to Runpod](pages/migrate/replicate.md): Move Replicate models, Cog predictors, deployments, and client code to Runpod Public Endpoints and Serverless. (91162 bytes)
 - [Migrate from Baseten to Runpod](pages/migrate/baseten.md): Move Truss models, custom servers, Model APIs calls, Chains, and training jobs from Baseten to Runpod Serverless, Public Endpoints, and Pods. (97123 bytes)
 - [Migrate from fal to Runpod](pages/migrate/fal.md): Move fal Model API calls, fal Serverless apps, and fal Compute instances to Runpod Public Endpoints, Serverless, Pods, and Instant Clusters. (104710 bytes)
-- [Migrate from Together AI to Runpod](pages/migrate/together-ai.md): Move Together AI serverless models, dedicated endpoints, fine-tunes, batch jobs, and GPU clusters to Runpod. (106392 bytes)
+- [Migrate from Together AI to Runpod](pages/migrate/together-ai.md): Move Together AI serverless models, dedicated endpoints, fine-tunes, batch jobs, and GPU clusters to Runpod. (106592 bytes)
 - [Migrate from Fireworks AI to Runpod](pages/migrate/fireworks-ai.md): Move Fireworks AI serverless inference, on-demand deployments, custom models, and fine-tuning to Runpod Serverless, Public Endpoints, and Pods. (87742 bytes)
 - [Migrate from Hugging Face Inference Endpoints to Runpod](pages/migrate/hugging-face.md): Move Hugging Face Inference Endpoints, Inference Providers calls, GPU Spaces, and Jobs to Runpod while your models stay on the Hugging Face Hub. (87044 bytes)
 - [Migrate from AWS to Runpod](pages/migrate/aws.md): Move GPU training, inference, and batch workloads from EC2, SageMaker AI, and Bedrock to Runpod while keeping data and auth on AWS. (100359 bytes)
@@ -327,7 +332,7 @@
 
 ## Runpod CLI
 
-- [Overview](pages/runpodctl/overview.md): Use Runpod CLI to manage Pods, Serverless endpoints, templates, and more from your local machine. Review commands and usage guidance for the Runpod CLI. (22086 bytes)
+- [Overview](pages/runpodctl/overview.md): Use Runpod CLI to manage Pods, Serverless endpoints, templates, and more from your local machine. Review commands and usage guidance for the Runpod CLI. (22175 bytes)
 - [doctor](pages/runpodctl/reference/runpodctl-doctor.md): Run runpodctl doctor to configure API and SSH credentials, verify the CLI setup, and diagnose common connection or configuration problems. (1580 bytes)
 - [pod](pages/runpodctl/reference/runpodctl-pod.md): Use runpodctl to create, list, start, stop, inspect, and delete Pods from the command line with status and resource filters. (16416 bytes)
 - [serverless](pages/runpodctl/reference/runpodctl-serverless.md): Use runpodctl to create, list, inspect, update, and delete Serverless endpoints, including Hub-based deployments and templates. (16258 bytes)
@@ -335,6 +340,7 @@
 - [hub](pages/runpodctl/reference/runpodctl-hub.md): Browse and search Runpod Hub repos with runpodctl, inspect repository details, and use Hub IDs to deploy Serverless endpoints. (3350 bytes)
 - [model](pages/runpodctl/reference/runpodctl-model.md): Use runpodctl to add, list, and remove models in the Runpod model repository, including uploads from a local directory or Hugging Face. (5647 bytes)
 - [network-volume](pages/runpodctl/reference/runpodctl-network-volume.md): Use runpodctl to create, inspect, list, update, and remove persistent network volumes shared by Pods and Serverless endpoints. (4333 bytes)
+- [global-volume](pages/runpodctl/reference/runpodctl-global-volume.md): Use runpodctl to create, list, inspect, rename, and delete global volumes, the region-independent storage that Pods and Serverless endpoints mount. (2682 bytes)
 - [registry](pages/runpodctl/reference/runpodctl-registry.md): Use runpodctl to list, inspect, create, update, and remove credentials for private container registries used by Runpod workloads. (3121 bytes)
 - [gpu](pages/runpodctl/reference/runpodctl-gpu.md): Use runpodctl to list available GPU types, include unavailable options, and review hardware specifications from the command line. (3446 bytes)
 - [datacenter](pages/runpodctl/reference/runpodctl-datacenter.md): Use runpodctl to list Runpod data centers, review their locations, and inspect current GPU availability from the command line. (1914 bytes)
@@ -400,11 +406,11 @@
 ## Clusters
 
 - [List Clusters](pages/api-reference-v2/clusters/list-clusters.md): List all Runpod Clusters owned by the authenticated user, including each Cluster's configuration, status, and aggregate Pod counts. (13037 bytes)
-- [Create A Cluster](pages/api-reference-v2/clusters/create-a-cluster.md): Create a multi-node Runpod Cluster with a consistent compute shape and container configuration across every member Pod. (20916 bytes)
+- [Create A Cluster](pages/api-reference-v2/clusters/create-a-cluster.md): Create a multi-node Runpod Cluster with a consistent compute shape and container configuration across every member Pod. (21234 bytes)
 - [Get A Cluster](pages/api-reference-v2/clusters/get-a-cluster.md): Retrieve a Runpod Cluster by ID with its configuration, status, and an aggregate summary of member Pods by status. (9277 bytes)
 - [Delete A Cluster](pages/api-reference-v2/clusters/delete-a-cluster.md): Permanently delete a Runpod Cluster and terminate all of its member Pods, with the response confirming the deleted Cluster. (4477 bytes)
 - [Rename A Cluster](pages/api-reference-v2/clusters/rename-a-cluster.md): Rename a Runpod Cluster. Compute shape, type, and container configuration are fixed at creation and cannot be changed. (12698 bytes)
-- [List A Clusters Pods](pages/api-reference-v2/clusters/list-a-clusters-pods.md): List every Pod in a Runpod Cluster with each member's complete configuration and status, beyond the aggregate counts in the Cluster summary. (21866 bytes)
+- [List A Clusters Pods](pages/api-reference-v2/clusters/list-a-clusters-pods.md): List every Pod in a Runpod Cluster with each member's complete configuration and status, beyond the aggregate counts in the Cluster summary. (23389 bytes)
 
 ## Templates
 
@@ -563,4 +569,4 @@
 
 ## Release notes
 
-- [Product updates](pages/release-notes.md): New features, fixes, and improvements for the Runpod platform. Review setup, configuration, workflows, and usage guidance in the Runpod documentation. (38766 bytes)
+- [Product updates](pages/release-notes.md): New features, fixes, and improvements for the Runpod platform. Review setup, configuration, workflows, and usage guidance in the Runpod documentation. (39701 bytes)

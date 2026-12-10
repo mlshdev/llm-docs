@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/modal.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/migrate/modal.mdx)
+> Pinned source for Runpod main: [migrate/modal.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/migrate/modal.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/modal
 
 # Migrate from Modal to Runpod
@@ -701,7 +701,7 @@ Run it with `rp flash dev train_runpod.py --once`, which runs the entrypoint a s
 - `ckpt.path` returns the mount path inside the task. Read it inside the function, not at module level.
 - `ckpt.commit()` is gone. Writes to a network volume are durable as they happen.
 - `torch` isn't in `dependencies`, because the built-in GPU image provides it.
-- There's no `timeout`. Tasks have no execution limit, so a hung job keeps billing until you stop it. To bound a run, call `job = train.spawn(...)` and then `await job.wait(timeout=...)`, which terminates the Pod when the wait ends.
+- There's no `timeout`. Tasks have no execution limit, so a hung job keeps billing until you stop it. To bound a run, call `job = train.spawn(...)` and then `job.wait(timeout=...)`, which terminates the Pod when the wait ends.
 - There's no `retries`. The resume logic stays, and you run the task again after a failure.
 
 > **Warning**

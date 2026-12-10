@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/guides/integrate/retrieve-user-roles.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/guides/integrate/retrieve-user-roles.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/guides/integrate/retrieve-user-roles.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/guides/integrate/retrieve-user-roles.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/retrieve-user-roles
 
 > **Terminology update**
@@ -67,11 +67,11 @@ And you can also use the same to access the ZITADEL APIs.
 
 If you need user roles returned from the userinfo endpoint, you must select the **’Assert Roles on Authentication’** checkbox in your project under general settings.
 
-![Assert Roles on Authentication](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/guides/integrate/retrieve-user-roles-1.png)
+![Assert Roles on Authentication](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/guides/integrate/retrieve-user-roles-1.png)
 
 If you need them included in your ID Token, select **’User Roles Inside ID Token’** in application settings. This has to be set in your applications as this is dependent on your application type. Navigate to your application and select this setting.
 
-![Assert Roles on Authentication](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/guides/integrate/retrieve-user-roles-2.png)
+![Assert Roles on Authentication](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/guides/integrate/retrieve-user-roles-2.png)
 
 Alternatively, you can include the claims `urn:iam:org:project:roles` or/and `urn:zitadel:iam:org:projects:roles` in your scope to achieve the same as above.
 

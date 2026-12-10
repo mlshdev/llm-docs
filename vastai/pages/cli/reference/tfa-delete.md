@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [cli/reference/tfa-delete.mdx](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/cli/reference/tfa-delete.mdx)
+> Pinned source for Vast.ai main: [cli/reference/tfa-delete.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/cli/reference/tfa-delete.mdx)
 > Canonical documentation: https://docs.vast.ai/cli/reference/tfa-delete
 
 # vastai tfa delete

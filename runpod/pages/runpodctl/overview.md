@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [runpodctl/overview.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/runpodctl/overview.mdx)
+> Pinned source for Runpod main: [runpodctl/overview.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/runpodctl/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/runpodctl/overview
 
 # Overview
@@ -194,6 +194,7 @@ Runpod CLI organizes commands into groups based on the resource type:
 | `runpodctl template`       | `tpl` | List, search, and manage templates              |
 | `runpodctl hub`            |       | Browse and deploy from the Runpod Hub           |
 | `runpodctl network-volume` | `nv`  | Manage network volumes                          |
+| `runpodctl global-volume`  | `gv`  | Manage global volumes                           |
 | `runpodctl registry`       | `reg` | Manage container registry authentications       |
 | `runpodctl gpu`            |       | List available GPUs                             |
 | `runpodctl datacenter`     | `dc`  | List datacenters                                |

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [public-endpoints/models/flux-kontext-dev.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/public-endpoints/models/flux-kontext-dev.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/flux-kontext-dev.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/public-endpoints/models/flux-kontext-dev.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/flux-kontext-dev
 
 # Flux Kontext Dev

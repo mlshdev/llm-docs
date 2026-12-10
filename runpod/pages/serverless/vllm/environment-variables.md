@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/vllm/environment-variables.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/serverless/vllm/environment-variables.mdx)
+> Pinned source for Runpod main: [serverless/vllm/environment-variables.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/serverless/vllm/environment-variables.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/vllm/environment-variables
 
 # vLLM environment variables
@@ -53,7 +53,7 @@ These variables control the core language model configuration.
 | `MAX_NUM_SEQS`                 | `256`   | `int`                                                     | Upper bound on sequences batched per iteration (affects throughput, VRAM, and tail latency). Higher can improve throughput for many concurrent short requests; lower reduces VRAM usage. |
 | `MAX_LOGPROBS`                 | `20`    | `int`                                                     | The maximum number of log probabilities to return when `logprobs` is specified in `SamplingParams`.                                                                                      |
 | `DISABLE_LOG_STATS`            | `False` | `bool`                                                    | If `True`, disables logging statistics.                                                                                                                                                  |
-| `QUANTIZATION`                 | None    | `awq`, `squeezellm`, `gptq`, `bitsandbytes`               | Quantization backend for loading quantized checkpoints (AWQ/GPTQ/...) or BitsAndBytes. Must match the checkpoint format.                                                                 |
+| `QUANTIZATION`                 | None    | `awq`, `gptq`, `bitsandbytes`                             | Quantization method used to load the model weights. Must match the format of the quantized checkpoint.                                                                                   |
 
 ## LoRA settings
 

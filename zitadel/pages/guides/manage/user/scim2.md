@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/guides/manage/user/scim2.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/guides/manage/user/scim2.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/guides/manage/user/scim2.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/guides/manage/user/scim2.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/manage/user/scim2
 
 Zitadel’s **[SCIM v2](https://scim.cloud/) service provider interface** enables standardized provisioning and lifecycle management of users and other instance resources.

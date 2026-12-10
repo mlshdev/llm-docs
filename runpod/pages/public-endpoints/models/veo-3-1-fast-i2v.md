@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [public-endpoints/models/veo-3-1-fast-i2v.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/public-endpoints/models/veo-3-1-fast-i2v.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/veo-3-1-fast-i2v.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/public-endpoints/models/veo-3-1-fast-i2v.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/veo-3-1-fast-i2v
 
 # Veo 3.1 Fast I2V

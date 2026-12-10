@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [storage/globalvolume/overview.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/storage/globalvolume/overview.mdx)
+> Pinned source for Runpod main: [storage/globalvolume/overview.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/storage/globalvolume/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/storage/globalvolume/overview
 
 # Overview
@@ -22,6 +22,8 @@ For attachment steps, see [Global volumes for Pods](https://docs.runpod.io/stora
 5. Click **Create global volume**.
 
 The volume appears in your Storage list with the type set to **Global**. Storage grows automatically as you add data. There is no capacity to provision upfront.
+
+To create and manage global volumes from the command line, use [`runpodctl global-volume`](https://docs.runpod.io/runpodctl/reference/runpodctl-global-volume).
 
 > **Warning**
 >

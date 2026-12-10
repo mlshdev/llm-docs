@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/clusters/create-a-cluster.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/api-reference-v2/clusters/create-a-cluster.mdx)
+> Pinned source for Runpod main: [api-reference-v2/clusters/create-a-cluster.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/api-reference-v2/clusters/create-a-cluster.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/clusters/create-a-cluster
 
 # Create A Cluster
@@ -36,7 +36,7 @@ from a template response.
               - `items` (string)
           - `variant 2` (object)
             - `registry` (nullable): Container registry credential ID for a private image: one of your credentials from `/v2/registries`. Leave it unset for a private Amazon ECR image. Runpod pulls those with an ECR delegation (`/v2/registries/delegations`) matched to the image's account, region and repository at pull time, so there is no delegation ID to pass here (a delegation ID is not a credential ID). A credential set here is used instead of any delegation.
-      - `variant 2` (object): Request body for creating a cluster. `compute` defines the homogeneous pod shape; the container configuration (image, env, ports, registry, …) applies to every pod. Pass `templateId` to provision every member pod from a pod template instead of inline container fields. For a private image, pass `registry` (one of your credentials from `/v2/registries`); it is attached to every member pod, and an ID that does not exist or is not yours is a 400.
+      - `variant 2` (object): Request body for creating a cluster. `compute` defines the homogeneous pod shape; the container configuration (image, env, ports, registry, …) applies to every pod. Pass `templateId` to provision every member pod from a pod template instead of inline container fields. For a private image, pass `registry` (one of your credentials from `/v2/registries`); it is attached to every member pod, and an ID that does not exist or is not yours is a 400. A `RAY` cluster with neither `templateId` nor `image` runs `runpod/ray-cluster:latest`. A `RAY` cluster running the `runpod/ray-cluster` image always exposes the Ray dashboard (`8266/http`); with no `ports` (or template ports) it exposes `8266/http`, `8888/http` and `8889/http`, plus `22/tcp` when `startSsh` is set.
         - `compute` (required; object): The homogeneous compute shape of a cluster. Every pod in the cluster is identical: `podCount` pods, each with `gpuCountPerPod` GPUs of type `gpuTypeId`. Total GPUs = `podCount` \* `gpuCountPerPod`.
           - `gpuTypeId` (required; string; minimum length: `1`): GPU type for every pod in the cluster, as returned by GET /v2/catalog/gpus.
           - `gpuCountPerPod` (required; integer; minimum: `1`): Number of GPUs on each pod. Bounded above by the GPU type's per-cloud maximum (GpuType.maxCount); values beyond it are rejected.

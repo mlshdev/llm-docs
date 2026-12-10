@@ -1,6 +1,6 @@
 # Vast.ai main
 
-> Documentation generated from the latest `main` branch commit of [vast-ai/docs](https://github.com/vast-ai/docs) and pinned to immutable source commit `67ccc9bf1465cfcfd1cb34e0138699894820a844`.
+> Documentation generated from the latest `main` branch commit of [vast-ai/docs](https://github.com/vast-ai/docs) and pinned to immutable source commit `6571eb929bbe2839ce6f96e237c02dfdfb207222`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for Vast.ai main.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -151,7 +151,7 @@
 - [vastai show deposit](pages/cli/reference/show-deposit.md): Display reserve deposit info for an instance (868 bytes)
 - [vastai show earnings](pages/cli/reference/show-earnings.md): Get machine earning history reports (1145 bytes)
 - [vastai show invoices-v1](pages/cli/reference/show-invoices-v1.md): Get billing (invoices/charges) history reports with advanced filtering and pagination (3220 bytes)
-- [vastai transfer credit](pages/cli/reference/transfer-credit.md): Transfer credits to another account (1101 bytes)
+- [vastai transfer credit](pages/cli/reference/transfer-credit.md): Transfer credits to another account (2334 bytes)
 - [vastai reports](pages/cli/reference/reports.md): Get the user reports for a given machine (819 bytes)
 - [vastai create instance](pages/cli/reference/create-instance.md): Create a new instance (5842 bytes)
 - [vastai launch instance](pages/cli/reference/launch-instance.md): Launch the top instance from the search offers based on the given parameters (6723 bytes)
@@ -306,7 +306,7 @@
 - [VastAI.show_invoices](pages/sdk/python/reference/show-invoices.md): Show invoice details (deprecated; use show\invoices\v1). (762 bytes)
 - [VastAI.show_invoices_v1](pages/sdk/python/reference/show-invoices-v1.md): Get billing history reports with advanced filtering and pagination. (1654 bytes)
 - [VastAI.generate_pdf_invoices](pages/sdk/python/reference/generate-pdf-invoices.md): Generate PDF invoices based on filters. (299 bytes)
-- [VastAI.transfer_credit](pages/sdk/python/reference/transfer-credit.md): Transfer credit to another account. (510 bytes)
+- [VastAI.transfer_credit](pages/sdk/python/reference/transfer-credit.md): Transfer credit to another account, or move it back from one of your sub-accounts (sender, its ID). (905 bytes)
 - [VastAI.reports](pages/sdk/python/reference/reports.md): Generate reports for a machine. (354 bytes)
 - [VastAI.create_instance](pages/sdk/python/reference/create-instance.md): Create a new instance from a contract offer ID. (4085 bytes)
 - [VastAI.create_instances](pages/sdk/python/reference/create-instances.md): Create multiple instances from a list of offer IDs. (4109 bytes)

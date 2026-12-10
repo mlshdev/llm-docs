@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/apis/benchmarks/v2.66.0/machine_jwt_profile_grant/index.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/apis/benchmarks/v2.66.0/machine_jwt_profile_grant/index.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/apis/benchmarks/v2.66.0/machine_jwt_profile_grant/index.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/apis/benchmarks/v2.66.0/machine_jwt_profile_grant/index.mdx)
 > Canonical documentation: https://zitadel.com/docs/apis/benchmarks/v2.66.0/machine_jwt_profile_grant
 
 The tests showed heavy database load by time by the first two database queries. These queries need to be analyzed further.

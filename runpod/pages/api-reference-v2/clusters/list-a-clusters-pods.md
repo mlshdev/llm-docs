@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/clusters/list-a-clusters-pods.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/api-reference-v2/clusters/list-a-clusters-pods.mdx)
+> Pinned source for Runpod main: [api-reference-v2/clusters/list-a-clusters-pods.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/api-reference-v2/clusters/list-a-clusters-pods.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/clusters/list-a-clusters-pods
 
 # List A Clusters Pods
@@ -159,6 +159,13 @@ Returns the full member pods of a cluster. The cluster summary (`GET /v2/cluster
                   - `variant 2` (null)
               - `createdAt` (required; string; format: date-time)
               - `startedAt` (required; format: date-time; nullable)
+              - `stopAt` (required; format: date-time; nullable): When the pod will be stopped automatically. Null when no stop is scheduled. Every stop clears it.
+              - `restarts` (required; object)
+                - `policy` (required; string; enum: `ALWAYS`, `ON_FAILURE`, `NEVER`): What happens when the container's main process exits. - `ALWAYS` — restart after any exit, up to `restarts.max` times (default). - `ON_FAILURE` — restart only after a non-zero exit, up to `restarts.max` times. - `NEVER` — never restart. When the container exits and won't be restarted, the pod is stopped, or terminated if `restarts.terminateOnExit` is true. On most templates PID 1 is a start script, so your own script finishing doesn't exit the container, and exec'd commands never do.
+                - `max` (required; nullable; minimum: `1`): Maximum number of times the pod is allowed to restart before being stopped (or terminated if `terminateOnExit` is `true`).
+                - `terminateOnExit` (required; boolean): Terminate the pod instead of stopping it when the container exits and won't be restarted. Terminating deletes the pod, its container disk and its volume disk.
+                - `count` (required; integer; read-only): Restarts the host has made under the restart policy since the container was last (re)started.
+                - `lastExitCode` (required; nullable; read-only): Exit code of the container's most recent exit. Kept across stop and start. Null if the container has never exited.
 - `401`: Authentication failed because the bearer token is missing, malformed, expired, or invalid.
   - Media type: `application/problem+json`
     - Schema (object)

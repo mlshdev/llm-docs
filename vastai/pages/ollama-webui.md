@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [ollama-webui.mdx](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/ollama-webui.mdx)
+> Pinned source for Vast.ai main: [ollama-webui.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/ollama-webui.mdx)
 > Canonical documentation: https://docs.vast.ai/ollama-webui
 
 # Ollama + Webui

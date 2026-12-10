@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [references/gpu-types.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/references/gpu-types.mdx)
+> Pinned source for Runpod main: [references/gpu-types.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/references/gpu-types.mdx)
 > Canonical documentation: https://docs.runpod.io/references/gpu-types
 
 # GPU types

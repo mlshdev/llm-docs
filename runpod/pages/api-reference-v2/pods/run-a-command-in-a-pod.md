@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/pods/run-a-command-in-a-pod.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/api-reference-v2/pods/run-a-command-in-a-pod.mdx)
+> Pinned source for Runpod main: [api-reference-v2/pods/run-a-command-in-a-pod.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/api-reference-v2/pods/run-a-command-in-a-pod.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/pods/run-a-command-in-a-pod
 
 # Run A Command In A Pod
@@ -17,11 +17,18 @@ port is needed, and it works with any image.
 pipes, redirects or globbing pass `["sh", "-c", "..."]`.
 
 A command that exits non-zero is a result, not an error: the call
-answers `200` with `exitCode` set. A command still running after
-`timeoutSeconds` (1-25, default 20) answers `200` with
-`timedOut: true` and a null `exitCode`. `timedOut` means the call
-stopped waiting, not that the command was stopped: it may keep
-running in the container.
+answers `200` with `exitCode` set. A command still running at
+`timeoutSeconds` (1-25, default 20) is stopped, and the call answers
+`200` with `timedOut: true` and the output read so far; `exitCode` is
+null unless the command had already exited. Only the command's own
+process is stopped: processes it started keep running, and on a pod
+whose runtime isolates it from the host, such as gVisor or Kata
+Containers, so does the command. The host can also fail to stop it,
+and the call does not say so. Never count on a command outliving its
+call, and before repeating one that is not safe to run twice, check
+that it is no longer running. Start long work detached, with `nohup`
+or `tmux` and its output sent to a file, and read the file in a later
+call.
 
 `stdout` and `stderr` are each capped at 1 MiB. Output past the cap is
 cut and `truncated` is `true`.
@@ -65,7 +72,7 @@ gets `403`.
       - `stdout` (required; string): The command's standard output, as UTF-8 with invalid bytes replaced. Capped at 1 MiB; see `truncated`.
       - `stderr` (required; string): The command's standard error, as UTF-8 with invalid bytes replaced. Capped at 1 MiB; see `truncated`.
       - `exitCode` (required; nullable): The command's exit code. A non-zero code is a result, not an error. Null only when `timedOut` is `true`.
-      - `timedOut` (required; boolean): The call stopped waiting at `timeoutSeconds`. It does not mean the command was stopped: it may still be running inside the container.
+      - `timedOut` (required; boolean): The call stopped waiting at `timeoutSeconds` and returned the output read so far. A command still running then is stopped, but only the command's own process: processes it started keep running, and on a pod whose runtime isolates it from the host, such as gVisor or Kata Containers, so does the command. The host can also fail to stop it, and the result does not say so.
       - `truncated` (required; boolean): `stdout` or `stderr` reached the 1 MiB cap and was cut.
       - `durationMs` (required; integer): Wall time of the command as measured on the pod's machine, in milliseconds.
     - Example `gpuQuery`: `{"stdout":"name, memory.used [MiB]\nNVIDIA H100 80GB HBM3, 0 MiB\n","stderr":"","exitCode":0,"timedOut":false,"truncated":false,"durationMs":412}`
@@ -117,7 +124,7 @@ gets `403`.
         - `items` (string)
       - `code` (string): Machine-readable reason for the error. Absent when there is none. Routes that set it declare which values they send; branch on `code`, not on `detail`.
     - Example `notFound`: `{"title":"Not Found","status":404,"detail":"resource not found"}`
-- `409`: The pod is not running, or its container has not started yet. A container that is starting answers with `Retry-After`.
+- `409`: A stopped pod (`EXITED`, `ERROR` or `TERMINATED`) is refused before the command is sent, with "Pod is not running". A pod meant to be running whose container is not live answers "Pod container is not running", or, while the container is still starting, "Pod container is starting, retry shortly". Only that last answer sends `Retry-After`.
   - Header `Retry-After` (integer): Seconds to wait before retrying. Sent only while the pod's container is starting.
   - Header `RateLimit` (string): Live quota state for the caller, per the IETF ratelimit-headers draft.
   - Header `RateLimit-Policy` (string): The quota policy behind `RateLimit`, per the IETF ratelimit-headers draft.

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/development/environment-variables.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/serverless/development/environment-variables.mdx)
+> Pinned source for Runpod main: [serverless/development/environment-variables.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/serverless/development/environment-variables.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/development/environment-variables
 
 # Environment variables

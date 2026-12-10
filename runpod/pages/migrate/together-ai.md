@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/together-ai.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/migrate/together-ai.mdx)
+> Pinned source for Runpod main: [migrate/together-ai.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/migrate/together-ai.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/together-ai
 
 # Migrate from Together AI to Runpod
@@ -184,26 +184,26 @@ pip install runpod
 
 Use this table for every item in your inventory.
 
-| What you run on Together AI                                                   | Where it lands on Runpod                                                                                                                         |
-| ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| A serverless chat model that Runpod hosts as a Public Endpoint                | [Public Endpoint](https://docs.runpod.io/public-endpoints/reference), through its OpenAI-compatible route. No deployment.                        |
-| Any other open chat or completion model                                       | Serverless queue-based endpoint running the [vLLM worker](https://docs.runpod.io/serverless/vllm/overview), scaled to zero when idle.            |
-| A dedicated endpoint with `minReplicas` of 1 or more                          | The same vLLM endpoint with active workers set to the same number.                                                                               |
-| A fine-tuned model or LoRA adapter served on a dedicated endpoint             | vLLM endpoint that loads the weights from Hugging Face or a network volume.                                                                      |
-| A model whose vLLM version is newer than the Hub worker's, or a custom server | Serverless [load balancing endpoint](https://docs.runpod.io/serverless/load-balancing/overview) running your own image.                          |
-| A serverless image or video model that Runpod hosts                           | Public Endpoint, through the native `/run` and `/runsync` API.                                                                                   |
-| Other image or video models                                                   | A ComfyUI worker from the [Hub](https://docs.runpod.io/hub/overview), or your own handler on a queue-based endpoint.                             |
-| Speech-to-text (Whisper)                                                      | A Whisper worker from the Hub on a queue-based endpoint.                                                                                         |
-| Text-to-speech                                                                | A Public Endpoint if one of the listed text-to-speech models fits, otherwise your own handler on a queue-based endpoint.                         |
-| Embeddings or rerank on a dedicated endpoint                                  | Load balancing endpoint running an embedding server, or a Hub embedding worker.                                                                  |
-| Batch API jobs                                                                | [Batch jobs](https://docs.runpod.io/serverless/batch-jobs) on your vLLM endpoint, or `/run` with webhooks.                                       |
-| A Sprocket worker in queue mode                                               | Queue-based endpoint with a handler function.                                                                                                    |
-| A Sprocket worker in HTTP server mode                                         | Load balancing endpoint.                                                                                                                         |
-| A fine-tuning job                                                             | A GPU Pod, the [fine-tuning Pod](https://docs.runpod.io/fine-tune), or `@app.task` in the Runpod SDK (one Pod per call that runs to completion). |
-| A Slurm GPU cluster                                                           | [Instant Cluster](https://docs.runpod.io/instant-clusters/slurm-clusters) with managed Slurm.                                                    |
-| A Kubernetes GPU cluster used for distributed training                        | Instant Cluster with [PyTorch](https://docs.runpod.io/instant-clusters/pytorch) or Slurm.                                                        |
-| A Kubernetes GPU cluster used for serving                                     | Serverless endpoints, or an Instant Cluster with [Ray and vLLM](https://docs.runpod.io/instant-clusters/ray-vllm) for models that span nodes.    |
-| A code sandbox                                                                | A Pod.                                                                                                                                           |
+| What you run on Together AI                                                   | Where it lands on Runpod                                                                                                                                   |
+| ----------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A serverless chat model that Runpod hosts as a Public Endpoint                | [Public Endpoint](https://docs.runpod.io/public-endpoints/reference), through its OpenAI-compatible route. No deployment.                                  |
+| Any other open chat or completion model                                       | Serverless queue-based endpoint running the [vLLM worker](https://docs.runpod.io/serverless/vllm/overview), scaled to zero when idle.                      |
+| A dedicated endpoint with `minReplicas` of 1 or more                          | The same vLLM endpoint with active workers set to the same number.                                                                                         |
+| A fine-tuned model or LoRA adapter served on a dedicated endpoint             | vLLM endpoint that loads the weights from Hugging Face or a network volume.                                                                                |
+| A model whose vLLM version is newer than the Hub worker's, or a custom server | Serverless [load balancing endpoint](https://docs.runpod.io/serverless/load-balancing/overview) running your own image.                                    |
+| A serverless image or video model that Runpod hosts                           | Public Endpoint, through the native `/run` and `/runsync` API.                                                                                             |
+| Other image or video models                                                   | A ComfyUI worker from the [Hub](https://docs.runpod.io/hub/overview), or your own handler on a queue-based endpoint.                                       |
+| Speech-to-text (Whisper)                                                      | A Whisper worker from the Hub on a queue-based endpoint.                                                                                                   |
+| Text-to-speech                                                                | A Public Endpoint if one of the listed text-to-speech models fits, otherwise your own handler on a queue-based endpoint.                                   |
+| Embeddings or rerank on a dedicated endpoint                                  | Load balancing endpoint running an embedding server, or a Hub embedding worker.                                                                            |
+| Batch API jobs                                                                | [Batch jobs](https://docs.runpod.io/serverless/batch-jobs) on your vLLM endpoint, or `/run` with webhooks.                                                 |
+| A Sprocket worker in queue mode                                               | Queue-based endpoint with a handler function.                                                                                                              |
+| A Sprocket worker in HTTP server mode                                         | Load balancing endpoint.                                                                                                                                   |
+| A fine-tuning job                                                             | A GPU Pod, the [fine-tuning Pod](https://docs.runpod.io/fine-tune), or `@app.task` in the Runpod SDK (one Pod per call that runs to completion).           |
+| A Slurm GPU cluster                                                           | [Instant Cluster](https://docs.runpod.io/instant-clusters/slurm-clusters) with managed Slurm.                                                              |
+| A Kubernetes GPU cluster used for distributed training                        | Instant Cluster with [PyTorch](https://docs.runpod.io/instant-clusters/pytorch) or Slurm.                                                                  |
+| A Kubernetes GPU cluster used for serving                                     | Serverless endpoints, or an Instant Cluster with [Ray, vLLM, and LiteLLM](https://docs.runpod.io/instant-clusters/ray-litellm) for models that span nodes. |
+| A code sandbox                                                                | A Pod.                                                                                                                                                     |
 
 ### Model map for Public Endpoints
 

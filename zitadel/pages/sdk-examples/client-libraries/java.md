@@ -1,7 +1,7 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/sdk-examples/client-libraries/java.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/sdk-examples/client-libraries/java.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/sdk-examples/client-libraries/java.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/sdk-examples/client-libraries/java.mdx)
 > Canonical documentation: https://zitadel.com/docs/sdk-examples/client-libraries/java
 
-![java logo](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/tech/java.svg)
+![java logo](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/tech/java.svg)
 
 This guide covers the official Zitadel Management API Client for the JVM (Java 11+), which allows you to programmatically manage resources in your Zitadel instance.
 

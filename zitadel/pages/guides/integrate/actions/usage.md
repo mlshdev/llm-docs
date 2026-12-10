@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/guides/integrate/actions/usage.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/guides/integrate/actions/usage.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/guides/integrate/actions/usage.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/guides/integrate/actions/usage.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/actions/usage
 
 The Action API provides a flexible mechanism for customizing and extending the functionality of ZITADEL. By allowing you to define targets and executions, you can implement custom workflows triggered on an API requests and responses, events or specific functions.

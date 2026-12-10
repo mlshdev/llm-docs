@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [cli/reference/transfer-credit.mdx](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/cli/reference/transfer-credit.mdx)
+> Pinned source for Vast.ai main: [cli/reference/transfer-credit.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/cli/reference/transfer-credit.mdx)
 > Canonical documentation: https://docs.vast.ai/cli/reference/transfer-credit
 
 # vastai transfer credit
@@ -8,20 +8,36 @@ Transfer credits to another account
 ## Usage
 
 ```bash
-vastai transfer credit RECIPIENT AMOUNT
+vastai transfer credit [--recipient EMAIL] [--amount DOLLARS] [--from SUBACCOUNT_ID] [--idempotency-key KEY] [RECIPIENT AMOUNT]
 ```
 
 ## Arguments
 
 **Property (type: string; required)**
 
-email (or id) of recipient account
+email (or id) of recipient account (positional; use --recipient to name)
 
 **Property (type: number; required)**
 
-$dollars of credit to transfer
+dollars of credit to transfer (positional; use --amount to name)
 
 ## Options
+
+**Property (type: string)**
+
+email (or id) of recipient account
+
+**Property (type: number)**
+
+dollars of credit to transfer
+
+**Property (type: string)**
+
+id of one of your sub-accounts to move credit back from (see show subaccounts); the recipient must then be you (me)
+
+**Property (type: string)**
+
+key that makes a retried transfer move credit only once (1-128 of A-Z a-z 0-9 . \_ : -)
 
 **Property (type: boolean)**
 
@@ -29,13 +45,20 @@ skip confirmation
 
 ## Description
 
-Transfer (amount) credits to account with email (recipient).
+Transfer credits to another account. This action is irreversible.
 
-## Examples
+Supports both named flags (recommended) and legacy positional arguments:
+vastai transfer credit --recipient <user@example.com> --amount 25.50
+vastai transfer credit -r <user@example.com> -a 25.50
+vastai transfer credit <user@example.com> 25.50
 
-```bash
-vastai transfer credit <RECIPIENT> <AMOUNT>
-```
+Move unused credit back from one of your own sub-accounts, by its id (the recipient is you):
+vastai transfer credit --from 123456 --recipient me --amount 25.50
+
+If you are not sure a transfer went through (a timeout, a dropped connection), repeat it with the
+same --idempotency-key: it moves credit at most once and returns the first result. The same key
+with a different recipient, sender or amount is refused.
+vastai transfer credit -r <user@example.com> -a 25.50 --idempotency-key payroll-2026-12-01
 
 ## Global Options
 

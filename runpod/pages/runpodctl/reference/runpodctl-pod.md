@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [runpodctl/reference/runpodctl-pod.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/runpodctl/reference/runpodctl-pod.mdx)
+> Pinned source for Runpod main: [runpodctl/reference/runpodctl-pod.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/runpodctl/reference/runpodctl-pod.mdx)
 > Canonical documentation: https://docs.runpod.io/runpodctl/reference/runpodctl-pod
 
 # pod

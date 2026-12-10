@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/rate-limits-and-errors.mdx](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/api-reference/rate-limits-and-errors.mdx)
+> Pinned source for Vast.ai main: [api-reference/rate-limits-and-errors.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/api-reference/rate-limits-and-errors.mdx)
 > Canonical documentation: https://docs.vast.ai/api-reference/rate-limits-and-errors
 
 # Rate Limits and Errors

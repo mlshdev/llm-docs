@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/examples/login/flutter.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/examples/login/flutter.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/examples/login/flutter.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/examples/login/flutter.mdx)
 > Canonical documentation: https://zitadel.com/docs/examples/login/flutter
 
 # Flutter Web App
@@ -15,7 +15,7 @@ Before we can start building our application, we have to do a few setup steps in
 You will need to provide some information about your app. We recommend creating a new app to start from scratch. Navigate to your Project, then add a new application at the top of the page.
 Select **Native** application type and continue.
 
-![Create app in management console](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/flutter/nativeapp.png)
+![Create app in management console](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/flutter/nativeapp.png)
 
 ### Redirect URIs
 
@@ -153,10 +153,10 @@ Our Android and iOS Application opens ZITADEL's login within a custom tab, on We
 
 If everything works out correctly, your applications should look like this:
 
-![Unauthenticated](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/flutter/not-authed.png)
+![Unauthenticated](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/flutter/not-authed.png)
 
-![Flutter Authenticated](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/flutter/authed.png)
+![Flutter Authenticated](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/flutter/authed.png)
 
-![Unauthenticated](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/flutter/web-not-authed.png)
+![Unauthenticated](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/flutter/web-not-authed.png)
 
-![Flutter Authenticated](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/flutter/web-authed.png)
+![Flutter Authenticated](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/flutter/web-authed.png)

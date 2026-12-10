@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/concepts/structure/policies.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/concepts/structure/policies.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/concepts/structure/policies.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/concepts/structure/policies.mdx)
 > Canonical documentation: https://zitadel.com/docs/concepts/structure/policies
 
 Settings and policies control the behavior of all the different parts of the instance or an organization. For all parts we have a suitable default in the instance.

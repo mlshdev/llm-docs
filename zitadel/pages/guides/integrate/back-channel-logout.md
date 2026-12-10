@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/guides/integrate/back-channel-logout.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/guides/integrate/back-channel-logout.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/guides/integrate/back-channel-logout.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/guides/integrate/back-channel-logout.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/back-channel-logout
 
 The Back-Channel Logout implements [OpenID Connect Back-Channel Logout 1.0](https://openid.net/specs/openid-connect-backchannel-1_0.html)
@@ -19,7 +19,7 @@ ZITADEL provides the possibility for OpenID Connect clients to be notified about
 if a user signs out from another application using the same SSO session.
 This allows the application to also invalidate the user's session without the need for an active browser session.
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/guides/back-channel-logout/back-channel-logout-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/guides/back-channel-logout/back-channel-logout-flow.png)
 
 1. When an unauthenticated user visits your application,
 2. it will create an authorization request to the authorization endpoint.

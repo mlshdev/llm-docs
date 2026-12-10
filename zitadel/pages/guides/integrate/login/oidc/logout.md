@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/guides/integrate/login/oidc/logout.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/guides/integrate/login/oidc/logout.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/guides/integrate/login/oidc/logout.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/guides/integrate/login/oidc/logout.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/login/oidc/logout
 
 This guide shows you the different concepts and use cases of the logout process and how to use it in ZITADEL.

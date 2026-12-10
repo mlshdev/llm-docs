@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [tutorials/pods/comfyui.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/tutorials/pods/comfyui.mdx)
+> Pinned source for Runpod main: [tutorials/pods/comfyui.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/tutorials/pods/comfyui.mdx)
 > Canonical documentation: https://docs.runpod.io/tutorials/pods/comfyui
 
 # Generate images with ComfyUI
@@ -29,15 +29,15 @@ Before you begin, you'll need:
 
 First, you'll deploy a Pod using the official Runpod ComfyUI template, which pre-installs ComfyUI and the ComfyUI Manager plugin.
 
-1. Runpod provides official ComfyUI templates built from the [comfyui-base](https://github.com/runpod-workers/comfyui-base) repository. Choose the one that matches your GPU:
+1. Open the official [ComfyUI](https://console.runpod.io/hub/template/comfyui?id=cw3nka7d08) template. Runpod builds it from the [runpod/containers](https://github.com/runpod/containers/tree/main/official-templates/comfyui) repository.
 
-   - **Standard GPUs (RTX 4090, L40, A100, etc.):** Use the [ComfyUI](https://console.runpod.io/hub/template/comfyui?id=cw3nka7d08) template.
-   - **Blackwell GPUs (RTX 5090, B200):** Use the [ComfyUI Blackwell Edition](https://console.runpod.io/hub/template/comfyui-blackwell-edition-5090-b200?id=2lv7ev3wfp) template. Blackwell GPUs use a different architecture, so this dedicated template ensures compatibility.
+   The template runs on any GPU, including Blackwell GPUs such as the RTX 5090 and B200. You don't need a separate template for your GPU type.
 
-   Click **Deploy** on the template that matches your target GPU.
+   Click **Deploy**.
 2. Configure your Pod with these settings:
 
-   - **GPU selection:** Choose an L40 or RTX 4090 for optimal performance with SDXL-Turbo. Lower VRAM GPUs may work for smaller models. If you selected the Blackwell Edition template, choose an RTX 5090 or B200.
+   - **GPU selection:** Choose an L40 or RTX 4090 for optimal performance with SDXL-Turbo. Lower VRAM GPUs may work for smaller models.
+   - **ComfyUI password:** Click **Edit Template**, expand **Environment Variables**, and set `COMFYUI_PASSWORD` to a password of at least 12 characters. ComfyUI doesn't start without it, and you use it to sign in to the ComfyUI interface. To use the file browser on port 8080, also set `FILEBROWSER_PASSWORD` to a password of at least 12 characters.
    - **Storage:** The default container and volume disk sizes set by the template should be sufficient for SDXL-Turbo. You can also add a [network volume](https://docs.runpod.io/storage/network-volumes) to your Pod if you want persistent storage.
    - **Deployment type:** Select **On-Demand** for flexibility.
 3. Click **Deploy On-Demand** to create your Pod.
@@ -53,13 +53,19 @@ curl --request POST \
   --header 'Content-Type: application/json' \
   --data '{
     "name": "comfyui-pod",
-    "image": "runpod/comfyui:latest",
+    "image": "runpod/comfyui:4.0.0-comfyuiv0.45.0-cuda12.8",
     "gpu": {"id": "NVIDIA GeForce RTX 4090", "count": 1},
     "disk": 50,
     "mounts": {"persistent": {"size": 100, "path": "/workspace"}},
-    "ports": ["8188/http", "22/tcp", "8080/http"]
+    "ports": ["8188/http", "22/tcp", "8080/http"],
+    "env": {
+      "COMFYUI_PASSWORD": "YOUR_COMFYUI_PASSWORD",
+      "FILEBROWSER_PASSWORD": "YOUR_FILEBROWSER_PASSWORD"
+    }
   }'
 ```
+
+Replace `YOUR_COMFYUI_PASSWORD` and `YOUR_FILEBROWSER_PASSWORD` with passwords of at least 12 characters. ComfyUI and the file browser don't start without their passwords.
 
 **Port configuration:**
 
@@ -67,7 +73,7 @@ curl --request POST \
 - `22/tcp`: SSH access
 - `8080/http`: File browser (optional)
 
-For Blackwell GPUs (RTX 5090, B200), use `runpod/comfyui:cuda12.8` instead.
+Image tags follow the format `runpod/comfyui:RELEASE-comfyuiCOMFYUI_VERSION-cudaCUDA_VERSION`. Tags ending in `-cuda12.8` run on any GPU, including Blackwell GPUs. For other releases and CUDA versions, see [Choosing a tag](https://github.com/runpod/containers/tree/main/official-templates/comfyui#choosing-a-tag) in the template README.
 
 ## Step 2: Open the ComfyUI interface
 
@@ -81,6 +87,8 @@ Once your Pod has finished initializing, you can open the ComfyUI interface:
 2. Click **Connect** on your Pod, then select the last HTTP service button in the list, labeled **Connect to HTTP Service \[Port 8188]**.
 
    This will open the ComfyUI interface in a new browser tab. The URL follows the format: `https://[POD_ID]-8188.proxy.runpod.net`.
+
+   When prompted, sign in with any username and the `COMFYUI_PASSWORD` you set when you deployed the Pod.
 
    > **Note**
    >
@@ -160,7 +168,7 @@ Use the template browser from [Step 3](#step-3-load-a-workflow-template) to test
 
 You can also browse the web for a preconfigured workflow and import it by clicking **Workflow** in the top right corner of the ComfyUI interface, selecting **Open**, then selecting the workflow file you want to import.
 
-Don't forget to install any missing models using the model manager. If you need a model that isn't available in the model manager, you can download it from the web to your local machine, then use the Runpod CLI to transfer the model files directly into your Pod's `/workspace/madapps/ComfyUI/models` directory.
+Don't forget to install any missing models using the model manager. If you need a model that isn't available in the model manager, you can download it from the web to your local machine, then use the Runpod CLI to transfer the model files directly into your Pod's `/workspace/runpod-slim/ComfyUI/models` directory.
 
 ### Create custom workflows
 

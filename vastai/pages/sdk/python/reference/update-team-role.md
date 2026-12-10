@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [sdk/python/reference/update-team-role.mdx](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/sdk/python/reference/update-team-role.mdx)
+> Pinned source for Vast.ai main: [sdk/python/reference/update-team-role.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/sdk/python/reference/update-team-role.mdx)
 > Canonical documentation: https://docs.vast.ai/sdk/python/reference/update-team-role
 
 # VastAI.update_team_role

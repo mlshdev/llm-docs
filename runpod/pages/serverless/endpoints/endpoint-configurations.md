@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/endpoints/endpoint-configurations.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/serverless/endpoints/endpoint-configurations.mdx)
+> Pinned source for Runpod main: [serverless/endpoints/endpoint-configurations.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/serverless/endpoints/endpoint-configurations.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/endpoints/endpoint-configurations
 
 # Endpoint settings
@@ -92,14 +92,18 @@ The console shows a waiting worker as **Running**. **Idle** in the console means
 
 ### Idle endpoint scale-down
 
-Runpod automatically scales down endpoints that go a long time without any requests, so unused endpoints don't keep consuming your account balance.
+Runpod automatically scales down endpoints that receive no requests for an extended period, so unused endpoints do not keep consuming your account balance.
 
-- After 3 days with no requests, the endpoint's max workers is reduced to 2 and Runpod sends you an email notification.
-- After 7 days with no requests, max workers is set to 0.
+- After 7 days with no requests, Runpod reduces max workers to 2 and sends you an email notification the day before.
+- After 14 days with no requests, Runpod sets max workers to 0 and sends another email notification the day before.
 
-This scale-down is automatic and system-driven, and the timer is based on request activity, so any incoming request resets it.
+This scale-down is automatic and system-driven. Any incoming request resets the timer, so an endpoint that continues to receive traffic is not affected.
 
-Once an endpoint has been scaled down this way, it stays at its reduced max workers until you raise the value yourself. To use the endpoint again, increase its max workers in the Runpod console. To prevent an endpoint from scaling down in the first place, make sure it continues to receive requests.
+> **Tip**
+>
+> To prevent scale-down, send the endpoint at least one request every 7 days. A scheduled ping is enough to reset the timer.
+
+Once an endpoint scales down, max workers stays at its reduced value until you raise it. To use the endpoint again, increase max workers in the Runpod console.
 
 ### Initialization timeout
 

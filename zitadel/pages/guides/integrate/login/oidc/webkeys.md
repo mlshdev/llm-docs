@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/guides/integrate/login/oidc/webkeys.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/guides/integrate/login/oidc/webkeys.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/guides/integrate/login/oidc/webkeys.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/guides/integrate/login/oidc/webkeys.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/login/oidc/webkeys
 
 Web Keys in ZITADEL are used to sign and verify JSON Web Tokens (JWT).

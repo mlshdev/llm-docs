@@ -1,11 +1,11 @@
-> Pinned source for ZITADEL v4.21.0: [apps/docs/content/guides/integrate/login-ui/saml-standard.mdx](https://github.com/zitadel/zitadel/blob/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/content/guides/integrate/login-ui/saml-standard.mdx)
+> Pinned source for ZITADEL v4.22.0: [apps/docs/content/guides/integrate/login-ui/saml-standard.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/guides/integrate/login-ui/saml-standard.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/login-ui/saml-standard
 
 To build your own login ui for your own application it is not necessary to have the SAML standard included or any additional work that has to be done.
 However, it might make sense, if you want to connect your login to different applications especially if they are not in your control and they rely on the standard.
 
 The following flow shows you the different components you need to enable SAML for your login.
-![](https://raw.githubusercontent.com/zitadel/zitadel/09bc53d6b7ff8008fa412aa785abde111fe775dd/apps/docs/public/img/guides/login-ui/saml-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/guides/login-ui/saml-flow.png)
 
 1. Your application makes an SAML request to your login UI
 2. The login UI proxies the request to the ZITADEL API.

@@ -1,16 +1,18 @@
-> Pinned source for Vast.ai main: [sdk/python/reference/transfer-credit.mdx](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/sdk/python/reference/transfer-credit.mdx)
+> Pinned source for Vast.ai main: [sdk/python/reference/transfer-credit.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/sdk/python/reference/transfer-credit.mdx)
 > Canonical documentation: https://docs.vast.ai/sdk/python/reference/transfer-credit
 
 # VastAI.transfer_credit
 
-Transfer credit to another account.
+Transfer credit to another account, or move it back from one of your sub-accounts (`sender`, its ID).
 
 ## Signature
 
 ```python
 VastAI.transfer_credit(
     recipient: str,
-    amount: float
+    amount: float,
+    sender: str = 'me',
+    idempotency_key: str | None = None
 ) -> dict
 ```
 
@@ -23,6 +25,14 @@ email (or id) of recipient account
 **Property (type: float; required)**
 
 dollars of credit to transfer
+
+**Property (type: str)**
+
+id of one of your sub-accounts to move credit back from (see show subaccounts); the recipient must then be you (me)
+
+**Property (type: str | None)**
+
+key that makes a retried transfer move credit only once (1-128 of A-Z a-z 0-9 . \_ : -)
 
 ## Returns
 

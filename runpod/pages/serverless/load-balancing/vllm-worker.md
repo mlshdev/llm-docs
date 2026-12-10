@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/load-balancing/vllm-worker.mdx](https://github.com/runpod/docs/blob/26c3cd1cfa140abf25be88c24be9eac964d78558/serverless/load-balancing/vllm-worker.mdx)
+> Pinned source for Runpod main: [serverless/load-balancing/vllm-worker.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/serverless/load-balancing/vllm-worker.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/load-balancing/vllm-worker
 
 # Build a load balancing vLLM endpoint

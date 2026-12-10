@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [examples/transcription/speaker-diarization-pyannote.mdx](https://github.com/vast-ai/docs/blob/67ccc9bf1465cfcfd1cb34e0138699894820a844/examples/transcription/speaker-diarization-pyannote.mdx)
+> Pinned source for Vast.ai main: [examples/transcription/speaker-diarization-pyannote.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/examples/transcription/speaker-diarization-pyannote.mdx)
 > Canonical documentation: https://docs.vast.ai/examples/transcription/speaker-diarization-pyannote
 
 # Speaker Diarization with Pyannote
