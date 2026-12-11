@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.1: [docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md](https://github.com/traefik/traefik/blob/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md)
+> Pinned source for Traefik Proxy v3.8.2: [docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md](https://github.com/traefik/traefik/blob/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/reference/install-configuration/providers/kubernetes/kubernetes-gateway.md)
 
 # Traefik & Kubernetes with Gateway API
 
@@ -30,7 +30,7 @@ General functionality cannot be guaranteed for older versions.
    The provider waits for all the resources it watches to be listed before loading any configuration.
    While a resource is not served, or Traefik is not allowed to list and watch it, the provider logs an error naming it.
 
-2. If you are not using the Helm Chart, install/update the Traefik [RBAC](https://raw.githubusercontent.com/traefik/traefik/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/reference/dynamic-configuration/kubernetes-gateway-rbac.yml) for Gateway API.
+2. If you are not using the Helm Chart, install/update the Traefik [RBAC](https://raw.githubusercontent.com/traefik/traefik/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/reference/dynamic-configuration/kubernetes-gateway-rbac.yml) for Gateway API.
 
    ```bash
    # Install Traefik RBACs for Gateway API.

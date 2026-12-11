@@ -1,14 +1,14 @@
-# VictoriaLogs datasource for Grafana v0.35.0: full documentation
+# VictoriaLogs datasource for Grafana v0.36.0: full documentation
 
 Source repository: https://github.com/VictoriaMetrics/victorialogs-datasource
-Release tag: v0.35.0
-Source commit: bc4e680865e29fdde604cecf56ddd7b31d237150
+Release tag: v0.36.0
+Source commit: 252af27a03741e4116a2e62a7f18dcf0af3406d2
 
 # Document: VictoriaLogs datasource for Grafana
 
 Source path: src/README.md
-Pinned source: https://github.com/VictoriaMetrics/victorialogs-datasource/blob/bc4e680865e29fdde604cecf56ddd7b31d237150/src/README.md
-Canonical documentation: https://github.com/VictoriaMetrics/victorialogs-datasource/blob/bc4e680865e29fdde604cecf56ddd7b31d237150/src/README.md
+Pinned source: https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/README.md
+Canonical documentation: https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/README.md
 Description: The VictoriaLogs Grafana plugin allows Grafana to query, visualize, and interact with VictoriaLogs, a high-performance log storage and processing system.
 
 # VictoriaLogs datasource for Grafana
@@ -17,7 +17,7 @@ The [VictoriaLogs Grafana plugin](https://grafana.com/grafana/plugins/victoriame
 to query, visualize, and interact with [VictoriaLogs](https://docs.victoriametrics.com/victorialogs/),
 a high-performance log storage and processing system.
 
-![Grafana Dashboard Screenshot](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/dashboard.png)
+![Grafana Dashboard Screenshot](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/dashboard.png)
 
 ## Capabilities
 
@@ -27,7 +27,7 @@ a high-performance log storage and processing system.
 4. Build dashboards and setup alerts.
 5. Use Ad Hoc filters.
 
-The plugin requires VictoriaLogs `v1.54.0` or newer: see [VictoriaLogs compatibility](https://github.com/VictoriaMetrics/victorialogs-datasource/tree/main#victorialogs-compatibility) for what each feature needs and how the plugin reports an unsupported version.
+See [VictoriaLogs compatibility](https://github.com/VictoriaMetrics/victorialogs-datasource/tree/main#victorialogs-compatibility) for the VictoriaLogs version that each feature needs and for how the plugin reports an unsupported version.
 
 Try it at [VictoriaMetrics playground](https://play-grafana.victoriametrics.com/d/be5zidev72m80f/k8s-logs-demo)!
 
@@ -41,7 +41,7 @@ For installation options in Docker or Kubernetes refer to [these docs](https://g
 VictoriaLogs datasource supports [multitenancy](https://docs.victoriametrics.com/victorialogs/#multitenancy) via `multitenancyHeaders` datasource configuration option.
 To configure it, set AccountID and ProjectID in the `multitenancyHeaders` section.
 
-![Multitenancy configuration](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/multitenancy_configuration.png)
+![Multitenancy configuration](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/multitenancy_configuration.png)
 
 ### Manual configuration via UI
 
@@ -143,7 +143,7 @@ and LogsQL examples [here](https://docs.victoriametrics.com/victorialogs/logsql-
 
 A visual alternative to the LogsQL code editor: build queries by chaining typed pipes through an interactive UI with field/value dropdowns and keyboard navigation.
 
-![Query builder](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/query_builder.gif)
+![Query builder](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/query_builder.gif)
 
 #### Switching between Builder and Code
 
@@ -192,21 +192,21 @@ See the [LogsQL pipes reference](https://docs.victoriametrics.com/victorialogs/l
 For using [Logs panel](https://grafana.com/docs/grafana/latest/panels-visualizations/visualizations/logs/)
 switch to `Raw Logs` query type:
 
-![Logs panel](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/panel_logs.png)
+![Logs panel](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/panel_logs.png)
 
 ### Time series panel
 
 For using [Time series panel](https://grafana.com/docs/grafana/latest/panels-visualizations/visualizations/time-series/)
 switch to `Range` query type:
 
-![Time series panel](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/panel_time_series.png)
+![Time series panel](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/panel_time_series.png)
 
 ### Stats panel
 
 For using [Stats panel](https://grafana.com/docs/grafana/latest/panels-visualizations/visualizations/stat/)
 switch to `Instant` query type:
 
-![Stats panel](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/panel_stat.png)
+![Stats panel](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/panel_stat.png)
 
 For enabling background visualization switch to `Range` query type.
 
@@ -215,11 +215,11 @@ For enabling background visualization switch to `Range` query type.
 For using [Table panel](https://grafana.com/docs/grafana/latest/panels-visualizations/visualizations/table/)
 switch to `Raw Logs` query type:
 
-![Table panel](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/panel_table.png)
+![Table panel](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/panel_table.png)
 
 And apply `Transformations` by labels:
 
-![Transformations](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/panel_table_transformation.png)
+![Transformations](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/panel_table_transformation.png)
 
 ### Heatmap panel
 
@@ -233,7 +233,7 @@ Query example:
   | stats histogram(duration)
 ```
 
-![Heatmap panel](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/panel_heatmap.png)
+![Heatmap panel](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/panel_heatmap.png)
 
 ### Log level rules
 
@@ -304,7 +304,7 @@ VictoriaLogs datasource supports [variables](https://grafana.com/docs/grafana/la
 
 You can use [Ad Hoc filters](https://grafana.com/docs/grafana/latest/visualizations/dashboards/variables/add-template-variables/#add-ad-hoc-filters) to filter logs in Dashboards.
 By default, ad-hoc filters are applied to all panels in the Dashboard as the [extra\_filters](https://docs.victoriametrics.com/victorialogs/querying/#extra-filters) query parameter. If you navigate to the Explore page from the Dashboard, ad-hoc filters are also applied there.
-![Ad hoc filters](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/extra_filters_explore_page.png)
+![Ad hoc filters](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/extra_filters_explore_page.png)
 
 ##### Ad-hoc filters mode
 
@@ -321,7 +321,7 @@ Each panel exposes an **Ad-hoc filters** selector in the Query Editor *Options* 
 If you want to filter logs by a specific word or phrase, you can use [word filter](https://docs.victoriametrics.com/victorialogs/logsql/#word-filter).
 To do this, you need to create a [text box variable](https://grafana.com/docs/grafana/latest/visualizations/dashboards/variables/add-template-variables/#add-a-text-box-variable).
 After it is created, you need to add this to the query: `<q> | $word_filter`. Type any word or phrase you want to look for. Set to "\*" to not filter. By default, the given word is searched in the \_msg field.
-![Word filter](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/word_filter.png)
+![Word filter](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/word_filter.png)
 
 #### Variable interpolation
 
@@ -398,7 +398,7 @@ The **Drilldown** button in the Explore query editor opens a drawer that explore
 it breaks the logs down by field values, by stream fields and by message patterns, narrows the selection with
 filter chips and hands the finished selection back to the editor.
 
-![Drilldown button](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/drilldown_button.png)
+![Drilldown button](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/drilldown_button.png)
 
 > **Note:** for now, the button is available only in the `Code` mode of the Explore query editor. The drawer does not
 > take the current query and always starts from the `*` query over the editor's time range.
@@ -421,7 +421,7 @@ of every value. Expanding a row shows a sample of its logs. The **Filter for** /
 of a row add a filter chip for the value. The level buttons above the tabs narrow the selection by the log level
 derived from the [log level rules](#log-level-rules) without drilling in.
 
-![Drilldown main view](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/drilldown_main.png)
+![Drilldown main view](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/drilldown_main.png)
 
 ### Details view
 
@@ -433,9 +433,9 @@ Adding a filter chip or a pattern filter opens the details view of the selection
   constant fields, and fields with too many or too long values are listed without a summary;
 - **Patterns** - the message patterns of the selection.
 
-![Drilldown details view](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/drilldown_details.png)
+![Drilldown details view](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/drilldown_details.png)
 
-![Drilldown patterns](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/drilldown_patterns.png)
+![Drilldown patterns](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/drilldown_patterns.png)
 
 A chip can be edited in place (field, operator `=`, `!=`, `=~`, `!~`, and value) and removed. Removing the last chip
 and pattern filter returns to the main view.
@@ -452,7 +452,7 @@ Explore time range, and **Go to editor** does not transfer it.
 chips of the query editor, the pattern filters are appended to the query expression, and the query is run.
 The original expression and stream filters of the editor are replaced, not merged.
 
-![Query editor after Go to editor](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/drilldown_go_to_editor.png)
+![Query editor after Go to editor](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/drilldown_go_to_editor.png)
 
 The drawer runs at most 6 queries at a time, so a wide time range with many fields takes a while to load completely.
 
@@ -470,7 +470,7 @@ There are two levels of control:
 
 Increase these limits only if needed; large values may make the browser sluggish.
 
-![Line limits configuration](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/line_limits.png)
+![Line limits configuration](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/line_limits.png)
 
 ### Configuring the default limit via file
 
@@ -490,6 +490,19 @@ datasources:
       maxLines: 1000
 ```
 
+## Download logs
+
+> **Note:** available since [v0.36.0](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/tag/v0.36.0).
+
+To save the full result of a query as a file, click the `Download logs` button in the header of the query editor.
+The button is available in Explore for a query of the `Raw Logs` type. The [line limit](#line-limits) does not apply
+to the file. Select the `JSON Lines` or the `CSV` format in the dialog and click `Download`.
+
+VictoriaLogs stops a query that runs longer than its `-search.maxQueryDuration` command-line flag, `30s` by default.
+The browser then shows the download as complete, but the file is not complete. The same occurs when the connection
+to VictoriaLogs breaks during the download. For a large download, decrease the time range or add filters to the
+query, or increase the flag in VictoriaLogs.
+
 ## Correlations
 
 Signals can be correlated together if they share the same list of attributes, so they can uniquely identify the
@@ -501,7 +514,7 @@ feature for interactive links between visualizations.
 Tempo, Jaeger, and Zipkin data sources support [Trace to logs](https://grafana.com/docs/grafana/latest/explore/trace-integration/#trace-to-logs)
 feature for navigating from a span in a trace directly to logs relevant for that span. *(Supported since Grafana v12.2.0)*.
 
-![Derived fields configuration](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/trace_to_logs.png)
+![Derived fields configuration](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/trace_to_logs.png)
 
 An example of the correlation query in traces datasource is the following:
 
@@ -594,12 +607,12 @@ In VictoriaLogs datasource settings, you can configure rules of extracting value
 For example, if log entries have field `trace_id` then we can configure a Derived Field to make a link to Jaeger datasource
 for viewing an associated trace:
 
-![Derived fields configuration](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/derived_fields_cfg.png)
+![Derived fields configuration](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/derived_fields_cfg.png)
 
 Once configured, in Explore mode or in Logs panel log entries with field `trace_id` will also get a link that would
 open a Jaeger datasource and search for the `trace_id` value:
 
-![Derived fields explore](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/src/img/derived_fields_explore.png)
+![Derived fields explore](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/img/derived_fields_explore.png)
 
 If the trace ID is not stored in a separate field but in a log message itself, then use `Regex in log line` option
 to specify a regex expression for extracting the trace value from log message.
@@ -632,19 +645,19 @@ datasources:
           datasourceUid: tempo
 ```
 
-Learn more about [Derived Fields in Grafana](https://grafana.com/docs/grafana/next/datasources/loki/configure-loki-data-source/#derived-fields).
+Learn more about [Derived Fields in Grafana](https://grafana.com/docs/grafana/next/datasources/loki/configure/#derived-fields).
 
 ## License
 
 This project is licensed under
-the [Apache 2.0 license](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/bc4e680865e29fdde604cecf56ddd7b31d237150/LICENSE).
+the [Apache 2.0 license](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/LICENSE).
 
 
 # Document: VictoriaLogs datasource for Grafana: repository guide
 
 Source path: README.md
-Pinned source: https://github.com/VictoriaMetrics/victorialogs-datasource/blob/bc4e680865e29fdde604cecf56ddd7b31d237150/README.md
-Canonical documentation: https://github.com/VictoriaMetrics/victorialogs-datasource/blob/bc4e680865e29fdde604cecf56ddd7b31d237150/README.md
+Pinned source: https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/README.md
+Canonical documentation: https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/README.md
 Description: The VictoriaLogs datasource plugin allows you to query and visualize VictoriaLogs data in Grafana.
 
 # VictoriaLogs datasource for Grafana
@@ -668,7 +681,7 @@ For gitops follow [installation](#installation) instructions.
 
 Once installed, start exploring logs from [Grafana's Explore page](https://grafana.com/docs/grafana/latest/explore/get-started-with-explore/):
 
-![Grafana Explore](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/docs/assets/explore.webp)
+![Grafana Explore](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/docs/assets/explore.webp)
 
 > To search for all logs simply use `*` as a query. See [LogsQL specification](https://docs.victoriametrics.com/victorialogs/logsql/).
 
@@ -692,10 +705,11 @@ The table is generated from `pkg/vlcompat/requirements.go` with `make readme-com
 (installed by `yarn install` via husky) runs it when a commit touches the list, and the backend CI check fails when
 the table is stale.
 
-| Feature                                                                                           | Needs                                                                                                                         | Plugin  | VictoriaLogs |
-| ------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- | ------- | ------------ |
-| Compatibility check: Save & test on the data source page and the warning in the query editor      | [the /select/buildinfo endpoint reporting the VictoriaLogs version](https://github.com/VictoriaMetrics/VictoriaLogs/pull/851) | v0.35.0 | v1.40.0      |
-| Order of raw logs: the Explore sort order, the Direction option in dashboards and the log context | [the sort\_direction query arg of /select/logsql/query](https://github.com/VictoriaMetrics/VictoriaLogs/pull/1355)            | v0.35.0 | v1.54.0      |
+| Feature                                                                                           | Needs                                                                                                                                                                      | Plugin  | VictoriaLogs |
+| ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------------ |
+| Compatibility check: Save & test on the data source page and the warning in the query editor      | [the /select/buildinfo endpoint reporting the VictoriaLogs version](https://github.com/VictoriaMetrics/VictoriaLogs/pull/851)                                              | v0.35.0 | v1.40.0      |
+| Order of raw logs: the Explore sort order, the Direction option in dashboards and the log context | [the sort\_direction query arg of /select/logsql/query](https://github.com/VictoriaMetrics/VictoriaLogs/pull/1355)                                                         | v0.35.0 | v1.54.0      |
+| Download logs in the CSV format from the query editor in Explore                                  | [the format=csv query arg of /select/logsql/query for an arbitrary query](https://github.com/VictoriaMetrics/VictoriaLogs/commit/0c582a94e2bab435e0bd1dd7fcb05697abce974f) | v0.36.0 | v1.49.0      |
 
 ## Installation
 
@@ -753,7 +767,7 @@ docker compose -f docker-compose.yaml up
 
 After Grafana starts successfully, datasource should be available in the datasources tab
 
-![Configuration](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/docs/assets/provision_datasources.webp)
+![Configuration](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/docs/assets/provision_datasources.webp)
 
 ### Install in Kubernetes
 
@@ -1111,7 +1125,7 @@ This command will build frontend part and backend part or the plugin and locate 
 ### 8. How to run e2e tests
 
 End-to-end tests run against a real Grafana + VictoriaLogs stack and can be executed
-against different Grafana and VictoriaLogs versions. See [tests/README.md](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/bc4e680865e29fdde604cecf56ddd7b31d237150/tests/README.md)
+against different Grafana and VictoriaLogs versions. See [tests/README.md](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/tests/README.md)
 for instructions.
 
 ## How to make new release
@@ -1130,19 +1144,33 @@ For more information on the fields in `plugin.json`, please refer to the [Grafan
 ## License
 
 This project is licensed under
-the [Apache 2.0 license](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/bc4e680865e29fdde604cecf56ddd7b31d237150/LICENSE).
+the [Apache 2.0 license](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/LICENSE).
 
 
 # Document: VictoriaLogs datasource for Grafana: changelog
 
 Source path: CHANGELOG.md
-Pinned source: https://github.com/VictoriaMetrics/victorialogs-datasource/blob/bc4e680865e29fdde604cecf56ddd7b31d237150/CHANGELOG.md
-Canonical documentation: https://github.com/VictoriaMetrics/victorialogs-datasource/blob/bc4e680865e29fdde604cecf56ddd7b31d237150/CHANGELOG.md
+Pinned source: https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/CHANGELOG.md
+Canonical documentation: https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/CHANGELOG.md
 Description: ⚠️ Breaking Change: Plugin ID Updated Update Note 1: In the new version of the plugin, the plugin ID has been updated. The new plugin ID is victoriametrics-logs-datasource. This is a breaking change: Grafana will treat…
 
 # Changelog
 
 ## tip
+
+- FEATURE: add the `Download logs` button to the query editor in Explore for `Raw Logs` queries. It saves the full result of the query for the time range that the panel shows as a `JSON Lines` or `CSV` file, without the line limit. See [#730](https://github.com/VictoriaMetrics/victorialogs-datasource/issues/730).
+
+- BUGFIX: apply the stream filters, the filter chips of the query editor and the dashboard ad hoc filters to live tailing. Before, the live stream ignored them and showed all the logs that match the query expression.
+
+- BUGFIX: keep the `extra_filters` and `extra_stream_filters` args from the `Custom query parameters` setting when a query has its own filters. Before, the filters of the query replaced them. VictoriaLogs now gets the two sets and applies both.
+
+- BUGFIX: stop setting the Explore graph style of Grafana to `bars`. A browser that has `bars` from an older plugin version keeps it until the user selects a different style.
+
+- SECURITY: log only the status code of a failed VictoriaLogs request, without the request URL and the response body. The `Save & test` message also has no request path, no query args and no response body. The query editor still shows the error text of a query, and the Grafana plugin SDK writes that text to the log.
+
+- SECURITY: allow only users with the `Admin` role to call VictoriaLogs through the Grafana data source proxy (`/api/datasources/proxy/uid/<uid>/...`). Before this change, each user with access to the datasource could send a proxy request with their own `AccountID` and `ProjectID` headers and read or write the logs of each tenant. The plugin does not use the proxy. A script that calls the proxy with a `Viewer` or `Editor` token now gets the `403` response.
+
+## v0.35.0
 
 - BREAKING: require VictoriaLogs `v1.54.0` or newer. Raw logs queries now pass their sort order with the `sort_direction` query arg instead of appending a `sort by (_time)` pipe, so VictoriaLogs applies its top-N optimization in both directions. An older VictoriaLogs ignores the arg: the `Oldest first` order in Explore, the `Direction` option in dashboards and the log context return the newest logs instead. See [#513](https://github.com/VictoriaMetrics/victorialogs-datasource/issues/513).
 
@@ -1286,7 +1314,7 @@ Description: ⚠️ Breaking Change: Plugin ID Updated Update Note 1: In the new
 
 - FEATURE: replace the `/health` endpoint in the datasource backend health check with a real query to `/select/logsql/query`. This verifies that the VictoriaLogs backend can actually serve log queries, not just that the HTTP server is up. See [#599](https://github.com/VictoriaMetrics/victorialogs-datasource/issues/599).
 
-- FEATURE: add OpenTelemetry preset to datasource configuration. When enabled, the preset auto-detects field format (`snake_case` / `camelCase`) of `traceID` and severity field from recent logs, then generates Derived Fields for `trace_id` and Log level rules for OTel severity — without manual configuration. See [OpenTelemetry preset](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/bc4e680865e29fdde604cecf56ddd7b31d237150/src/README.md#opentelemetry-preset) docs.
+- FEATURE: add OpenTelemetry preset to datasource configuration. When enabled, the preset auto-detects field format (`snake_case` / `camelCase`) of `traceID` and severity field from recent logs, then generates Derived Fields for `trace_id` and Log level rules for OTel severity — without manual configuration. See [OpenTelemetry preset](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/README.md#opentelemetry-preset) docs.
 
 - FEATURE: route "Filter for value" / "Filter out" actions in Grafana Explore into the `extra_filters` query parameter instead of mutating the main `expr`. The user's LogsQL stays untouched; added filters appear as removable chips under the query editor (via the existing Ad-hoc filters control). Dashboard behavior is unchanged — there Grafana keeps driving these clicks through ad-hoc template variables.
 

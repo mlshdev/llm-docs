@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.1: [docs/content/reference/routing-configuration/http/tls/tls-options.md](https://github.com/traefik/traefik/blob/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/reference/routing-configuration/http/tls/tls-options.md)
+> Pinned source for Traefik Proxy v3.8.2: [docs/content/reference/routing-configuration/http/tls/tls-options.md](https://github.com/traefik/traefik/blob/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/reference/routing-configuration/http/tls/tls-options.md)
 
 The TLS options allow one to configure some parameters of the TLS connection.
 
@@ -234,8 +234,7 @@ See [CurveID](https://godoc.org/crypto/tls#CurveID) for more information.
 > When the list contains only classical elliptic curves (`CurveP256`, `CurveP384`, `CurveP521`, `X25519`),
 > connections use a key exchange that is exposed to "harvest now, decrypt later" attacks,
 > where encrypted traffic recorded today is decrypted once quantum computers are available.
-> Traefik logs a warning when a TLS option sets `curvePreferences` without any post-quantum key exchange.
-> Unless a specific curve is required, do not set `curvePreferences`.
+> Traefik logs a warning for every TLS option that does not only allow TLS 1.3 and post-quantum key exchanges, including the default one.
 > See [TLS Algorithms](https://doc.traefik.io/traefik/v3.8/security/tls-algorithms) for more information.
 > The following options only accept clients that support a post-quantum hybrid key exchange,
 > and refuse the other clients, on all the routers that do not reference another TLS option.
@@ -248,6 +247,7 @@ See [CurveID](https://godoc.org/crypto/tls#CurveID) for more information.
 tls:
   options:
     default:
+      minVersion: VersionTLS13
       curvePreferences:
         - X25519MLKEM768
         - SecP256r1MLKEM768
@@ -261,8 +261,11 @@ tls:
 
 [tls.options]
   [tls.options.default]
+    minVersion = "VersionTLS13"
     curvePreferences = ["X25519MLKEM768", "SecP256r1MLKEM768", "SecP384r1MLKEM1024"]
 ```
+
+As it only allows TLS 1.3 and post-quantum key exchanges, this TLS option does not log the warning.
 
 ### Strict SNI Checking
 

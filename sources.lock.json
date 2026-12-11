@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "projects": {
     "traefik": {
-      "tag": "v3.8.1",
-      "releaseId": 471956997,
-      "releasePublishedAt": "2026-12-07T07:47:04Z",
-      "sourceCommit": "7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b"
+      "tag": "v3.8.2",
+      "releaseId": 477073688,
+      "releasePublishedAt": "2026-12-10T17:54:55Z",
+      "sourceCommit": "70218401efdb4f8fc81c9a4b8da0a436acd0ce19"
     },
     "netbird": {
       "tag": "v0.85.0",
@@ -67,10 +67,10 @@
       "sourceCommit": "58768647ecca729a9604f2f88318e81f5864aab5"
     },
     "victorialogs-datasource": {
-      "tag": "v0.35.0",
-      "releaseId": 460539819,
-      "releasePublishedAt": "2026-11-27T11:52:37Z",
-      "sourceCommit": "bc4e680865e29fdde604cecf56ddd7b31d237150"
+      "tag": "v0.36.0",
+      "releaseId": 476625055,
+      "releasePublishedAt": "2026-12-10T12:17:42Z",
+      "sourceCommit": "252af27a03741e4116a2e62a7f18dcf0af3406d2"
     },
     "vmestimator": {
       "tag": "v0.1.19",
@@ -89,7 +89,7 @@
       "branch": "master",
       "sourceCommit": "3166f4523bb7c31e18fdcc498d41fc5c284a21ab",
       "sourceCommittedAt": "2026-12-04T10:14:48Z",
-      "observedCommit": "3166f4523bb7c31e18fdcc498d41fc5c284a21ab",
+      "observedCommit": "16fe440e011363a8a0f5b326fa026b5e825552e2",
       "documentationDigest": "541b934d6b790ae69df5c8e738cf013f01eba94157c5db13a0f482ed8e849eaa"
     },
     "yt-dlp": {

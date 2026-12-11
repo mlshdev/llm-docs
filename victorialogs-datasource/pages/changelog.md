@@ -1,8 +1,22 @@
-> Pinned source for VictoriaLogs datasource for Grafana v0.35.0: [CHANGELOG.md](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/bc4e680865e29fdde604cecf56ddd7b31d237150/CHANGELOG.md)
+> Pinned source for VictoriaLogs datasource for Grafana v0.36.0: [CHANGELOG.md](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/CHANGELOG.md)
 
 # Changelog
 
 ## tip
+
+- FEATURE: add the `Download logs` button to the query editor in Explore for `Raw Logs` queries. It saves the full result of the query for the time range that the panel shows as a `JSON Lines` or `CSV` file, without the line limit. See [#730](https://github.com/VictoriaMetrics/victorialogs-datasource/issues/730).
+
+- BUGFIX: apply the stream filters, the filter chips of the query editor and the dashboard ad hoc filters to live tailing. Before, the live stream ignored them and showed all the logs that match the query expression.
+
+- BUGFIX: keep the `extra_filters` and `extra_stream_filters` args from the `Custom query parameters` setting when a query has its own filters. Before, the filters of the query replaced them. VictoriaLogs now gets the two sets and applies both.
+
+- BUGFIX: stop setting the Explore graph style of Grafana to `bars`. A browser that has `bars` from an older plugin version keeps it until the user selects a different style.
+
+- SECURITY: log only the status code of a failed VictoriaLogs request, without the request URL and the response body. The `Save & test` message also has no request path, no query args and no response body. The query editor still shows the error text of a query, and the Grafana plugin SDK writes that text to the log.
+
+- SECURITY: allow only users with the `Admin` role to call VictoriaLogs through the Grafana data source proxy (`/api/datasources/proxy/uid/<uid>/...`). Before this change, each user with access to the datasource could send a proxy request with their own `AccountID` and `ProjectID` headers and read or write the logs of each tenant. The plugin does not use the proxy. A script that calls the proxy with a `Viewer` or `Editor` token now gets the `403` response.
+
+## v0.35.0
 
 - BREAKING: require VictoriaLogs `v1.54.0` or newer. Raw logs queries now pass their sort order with the `sort_direction` query arg instead of appending a `sort by (_time)` pipe, so VictoriaLogs applies its top-N optimization in both directions. An older VictoriaLogs ignores the arg: the `Oldest first` order in Explore, the `Direction` option in dashboards and the log context return the newest logs instead. See [#513](https://github.com/VictoriaMetrics/victorialogs-datasource/issues/513).
 
@@ -146,7 +160,7 @@
 
 - FEATURE: replace the `/health` endpoint in the datasource backend health check with a real query to `/select/logsql/query`. This verifies that the VictoriaLogs backend can actually serve log queries, not just that the HTTP server is up. See [#599](https://github.com/VictoriaMetrics/victorialogs-datasource/issues/599).
 
-- FEATURE: add OpenTelemetry preset to datasource configuration. When enabled, the preset auto-detects field format (`snake_case` / `camelCase`) of `traceID` and severity field from recent logs, then generates Derived Fields for `trace_id` and Log level rules for OTel severity — without manual configuration. See [OpenTelemetry preset](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/bc4e680865e29fdde604cecf56ddd7b31d237150/src/README.md#opentelemetry-preset) docs.
+- FEATURE: add OpenTelemetry preset to datasource configuration. When enabled, the preset auto-detects field format (`snake_case` / `camelCase`) of `traceID` and severity field from recent logs, then generates Derived Fields for `trace_id` and Log level rules for OTel severity — without manual configuration. See [OpenTelemetry preset](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/README.md#opentelemetry-preset) docs.
 
 - FEATURE: route "Filter for value" / "Filter out" actions in Grafana Explore into the `extra_filters` query parameter instead of mutating the main `expr`. The user's LogsQL stays untouched; added filters appear as removable chips under the query editor (via the existing Ad-hoc filters control). Dashboard behavior is unchanged — there Grafana keeps driving these clicks through ad-hoc template variables.
 

@@ -1,4 +1,4 @@
-> Pinned source for VictoriaLogs datasource for Grafana v0.35.0: [README.md](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/bc4e680865e29fdde604cecf56ddd7b31d237150/README.md)
+> Pinned source for VictoriaLogs datasource for Grafana v0.36.0: [README.md](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/README.md)
 
 # VictoriaLogs datasource for Grafana
 
@@ -21,7 +21,7 @@ For gitops follow [installation](#installation) instructions.
 
 Once installed, start exploring logs from [Grafana's Explore page](https://grafana.com/docs/grafana/latest/explore/get-started-with-explore/):
 
-![Grafana Explore](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/docs/assets/explore.webp)
+![Grafana Explore](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/docs/assets/explore.webp)
 
 > To search for all logs simply use `*` as a query. See [LogsQL specification](https://docs.victoriametrics.com/victorialogs/logsql/).
 
@@ -45,10 +45,11 @@ The table is generated from `pkg/vlcompat/requirements.go` with `make readme-com
 (installed by `yarn install` via husky) runs it when a commit touches the list, and the backend CI check fails when
 the table is stale.
 
-| Feature                                                                                           | Needs                                                                                                                         | Plugin  | VictoriaLogs |
-| ------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- | ------- | ------------ |
-| Compatibility check: Save & test on the data source page and the warning in the query editor      | [the /select/buildinfo endpoint reporting the VictoriaLogs version](https://github.com/VictoriaMetrics/VictoriaLogs/pull/851) | v0.35.0 | v1.40.0      |
-| Order of raw logs: the Explore sort order, the Direction option in dashboards and the log context | [the sort\_direction query arg of /select/logsql/query](https://github.com/VictoriaMetrics/VictoriaLogs/pull/1355)            | v0.35.0 | v1.54.0      |
+| Feature                                                                                           | Needs                                                                                                                                                                      | Plugin  | VictoriaLogs |
+| ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------------ |
+| Compatibility check: Save & test on the data source page and the warning in the query editor      | [the /select/buildinfo endpoint reporting the VictoriaLogs version](https://github.com/VictoriaMetrics/VictoriaLogs/pull/851)                                              | v0.35.0 | v1.40.0      |
+| Order of raw logs: the Explore sort order, the Direction option in dashboards and the log context | [the sort\_direction query arg of /select/logsql/query](https://github.com/VictoriaMetrics/VictoriaLogs/pull/1355)                                                         | v0.35.0 | v1.54.0      |
+| Download logs in the CSV format from the query editor in Explore                                  | [the format=csv query arg of /select/logsql/query for an arbitrary query](https://github.com/VictoriaMetrics/VictoriaLogs/commit/0c582a94e2bab435e0bd1dd7fcb05697abce974f) | v0.36.0 | v1.49.0      |
 
 ## Installation
 
@@ -106,7 +107,7 @@ docker compose -f docker-compose.yaml up
 
 After Grafana starts successfully, datasource should be available in the datasources tab
 
-![Configuration](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/bc4e680865e29fdde604cecf56ddd7b31d237150/docs/assets/provision_datasources.webp)
+![Configuration](https://raw.githubusercontent.com/VictoriaMetrics/victorialogs-datasource/252af27a03741e4116a2e62a7f18dcf0af3406d2/docs/assets/provision_datasources.webp)
 
 ### Install in Kubernetes
 
@@ -464,7 +465,7 @@ This command will build frontend part and backend part or the plugin and locate 
 ### 8. How to run e2e tests
 
 End-to-end tests run against a real Grafana + VictoriaLogs stack and can be executed
-against different Grafana and VictoriaLogs versions. See [tests/README.md](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/bc4e680865e29fdde604cecf56ddd7b31d237150/tests/README.md)
+against different Grafana and VictoriaLogs versions. See [tests/README.md](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/tests/README.md)
 for instructions.
 
 ## How to make new release
@@ -483,4 +484,4 @@ For more information on the fields in `plugin.json`, please refer to the [Grafan
 ## License
 
 This project is licensed under
-the [Apache 2.0 license](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/bc4e680865e29fdde604cecf56ddd7b31d237150/LICENSE).
+the [Apache 2.0 license](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/LICENSE).

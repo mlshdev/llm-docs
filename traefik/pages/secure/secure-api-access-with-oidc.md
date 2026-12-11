@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.1: [docs/content/secure/secure-api-access-with-oidc.md](https://github.com/traefik/traefik/blob/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/secure/secure-api-access-with-oidc.md)
+> Pinned source for Traefik Proxy v3.8.2: [docs/content/secure/secure-api-access-with-oidc.md](https://github.com/traefik/traefik/blob/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/secure/secure-api-access-with-oidc.md)
 
 # Secure API Access with OIDC
 
@@ -11,7 +11,7 @@
 To authenticate the user, the middleware redirects through the authentication provider.
 Once the authentication is complete, users are redirected back to the middleware before being authorized to access the upstream application, as described in the diagram below:
 
-![OpenID Connect authentication flow](https://raw.githubusercontent.com/traefik/traefik/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/assets/img/secure/oidc-auth-flow.png)
+![OpenID Connect authentication flow](https://raw.githubusercontent.com/traefik/traefik/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/assets/img/secure/oidc-auth-flow.png)
 
 <br />
 

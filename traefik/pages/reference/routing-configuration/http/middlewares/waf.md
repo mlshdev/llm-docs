@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.1: [docs/content/reference/routing-configuration/http/middlewares/waf.md](https://github.com/traefik/traefik/blob/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/reference/routing-configuration/http/middlewares/waf.md)
+> Pinned source for Traefik Proxy v3.8.2: [docs/content/reference/routing-configuration/http/middlewares/waf.md](https://github.com/traefik/traefik/blob/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/reference/routing-configuration/http/middlewares/waf.md)
 
 > **Traefik Hub Feature**
 > This middleware is available exclusively in [Traefik Hub](https://traefik.io/traefik-hub/). Learn more about [Traefik Hub's advanced features](https://doc.traefik.io/traefik-hub/api-gateway/intro).

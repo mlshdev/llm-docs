@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.1: [docs/content/security/tls-algorithms.md](https://github.com/traefik/traefik/blob/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/security/tls-algorithms.md)
+> Pinned source for Traefik Proxy v3.8.2: [docs/content/security/tls-algorithms.md](https://github.com/traefik/traefik/blob/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/security/tls-algorithms.md)
 
 # TLS Algorithms and Post-Quantum Key Exchange
 
@@ -80,8 +80,8 @@ and `SecP256r1MLKEM768` and `SecP384r1MLKEM1024` since Go 1.26.
 
 Setting [`curvePreferences`](https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/tls/tls-options#curve-preferences) replaces the default list.
 Go ignores the order of this list, and uses its own preference order.
-Traefik logs a warning when the list contains no post-quantum key exchange,
-because the connections using this TLS option are exposed to "harvest now, decrypt later".
+Traefik logs a warning for every TLS option that does not only allow TLS 1.3 and post-quantum key exchanges, including the default one,
+because the connections using it can be exposed to "harvest now, decrypt later".
 
 The following default TLS option only accepts clients that support a post-quantum hybrid key exchange,
 and refuses the other clients, including all the TLS 1.2 clients,
@@ -130,6 +130,7 @@ spec:
     - SecP384r1MLKEM1024
 ```
 
+As it only allows TLS 1.3 and post-quantum key exchanges, this TLS option does not log the warning.
 To apply it to some routers only, give this TLS option another name, and reference it from these routers.
 
 ### Check and Roll Out
@@ -161,6 +162,28 @@ As public certificate authorities do not issue ML-DSA certificates yet, they req
 
 ## Connections to the Backends
 
-Traefik connects to the backends over TLS with the Go defaults for the key exchange.
+By default, Traefik connects to the backends over TLS with the Go defaults for the key exchange.
 It offers the post-quantum hybrid key exchanges to the backends that support TLS 1.3,
-and the key exchange offered to the backends is not configurable.
+and falls back to a classical elliptic curve for the other backends, without any error.
+
+Setting `curvePreferences` in the [HTTP servers transport](https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/load-balancing/serverstransport#opt-curvePreferences),
+or in the `tls` section of the [TCP servers transport](https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/tcp/serverstransport#opt-serverstransport-tls-curvePreferences),
+replaces the default list, with the same values as the TLS options.
+The connections to a backend that supports none of the listed key exchanges fail.
+To only allow post-quantum key exchanges, also set `minVersion` to `VersionTLS13`.
+Otherwise, Traefik logs a warning for the HTTP servers transports and the TCP servers transports with a `tls` section,
+including the default ones, which are configured in the [install configuration](https://doc.traefik.io/traefik/v3.8/reference/install-configuration/configuration-options#opt-serverstransport-curvepreferences).
+The services that reference this servers transport are the only ones affected.
+
+The other options of the [HTTP servers transport](https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/load-balancing/serverstransport),
+and of the `tls` section of the [TCP servers transport](https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/tcp/serverstransport), still change the protection of these connections:
+
+- [`maxVersion`](https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/load-balancing/serverstransport#opt-maxVersion) set to `VersionTLS12` removes the post-quantum key exchange,
+  and the connections to the backends use a classical key exchange.
+- [`minVersion`](https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/load-balancing/serverstransport#opt-minVersion) follows the same advice as for the TLS options:
+  do not set it below `VersionTLS12`.
+- [`cipherSuites`](https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/load-balancing/serverstransport#opt-cipherSuites) accepts the same cipher suites as the TLS options,
+  including the insecure ones listed above.
+
+Unless a backend requires it, do not set `maxVersion` or `cipherSuites`,
+and keep the defaults.

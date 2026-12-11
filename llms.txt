@@ -4,7 +4,7 @@
 
 ## Projects
 
-- [Traefik Proxy v3.8.1](traefik/llms.txt): [full corpus](traefik/llms-full.txt), [manifest](traefik/manifest.json)
+- [Traefik Proxy v3.8.2](traefik/llms.txt): [full corpus](traefik/llms-full.txt), [manifest](traefik/manifest.json)
 - [NetBird v0.85.0](netbird/llms.txt): [full corpus](netbird/llms-full.txt), [manifest](netbird/manifest.json)
 - [Podman v6.2.1](podman/llms.txt): [full corpus](podman/llms-full.txt), [manifest](podman/manifest.json)
 - [Docker main](docker/llms.txt): [full corpus](docker/llms-full.txt), [manifest](docker/manifest.json)
@@ -14,7 +14,7 @@
 - [VictoriaMetrics v1.157.0](victoriametrics/llms.txt): [full corpus](victoriametrics/llms-full.txt), [manifest](victoriametrics/manifest.json)
 - [VictoriaLogs v1.55.0](victorialogs/llms.txt): [full corpus](victorialogs/llms-full.txt), [manifest](victorialogs/manifest.json)
 - [VictoriaMetrics datasource for Grafana v1.0.3](victoriametrics-datasource/llms.txt): [full corpus](victoriametrics-datasource/llms-full.txt), [manifest](victoriametrics-datasource/manifest.json)
-- [VictoriaLogs datasource for Grafana v0.35.0](victorialogs-datasource/llms.txt): [full corpus](victorialogs-datasource/llms-full.txt), [manifest](victorialogs-datasource/manifest.json)
+- [VictoriaLogs datasource for Grafana v0.36.0](victorialogs-datasource/llms.txt): [full corpus](victorialogs-datasource/llms-full.txt), [manifest](victorialogs-datasource/manifest.json)
 - [vmestimator v0.1.19](vmestimator/llms.txt): [full corpus](vmestimator/llms-full.txt), [manifest](vmestimator/manifest.json)
 - [ZITADEL v4.22.0](zitadel/llms.txt): [full corpus](zitadel/llms-full.txt), [manifest](zitadel/manifest.json)
 - [FFmpeg master](ffmpeg/llms.txt): [full corpus](ffmpeg/llms-full.txt), [manifest](ffmpeg/manifest.json)

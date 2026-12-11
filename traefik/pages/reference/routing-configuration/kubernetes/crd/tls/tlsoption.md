@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.1: [docs/content/reference/routing-configuration/kubernetes/crd/tls/tlsoption.md](https://github.com/traefik/traefik/blob/7f6c396774a2bdd95c708c7fa8e6af1779a4fc7b/docs/content/reference/routing-configuration/kubernetes/crd/tls/tlsoption.md)
+> Pinned source for Traefik Proxy v3.8.2: [docs/content/reference/routing-configuration/kubernetes/crd/tls/tlsoption.md](https://github.com/traefik/traefik/blob/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/reference/routing-configuration/kubernetes/crd/tls/tlsoption.md)
 
 The TLS options allow you to configure some parameters of the TLS connection in Traefik.
 
