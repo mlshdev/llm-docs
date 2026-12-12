@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [release-notes.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/release-notes.mdx)
+> Pinned source for Runpod main: [release-notes.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/release-notes.mdx)
 > Canonical documentation: https://docs.runpod.io/release-notes
 
 # Product updates
@@ -9,6 +9,10 @@ New features, fixes, and improvements for the Runpod platform. Review setup, con
 
 \*\*\*\* [Pod lifecycle controls (Beta)](https://docs.runpod.io/pods/pod-lifecycle) You can now stop a Pod automatically at a set time and choose whether it restarts when its container exits. Set a stop time and a restart policy through the REST API v2, then view or change them in the console on the Pod's **Edit Pod** page.
 \*\*\*\* [Ray Clusters - BETA](https://docs.runpod.io/instant-clusters/ray-clusters) You can now create Instant Clusters that run [Ray](https://www.ray.io/). Runpod starts Ray on every node for you, with the Ray dashboard, JupyterLab, and Grafana metrics on the head node. Use the Ray Inference template to serve one model across every node with vLLM and LiteLLM, and connect coding agents such as Claude Code to it. Create Ray Clusters in the console or with the REST API. See the [quickstart](https://docs.runpod.io/instant-clusters/ray-quickstart) to deploy your first Ray Cluster.
+
+**December 7, 2026**
+
+\*\*\*\* [Overdrive for Serverless](https://docs.runpod.io/serverless/overdrive) You can get faster LLM inference on Serverless with no setup. When you create a new endpoint with **Deploy LLM API** and choose a [supported model](https://docs.runpod.io/serverless/overdrive#supported-models), Overdrive applies tuned serving settings automatically, for up to 3.5x faster token streaming at no extra charge. Overdrive applies to new endpoints only.
 
 **December 3, 2026**
 

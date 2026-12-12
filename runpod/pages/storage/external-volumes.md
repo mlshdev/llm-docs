@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [storage/external-volumes.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/storage/external-volumes.mdx)
+> Pinned source for Runpod main: [storage/external-volumes.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/storage/external-volumes.mdx)
 > Canonical documentation: https://docs.runpod.io/storage/external-volumes
 
 # External volumes
@@ -150,14 +150,14 @@ You can't remove an external volume while it's in use. First:
 
 You can manage the full lifecycle of an external volume with the REST API, which is useful for automating registration and key rotation. For request and response schemas, see the [External Volumes API reference](https://docs.runpod.io/api-reference-v2/external-volumes/list-external-volumes).
 
-| Action                                                                                                                       | Request                                        | API key scope   |
-| ---------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- | --------------- |
-| [List external volumes](https://docs.runpod.io/api-reference-v2/external-volumes/list-external-volumes)                      | `GET /v2/external-volumes`                     | `volumes:read`  |
-| [Register an external volume](https://docs.runpod.io/api-reference-v2/external-volumes/register-an-external-volume)          | `POST /v2/external-volumes`                    | `secrets:write` |
-| [Get an external volume](https://docs.runpod.io/api-reference-v2/external-volumes/get-an-external-volume)                    | `GET /v2/external-volumes/{id}`                | `volumes:read`  |
-| [Rename an external volume](https://docs.runpod.io/api-reference-v2/external-volumes/update-an-external-volume)              | `PATCH /v2/external-volumes/{id}`              | `volumes:write` |
-| [Replace the credential](https://docs.runpod.io/api-reference-v2/external-volumes/replace-an-external-volume-authentication) | `PUT /v2/external-volumes/{id}/authentication` | `secrets:write` |
-| [Remove an external volume](https://docs.runpod.io/api-reference-v2/external-volumes/unregister-an-external-volume)          | `DELETE /v2/external-volumes/{id}`             | `volumes:write` |
+| Action                                                                                                                        | Request                                        | API key scope   |
+| ----------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- | --------------- |
+| [List external volumes](https://docs.runpod.io/api-reference-v2/external-volumes/list-external-volumes)                       | `GET /v2/external-volumes`                     | `volumes:read`  |
+| [Register an external volume](https://docs.runpod.io/api-reference-v2/external-volumes/register-an-external-volume)           | `POST /v2/external-volumes`                    | `secrets:write` |
+| [Get an external volume](https://docs.runpod.io/api-reference-v2/external-volumes/get-an-external-volume)                     | `GET /v2/external-volumes/{id}`                | `volumes:read`  |
+| [Rename an external volume](https://docs.runpod.io/api-reference-v2/external-volumes/update-an-external-volume)               | `PATCH /v2/external-volumes/{id}`              | `volumes:write` |
+| [Replace the credential](https://docs.runpod.io/api-reference-v2/external-volumes/replace-an-external-volumes-authentication) | `PUT /v2/external-volumes/{id}/authentication` | `secrets:write` |
+| [Remove an external volume](https://docs.runpod.io/api-reference-v2/external-volumes/unregister-an-external-volume)           | `DELETE /v2/external-volumes/{id}`             | `volumes:write` |
 
 To attach an external volume, pass its ID under `mounts.external`:
 

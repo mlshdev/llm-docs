@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [integrations/terraform/overview.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/integrations/terraform/overview.mdx)
+> Pinned source for Runpod main: [integrations/terraform/overview.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/integrations/terraform/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/integrations/terraform/overview
 
 # Manage Runpod infrastructure with Terraform

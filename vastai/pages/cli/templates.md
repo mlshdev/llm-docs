@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [cli/templates.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/cli/templates.mdx)
+> Pinned source for Vast.ai main: [cli/templates.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/cli/templates.mdx)
 > Canonical documentation: https://docs.vast.ai/cli/templates
 
 # CLI Templates
@@ -32,7 +32,9 @@ When creating or editing a template, the following fields can be configured:
 | `jup_direct`             | boolean | `--jupyter --direct`  | Enable direct Jupyter (set by combining `--jupyter` and `--direct`)                               |
 | `jupyter_dir`            | string  | `--jupyter-dir`       | Directory to launch Jupyter from                                                                  |
 | `use_jupyter_lab`        | boolean | `--jupyter-lab`       | Use JupyterLab instead of Jupyter Notebook                                                        |
-| `docker_login_repo`      | string  | `--login`             | Private Docker registry URL (first token of the login string)                                     |
+| `docker_login_repo`      | string  | `--login`             | Registry the credential is for. Taken from `--login`, defaults to `docker.io`                     |
+| `docker_login_user`      | string  | `--login`             | Registry username, from the `-u` in `--login`                                                     |
+| `docker_login_pass`      | string  | `--login`             | Registry password or token, from the `-p` in `--login`                                            |
 | `extra_filters`          | object  | `--search_params`     | Default machine search filters (parsed from query string)                                         |
 | `recommended_disk_space` | number  | `--disk_space`        | Recommended disk space in GB                                                                      |
 | `private`                | boolean | `--public`            | Private by default; pass `--public` to make it public                                             |
@@ -218,7 +220,7 @@ vastai update template c81e7ab0e928a508510d1979346de10d \
 >
 > An omitted flag takes its default on the new version, not the previous version's value. To change one setting, repeat every other flag with its current value. Without `--public` the new version is private, without `--hide-readme` the readme is visible, without `--ssh` or `--jupyter` the runtype is `args`, without `--search_params` the default machine filters are used, and without `--disk_space` the recommended disk space is 16 GB.
 >
-> Fields that have no flag are not sent at all and are empty on the new version: registry username and password (`--login` sets only the registry), `volume_info`, `args_str` and the readme. If the template uses any of these, re-enter them in the console after a CLI edit.
+> Fields that have no flag are not sent at all and are empty on the new version: `volume_info` and `args_str`. If the template uses either, re-enter it in the console after a CLI edit. The registry credential does have a flag, so repeat `--login` on the edit or the new version has none.
 
 > **Note**
 >

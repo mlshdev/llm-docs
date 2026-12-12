@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/cost-centers/attribute-a-resource-to-a-cost-center.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/api-reference-v2/cost-centers/attribute-a-resource-to-a-cost-center.mdx)
+> Pinned source for Runpod main: [api-reference-v2/cost-centers/attribute-a-resource-to-a-cost-center.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/api-reference-v2/cost-centers/attribute-a-resource-to-a-cost-center.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/cost-centers/attribute-a-resource-to-a-cost-center
 
 # Attribute A Resource To A Cost Center

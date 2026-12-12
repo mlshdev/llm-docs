@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/endpoints/overview.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/serverless/endpoints/overview.mdx)
+> Pinned source for Runpod main: [serverless/endpoints/overview.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/serverless/endpoints/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/endpoints/overview
 
 # Overview
@@ -39,7 +39,7 @@ Before creating an endpoint, ensure you have a [handler function](https://docs.r
 1. Navigate to the [Serverless section](https://www.console.runpod.io/serverless) and click **New Endpoint**.
 2. Choose your deployment path:
    - **Hello World**: Runpod forks a starter worker template into a new GitHub repo in your account. Choose Queue-based or Load balancing, then click **Deploy**.
-   - **Hugging Face LLM**: Search for any text-generation model on Hugging Face (for example, type "Gemma" to find Gemma 4), select it, and click **Create Endpoint**. Runpod deploys a vLLM endpoint for you.
+   - **Hugging Face LLM**: Search for any text-generation model on Hugging Face (for example, type "Gemma" to find Gemma 4), select it, and click **Create Endpoint**. Runpod deploys a vLLM endpoint for you. Models marked **Overdrive** get tuned serving settings automatically. See [Overdrive](https://docs.runpod.io/serverless/overdrive).
    - **Docker**: Deploy from a container image. Select a saved Serverless template to fill in the container configuration automatically, or skip the template and enter an image name manually. See [Deploy from Docker](https://docs.runpod.io/serverless/workers/deploy).
    - **GitHub**: Select a repository, filtering by code owner if needed. Runpod checks for a Dockerfile and runs a background check on your handler: queue-based endpoints check for handler files, and load balancing endpoints check for a `/ping` path. See [Deploy from GitHub](https://docs.runpod.io/serverless/workers/github-integration).
    - **Hub**: Opens the Hub browser, where you can browse and deploy prebuilt workers. This replaces the previous "Ready-to-Deploy Repos" option. See [Hub overview](https://docs.runpod.io/hub/overview).

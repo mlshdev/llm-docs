@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#put /api/v0/machines/{machine_id}/dnotify](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/api-reference/openapi.yaml%23put%20/api/v0/machines/%7Bmachine_id%7D/dnotify)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#put /api/v0/machines/{machine_id}/dnotify](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/api-reference/openapi.yaml%23put%20/api/v0/machines/%7Bmachine_id%7D/dnotify)
 > Canonical documentation: https://docs.vast.ai/api-reference/machines/schedule-maint
 
 # schedule maint

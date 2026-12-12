@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [cli/reference/update-template.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/cli/reference/update-template.mdx)
+> Pinned source for Vast.ai main: [cli/reference/update-template.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/cli/reference/update-template.mdx)
 > Canonical documentation: https://docs.vast.ai/cli/reference/update-template
 
 # vastai update template
@@ -21,7 +21,7 @@ hash id of the template
 
 **Property (type: string)**
 
-name of the template
+name of the template (required)
 
 **Property (type: string)**
 
@@ -29,7 +29,7 @@ docker container image to launch
 
 **Property (type: string)**
 
-docker image tag (can also be appended to end of image\_path)
+docker image tag (can also be appended to the end of the image name)
 
 **Property (type: string)**
 
@@ -41,7 +41,7 @@ link to repository
 
 **Property (type: string)**
 
-docker login arguments for private repo authentication, surround with ''
+registry credentials, as '-u USER -p PASSWORD \[REGISTRY]'. REGISTRY defaults to docker.io
 
 **Property (type: string)**
 
@@ -61,7 +61,7 @@ Use (faster) direct connections for jupyter & ssh
 
 **Property (type: string)**
 
-For runtype 'jupyter', directory in instance to use to launch jupyter. Defaults to image's working directory
+For runtype 'jupyter', directory in instance to use to launch jupyter. Defaults to the image's working directory
 
 **Property (type: boolean)**
 
@@ -79,7 +79,7 @@ search offers filters
 
 Disable default search param query args (alias: `--no-default`)
 
-**Property (type: string)**
+**Property (type: number)**
 
 disk storage space, in GB
 

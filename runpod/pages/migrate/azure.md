@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/azure.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/migrate/azure.mdx)
+> Pinned source for Runpod main: [migrate/azure.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/migrate/azure.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/azure
 
 # Migrate from Azure to Runpod

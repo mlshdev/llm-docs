@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/instances/docker-environment.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/guides/instances/docker-environment.mdx)
+> Pinned source for Vast.ai main: [guides/instances/docker-environment.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/guides/instances/docker-environment.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/instances/docker-environment
 
 # Docker Execution Environment

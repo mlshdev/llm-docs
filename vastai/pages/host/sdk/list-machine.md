@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [host/sdk/list-machine.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/host/sdk/list-machine.mdx)
+> Pinned source for Vast.ai main: [host/sdk/list-machine.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/host/sdk/list-machine.mdx)
 > Canonical documentation: https://docs.vast.ai/host/sdk/list-machine
 
 # VastAI.list_machine

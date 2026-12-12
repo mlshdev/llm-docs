@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [instant-clusters/configuration.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/instant-clusters/configuration.mdx)
+> Pinned source for Runpod main: [instant-clusters/configuration.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/instant-clusters/configuration.mdx)
 > Canonical documentation: https://docs.runpod.io/instant-clusters/configuration
 
 # Configuration reference

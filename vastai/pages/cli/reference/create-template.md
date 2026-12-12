@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [cli/reference/create-template.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/cli/reference/create-template.mdx)
+> Pinned source for Vast.ai main: [cli/reference/create-template.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/cli/reference/create-template.mdx)
 > Canonical documentation: https://docs.vast.ai/cli/reference/create-template
 
 # vastai create template
@@ -15,7 +15,7 @@ vastai create template
 
 **Property (type: string)**
 
-name of the template
+name of the template (required)
 
 **Property (type: string)**
 
@@ -23,7 +23,7 @@ docker container image to launch
 
 **Property (type: string)**
 
-docker image tag (can also be appended to end of image\_path)
+docker image tag (can also be appended to the end of the image name)
 
 **Property (type: string)**
 
@@ -35,7 +35,7 @@ link to repository
 
 **Property (type: string)**
 
-docker login arguments for private repo authentication, surround with ''
+registry credentials, as '-u USER -p PASSWORD \[REGISTRY]'. REGISTRY defaults to docker.io
 
 **Property (type: string)**
 
@@ -55,7 +55,7 @@ Use (faster) direct connections for jupyter & ssh
 
 **Property (type: string)**
 
-For runtype 'jupyter', directory in instance to use to launch jupyter. Defaults to image's working directory
+For runtype 'jupyter', directory in instance to use to launch jupyter. Defaults to the image's working directory
 
 **Property (type: boolean)**
 
@@ -73,7 +73,7 @@ search offers filters
 
 Disable default search param query args (alias: `--no-default`)
 
-**Property (type: string)**
+**Property (type: number)**
 
 disk storage space, in GB
 
@@ -100,11 +100,17 @@ Create a template that can be used to create instances with
 ## Examples
 
 ```bash
-vastai create template --name "tgi-llama2-7B-quantized" --image "ghcr.io/huggingface/text-generation-inference:1.0.3"
-                            --env "-p 3000:3000 -e MODEL_ARGS='--model-id TheBloke/Llama-2-7B-chat-GPTQ --quantize gptq'"
-                            --onstart-cmd 'wget -O - https://raw.githubusercontent.com/vast-ai/vast-pyworker/main/scripts/launch_tgi.sh | bash'
-                            --search_params "gpu_ram>=23 num_gpus=1 gpu_name=RTX_3090 inet_down>128 direct_port_count>3 disk_space>=192 driver_version>=535086005 rented=False"
-                            --disk_space 8.0 --ssh --direct
+vastai create template --name "tgi-llama2-7B-quantized" \
+  --image "ghcr.io/huggingface/text-generation-inference:1.0.3" \
+  --env "-p 3000:3000 -e MODEL_ARGS='--model-id TheBloke/Llama-2-7B-chat-GPTQ --quantize gptq'" \
+  --onstart-cmd 'wget -O - https://raw.githubusercontent.com/vast-ai/vast-pyworker/main/scripts/launch_tgi.sh | bash' \
+  --search_params "gpu_ram>=23 num_gpus=1 gpu_name=RTX_3090 inet_down>128 direct_port_count>3 disk_space>=192 driver_version>=535086005 rented=False" \
+  --disk_space 8.0 --ssh --direct
+
+vastai create template --name "private-trainer" \
+  --image "ghcr.io/acme/trainer" --image_tag "v1.4" \
+  --login '-u acme-ci -p ghp_YOUR_TOKEN ghcr.io' \
+  --disk_space 64.0 --ssh --direct
 ```
 
 ## Global Options

@@ -6,21 +6,21 @@
   "title": "VictoriaLogs datasource for Grafana",
   "homepage": "https://grafana.com/grafana/plugins/victoriametrics-logs-datasource/",
   "repository": "VictoriaMetrics/victorialogs-datasource",
-  "tag": "v0.36.0",
-  "releaseId": 476625055,
-  "releasePublishedAt": "2026-12-10T12:17:42Z",
-  "sourceCommit": "252af27a03741e4116a2e62a7f18dcf0af3406d2",
+  "tag": "v0.36.1",
+  "releaseId": 478135197,
+  "releasePublishedAt": "2026-12-11T12:17:46Z",
+  "sourceCommit": "d221c6cb1ab6d6c24772aef2812952ac62888fc9",
   "documentCount": 3,
   "indexComplete": true,
   "corpusVolumes": [
     {
       "name": "llms-full.txt",
-      "byteLength": 110814,
+      "byteLength": 111320,
       "documentCount": 3,
-      "sha256": "0b0ac549f989d854fa21361cf3a7153bc7fc3f41dc12157b22dd3566c211a0f9"
+      "sha256": "202550c8d76c9d2aacfed3cbf007ba2871d61258675f39783fd3101a8f45657a"
     }
   ],
-  "outputDigest": "c6cf5a808371ed8b57b1ba1ad003e70220dfb09ed36b258bb8d3d1793fbf8547",
+  "outputDigest": "f9abfd13880e7562f710131b6f7a16c2e31fd4ba6ae907130b2b25a5c59721bd",
   "notes": [
     "Pages are the plugin catalog documentation, the repository guide, and the changelog at the immutable release tag.",
     "Links and screenshots that upstream pins to a branch are rewritten to the released commit."

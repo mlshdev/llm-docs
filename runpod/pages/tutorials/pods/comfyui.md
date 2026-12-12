@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [tutorials/pods/comfyui.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/tutorials/pods/comfyui.mdx)
+> Pinned source for Runpod main: [tutorials/pods/comfyui.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/tutorials/pods/comfyui.mdx)
 > Canonical documentation: https://docs.runpod.io/tutorials/pods/comfyui
 
 # Generate images with ComfyUI

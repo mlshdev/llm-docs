@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/3166f4523bb7c31e18fdcc498d41fc5c284a21ab/doc/ffmpeg-codecs.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/09108af8f40dcf63a8ce8a0cba87c1a65a7c0931/doc/ffmpeg-codecs.texi)
 
 # Description
 
@@ -2404,6 +2404,16 @@ The following options are supported by FFmpeg's flac encoder.
   Multi Dimensional Quantization. If set to 1 then a 2nd stage LPC algorithm is
   applied after the first stage to finetune the coefficients. This is quite slow
   and slightly improves compression.
+
+## g723\_1
+
+ITU-T G.723.1 encoder, 6.3 kbit/s only.
+
+### Options
+
+- highpass *boolean*
+  Remove the DC component of the input with a high-pass filter. Enabled by
+  default; disable it for input that is already filtered.
 
 <a id="opusenc"></a>
 

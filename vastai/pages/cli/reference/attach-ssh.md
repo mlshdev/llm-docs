@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [cli/reference/attach-ssh.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/cli/reference/attach-ssh.mdx)
+> Pinned source for Vast.ai main: [cli/reference/attach-ssh.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/cli/reference/attach-ssh.mdx)
 > Canonical documentation: https://docs.vast.ai/cli/reference/attach-ssh
 
 # vastai attach ssh

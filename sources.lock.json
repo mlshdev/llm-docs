@@ -67,10 +67,10 @@
       "sourceCommit": "58768647ecca729a9604f2f88318e81f5864aab5"
     },
     "victorialogs-datasource": {
-      "tag": "v0.36.0",
-      "releaseId": 476625055,
-      "releasePublishedAt": "2026-12-10T12:17:42Z",
-      "sourceCommit": "252af27a03741e4116a2e62a7f18dcf0af3406d2"
+      "tag": "v0.36.1",
+      "releaseId": 478135197,
+      "releasePublishedAt": "2026-12-11T12:17:46Z",
+      "sourceCommit": "d221c6cb1ab6d6c24772aef2812952ac62888fc9"
     },
     "vmestimator": {
       "tag": "v0.1.19",
@@ -87,10 +87,10 @@
     "ffmpeg": {
       "tag": "master",
       "branch": "master",
-      "sourceCommit": "3166f4523bb7c31e18fdcc498d41fc5c284a21ab",
-      "sourceCommittedAt": "2026-12-04T10:14:48Z",
-      "observedCommit": "16fe440e011363a8a0f5b326fa026b5e825552e2",
-      "documentationDigest": "541b934d6b790ae69df5c8e738cf013f01eba94157c5db13a0f482ed8e849eaa"
+      "sourceCommit": "09108af8f40dcf63a8ce8a0cba87c1a65a7c0931",
+      "sourceCommittedAt": "2026-11-18T03:59:15Z",
+      "observedCommit": "09108af8f40dcf63a8ce8a0cba87c1a65a7c0931",
+      "documentationDigest": "1fd77d26a692504a5b130efc31b46424455f20cbfe0658760fe89dfa2d369946"
     },
     "yt-dlp": {
       "tag": "2026.12.06",
@@ -103,7 +103,7 @@
       "branch": "master",
       "sourceCommit": "de722ab1bc957fd2e648bc2404b9155db69c617f",
       "sourceCommittedAt": "2026-11-10T19:05:53Z",
-      "observedCommit": "41017942909eb759cf3f0ed820d7b8001582ef0a",
+      "observedCommit": "01a12255576691ce3e1c03afd1bd83a79d2e304c",
       "documentationDigest": "fadf4da8a949da4ad04cc1aadb2569b220025b22b61331ea2784ba649c737f20"
     },
     "bun": {
@@ -132,18 +132,18 @@
     "vastai": {
       "tag": "main",
       "branch": "main",
-      "sourceCommit": "6571eb929bbe2839ce6f96e237c02dfdfb207222",
-      "sourceCommittedAt": "2026-12-10T05:37:27Z",
-      "observedCommit": "6571eb929bbe2839ce6f96e237c02dfdfb207222",
-      "documentationDigest": "9e890c16ed1fbea71763d29971c5c0af04de27418135c406e8814e5cd4effb46"
+      "sourceCommit": "27daefd93eb934382d022e85810a0e0d95c49531",
+      "sourceCommittedAt": "2026-12-11T20:19:54Z",
+      "observedCommit": "27daefd93eb934382d022e85810a0e0d95c49531",
+      "documentationDigest": "5a12a6f108858cd7ccd3bf0f17743bbb683d6d7eb1a00c93ead585ff2961e731"
     },
     "runpod": {
       "tag": "main",
       "branch": "main",
-      "sourceCommit": "0772c9595262d8bca9b68a3a55c7f7742cccaccf",
-      "sourceCommittedAt": "2026-12-09T22:13:05Z",
-      "observedCommit": "0772c9595262d8bca9b68a3a55c7f7742cccaccf",
-      "documentationDigest": "345b3c5c71d1d8361f4d936dcf86a314fe262a06b2f36dd2cde78c8121f0c731"
+      "sourceCommit": "66b793c88dc000ea773192ee64b269cb83e2e16b",
+      "sourceCommittedAt": "2026-12-11T23:17:08Z",
+      "observedCommit": "66b793c88dc000ea773192ee64b269cb83e2e16b",
+      "documentationDigest": "ea72b019fee35a014d0b40c8db09df3b68f1204c028e4111d88d6e5ce0504d18"
     },
     "discord-py-self": {
       "tag": "v2.1.0",

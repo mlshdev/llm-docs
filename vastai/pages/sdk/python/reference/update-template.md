@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [sdk/python/reference/update-template.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/sdk/python/reference/update-template.mdx)
+> Pinned source for Vast.ai main: [sdk/python/reference/update-template.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/sdk/python/reference/update-template.mdx)
 > Canonical documentation: https://docs.vast.ai/sdk/python/reference/update-template
 
 # VastAI.update_template
@@ -38,7 +38,9 @@ VastAI.update_template(
     docker_login_repo: Optional[str] = None,
     extra_filters: Optional[dict] = None,
     readme_visible: Optional[bool] = None,
-    private: Optional[bool] = None
+    private: Optional[bool] = None,
+    docker_login_user: Optional[str] = None,
+    docker_login_pass: Optional[str] = None
 ) -> dict
 ```
 
@@ -48,7 +50,7 @@ VastAI.update_template(
 
 **Property (type: Optional\[str])**
 
-name of the template
+name of the template (required)
 
 **Property (type: Optional\[str])**
 
@@ -56,7 +58,7 @@ docker container image to launch
 
 **Property (type: Optional\[str])**
 
-docker image tag
+docker image tag (can also be appended to the end of the image name)
 
 **Property (type: Optional\[str])**
 
@@ -68,7 +70,7 @@ link to repository
 
 **Property (type: Optional\[str])**
 
-docker login arguments for private repo authentication, surround with ''
+registry credentials, as '-u USER -p PASSWORD \[REGISTRY]'. REGISTRY defaults to docker.io
 
 **Property (type: Optional\[str])**
 
@@ -88,7 +90,7 @@ Use (faster) direct connections for jupyter & ssh
 
 **Property (type: Optional\[str])**
 
-For runtype 'jupyter', directory in instance to use to launch jupyter
+For runtype 'jupyter', directory in instance to use to launch jupyter. Defaults to the image's working directory
 
 **Property (type: bool)**
 
@@ -128,21 +130,47 @@ make template available to public
 
 **Property (type: Optional\[str])**
 
-**Property (type: Optional\[bool])**
+API field, one of jupyter, ssh or args. Overrides `ssh` and `jupyter`.
 
 **Property (type: Optional\[bool])**
 
-**Property (type: Optional\[bool])**
+API field, whether the instance gets SSH.
 
 **Property (type: Optional\[bool])**
+
+API field, whether Jupyter uses a direct connection.
+
+**Property (type: Optional\[bool])**
+
+API field, whether SSH uses a direct connection.
+
+**Property (type: Optional\[bool])**
+
+API field, launch JupyterLab rather than Jupyter Notebook.
 
 **Property (type: Optional\[str])**
 
+API field, the registry the credential belongs to.
+
 **Property (type: Optional\[dict])**
 
-**Property (type: Optional\[bool])**
+API field, offer filters as a dict. Overrides `search_params`.
 
 **Property (type: Optional\[bool])**
+
+API field, whether the readme is shown. Inverse of `hide_readme`.
+
+**Property (type: Optional\[bool])**
+
+API field, whether the template is private. Inverse of `public`.
+
+**Property (type: Optional\[str])**
+
+API field, the registry username. Set it together with docker\_login\_pass, or pass `login` instead of all three.
+
+**Property (type: Optional\[str])**
+
+API field, the registry password or token.
 
 ## Returns
 
@@ -154,6 +182,14 @@ make template available to public
 from vastai import VastAI
 
 client = VastAI(api_key="YOUR_API_KEY")
-result = client.update_template(hash_id="value")
+result = client.update_template(
+    hash_id="TEMPLATE_HASH_ID",
+    name="pytorch-ssh",
+    image="pytorch/pytorch",
+    image_tag="2.4.0-cuda12.4-cudnn9-runtime",
+    disk_space=32.0,
+    ssh=True,
+    direct=True,
+)
 print(result)
 ```

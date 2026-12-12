@@ -1,8 +1,8 @@
-# VictoriaLogs datasource for Grafana v0.36.0
+# VictoriaLogs datasource for Grafana v0.36.1
 
-> Documentation generated from the latest stable release of [VictoriaMetrics/victorialogs-datasource](https://github.com/VictoriaMetrics/victorialogs-datasource) and pinned to immutable source commit `252af27a03741e4116a2e62a7f18dcf0af3406d2`.
+> Documentation generated from the latest stable release of [VictoriaMetrics/victorialogs-datasource](https://github.com/VictoriaMetrics/victorialogs-datasource) and pinned to immutable source commit `d221c6cb1ab6d6c24772aef2812952ac62888fc9`.
 
-- [Full documentation](llms-full.txt): Complete normalized corpus for VictoriaLogs datasource for Grafana v0.36.0.
+- [Full documentation](llms-full.txt): Complete normalized corpus for VictoriaLogs datasource for Grafana v0.36.1.
 - [Provenance manifest](manifest.json): Release, commit, document count, and generation notes.
 - Pages are the plugin catalog documentation, the repository guide, and the changelog at the immutable release tag.
 - Links and screenshots that upstream pins to a branch are rewritten to the released commit.
@@ -17,4 +17,4 @@
 
 ## Release history
 
-- [VictoriaLogs datasource for Grafana: changelog](pages/changelog.md): ⚠️ Breaking Change: Plugin ID Updated Update Note 1: In the new version of the plugin, the plugin ID has been updated. The new plugin ID is victoriametrics-logs-datasource. This is a breaking change: Grafana will treat… (55886 bytes)
+- [VictoriaLogs datasource for Grafana: changelog](pages/changelog.md): ⚠️ Breaking Change: Plugin ID Updated Update Note 1: In the new version of the plugin, the plugin ID has been updated. The new plugin ID is victoriametrics-logs-datasource. This is a breaking change: Grafana will treat… (56392 bytes)

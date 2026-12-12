@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#delete /api/v0/webhooks/{id}](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/api-reference/openapi.yaml%23delete%20/api/v0/webhooks/%7Bid%7D)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#delete /api/v0/webhooks/{id}](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/api-reference/openapi.yaml%23delete%20/api/v0/webhooks/%7Bid%7D)
 > Canonical documentation: https://docs.vast.ai/api-reference/notifications/delete-notification-webhook
 
 # delete notification webhook

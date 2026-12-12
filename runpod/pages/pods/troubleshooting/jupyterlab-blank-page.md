@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [pods/troubleshooting/jupyterlab-blank-page.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/pods/troubleshooting/jupyterlab-blank-page.mdx)
+> Pinned source for Runpod main: [pods/troubleshooting/jupyterlab-blank-page.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/pods/troubleshooting/jupyterlab-blank-page.mdx)
 > Canonical documentation: https://docs.runpod.io/pods/troubleshooting/jupyterlab-blank-page
 
 # JupyterLab blank page issue

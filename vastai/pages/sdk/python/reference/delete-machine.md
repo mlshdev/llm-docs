@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [sdk/python/reference/delete-machine.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/sdk/python/reference/delete-machine.mdx)
+> Pinned source for Vast.ai main: [sdk/python/reference/delete-machine.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/sdk/python/reference/delete-machine.mdx)
 > Canonical documentation: https://docs.vast.ai/sdk/python/reference/delete-machine
 
 # VastAI.delete_machine

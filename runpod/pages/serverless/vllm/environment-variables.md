@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/vllm/environment-variables.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/serverless/vllm/environment-variables.mdx)
+> Pinned source for Runpod main: [serverless/vllm/environment-variables.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/serverless/vllm/environment-variables.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/vllm/environment-variables
 
 # vLLM environment variables
@@ -82,6 +82,10 @@ For example, to use a draft model with three speculative tokens:
 ```text
 SPECULATIVE_CONFIG={"model":"RedHatAI/Qwen3-8B-speculator.eagle3","method":"eagle3","num_speculative_tokens":3}
 ```
+
+> **Note**
+>
+> [Overdrive](https://docs.runpod.io/serverless/overdrive) applies tuned speculative decoding, prefix caching, and batching settings to new endpoints created from supported models with **Deploy LLM API**. You can change these settings at any time by editing the environment variables on a live endpoint, which relaunches the vLLM server with the new configuration.
 
 The per-field variables from earlier releases, such as `SPECULATIVE_MODEL` and `NUM_SPECULATIVE_TOKENS`, are no longer read. See [Removed variables](#removed-variables).
 

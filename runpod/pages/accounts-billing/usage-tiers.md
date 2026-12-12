@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [accounts-billing/usage-tiers.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/accounts-billing/usage-tiers.mdx)
+> Pinned source for Runpod main: [accounts-billing/usage-tiers.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/accounts-billing/usage-tiers.mdx)
 > Canonical documentation: https://docs.runpod.io/accounts-billing/usage-tiers
 
 # Usage tiers
@@ -133,7 +133,7 @@ Enterprise starts at $5,000 a month and is set up with the Runpod sales team bas
 - An [organization](https://docs.runpod.io/organizations/orgs-overview) with SSO, custom roles, groups, and audit trails.
 - [Cost centers](https://docs.runpod.io/accounts-billing/cost-centers) and resource tagging.
 - Reserved GPUs and clusters, and priority access to capacity.
-- Priority FlashBoot and Overdrive.
+- Priority FlashBoot and custom [Overdrive](https://docs.runpod.io/serverless/overdrive#custom-tuning) tuning for your model and workload.
 - Bring-your-own S3 storage and [Hybrid Cloud](https://docs.runpod.io/hybrid-cloud/overview).
 - [Postpaid invoicing](https://docs.runpod.io/accounts-billing/post-paid-billing) and HIPAA eligibility.
 - A dedicated support channel and a custom SLA.

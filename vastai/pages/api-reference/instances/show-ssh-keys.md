@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/instances/{id}/ssh](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/api-reference/openapi.yaml%23get%20/api/v0/instances/%7Bid%7D/ssh)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/instances/{id}/ssh](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/api-reference/openapi.yaml%23get%20/api/v0/instances/%7Bid%7D/ssh)
 > Canonical documentation: https://docs.vast.ai/api-reference/instances/show-ssh-keys
 
 # show ssh-keys

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [hybrid-cloud/setup.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/hybrid-cloud/setup.mdx)
+> Pinned source for Runpod main: [hybrid-cloud/setup.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/hybrid-cloud/setup.mdx)
 > Canonical documentation: https://docs.runpod.io/hybrid-cloud/setup
 
 # Set up private compute

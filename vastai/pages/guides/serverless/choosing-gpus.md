@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/serverless/choosing-gpus.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/guides/serverless/choosing-gpus.mdx)
+> Pinned source for Vast.ai main: [guides/serverless/choosing-gpus.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/guides/serverless/choosing-gpus.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/serverless/choosing-gpus
 
 # Choosing GPUs for Your Workload

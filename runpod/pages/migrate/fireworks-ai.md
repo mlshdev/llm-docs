@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/fireworks-ai.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/migrate/fireworks-ai.mdx)
+> Pinned source for Runpod main: [migrate/fireworks-ai.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/migrate/fireworks-ai.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/fireworks-ai
 
 # Migrate from Fireworks AI to Runpod

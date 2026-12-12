@@ -1,6 +1,6 @@
 # Vast.ai main
 
-> Documentation generated from the latest `main` branch commit of [vast-ai/docs](https://github.com/vast-ai/docs) and pinned to immutable source commit `6571eb929bbe2839ce6f96e237c02dfdfb207222`.
+> Documentation generated from the latest `main` branch commit of [vast-ai/docs](https://github.com/vast-ai/docs) and pinned to immutable source commit `27daefd93eb934382d022e85810a0e0d95c49531`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for Vast.ai main.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -128,7 +128,7 @@
 - [CLI Authentication](pages/cli/authentication.md): Every request to the Vast.ai API requires an API key. The CLI stores your key locally and includes it automatically in every command. This page covers how to set up, verify, and manage API keys through the CLI. (2819 bytes)
 - [CLI Permissions](pages/cli/permissions.md): Every API key has a set of permissions that control which endpoints it can access. This page covers permission categories, how to build scoped keys, and how to manage team roles through the CLI. (5774 bytes)
 - [CLI Rate Limits and Errors](pages/cli/rate-limits.md): The Vast.ai CLI automatically retries rate-limited requests. You do not need to implement your own retry logic -- the CLI handles HTTP 429 responses with exponential backoff out of the box. (3232 bytes)
-- [CLI Templates](pages/cli/templates.md): A template is a configuration bundle that stores default settings for instance creation. Instead of passing every parameter each time you create an instance, you define a template once and reference it by its hashid. Yo… (14798 bytes)
+- [CLI Templates](pages/cli/templates.md): A template is a configuration bundle that stores default settings for instance creation. Instead of passing every parameter each time you create an instance, you define a template once and reference it by its hashid. Yo… (15140 bytes)
 - [vastai create api-key](pages/cli/reference/create-api-key.md): Create a new api-key with restricted permissions. Can be sent to other users and teammates (1355 bytes)
 - [vastai delete api-key](pages/cli/reference/delete-api-key.md): Remove an api-key (829 bytes)
 - [vastai set api-key](pages/cli/reference/set-api-key.md): Set api-key (get your api-key from the console/CLI) (886 bytes)
@@ -187,8 +187,8 @@
 - [vastai search invoices](pages/cli/reference/search-invoices.md): Search for invoices using custom query (3609 bytes)
 - [vastai search templates](pages/cli/reference/search-templates.md): Search for template results using custom query (3165 bytes)
 - [vastai search volumes](pages/cli/reference/search-volumes.md): Search for volume offers using custom query (5328 bytes)
-- [vastai create template](pages/cli/reference/create-template.md): Create a new template (2869 bytes)
-- [vastai update template](pages/cli/reference/update-template.md): Update an existing template (2992 bytes)
+- [vastai create template](pages/cli/reference/create-template.md): Create a new template (3008 bytes)
+- [vastai update template](pages/cli/reference/update-template.md): Update an existing template (3032 bytes)
 - [vastai delete template](pages/cli/reference/delete-template.md): Delete a Template (974 bytes)
 - [vastai create endpoint](pages/cli/reference/create-endpoint.md): Create a new endpoint group (1983 bytes)
 - [vastai update endpoint](pages/cli/reference/update-endpoint.md): Update an existing endpoint group (2099 bytes)
@@ -341,8 +341,8 @@
 - [VastAI.search_invoices](pages/sdk/python/reference/search-invoices.md): Search for invoices. (444 bytes)
 - [VastAI.search_templates](pages/sdk/python/reference/search-templates.md): Search for templates. (448 bytes)
 - [VastAI.search_volumes](pages/sdk/python/reference/search-volumes.md): Search for volume offers. (993 bytes)
-- [VastAI.create_template](pages/sdk/python/reference/create-template.md): Create a new template. (3046 bytes)
-- [VastAI.update_template](pages/sdk/python/reference/update-template.md): Update an existing template by creating a new version of it with a new hash\id. (3173 bytes)
+- [VastAI.create_template](pages/sdk/python/reference/create-template.md): Create a new template. (4174 bytes)
+- [VastAI.update_template](pages/sdk/python/reference/update-template.md): Update an existing template by creating a new version of it with a new hash\id. (4318 bytes)
 - [VastAI.delete_template](pages/sdk/python/reference/delete-template.md): Delete a template by ID or hash. (512 bytes)
 - [VastAI.create_endpoint](pages/sdk/python/reference/create-endpoint.md): Create a new serverless endpoint. (1826 bytes)
 - [VastAI.update_endpoint](pages/sdk/python/reference/update-endpoint.md): Update an existing endpoint. (2026 bytes)

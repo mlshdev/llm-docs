@@ -1,6 +1,6 @@
 # Runpod main
 
-> Documentation generated from the latest `main` branch commit of [runpod/docs](https://github.com/runpod/docs) and pinned to immutable source commit `0772c9595262d8bca9b68a3a55c7f7742cccaccf`.
+> Documentation generated from the latest `main` branch commit of [runpod/docs](https://github.com/runpod/docs) and pinned to immutable source commit `66b793c88dc000ea773192ee64b269cb83e2e16b`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for Runpod main.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -73,7 +73,7 @@
 - [Overview](pages/serverless/overview.md): Pay-as-you-go compute for AI models and compute-intensive workloads. Review configuration and operations guidance for Runpod Serverless. (9950 bytes)
 - [Quickstart](pages/serverless/quickstart.md): Write a handler function, build a worker image, create an endpoint, and send your first request. See Runpod Serverless setup and usage details. (6760 bytes)
 - [Install the Runpod Serverless SDK](pages/serverless/sdks.md): Install and configure the Serverless SDK for Python, JavaScript, or Go to interact with Serverless endpoints programmatically. (3177 bytes)
-- [Pricing](pages/serverless/pricing.md): Learn how Serverless billing works to optimize your costs. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (4042 bytes)
+- [Pricing](pages/serverless/pricing.md): Learn how Serverless billing works to optimize your costs. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (4191 bytes)
 - [Overview](pages/serverless/workers/handler-functions.md): Write custom handler functions to process incoming requests to your queue-based endpoints. See Runpod Serverless setup and usage details. (11409 bytes)
 - [Local testing](pages/serverless/development/local-testing.md): Test your Serverless handlers locally before deploying to production. Review configuration and operations guidance for Runpod Serverless. (6560 bytes)
 - [Validate inputs](pages/serverless/development/validation.md): Validate handler inputs using the Runpod SDK schema validator. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (3144 bytes)
@@ -91,13 +91,14 @@
 - [Storage options](pages/serverless/storage/overview.md): Storage options for Serverless workers: container disks, network volumes, global volumes, and S3-compatible storage. (4582 bytes)
 - [Cache files to a network volume](pages/serverless/development/volume-cache.md): Persist model weights and other files to an attached network volume to speed up Serverless worker cold starts. (6826 bytes)
 - [Pod-first development](pages/serverless/development/dual-mode-worker.md): Develop on a Pod before deploying your worker to Serverless for faster iteration. Review configuration and operations guidance for Runpod Serverless. (14701 bytes)
-- [Overview](pages/serverless/endpoints/overview.md): Deploy and manage Serverless endpoints using the Runpod console or REST API. Review configuration and operations guidance for Runpod Serverless. (6265 bytes)
+- [Overview](pages/serverless/endpoints/overview.md): Deploy and manage Serverless endpoints using the Runpod console or REST API. Review configuration and operations guidance for Runpod Serverless. (6397 bytes)
 - [Send API requests](pages/serverless/endpoints/send-requests.md): Submit and manage jobs for your queue-based endpoints by sending HTTP requests. Review configuration and operations guidance for Runpod Serverless. (13532 bytes)
 - [Operation reference](pages/serverless/endpoints/operation-reference.md): Detailed API reference for all queue-based endpoint operations. Review configuration and operations guidance for Runpod Serverless. (18711 bytes)
 - [Endpoint settings](pages/serverless/endpoints/endpoint-configurations.md): Reference guide for all Serverless endpoint settings and parameters. Review configuration and operations guidance for Runpod Serverless. (11724 bytes)
 - [Rolling releases](pages/serverless/endpoints/rolling-releases.md): Understand how Runpod rolls out Serverless endpoint updates without downtime, including worker replacement, version tracking, and rollback behavior. (2784 bytes)
 - [Cached models](pages/serverless/endpoints/model-caching.md): Accelerate worker cold starts and reduce costs by using cached models. Review configuration and operations guidance for Runpod Serverless. (8537 bytes)
 - [Optimize your endpoints](pages/serverless/development/optimization.md): Implement strategies to reduce latency and cost for your Serverless endpoints. Review configuration and operations guidance for Runpod Serverless. (5560 bytes)
+- [Overdrive](pages/serverless/overdrive.md): Overdrive is on by default for supported models on Runpod Serverless, with up to 3.5x faster LLM token streaming. (5198 bytes)
 - [Monitor logs](pages/serverless/development/logs.md): View and access logs for Serverless endpoints and workers. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (4477 bytes)
 - [Job states and metrics](pages/serverless/endpoints/job-states.md): Monitor your endpoints effectively by understanding job states and key metrics. Review configuration and operations guidance for Runpod Serverless. (2971 bytes)
 - [Benchmark workers and requests](pages/serverless/development/benchmarking.md): Measure the performance of your Serverless workers and identify bottlenecks. Review configuration and operations guidance for Runpod Serverless. (3391 bytes)
@@ -108,11 +109,11 @@
 - [Build a load balancing vLLM endpoint](pages/serverless/load-balancing/vllm-worker.md): Learn how to deploy a custom vLLM server to a load balancing Serverless endpoint. Review configuration and operations guidance for Runpod Serverless. (22276 bytes)
 - [Worker affinity](pages/serverless/load-balancing/worker-affinity.md): Pin follow-up requests to a specific worker using the X-Runpod-Worker-Id header. Review configuration and operations guidance for Runpod Serverless. (4171 bytes)
 - [Overview](pages/serverless/vllm/overview.md): Deploy scalable LLM inference endpoints using vLLM workers. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (2688 bytes)
-- [Deploy vLLM on Runpod Serverless](pages/serverless/vllm/get-started.md): Create a Serverless endpoint to serve LLM inference via API request. Review configuration and operations guidance for Runpod Serverless. (6370 bytes)
+- [Deploy vLLM on Runpod Serverless](pages/serverless/vllm/get-started.md): Create a Serverless endpoint to serve LLM inference via API request. Review configuration and operations guidance for Runpod Serverless. (6648 bytes)
 - [Configure vLLM to work with your model](pages/serverless/vllm/configuration.md): Learn how to set up vLLM endpoints to work with your chosen model. Review configuration and operations guidance for Runpod Serverless. (5942 bytes)
 - [Send requests to vLLM workers](pages/serverless/vllm/vllm-requests.md): Use Runpod's native API to send requests to vLLM workers. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (8248 bytes)
 - [OpenAI API compatibility](pages/serverless/vllm/openai-compatibility.md): Use OpenAI client libraries with your vLLM workers. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (7397 bytes)
-- [vLLM environment variables](pages/serverless/vllm/environment-variables.md): Configure your vLLM workers using environment variables. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (29290 bytes)
+- [vLLM environment variables](pages/serverless/vllm/environment-variables.md): Configure your vLLM workers using environment variables. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (29669 bytes)
 - [Troubleshooting](pages/serverless/troubleshooting.md): Common issues and solutions for Serverless endpoints and workers. Review configuration and operations guidance for Runpod Serverless. (10478 bytes)
 - [Generate images with Serverless and SDXL](pages/tutorials/serverless/run-your-first.md): Learn how to deploy a Serverless endpoint running SDXL from the Runpod Hub and use it to generate images. (8214 bytes)
 - [Deploy ComfyUI on Serverless](pages/tutorials/serverless/comfyui.md): Learn how to deploy a Serverless endpoint running ComfyUI from the Runpod Hub and use it to generate images with FLUX Dev. (13722 bytes)
@@ -187,7 +188,7 @@
 - [Overview](pages/storage/globalvolume/overview.md): Create a Runpod global volume, attach it across data centers, and review the free 100 GB of storage, costs, and limitations. (9311 bytes)
 - [Global volumes for Pods](pages/storage/globalvolume/globalvolume-pods.md): Attach a global volume to a GPU Pod for elastic, region-independent storage that persists across sessions. (2773 bytes)
 - [Global volumes for Serverless](pages/storage/globalvolume/globalvolume-serverless.md): Attach a global volume to a Serverless endpoint so workers share access to model weights and other read-heavy data across all data centers. (4219 bytes)
-- [External volumes](pages/storage/external-volumes.md): Mount your own S3-compatible bucket on Runpod Pods and Serverless endpoints as an external volume, without copying data or paying Runpod storage fees. (14331 bytes)
+- [External volumes](pages/storage/external-volumes.md): Mount your own S3-compatible bucket on Runpod Pods and Serverless endpoints as an external volume, without copying data or paying Runpod storage fees. (14339 bytes)
 
 ## Public Endpoints
 
@@ -224,14 +225,14 @@
 
 - [Manage accounts](pages/accounts-billing/manage-accounts.md): Create a Runpod account, configure hourly spend limits to control costs, and monitor account activity with detailed audit logs. (2670 bytes)
 - [Billing overview](pages/accounts-billing/billing.md): Understand how Runpod billing works, manage your credits, and configure payment methods. Review account, billing, and management details for Runpod. (8719 bytes)
-- [Usage tiers](pages/accounts-billing/usage-tiers.md): See how many GPUs, vCPUs, and other resources your Runpod account can run at once, and raise your limits by moving to a higher usage tier. (11848 bytes)
+- [Usage tiers](pages/accounts-billing/usage-tiers.md): See how many GPUs, vCPUs, and other resources your Runpod account can run at once, and raise your limits by moving to a higher usage tier. (11951 bytes)
 - [Cost centers](pages/accounts-billing/cost-centers.md): Track and organize Runpod spending by team, project, or department. Review account, billing, and management details for Runpod. (6433 bytes)
 - [Referral, affiliate, and creator programs](pages/accounts-billing/referrals.md): Earn additional revenue through Runpod's referral, affiliate, and creator programs. Review account, billing, and management details for Runpod. (6764 bytes)
 - [Troubleshoot payment card declines](pages/accounts-billing/manage-payment-cards.md): Resolve declined payment cards and prevent service interruptions on Runpod. Review account, billing, and management details for Runpod. (4017 bytes)
 - [Post-paid billing](pages/accounts-billing/post-paid-billing.md): Learn how Runpod's enterprise post-paid billing works: usage is metered and invoiced in arrears at your contracted rates, with a different console experience. (4594 bytes)
 - [Sales tax on Runpod purchases](pages/accounts-billing/sales-tax.md): Understand how sales tax applies to Runpod purchases, what determines your rate, and how it appears on your receipts. (2082 bytes)
 - [Adding your tax ID](pages/accounts-billing/add-tax-id.md): Add or update the tax ID on your Runpod account through checkout or account settings, and review the supported countries. (1814 bytes)
-- [Delete your account](pages/accounts-billing/delete-account.md): Learn how to permanently delete a personal Runpod account, dissolve a team account, or find out what to do for organization accounts. (1737 bytes)
+- [Delete your account](pages/accounts-billing/delete-account.md): Learn how to permanently delete a personal Runpod account, dissolve a team account, or find out what to do for organization accounts. (1726 bytes)
 
 ## Teams
 
@@ -569,4 +570,4 @@
 
 ## Release notes
 
-- [Product updates](pages/release-notes.md): New features, fixes, and improvements for the Runpod platform. Review setup, configuration, workflows, and usage guidance in the Runpod documentation. (39701 bytes)
+- [Product updates](pages/release-notes.md): New features, fixes, and improvements for the Runpod platform. Review setup, configuration, workflows, and usage guidance in the Runpod documentation. (40171 bytes)

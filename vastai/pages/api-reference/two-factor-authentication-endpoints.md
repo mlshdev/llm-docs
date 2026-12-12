@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/two-factor-authentication-endpoints.mdx](https://github.com/vast-ai/docs/blob/6571eb929bbe2839ce6f96e237c02dfdfb207222/api-reference/two-factor-authentication-endpoints.mdx)
+> Pinned source for Vast.ai main: [api-reference/two-factor-authentication-endpoints.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/api-reference/two-factor-authentication-endpoints.mdx)
 > Canonical documentation: https://docs.vast.ai/api-reference/two-factor-authentication-endpoints
 
 # Two-Factor Authentication Endpoints

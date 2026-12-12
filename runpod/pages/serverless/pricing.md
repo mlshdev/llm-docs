@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/pricing.mdx](https://github.com/runpod/docs/blob/0772c9595262d8bca9b68a3a55c7f7742cccaccf/serverless/pricing.mdx)
+> Pinned source for Runpod main: [serverless/pricing.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/serverless/pricing.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/pricing
 
 # Pricing
@@ -10,6 +10,10 @@ Learn how Serverless billing works to optimize your costs. Review setup, configu
 > Runpod offers custom pricing plans for large scale and enterprise workloads. [Contact our sales team](https://ecykq.share.hsforms.com/2MZdZATC3Rb62Dgci7knjbA) to learn more.
 
 Serverless offers pay-per-second pricing with no upfront costs. You're billed from when a worker starts until it fully stops, rounded up to the nearest second.
+
+> **Note**
+>
+> Endpoints that use [Overdrive](https://docs.runpod.io/serverless/overdrive) are billed at the standard rates described on this page.
 
 ## Worker types
 

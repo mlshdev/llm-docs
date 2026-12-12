@@ -1,8 +1,12 @@
-> Pinned source for VictoriaLogs datasource for Grafana v0.36.0: [CHANGELOG.md](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/CHANGELOG.md)
+> Pinned source for VictoriaLogs datasource for Grafana v0.36.1: [CHANGELOG.md](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/d221c6cb1ab6d6c24772aef2812952ac62888fc9/CHANGELOG.md)
 
 # Changelog
 
 ## tip
+
+- SECURITY: remove the text of the network error from the `Save & test` message and from the version warning of the query editor. That text names the address of VictoriaLogs. A failed request to VictoriaLogs now gives `could not connect to VictoriaLogs`, and a failed version request gives `VictoriaLogs version could not be fetched`. The plugin writes the error text to the Grafana log at the `debug` level. See [pr #816](https://github.com/VictoriaMetrics/victorialogs-datasource/pull/816).
+
+## v0.36.0
 
 - FEATURE: add the `Download logs` button to the query editor in Explore for `Raw Logs` queries. It saves the full result of the query for the time range that the panel shows as a `JSON Lines` or `CSV` file, without the line limit. See [#730](https://github.com/VictoriaMetrics/victorialogs-datasource/issues/730).
 
@@ -160,7 +164,7 @@
 
 - FEATURE: replace the `/health` endpoint in the datasource backend health check with a real query to `/select/logsql/query`. This verifies that the VictoriaLogs backend can actually serve log queries, not just that the HTTP server is up. See [#599](https://github.com/VictoriaMetrics/victorialogs-datasource/issues/599).
 
-- FEATURE: add OpenTelemetry preset to datasource configuration. When enabled, the preset auto-detects field format (`snake_case` / `camelCase`) of `traceID` and severity field from recent logs, then generates Derived Fields for `trace_id` and Log level rules for OTel severity — without manual configuration. See [OpenTelemetry preset](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/252af27a03741e4116a2e62a7f18dcf0af3406d2/src/README.md#opentelemetry-preset) docs.
+- FEATURE: add OpenTelemetry preset to datasource configuration. When enabled, the preset auto-detects field format (`snake_case` / `camelCase`) of `traceID` and severity field from recent logs, then generates Derived Fields for `trace_id` and Log level rules for OTel severity — without manual configuration. See [OpenTelemetry preset](https://github.com/VictoriaMetrics/victorialogs-datasource/blob/d221c6cb1ab6d6c24772aef2812952ac62888fc9/src/README.md#opentelemetry-preset) docs.
 
 - FEATURE: route "Filter for value" / "Filter out" actions in Grafana Explore into the `extra_filters` query parameter instead of mutating the main `expr`. The user's LogsQL stays untouched; added filters appear as removable chips under the query editor (via the existing Ad-hoc filters control). Dashboard behavior is unchanged — there Grafana keeps driving these clicks through ad-hoc template variables.
 

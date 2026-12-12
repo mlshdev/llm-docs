@@ -8,20 +8,20 @@
   "repository": "vast-ai/docs",
   "tag": "main",
   "branch": "main",
-  "sourceCommittedAt": "2026-12-10T05:37:27Z",
-  "documentationDigest": "9e890c16ed1fbea71763d29971c5c0af04de27418135c406e8814e5cd4effb46",
-  "sourceCommit": "6571eb929bbe2839ce6f96e237c02dfdfb207222",
+  "sourceCommittedAt": "2026-12-11T20:19:54Z",
+  "documentationDigest": "5a12a6f108858cd7ccd3bf0f17743bbb683d6d7eb1a00c93ead585ff2961e731",
+  "sourceCommit": "27daefd93eb934382d022e85810a0e0d95c49531",
   "documentCount": 554,
   "indexComplete": true,
   "corpusVolumes": [
     {
       "name": "llms-full.txt",
-      "byteLength": 2144557,
+      "byteLength": 2147351,
       "documentCount": 554,
-      "sha256": "cbf0f28d76cd4ab7a454b12f4bc4dbf9708e187e3666dd365d9991cdcf1f4d25"
+      "sha256": "311423f7610be59972a77d006eab1eaba9ca5d77e758fc328ab8e28cf4030be2"
     }
   ],
-  "outputDigest": "c558f06f2c1259d9fde300a8a3e900579ed65074daee51efb5e36befa58b4db8",
+  "outputDigest": "fe6893004e241436f6bb6e7352e457141054baf12995a33e521d7eade5472437",
   "notes": [
     "Pages follow the navigation declared in docs.json at the pinned commit; snippets are inlined into the pages that import them rather than published separately.",
     "Endpoint pages are generated from api-reference/openapi.yaml, which is how the site itself publishes them: the navigation group naming the specification lists no pages.",
