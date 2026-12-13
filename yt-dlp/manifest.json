@@ -6,21 +6,21 @@
   "title": "yt-dlp",
   "homepage": "https://github.com/yt-dlp/yt-dlp#readme",
   "repository": "yt-dlp/yt-dlp",
-  "tag": "2026.12.06",
-  "releaseId": 470792064,
-  "releasePublishedAt": "2026-12-06T01:09:05Z",
-  "sourceCommit": "8e2116f51251506f0f041f089695a375b528ed4b",
+  "tag": "2026.12.12",
+  "releaseId": 479954157,
+  "releasePublishedAt": "2026-12-13T00:16:44Z",
+  "sourceCommit": "86991dfea6bcfd83eb25c29579026f60460aed13",
   "documentCount": 5,
   "indexComplete": true,
   "corpusVolumes": [
     {
       "name": "llms-full.txt",
-      "byteLength": 1092790,
+      "byteLength": 1101089,
       "documentCount": 5,
-      "sha256": "20dbd0a9f621920546cc24913bbfe994349037d1ed3cdc3909f2bdf3752b4564"
+      "sha256": "702f0e519455ff077f67cecb3da53db3f55c3e85a1efcb9261735652b969485b"
     }
   ],
-  "outputDigest": "6fb8386820e2dd7fb0138a96456e2906aa4176ac6d885bed60e0f5127582d1c5",
+  "outputDigest": "1db565e3d4d83a3ffd7481a1f914bef3222bcf386ffbdc891e9e732f839a2873",
   "notes": [
     "Release-authored Markdown is normalized directly; generated binaries, man pages, and shell completions are omitted.",
     "The supported-site catalog is retained as a separate reference page."

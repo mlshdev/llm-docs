@@ -89,21 +89,21 @@
       "branch": "master",
       "sourceCommit": "09108af8f40dcf63a8ce8a0cba87c1a65a7c0931",
       "sourceCommittedAt": "2026-11-18T03:59:15Z",
-      "observedCommit": "09108af8f40dcf63a8ce8a0cba87c1a65a7c0931",
+      "observedCommit": "e31778ac9ca14d76061f2bc23517a3e0824094e3",
       "documentationDigest": "1fd77d26a692504a5b130efc31b46424455f20cbfe0658760fe89dfa2d369946"
     },
     "yt-dlp": {
-      "tag": "2026.12.06",
-      "releaseId": 470792064,
-      "releasePublishedAt": "2026-12-06T01:09:05Z",
-      "sourceCommit": "8e2116f51251506f0f041f089695a375b528ed4b"
+      "tag": "2026.12.12",
+      "releaseId": 479954157,
+      "releasePublishedAt": "2026-12-13T00:16:44Z",
+      "sourceCommit": "86991dfea6bcfd83eb25c29579026f60460aed13"
     },
     "searxng": {
       "tag": "master",
       "branch": "master",
       "sourceCommit": "de722ab1bc957fd2e648bc2404b9155db69c617f",
       "sourceCommittedAt": "2026-11-10T19:05:53Z",
-      "observedCommit": "01a12255576691ce3e1c03afd1bd83a79d2e304c",
+      "observedCommit": "24d2ed53d4df3d2693700beae5c2db3a610e67e3",
       "documentationDigest": "fadf4da8a949da4ad04cc1aadb2569b220025b22b61331ea2784ba649c737f20"
     },
     "bun": {

@@ -1,4 +1,4 @@
-> Pinned source for yt-dlp 2026.12.06: [supportedsites.md](https://github.com/yt-dlp/yt-dlp/blob/8e2116f51251506f0f041f089695a375b528ed4b/supportedsites.md)
+> Pinned source for yt-dlp 2026.12.12: [supportedsites.md](https://github.com/yt-dlp/yt-dlp/blob/86991dfea6bcfd83eb25c29579026f60460aed13/supportedsites.md)
 
 # Supported sites
 
@@ -932,7 +932,7 @@ The only reliable way to check if a site is supported is to try it.
 - **NRKTVEpisodes**
 - **NRKTVSeason**
 - **NRKTVSeries**
-- **NRLTV**: (**Currently broken**)
+- **nrlwatch**: NRL.com Watch
 - **nts.live**
 - **ntv.ru**
 - **NubilesPorn**: [*nubiles-porn*](#supported-sites "netrc machine")
@@ -1304,6 +1304,8 @@ The only reliable way to check if a site is supported is to try it.
 - **Spreaker**
 - **SpreakerShow**
 - **SproutVideo**
+- **SPWN**: [*spwn*](#supported-sites "netrc machine")
+- **SPWNCrew**: [*spwn*](#supported-sites "netrc machine")
 - **sr:mediathek**: Saarländischer Rundfunk
 - **SRGSSR**
 - **SRGSSRPlay**: srf.ch, rts.ch, rsi.ch, rtr.ch and swissinfo.ch play sites
