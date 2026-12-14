@@ -1,10 +1,2923 @@
-# Apple iOS and iPadOS snapshot-439cc9c12e2a: full documentation
+# Apple iOS and iPadOS snapshot-9082c97cb632: full documentation
 
 Source: https://developer.apple.com/ios/
-Catalog snapshot: 439cc9c12e2a788e778af172a13cd9f55c392fdb30c1e10231eb14d3231687cc
-Content digest: 3989e05a510ed3901f8f2f22b823aeeb7eac1bd9e513fb0670669f1db183edde
-Captured at: 2026-12-07T00:50:35.932Z
+Catalog snapshot: 9082c97cb6325e2d2674e5f8c6a3c35b0f0072bf5f04d831386168810647f229
+Content digest: c957749c94f5c877b666d7d16b0649f88c548325bd191a3eb4cff8437bd5dc2b
+Captured at: 2026-12-14T08:26:20.459Z
 Volume 2
+
+# Document: ENError.Code.unsupported
+
+Source path: documentation/exposurenotification/enerror/code/unsupported
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerror/code/unsupported
+Description: Framework: Exposure Notification Kind: Case Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# ENError.Code.unsupported (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Case  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+Operation is not supported.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+case unsupported
+```
+
+## See Also
+
+### Error Codes
+
+- [ENError.Code.apiMisuse](apimisuse.md): Deprecated. The API use is incorrect.
+- [ENError.Code.badFormat](badformat.md): Deprecated. A file is formated incorrectly.
+- [ENError.Code.badParameter](badparameter.md): Deprecated. The parameter is missing or incorrect.
+- [ENError.Code.restricted](restricted.md): Deprecated. Exposure notification is disabled due to system policies.
+- [ENError.Code.bluetoothOff](bluetoothoff.md): Deprecated. Bluetooth is turned off.
+- [ENError.Code.insufficientMemory](insufficientmemory.md): Deprecated. The memory is insufficient to perform the operation.
+- [ENError.Code.insufficientStorage](insufficientstorage.md): Deprecated. The storage is insufficient to enable notifications.
+- [ENError.Code.internal](internal.md): Deprecated. A bug in the internal notification framework.
+- [ENError.Code.invalidated](invalidated.md): Deprecated. A call to invalidate before the operation completes normally.
+- [ENError.Code.notAuthorized](notauthorized.md): Deprecated. The user has denied access to the notification framework.
+- [ENError.Code.notEnabled](notenabled.md): Deprecated. Notification is not enabled.
+- [ENError.Code.notEntitled](notentitled.md): Deprecated. Process of calling is not entitled.
+- [ENError.Code.rateLimited](ratelimited.md): Deprecated. API calls are too frequent.
+- [ENError.Code.unknown](unknown.md): Deprecated. Failure has an unknown cause.
+- [ENError.Code.dataInaccessible](datainaccessible.md): Deprecated. The user must unlock the device before it can access data.
+
+# ENErrorCodeUnsupported (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Enumeration Case  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+Operation is not supported.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+ENErrorCodeUnsupported
+```
+
+## See Also
+
+### Error Codes
+
+- [ENErrorCodeAPIMisuse](apimisuse.md): Deprecated. The API use is incorrect.
+- [ENErrorCodeBadFormat](badformat.md): Deprecated. A file is formated incorrectly.
+- [ENErrorCodeBadParameter](badparameter.md): Deprecated. The parameter is missing or incorrect.
+- [ENErrorCodeRestricted](restricted.md): Deprecated. Exposure notification is disabled due to system policies.
+- [ENErrorCodeBluetoothOff](bluetoothoff.md): Deprecated. Bluetooth is turned off.
+- [ENErrorCodeInsufficientMemory](insufficientmemory.md): Deprecated. The memory is insufficient to perform the operation.
+- [ENErrorCodeInsufficientStorage](insufficientstorage.md): Deprecated. The storage is insufficient to enable notifications.
+- [ENErrorCodeInternal](internal.md): Deprecated. A bug in the internal notification framework.
+- [ENErrorCodeInvalidated](invalidated.md): Deprecated. A call to invalidate before the operation completes normally.
+- [ENErrorCodeNotAuthorized](notauthorized.md): Deprecated. The user has denied access to the notification framework.
+- [ENErrorCodeNotEnabled](notenabled.md): Deprecated. Notification is not enabled.
+- [ENErrorCodeNotEntitled](notentitled.md): Deprecated. Process of calling is not entitled.
+- [ENErrorCodeRateLimited](ratelimited.md): Deprecated. API calls are too frequent.
+- [ENErrorCodeUnknown](unknown.md): Deprecated. Failure has an unknown cause.
+- [ENErrorCodeDataInaccessible](datainaccessible.md): Deprecated. The user must unlock the device before it can access data.
+
+# Document: dataInaccessible
+
+Source path: documentation/exposurenotification/enerror/datainaccessible
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerror/datainaccessible
+Description: Framework: Exposure Notification Kind: Type Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# dataInaccessible
+
+**Framework:** Exposure Notification  
+**Kind:** Type Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The user must unlock the device before it can access data.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+static var dataInaccessible: ENError.Code { get }
+```
+
+## See Also
+
+### Error Codes
+
+- [apiMisuse](apimisuse.md): Deprecated. The API use is incorrect.
+- [badFormat](badformat.md): Deprecated. A file is formated incorrectly.
+- [badParameter](badparameter.md): Deprecated. The parameter is missing or incorrect.
+- [bluetoothOff](bluetoothoff.md): Deprecated. Bluetooth is turned off.
+- [insufficientMemory](insufficientmemory.md): Deprecated. The memory is insufficient to perform the operation.
+- [insufficientStorage](insufficientstorage.md): Deprecated. The storage is insufficient to enable notifications.
+- [internal](internal.md): Deprecated. A bug in the internal notification framework.
+- [invalidated](invalidated.md): Deprecated. A call to invalidate before the operation completes normally.
+- [notAuthorized](notauthorized.md): Deprecated. The user has denied access to the notification framework.
+- [notEnabled](notenabled.md): Deprecated. Notification is not enabled.
+- [notEntitled](notentitled.md): Deprecated. Process of calling is not entitled.
+- [rateLimited](ratelimited.md): Deprecated. API calls are too frequent.
+- [restricted](restricted.md): Deprecated. Exposure notification is disabled due to system policies.
+- [unknown](unknown.md): Deprecated. Failure has an unknown cause.
+- [unsupported](unsupported.md): Deprecated. Operation is not supported.
+
+# Document: errorDomain
+
+Source path: documentation/exposurenotification/enerror/errordomain
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerror/errordomain
+Description: Framework: Exposure Notification Kind: Type Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# errorDomain
+
+**Framework:** Exposure Notification  
+**Kind:** Type Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+> No longer supported.
+
+## Declaration
+
+```swift
+static var errorDomain: String { get }
+```
+
+# Document: insufficientMemory
+
+Source path: documentation/exposurenotification/enerror/insufficientmemory
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerror/insufficientmemory
+Description: Framework: Exposure Notification Kind: Type Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# insufficientMemory
+
+**Framework:** Exposure Notification  
+**Kind:** Type Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The memory is insufficient to perform the operation.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+static var insufficientMemory: ENError.Code { get }
+```
+
+## See Also
+
+### Error Codes
+
+- [apiMisuse](apimisuse.md): Deprecated. The API use is incorrect.
+- [badFormat](badformat.md): Deprecated. A file is formated incorrectly.
+- [badParameter](badparameter.md): Deprecated. The parameter is missing or incorrect.
+- [bluetoothOff](bluetoothoff.md): Deprecated. Bluetooth is turned off.
+- [insufficientStorage](insufficientstorage.md): Deprecated. The storage is insufficient to enable notifications.
+- [internal](internal.md): Deprecated. A bug in the internal notification framework.
+- [invalidated](invalidated.md): Deprecated. A call to invalidate before the operation completes normally.
+- [notAuthorized](notauthorized.md): Deprecated. The user has denied access to the notification framework.
+- [notEnabled](notenabled.md): Deprecated. Notification is not enabled.
+- [notEntitled](notentitled.md): Deprecated. Process of calling is not entitled.
+- [rateLimited](ratelimited.md): Deprecated. API calls are too frequent.
+- [restricted](restricted.md): Deprecated. Exposure notification is disabled due to system policies.
+- [unknown](unknown.md): Deprecated. Failure has an unknown cause.
+- [unsupported](unsupported.md): Deprecated. Operation is not supported.
+- [dataInaccessible](datainaccessible.md): Deprecated. The user must unlock the device before it can access data.
+
+# Document: insufficientStorage
+
+Source path: documentation/exposurenotification/enerror/insufficientstorage
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerror/insufficientstorage
+Description: Framework: Exposure Notification Kind: Type Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# insufficientStorage
+
+**Framework:** Exposure Notification  
+**Kind:** Type Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The storage is insufficient to enable notifications.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+static var insufficientStorage: ENError.Code { get }
+```
+
+## See Also
+
+### Error Codes
+
+- [apiMisuse](apimisuse.md): Deprecated. The API use is incorrect.
+- [badFormat](badformat.md): Deprecated. A file is formated incorrectly.
+- [badParameter](badparameter.md): Deprecated. The parameter is missing or incorrect.
+- [bluetoothOff](bluetoothoff.md): Deprecated. Bluetooth is turned off.
+- [insufficientMemory](insufficientmemory.md): Deprecated. The memory is insufficient to perform the operation.
+- [internal](internal.md): Deprecated. A bug in the internal notification framework.
+- [invalidated](invalidated.md): Deprecated. A call to invalidate before the operation completes normally.
+- [notAuthorized](notauthorized.md): Deprecated. The user has denied access to the notification framework.
+- [notEnabled](notenabled.md): Deprecated. Notification is not enabled.
+- [notEntitled](notentitled.md): Deprecated. Process of calling is not entitled.
+- [rateLimited](ratelimited.md): Deprecated. API calls are too frequent.
+- [restricted](restricted.md): Deprecated. Exposure notification is disabled due to system policies.
+- [unknown](unknown.md): Deprecated. Failure has an unknown cause.
+- [unsupported](unsupported.md): Deprecated. Operation is not supported.
+- [dataInaccessible](datainaccessible.md): Deprecated. The user must unlock the device before it can access data.
+
+# Document: internal
+
+Source path: documentation/exposurenotification/enerror/internal
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerror/internal
+Description: Framework: Exposure Notification Kind: Type Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# internal
+
+**Framework:** Exposure Notification  
+**Kind:** Type Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+A bug in the internal notification framework.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+static var `internal`: ENError.Code { get }
+```
+
+## See Also
+
+### Error Codes
+
+- [apiMisuse](apimisuse.md): Deprecated. The API use is incorrect.
+- [badFormat](badformat.md): Deprecated. A file is formated incorrectly.
+- [badParameter](badparameter.md): Deprecated. The parameter is missing or incorrect.
+- [bluetoothOff](bluetoothoff.md): Deprecated. Bluetooth is turned off.
+- [insufficientMemory](insufficientmemory.md): Deprecated. The memory is insufficient to perform the operation.
+- [insufficientStorage](insufficientstorage.md): Deprecated. The storage is insufficient to enable notifications.
+- [invalidated](invalidated.md): Deprecated. A call to invalidate before the operation completes normally.
+- [notAuthorized](notauthorized.md): Deprecated. The user has denied access to the notification framework.
+- [notEnabled](notenabled.md): Deprecated. Notification is not enabled.
+- [notEntitled](notentitled.md): Deprecated. Process of calling is not entitled.
+- [rateLimited](ratelimited.md): Deprecated. API calls are too frequent.
+- [restricted](restricted.md): Deprecated. Exposure notification is disabled due to system policies.
+- [unknown](unknown.md): Deprecated. Failure has an unknown cause.
+- [unsupported](unsupported.md): Deprecated. Operation is not supported.
+- [dataInaccessible](datainaccessible.md): Deprecated. The user must unlock the device before it can access data.
+
+# Document: invalidated
+
+Source path: documentation/exposurenotification/enerror/invalidated
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerror/invalidated
+Description: Framework: Exposure Notification Kind: Type Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# invalidated
+
+**Framework:** Exposure Notification  
+**Kind:** Type Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+A call to invalidate before the operation completes normally.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+static var invalidated: ENError.Code { get }
+```
+
+## See Also
+
+### Error Codes
+
+- [apiMisuse](apimisuse.md): Deprecated. The API use is incorrect.
+- [badFormat](badformat.md): Deprecated. A file is formated incorrectly.
+- [badParameter](badparameter.md): Deprecated. The parameter is missing or incorrect.
+- [bluetoothOff](bluetoothoff.md): Deprecated. Bluetooth is turned off.
+- [insufficientMemory](insufficientmemory.md): Deprecated. The memory is insufficient to perform the operation.
+- [insufficientStorage](insufficientstorage.md): Deprecated. The storage is insufficient to enable notifications.
+- [internal](internal.md): Deprecated. A bug in the internal notification framework.
+- [notAuthorized](notauthorized.md): Deprecated. The user has denied access to the notification framework.
+- [notEnabled](notenabled.md): Deprecated. Notification is not enabled.
+- [notEntitled](notentitled.md): Deprecated. Process of calling is not entitled.
+- [rateLimited](ratelimited.md): Deprecated. API calls are too frequent.
+- [restricted](restricted.md): Deprecated. Exposure notification is disabled due to system policies.
+- [unknown](unknown.md): Deprecated. Failure has an unknown cause.
+- [unsupported](unsupported.md): Deprecated. Operation is not supported.
+- [dataInaccessible](datainaccessible.md): Deprecated. The user must unlock the device before it can access data.
+
+# Document: notAuthorized
+
+Source path: documentation/exposurenotification/enerror/notauthorized
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerror/notauthorized
+Description: Framework: Exposure Notification Kind: Type Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# notAuthorized
+
+**Framework:** Exposure Notification  
+**Kind:** Type Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The user has denied access to the notification framework.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+static var notAuthorized: ENError.Code { get }
+```
+
+## See Also
+
+### Error Codes
+
+- [apiMisuse](apimisuse.md): Deprecated. The API use is incorrect.
+- [badFormat](badformat.md): Deprecated. A file is formated incorrectly.
+- [badParameter](badparameter.md): Deprecated. The parameter is missing or incorrect.
+- [bluetoothOff](bluetoothoff.md): Deprecated. Bluetooth is turned off.
+- [insufficientMemory](insufficientmemory.md): Deprecated. The memory is insufficient to perform the operation.
+- [insufficientStorage](insufficientstorage.md): Deprecated. The storage is insufficient to enable notifications.
+- [internal](internal.md): Deprecated. A bug in the internal notification framework.
+- [invalidated](invalidated.md): Deprecated. A call to invalidate before the operation completes normally.
+- [notEnabled](notenabled.md): Deprecated. Notification is not enabled.
+- [notEntitled](notentitled.md): Deprecated. Process of calling is not entitled.
+- [rateLimited](ratelimited.md): Deprecated. API calls are too frequent.
+- [restricted](restricted.md): Deprecated. Exposure notification is disabled due to system policies.
+- [unknown](unknown.md): Deprecated. Failure has an unknown cause.
+- [unsupported](unsupported.md): Deprecated. Operation is not supported.
+- [dataInaccessible](datainaccessible.md): Deprecated. The user must unlock the device before it can access data.
+
+# Document: notEnabled
+
+Source path: documentation/exposurenotification/enerror/notenabled
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerror/notenabled
+Description: Framework: Exposure Notification Kind: Type Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# notEnabled
+
+**Framework:** Exposure Notification  
+**Kind:** Type Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+Notification is not enabled.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+static var notEnabled: ENError.Code { get }
+```
+
+## See Also
+
+### Error Codes
+
+- [apiMisuse](apimisuse.md): Deprecated. The API use is incorrect.
+- [badFormat](badformat.md): Deprecated. A file is formated incorrectly.
+- [badParameter](badparameter.md): Deprecated. The parameter is missing or incorrect.
+- [bluetoothOff](bluetoothoff.md): Deprecated. Bluetooth is turned off.
+- [insufficientMemory](insufficientmemory.md): Deprecated. The memory is insufficient to perform the operation.
+- [insufficientStorage](insufficientstorage.md): Deprecated. The storage is insufficient to enable notifications.
+- [internal](internal.md): Deprecated. A bug in the internal notification framework.
+- [invalidated](invalidated.md): Deprecated. A call to invalidate before the operation completes normally.
+- [notAuthorized](notauthorized.md): Deprecated. The user has denied access to the notification framework.
+- [notEntitled](notentitled.md): Deprecated. Process of calling is not entitled.
+- [rateLimited](ratelimited.md): Deprecated. API calls are too frequent.
+- [restricted](restricted.md): Deprecated. Exposure notification is disabled due to system policies.
+- [unknown](unknown.md): Deprecated. Failure has an unknown cause.
+- [unsupported](unsupported.md): Deprecated. Operation is not supported.
+- [dataInaccessible](datainaccessible.md): Deprecated. The user must unlock the device before it can access data.
+
+# Document: notEntitled
+
+Source path: documentation/exposurenotification/enerror/notentitled
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerror/notentitled
+Description: Framework: Exposure Notification Kind: Type Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# notEntitled
+
+**Framework:** Exposure Notification  
+**Kind:** Type Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+Process of calling is not entitled.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+static var notEntitled: ENError.Code { get }
+```
+
+## See Also
+
+### Error Codes
+
+- [apiMisuse](apimisuse.md): Deprecated. The API use is incorrect.
+- [badFormat](badformat.md): Deprecated. A file is formated incorrectly.
+- [badParameter](badparameter.md): Deprecated. The parameter is missing or incorrect.
+- [bluetoothOff](bluetoothoff.md): Deprecated. Bluetooth is turned off.
+- [insufficientMemory](insufficientmemory.md): Deprecated. The memory is insufficient to perform the operation.
+- [insufficientStorage](insufficientstorage.md): Deprecated. The storage is insufficient to enable notifications.
+- [internal](internal.md): Deprecated. A bug in the internal notification framework.
+- [invalidated](invalidated.md): Deprecated. A call to invalidate before the operation completes normally.
+- [notAuthorized](notauthorized.md): Deprecated. The user has denied access to the notification framework.
+- [notEnabled](notenabled.md): Deprecated. Notification is not enabled.
+- [rateLimited](ratelimited.md): Deprecated. API calls are too frequent.
+- [restricted](restricted.md): Deprecated. Exposure notification is disabled due to system policies.
+- [unknown](unknown.md): Deprecated. Failure has an unknown cause.
+- [unsupported](unsupported.md): Deprecated. Operation is not supported.
+- [dataInaccessible](datainaccessible.md): Deprecated. The user must unlock the device before it can access data.
+
+# Document: rateLimited
+
+Source path: documentation/exposurenotification/enerror/ratelimited
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerror/ratelimited
+Description: Framework: Exposure Notification Kind: Type Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# rateLimited
+
+**Framework:** Exposure Notification  
+**Kind:** Type Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+API calls are too frequent.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+static var rateLimited: ENError.Code { get }
+```
+
+## See Also
+
+### Error Codes
+
+- [apiMisuse](apimisuse.md): Deprecated. The API use is incorrect.
+- [badFormat](badformat.md): Deprecated. A file is formated incorrectly.
+- [badParameter](badparameter.md): Deprecated. The parameter is missing or incorrect.
+- [bluetoothOff](bluetoothoff.md): Deprecated. Bluetooth is turned off.
+- [insufficientMemory](insufficientmemory.md): Deprecated. The memory is insufficient to perform the operation.
+- [insufficientStorage](insufficientstorage.md): Deprecated. The storage is insufficient to enable notifications.
+- [internal](internal.md): Deprecated. A bug in the internal notification framework.
+- [invalidated](invalidated.md): Deprecated. A call to invalidate before the operation completes normally.
+- [notAuthorized](notauthorized.md): Deprecated. The user has denied access to the notification framework.
+- [notEnabled](notenabled.md): Deprecated. Notification is not enabled.
+- [notEntitled](notentitled.md): Deprecated. Process of calling is not entitled.
+- [restricted](restricted.md): Deprecated. Exposure notification is disabled due to system policies.
+- [unknown](unknown.md): Deprecated. Failure has an unknown cause.
+- [unsupported](unsupported.md): Deprecated. Operation is not supported.
+- [dataInaccessible](datainaccessible.md): Deprecated. The user must unlock the device before it can access data.
+
+# Document: restricted
+
+Source path: documentation/exposurenotification/enerror/restricted
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerror/restricted
+Description: Framework: Exposure Notification Kind: Type Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# restricted
+
+**Framework:** Exposure Notification  
+**Kind:** Type Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+Exposure notification is disabled due to system policies.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+static var restricted: ENError.Code { get }
+```
+
+## See Also
+
+### Error Codes
+
+- [apiMisuse](apimisuse.md): Deprecated. The API use is incorrect.
+- [badFormat](badformat.md): Deprecated. A file is formated incorrectly.
+- [badParameter](badparameter.md): Deprecated. The parameter is missing or incorrect.
+- [bluetoothOff](bluetoothoff.md): Deprecated. Bluetooth is turned off.
+- [insufficientMemory](insufficientmemory.md): Deprecated. The memory is insufficient to perform the operation.
+- [insufficientStorage](insufficientstorage.md): Deprecated. The storage is insufficient to enable notifications.
+- [internal](internal.md): Deprecated. A bug in the internal notification framework.
+- [invalidated](invalidated.md): Deprecated. A call to invalidate before the operation completes normally.
+- [notAuthorized](notauthorized.md): Deprecated. The user has denied access to the notification framework.
+- [notEnabled](notenabled.md): Deprecated. Notification is not enabled.
+- [notEntitled](notentitled.md): Deprecated. Process of calling is not entitled.
+- [rateLimited](ratelimited.md): Deprecated. API calls are too frequent.
+- [unknown](unknown.md): Deprecated. Failure has an unknown cause.
+- [unsupported](unsupported.md): Deprecated. Operation is not supported.
+- [dataInaccessible](datainaccessible.md): Deprecated. The user must unlock the device before it can access data.
+
+# Document: travelStatusNotAvailable
+
+Source path: documentation/exposurenotification/enerror/travelstatusnotavailable
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerror/travelstatusnotavailable
+Description: Framework: Exposure Notification Kind: Type Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# travelStatusNotAvailable
+
+**Framework:** Exposure Notification  
+**Kind:** Type Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The system can’t determine whether the user is traveling.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+static var travelStatusNotAvailable: ENError.Code { get }
+```
+
+## See Also
+
+### Error Codes
+
+- [apiMisuse](apimisuse.md): Deprecated. The API use is incorrect.
+- [badFormat](badformat.md): Deprecated. A file is formated incorrectly.
+- [badParameter](badparameter.md): Deprecated. The parameter is missing or incorrect.
+- [bluetoothOff](bluetoothoff.md): Deprecated. Bluetooth is turned off.
+- [insufficientMemory](insufficientmemory.md): Deprecated. The memory is insufficient to perform the operation.
+- [insufficientStorage](insufficientstorage.md): Deprecated. The storage is insufficient to enable notifications.
+- [internal](internal.md): Deprecated. A bug in the internal notification framework.
+- [invalidated](invalidated.md): Deprecated. A call to invalidate before the operation completes normally.
+- [notAuthorized](notauthorized.md): Deprecated. The user has denied access to the notification framework.
+- [notEnabled](notenabled.md): Deprecated. Notification is not enabled.
+- [notEntitled](notentitled.md): Deprecated. Process of calling is not entitled.
+- [rateLimited](ratelimited.md): Deprecated. API calls are too frequent.
+- [restricted](restricted.md): Deprecated. Exposure notification is disabled due to system policies.
+- [unknown](unknown.md): Deprecated. Failure has an unknown cause.
+- [unsupported](unsupported.md): Deprecated. Operation is not supported.
+
+# Document: unknown
+
+Source path: documentation/exposurenotification/enerror/unknown
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerror/unknown
+Description: Framework: Exposure Notification Kind: Type Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# unknown
+
+**Framework:** Exposure Notification  
+**Kind:** Type Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+Failure has an unknown cause.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+static var unknown: ENError.Code { get }
+```
+
+## See Also
+
+### Error Codes
+
+- [apiMisuse](apimisuse.md): Deprecated. The API use is incorrect.
+- [badFormat](badformat.md): Deprecated. A file is formated incorrectly.
+- [badParameter](badparameter.md): Deprecated. The parameter is missing or incorrect.
+- [bluetoothOff](bluetoothoff.md): Deprecated. Bluetooth is turned off.
+- [insufficientMemory](insufficientmemory.md): Deprecated. The memory is insufficient to perform the operation.
+- [insufficientStorage](insufficientstorage.md): Deprecated. The storage is insufficient to enable notifications.
+- [internal](internal.md): Deprecated. A bug in the internal notification framework.
+- [invalidated](invalidated.md): Deprecated. A call to invalidate before the operation completes normally.
+- [notAuthorized](notauthorized.md): Deprecated. The user has denied access to the notification framework.
+- [notEnabled](notenabled.md): Deprecated. Notification is not enabled.
+- [notEntitled](notentitled.md): Deprecated. Process of calling is not entitled.
+- [rateLimited](ratelimited.md): Deprecated. API calls are too frequent.
+- [restricted](restricted.md): Deprecated. Exposure notification is disabled due to system policies.
+- [unsupported](unsupported.md): Deprecated. Operation is not supported.
+- [dataInaccessible](datainaccessible.md): Deprecated. The user must unlock the device before it can access data.
+
+# Document: unsupported
+
+Source path: documentation/exposurenotification/enerror/unsupported
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerror/unsupported
+Description: Framework: Exposure Notification Kind: Type Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# unsupported
+
+**Framework:** Exposure Notification  
+**Kind:** Type Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+Operation is not supported.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+static var unsupported: ENError.Code { get }
+```
+
+## See Also
+
+### Error Codes
+
+- [apiMisuse](apimisuse.md): Deprecated. The API use is incorrect.
+- [badFormat](badformat.md): Deprecated. A file is formated incorrectly.
+- [badParameter](badparameter.md): Deprecated. The parameter is missing or incorrect.
+- [bluetoothOff](bluetoothoff.md): Deprecated. Bluetooth is turned off.
+- [insufficientMemory](insufficientmemory.md): Deprecated. The memory is insufficient to perform the operation.
+- [insufficientStorage](insufficientstorage.md): Deprecated. The storage is insufficient to enable notifications.
+- [internal](internal.md): Deprecated. A bug in the internal notification framework.
+- [invalidated](invalidated.md): Deprecated. A call to invalidate before the operation completes normally.
+- [notAuthorized](notauthorized.md): Deprecated. The user has denied access to the notification framework.
+- [notEnabled](notenabled.md): Deprecated. Notification is not enabled.
+- [notEntitled](notentitled.md): Deprecated. Process of calling is not entitled.
+- [rateLimited](ratelimited.md): Deprecated. API calls are too frequent.
+- [restricted](restricted.md): Deprecated. Exposure notification is disabled due to system policies.
+- [unknown](unknown.md): Deprecated. Failure has an unknown cause.
+- [dataInaccessible](datainaccessible.md): Deprecated. The user must unlock the device before it can access data.
+
+# Document: ENErrorDomain
+
+Source path: documentation/exposurenotification/enerrordomain
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerrordomain
+Description: Framework: Exposure Notification Kind: Global Variable Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# ENErrorDomain (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Global Variable  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The domain for an error.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+let ENErrorDomain: String
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+## See Also
+
+### Errors
+
+- [ENError](enerror.md): Deprecated. Errors that the exposure notification framework issues.
+- [ENError.Code](enerror/code.md): Deprecated. Error codes that the exposure notification framework issues.
+- [ENErrorHandler](enerrorhandler.md): Deprecated. The handler for error conditions.
+
+# ENErrorDomain (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Global Variable  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The domain for an error.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+extern NSErrorDomain const ENErrorDomain;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+## See Also
+
+### Errors
+
+- [ENErrorCode](enerror/code.md): Deprecated. Error codes that the exposure notification framework issues.
+- [ENErrorHandler](enerrorhandler.md): Deprecated. The handler for error conditions.
+
+# Document: ENErrorHandler
+
+Source path: documentation/exposurenotification/enerrorhandler
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerrorhandler
+Description: Framework: Exposure Notification Kind: Type Alias Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# ENErrorHandler (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Type Alias  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The handler for error conditions.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+typealias ENErrorHandler = ((any Error)?) -> Void
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This type is available in iOS 12.5, and in iOS 13.5 and later.
+
+## See Also
+
+### Errors
+
+- [ENError](enerror.md): Deprecated. Errors that the exposure notification framework issues.
+- [ENError.Code](enerror/code.md): Deprecated. Error codes that the exposure notification framework issues.
+- [ENErrorDomain](enerrordomain.md): Deprecated. The domain for an error.
+
+# ENErrorHandler (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Type Alias  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The handler for error conditions.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+typedef void (^)(NSError *) ENErrorHandler;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This type is available in iOS 12.5, and in iOS 13.5 and later.
+
+## See Also
+
+### Errors
+
+- [ENErrorCode](enerror/code.md): Deprecated. Error codes that the exposure notification framework issues.
+- [ENErrorDomain](enerrordomain.md): Deprecated. The domain for an error.
+
+# Document: ENErrorOutType
+
+Source path: documentation/exposurenotification/enerrorouttype
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enerrorouttype
+Description: Framework: Exposure Notification Kind: Type Alias Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# ENErrorOutType (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Type Alias  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+Type for returning NSError’s from functions. Avoids long and repetitious method signatures.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+typealias ENErrorOutType = AutoreleasingUnsafeMutablePointer<NSError?>
+```
+
+# ENErrorOutType (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Type Alias  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+Type for returning NSError’s from functions. Avoids long and repetitious method signatures.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+typedef NSError ** ENErrorOutType;
+```
+
+# Document: ENExposureConfiguration
+
+Source path: documentation/exposurenotification/enexposureconfiguration
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration
+Description: Framework: Exposure Notification Kind: Class Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# ENExposureConfiguration (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Class  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The object that contains parameters for configuring exposure notification risk scoring behavior.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+class ENExposureConfiguration
+```
+
+## Mentioned In
+
+- [Supporting Exposure Notifications in iOS 12.5](supporting-exposure-notifications-in-ios-12-5.md)
+
+<a id="overview"></a>
+
+## Overview
+
+> **Important**
+
+>  This class is available in iOS 12.5, and in iOS 13.5 and later.
+
+The ExposureNotification framework defines an Exposure Risk Value (ERV) to allow Health Authorities to define when to alert a user that they may have been exposed to someone diagnosed with COVID-19. The app uses the ERV to calculate the user’s Meaningful Exposure Minutes (MEMs) value. Health Authorities have flexibility in calculating this value by setting weights and values related to Bluetooth attenuations, infectiousness of the affected individual, and diagnosis report type. They can also determine what threshold will result in a notification.
+
+> **Important**
+
+>  While the ERV is measured in MEMs, the system actually calculates and returns a number of seconds, rounded to the nearest minute. For example, if a person has an ERV of 2 MEMs, the app returns a value of 120 (seconds). Convert ERVs to minutes before displaying it to the user by dividing the returned value by 60.
+
+The calculation method described in this document is available starting with iOS 14. To adopt this method of risk assessment, set the `ENAPIVersion` key to the integer value 2 in the app’s `Info.plist` file. For more information on the V1 calculation used in earlier versions of iOS, see [Exposure Risk Value Calculation in ExposureNotification Version 1](exposure-risk-value-calculation-in-exposurenotification-version-1.md).
+
+The following diagram shows how to calculate an ERV:
+
+![A diagram showing how to calculate the exposure ERV.](https://developer.apple.com/images/com.apple.exposurenotification/media-3670910@2x.png)
+
+The class defines three sets of weights that give priority to the components of the ERV: minutes-at-attenuation, infectiousness, and report type.
+
+The weighted minutes-at-attenuation assigns priority to the amount of time that the user is near beacons at different Bluetooth attenuations. Assign values between 0–250 percent to weights that represent Immediate, Near, Medium, and Other distances.
+
+![A diagram showing the weighted minutes-at-attenuation calculation.](https://developer.apple.com/images/com.apple.exposurenotification/media-3670915@2x.png)
+
+The infectiousness weight modifies the ERV based on the affected userʼs infectiousness level for the day of exposure relative to the day of symptom onset. To set the infectiousness level for when there is no symptom onset date provided, use [ENDaysSinceOnsetOfSymptomsUnknown](endayssinceonsetofsymptomsunknown.md). A user’s infectiousness level can be [ENInfectiousness.high](eninfectiousness/high.md), [ENInfectiousness.standard](eninfectiousness/standard.md), or [ENInfectiousness.none](eninfectiousness/none.md). Assign both [infectiousnessHighWeight](enexposureconfiguration/infectiousnesshighweight.md) and [infectiousnessStandardWeight](enexposureconfiguration/infectiousnessstandardweight.md) a value between 0 percent and 250 percent.
+
+![A diagram showing a user’s infectiousness over the course of days.](https://developer.apple.com/images/com.apple.exposurenotification/media-3671401@2x.png)
+
+The weighted report type assigns priority to the method of diagnosis. Assign values ranging from 0–250 percent to weights that represent a confirmed test diagnosis, clinical diagnosis, self- reported diagnoisis, and recursive diagnosis.
+
+![A table showing the weighted report types and their ranges.](https://developer.apple.com/images/com.apple.exposurenotification/media-3670917@2x.png)
+
+In addition to setting the weights, you can perform additional filtering by setting [daysSinceLastExposureThreshold](enexposureconfiguration/dayssincelastexposurethreshold.md) to limit the number of days to consider when calculating the risk level.
+
+<a id="Calculating-an-Example-Exposure-Risk-Value"></a>
+
+### Calculating an Example Exposure Risk Value
+
+The following diagrams illustrate calculating an ERV using a real-world scenario.
+
+The weighted minutes-at-attenuation shows 5 minutes of immediate exposure with a 150 percent weight, 10 minutes of near exposure with a 100 percent weight, 10 minutes of medium exposure with a 50 percent weight, and 5 minutes of other exposure with a 0 percent weight.
+
+![A diagram showing the weighted minutes-at-attention example.](https://developer.apple.com/images/com.apple.exposurenotification/media-3670907@2x.png)
+
+The weighted infectiousness indicates days –14 to –6 from the current day with no infectiousness, days –5 to –3 with 100 percent of standard infectiousness, days –2 to +5 with 200 percent high infectiousness, days +6 to +10 with 100 percent standard infectiousness, and days +11 to +14 with no infectiousness.
+
+![A diagram showing an example of infectiousness weights over the course of 29 days.](https://developer.apple.com/images/com.apple.exposurenotification/media-3671402@2x.png)
+
+Here are the weighted report types for all three tests:
+
+![A table showing the weighted report types in the example.](https://developer.apple.com/images/com.apple.exposurenotification/media-3670914@2x.png)
+
+The result of the calculation shows an ERV of 45 minutes:
+
+![A diagram showing an example of calculating the ERV.](https://developer.apple.com/images/com.apple.exposurenotification/media-3670911@2x.png)
+
+> **Important**
+
+>  To prevent an ERV of 0, set any unused weight to 100 percent.
+
+## Topics
+
+### Configuring Duration
+
+- [attenuationDurationThresholds](enexposureconfiguration/attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [immediateDurationWeight](enexposureconfiguration/immediatedurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at immediate distance.
+- [mediumDurationWeight](enexposureconfiguration/mediumdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at medium distance.
+- [nearDurationWeight](enexposureconfiguration/neardurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at close distance.
+- [otherDurationWeight](enexposureconfiguration/otherdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at a large distance.
+- [daysSinceLastExposureThreshold](enexposureconfiguration/dayssincelastexposurethreshold.md): Deprecated. The number of days to consider when calculating the risk level.
+
+### Configuring Infectiousness
+
+- [infectiousnessForDaysSinceOnsetOfSymptoms](enexposureconfiguration/infectiousnessfordayssinceonsetofsymptoms.md): Deprecated. The mapping between the days since onset of symptoms to the degree of infectiousness.
+- [infectiousnessHighWeight](enexposureconfiguration/infectiousnesshighweight.md): Deprecated. The weight to apply for severe infectiousness.
+- [infectiousnessStandardWeight](enexposureconfiguration/infectiousnessstandardweight.md): Deprecated. The weight to apply for mild infectiousness.
+- [ENDaysSinceOnsetOfSymptomsUnknown](endayssinceonsetofsymptomsunknown.md): Deprecated. A value used when the number of days since onset of symptoms is unknown.
+
+### Configuring Report Types
+
+- [reportTypeConfirmedClinicalDiagnosisWeight](enexposureconfiguration/reporttypeconfirmedclinicaldiagnosisweight.md): Deprecated. The weight assigned to a risk level based on a confirmed clinical diagnosis.
+- [reportTypeConfirmedTestWeight](enexposureconfiguration/reporttypeconfirmedtestweight.md): Deprecated. The weight assigned to a risk level based on a confirmed test.
+- [reportTypeRecursiveWeight](enexposureconfiguration/reporttyperecursiveweight.md): Deprecated. The weight assigned to a risk level based on an exposure to someone exposed to someone else.
+- [reportTypeSelfReportedWeight](enexposureconfiguration/reporttypeselfreportedweight.md): Deprecated. The weight assigned to a risk level based on a self-reported diagnoisis.
+- [reportTypeNoneMap](enexposureconfiguration/reporttypenonemap.md): Deprecated. The report type to map an unknown diagnosis to.
+
+### Determining Exposure Risk Level in Version 1
+
+- [Exposure Risk Value Calculation in ExposureNotification Version 1](exposure-risk-value-calculation-in-exposurenotification-version-1.md): Learn how to determine a user’s risk of exposure.
+
+## Relationships
+
+### Inherits From
+
+- [NSObject](https://developer.apple.com/documentation/objectivec/nsobject-swift.class)
+
+### Conforms To
+
+- [CVarArg](https://developer.apple.com/documentation/swift/cvararg)
+- [CustomDebugStringConvertible](https://developer.apple.com/documentation/swift/customdebugstringconvertible)
+- [CustomStringConvertible](https://developer.apple.com/documentation/swift/customstringconvertible)
+- [Equatable](https://developer.apple.com/documentation/swift/equatable)
+- [Hashable](https://developer.apple.com/documentation/swift/hashable)
+- [NSObjectProtocol](https://developer.apple.com/documentation/objectivec/nsobjectprotocol)
+
+## See Also
+
+### Exposures
+
+- [Configuring Exposure Notifications](configuring-exposure-notifications.md): Define how Exposure Notifications work for a region by assigning server-based key-value pairs.
+- [ENExposureWindow](enexposurewindow.md): Deprecated. A set of scan events from observed beacons within a time span.
+- [ENScanInstance](enscaninstance.md): Deprecated. The aggregation of attenuations of beacons received during a scan.
+- [Exposure Parameter Limits](exposure-parameter-limits.md): The limits for the parameters you use in exposure risk calculations.
+
+# ENExposureConfiguration (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Class  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The object that contains parameters for configuring exposure notification risk scoring behavior.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@interface ENExposureConfiguration : NSObject
+```
+
+## Mentioned In
+
+- [Supporting Exposure Notifications in iOS 12.5](supporting-exposure-notifications-in-ios-12-5.md)
+
+<a id="overview"></a>
+
+## Overview
+
+> **Important**
+
+>  This class is available in iOS 12.5, and in iOS 13.5 and later.
+
+The ExposureNotification framework defines an Exposure Risk Value (ERV) to allow Health Authorities to define when to alert a user that they may have been exposed to someone diagnosed with COVID-19. The app uses the ERV to calculate the user’s Meaningful Exposure Minutes (MEMs) value. Health Authorities have flexibility in calculating this value by setting weights and values related to Bluetooth attenuations, infectiousness of the affected individual, and diagnosis report type. They can also determine what threshold will result in a notification.
+
+> **Important**
+
+>  While the ERV is measured in MEMs, the system actually calculates and returns a number of seconds, rounded to the nearest minute. For example, if a person has an ERV of 2 MEMs, the app returns a value of 120 (seconds). Convert ERVs to minutes before displaying it to the user by dividing the returned value by 60.
+
+The calculation method described in this document is available starting with iOS 14. To adopt this method of risk assessment, set the `ENAPIVersion` key to the integer value 2 in the app’s `Info.plist` file. For more information on the V1 calculation used in earlier versions of iOS, see [Exposure Risk Value Calculation in ExposureNotification Version 1](exposure-risk-value-calculation-in-exposurenotification-version-1.md).
+
+The following diagram shows how to calculate an ERV:
+
+![A diagram showing how to calculate the exposure ERV.](https://developer.apple.com/images/com.apple.exposurenotification/media-3670910@2x.png)
+
+The class defines three sets of weights that give priority to the components of the ERV: minutes-at-attenuation, infectiousness, and report type.
+
+The weighted minutes-at-attenuation assigns priority to the amount of time that the user is near beacons at different Bluetooth attenuations. Assign values between 0–250 percent to weights that represent Immediate, Near, Medium, and Other distances.
+
+![A diagram showing the weighted minutes-at-attenuation calculation.](https://developer.apple.com/images/com.apple.exposurenotification/media-3670915@2x.png)
+
+The infectiousness weight modifies the ERV based on the affected userʼs infectiousness level for the day of exposure relative to the day of symptom onset. To set the infectiousness level for when there is no symptom onset date provided, use [ENDaysSinceOnsetOfSymptomsUnknown](endayssinceonsetofsymptomsunknown.md). A user’s infectiousness level can be [ENInfectiousnessHigh](eninfectiousness/high.md), [ENInfectiousnessStandard](eninfectiousness/standard.md), or [ENInfectiousnessNone](eninfectiousness/none.md). Assign both [infectiousnessHighWeight](enexposureconfiguration/infectiousnesshighweight.md) and [infectiousnessStandardWeight](enexposureconfiguration/infectiousnessstandardweight.md) a value between 0 percent and 250 percent.
+
+![A diagram showing a user’s infectiousness over the course of days.](https://developer.apple.com/images/com.apple.exposurenotification/media-3671401@2x.png)
+
+The weighted report type assigns priority to the method of diagnosis. Assign values ranging from 0–250 percent to weights that represent a confirmed test diagnosis, clinical diagnosis, self- reported diagnoisis, and recursive diagnosis.
+
+![A table showing the weighted report types and their ranges.](https://developer.apple.com/images/com.apple.exposurenotification/media-3670917@2x.png)
+
+In addition to setting the weights, you can perform additional filtering by setting [daysSinceLastExposureThreshold](enexposureconfiguration/dayssincelastexposurethreshold.md) to limit the number of days to consider when calculating the risk level.
+
+<a id="Calculating-an-Example-Exposure-Risk-Value"></a>
+
+### Calculating an Example Exposure Risk Value
+
+The following diagrams illustrate calculating an ERV using a real-world scenario.
+
+The weighted minutes-at-attenuation shows 5 minutes of immediate exposure with a 150 percent weight, 10 minutes of near exposure with a 100 percent weight, 10 minutes of medium exposure with a 50 percent weight, and 5 minutes of other exposure with a 0 percent weight.
+
+![A diagram showing the weighted minutes-at-attention example.](https://developer.apple.com/images/com.apple.exposurenotification/media-3670907@2x.png)
+
+The weighted infectiousness indicates days –14 to –6 from the current day with no infectiousness, days –5 to –3 with 100 percent of standard infectiousness, days –2 to +5 with 200 percent high infectiousness, days +6 to +10 with 100 percent standard infectiousness, and days +11 to +14 with no infectiousness.
+
+![A diagram showing an example of infectiousness weights over the course of 29 days.](https://developer.apple.com/images/com.apple.exposurenotification/media-3671402@2x.png)
+
+Here are the weighted report types for all three tests:
+
+![A table showing the weighted report types in the example.](https://developer.apple.com/images/com.apple.exposurenotification/media-3670914@2x.png)
+
+The result of the calculation shows an ERV of 45 minutes:
+
+![A diagram showing an example of calculating the ERV.](https://developer.apple.com/images/com.apple.exposurenotification/media-3670911@2x.png)
+
+> **Important**
+
+>  To prevent an ERV of 0, set any unused weight to 100 percent.
+
+## Topics
+
+### Configuring Duration
+
+- [attenuationDurationThresholds](enexposureconfiguration/attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [immediateDurationWeight](enexposureconfiguration/immediatedurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at immediate distance.
+- [mediumDurationWeight](enexposureconfiguration/mediumdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at medium distance.
+- [nearDurationWeight](enexposureconfiguration/neardurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at close distance.
+- [otherDurationWeight](enexposureconfiguration/otherdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at a large distance.
+- [daysSinceLastExposureThreshold](enexposureconfiguration/dayssincelastexposurethreshold.md): Deprecated. The number of days to consider when calculating the risk level.
+
+### Configuring Infectiousness
+
+- [infectiousnessForDaysSinceOnsetOfSymptoms](enexposureconfiguration/infectiousnessfordayssinceonsetofsymptoms.md): Deprecated. The mapping between the days since onset of symptoms to the degree of infectiousness.
+- [infectiousnessHighWeight](enexposureconfiguration/infectiousnesshighweight.md): Deprecated. The weight to apply for severe infectiousness.
+- [infectiousnessStandardWeight](enexposureconfiguration/infectiousnessstandardweight.md): Deprecated. The weight to apply for mild infectiousness.
+- [ENDaysSinceOnsetOfSymptomsUnknown](endayssinceonsetofsymptomsunknown.md): Deprecated. A value used when the number of days since onset of symptoms is unknown.
+
+### Configuring Report Types
+
+- [reportTypeConfirmedClinicalDiagnosisWeight](enexposureconfiguration/reporttypeconfirmedclinicaldiagnosisweight.md): Deprecated. The weight assigned to a risk level based on a confirmed clinical diagnosis.
+- [reportTypeConfirmedTestWeight](enexposureconfiguration/reporttypeconfirmedtestweight.md): Deprecated. The weight assigned to a risk level based on a confirmed test.
+- [reportTypeRecursiveWeight](enexposureconfiguration/reporttyperecursiveweight.md): Deprecated. The weight assigned to a risk level based on an exposure to someone exposed to someone else.
+- [reportTypeSelfReportedWeight](enexposureconfiguration/reporttypeselfreportedweight.md): Deprecated. The weight assigned to a risk level based on a self-reported diagnoisis.
+- [reportTypeNoneMap](enexposureconfiguration/reporttypenonemap.md): Deprecated. The report type to map an unknown diagnosis to.
+
+### Determining Exposure Risk Level in Version 1
+
+- [Exposure Risk Value Calculation in ExposureNotification Version 1](exposure-risk-value-calculation-in-exposurenotification-version-1.md): Learn how to determine a user’s risk of exposure.
+
+## Relationships
+
+### Inherits From
+
+- [NSObject](https://developer.apple.com/documentation/objectivec/nsobject-swift.class)
+
+## See Also
+
+### Exposures
+
+- [Configuring Exposure Notifications](configuring-exposure-notifications.md): Define how Exposure Notifications work for a region by assigning server-based key-value pairs.
+- [ENExposureWindow](enexposurewindow.md): Deprecated. A set of scan events from observed beacons within a time span.
+- [ENScanInstance](enscaninstance.md): Deprecated. The aggregation of attenuations of beacons received during a scan.
+- [Exposure Parameter Limits](exposure-parameter-limits.md): The limits for the parameters you use in exposure risk calculations.
+
+# Document: attenuationDurationThresholds
+
+Source path: documentation/exposurenotification/enexposureconfiguration/attenuationdurationthresholds
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/attenuationdurationthresholds
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# attenuationDurationThresholds (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The configurable signal-loss thresholds for calculating exposure risk.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var attenuationDurationThresholds: [NSNumber] { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.6 and later.
+
+Signal attenuation and duration are measurable aspects of exposure risk. Set threshold values to configure the degree to which the signal loss between two devices for a specific duration signifies a potential exposure. Four categories are described in [ENExposureConfiguration](../enexposureconfiguration.md): *immediate*, *near*, *medium*, and *other*.
+
+![Illustration showing the immediate attenuation threshold atop the immediate and near categories, the near attenuation threshold atop the near and medium categories, and the medium attenuation threshold atop the medium and other categories.](https://developer.apple.com/images/com.apple.exposurenotification/media-3699755@2x.png)
+
+The following entries in the `attenuationDurationThresholds` array correspond to three thresholds for the four categories:
+
+- **`attenuationDurationThresholds[0]`**: The immediate duration threshold. The framework sums the duration of exposures for which the attenuation is less than or equal to `attenuationDurationThresholds[0]`. The default value is `50`.
+- **`attenuationDurationThresholds[1]`**: The near attenuation threshold. The framework sums the duration of exposures for which the attenuation is greater than `attenuationDurationThresholds[0]` and less than or equal to `attenuationDurationThresholds[1]`. The default value is `70`.
+- **`attenuationDurationThresholds[2]`**: The medium attenuation threshold. The framework sums the duration of exposures for which the attenuation is greater than `attenuationDurationThresholds[1]` and less than or equal to `attenuationDurationThresholds[2]`. The default value is `90`.
+
+Attenuation values greater than `attenuationDurationThresholds[2]` accumulate into the “other” category.
+
+## See Also
+
+### Configuring Duration
+
+- [immediateDurationWeight](immediatedurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at immediate distance.
+- [mediumDurationWeight](mediumdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at medium distance.
+- [nearDurationWeight](neardurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at close distance.
+- [otherDurationWeight](otherdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at a large distance.
+- [daysSinceLastExposureThreshold](dayssincelastexposurethreshold.md): Deprecated. The number of days to consider when calculating the risk level.
+
+# attenuationDurationThresholds (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The configurable signal-loss thresholds for calculating exposure risk.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, copy, readwrite) NSArray<NSNumber *> * attenuationDurationThresholds;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.6 and later.
+
+Signal attenuation and duration are measurable aspects of exposure risk. Set threshold values to configure the degree to which the signal loss between two devices for a specific duration signifies a potential exposure. Four categories are described in [ENExposureConfiguration](../enexposureconfiguration.md): *immediate*, *near*, *medium*, and *other*.
+
+![Illustration showing the immediate attenuation threshold atop the immediate and near categories, the near attenuation threshold atop the near and medium categories, and the medium attenuation threshold atop the medium and other categories.](https://developer.apple.com/images/com.apple.exposurenotification/media-3699755@2x.png)
+
+The following entries in the `attenuationDurationThresholds` array correspond to three thresholds for the four categories:
+
+- **`attenuationDurationThresholds[0]`**: The immediate duration threshold. The framework sums the duration of exposures for which the attenuation is less than or equal to `attenuationDurationThresholds[0]`. The default value is `50`.
+- **`attenuationDurationThresholds[1]`**: The near attenuation threshold. The framework sums the duration of exposures for which the attenuation is greater than `attenuationDurationThresholds[0]` and less than or equal to `attenuationDurationThresholds[1]`. The default value is `70`.
+- **`attenuationDurationThresholds[2]`**: The medium attenuation threshold. The framework sums the duration of exposures for which the attenuation is greater than `attenuationDurationThresholds[1]` and less than or equal to `attenuationDurationThresholds[2]`. The default value is `90`.
+
+Attenuation values greater than `attenuationDurationThresholds[2]` accumulate into the “other” category.
+
+## See Also
+
+### Configuring Duration
+
+- [immediateDurationWeight](immediatedurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at immediate distance.
+- [mediumDurationWeight](mediumdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at medium distance.
+- [nearDurationWeight](neardurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at close distance.
+- [otherDurationWeight](otherdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at a large distance.
+- [daysSinceLastExposureThreshold](dayssincelastexposurethreshold.md): Deprecated. The number of days to consider when calculating the risk level.
+
+# Document: attenuationLevelValues
+
+Source path: documentation/exposurenotification/enexposureconfiguration/attenuationlevelvalues
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/attenuationlevelvalues
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# attenuationLevelValues (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The level values for attenuation.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var attenuationLevelValues: [NSNumber] { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+This property contains eight risk-level values in the range 0-8, one for each range of attenuation.
+
+- `attenuationLevelValues[0]` when attenuation \> 73.
+- `attenuationLevelValues[1`\] when 73 \>= attenuation \> 63.
+- `attenuationLevelValues[2]` when 63 \>= attenuation \> 51.
+- `attenuationLevelValues[3]` when 51 \>= attenuation \> 33.
+- `attenuationLevelValues[4]` when 33 \>= attenuation \> 27.
+- `attenuationLevelValues[5]` when 27 \>= attenuation \> 15.
+- `attenuationLevelValues[6]` when 15 \>= attenuation \> 10.
+- `attenuationLevelValues[7]` when 10 \>= attenuation.
+
+> **Note**
+
+>  On iOS 13.7 and 14.0, the framework ignores the values of this property. Instead, it uses `[1, 2, 3, 4, 5, 6, 7, 8]` for the attenuation level values.
+
+## See Also
+
+### Level Configuration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [daysSinceLastExposureLevelValues](dayssincelastexposurelevelvalues.md): Deprecated. The level values for days since last exposure.
+- [durationLevelValues](durationlevelvalues.md): Deprecated. The level values for duration.
+- [transmissionRiskLevelValues](transmissionrisklevelvalues.md): Deprecated. The level values for transmission risk.
+- [metadata](metadata.md): Deprecated. The metadata you use to configure the exposure calculations.
+
+# attenuationLevelValues (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The level values for attenuation.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, copy, readwrite) NSArray<NSNumber *> * attenuationLevelValues;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+This property contains eight risk-level values in the range 0-8, one for each range of attenuation.
+
+- `attenuationLevelValues[0]` when attenuation \> 73.
+- `attenuationLevelValues[1`\] when 73 \>= attenuation \> 63.
+- `attenuationLevelValues[2]` when 63 \>= attenuation \> 51.
+- `attenuationLevelValues[3]` when 51 \>= attenuation \> 33.
+- `attenuationLevelValues[4]` when 33 \>= attenuation \> 27.
+- `attenuationLevelValues[5]` when 27 \>= attenuation \> 15.
+- `attenuationLevelValues[6]` when 15 \>= attenuation \> 10.
+- `attenuationLevelValues[7]` when 10 \>= attenuation.
+
+> **Note**
+
+>  On iOS 13.7 and 14.0, the framework ignores the values of this property. Instead, it uses `[1, 2, 3, 4, 5, 6, 7, 8]` for the attenuation level values.
+
+## See Also
+
+### Level Configuration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [daysSinceLastExposureLevelValues](dayssincelastexposurelevelvalues.md): Deprecated. The level values for days since last exposure.
+- [durationLevelValues](durationlevelvalues.md): Deprecated. The level values for duration.
+- [transmissionRiskLevelValues](transmissionrisklevelvalues.md): Deprecated. The level values for transmission risk.
+- [metadata](metadata.md): Deprecated. The metadata you use to configure the exposure calculations.
+
+# Document: attenuationWeight
+
+Source path: documentation/exposurenotification/enexposureconfiguration/attenuationweight
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/attenuationweight
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# attenuationWeight (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a score for the Bluetooth signal strength.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var attenuationWeight: Double { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+This weight parameter is not used.
+
+## See Also
+
+### Weight Configuration
+
+- [daysSinceLastExposureWeight](dayssincelastexposureweight.md): Deprecated. The weight assigned to a score for the days since the user’s exposure.
+- [durationWeight](durationweight.md): Deprecated. The weight assigned to a score for the duration of the user’s exposure.
+- [transmissionRiskWeight](transmissionriskweight.md): Deprecated. The weight assigned to a score for the affected user’s estimated risk of transmission.
+
+# attenuationWeight (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a score for the Bluetooth signal strength.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) double attenuationWeight;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+This weight parameter is not used.
+
+## See Also
+
+### Weight Configuration
+
+- [daysSinceLastExposureWeight](dayssincelastexposureweight.md): Deprecated. The weight assigned to a score for the days since the user’s exposure.
+- [durationWeight](durationweight.md): Deprecated. The weight assigned to a score for the duration of the user’s exposure.
+- [transmissionRiskWeight](transmissionriskweight.md): Deprecated. The weight assigned to a score for the affected user’s estimated risk of transmission.
+
+# Document: daysSinceLastExposureLevelValues
+
+Source path: documentation/exposurenotification/enexposureconfiguration/dayssincelastexposurelevelvalues
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/dayssincelastexposurelevelvalues
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# daysSinceLastExposureLevelValues (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The level values for days since last exposure.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var daysSinceLastExposureLevelValues: [NSNumber] { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+This property contains eight levels, one for each range of days since last exposure:
+
+- `daysSinceLastExposureScores[0]` when days \>= 14.
+- `daysSinceLastExposureScores[1]` when days \>= 12.
+- `daysSinceLastExposureScores[2]` when days \>= 10.
+- `daysSinceLastExposureScores[3]` when days \>= 8.
+- `daysSinceLastExposureScores[4]` when days \>= 6.
+- `daysSinceLastExposureScores[5]` when days \>= 4.
+- `daysSinceLastExposureScores[6]` when days \>= 2.
+- `daysSinceLastExposureScores[7]` when days \>= 0.
+
+## See Also
+
+### Level Configuration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [attenuationLevelValues](attenuationlevelvalues.md): Deprecated. The level values for attenuation.
+- [durationLevelValues](durationlevelvalues.md): Deprecated. The level values for duration.
+- [transmissionRiskLevelValues](transmissionrisklevelvalues.md): Deprecated. The level values for transmission risk.
+- [metadata](metadata.md): Deprecated. The metadata you use to configure the exposure calculations.
+
+# daysSinceLastExposureLevelValues (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The level values for days since last exposure.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, copy, readwrite) NSArray<NSNumber *> * daysSinceLastExposureLevelValues;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+This property contains eight levels, one for each range of days since last exposure:
+
+- `daysSinceLastExposureScores[0]` when days \>= 14.
+- `daysSinceLastExposureScores[1]` when days \>= 12.
+- `daysSinceLastExposureScores[2]` when days \>= 10.
+- `daysSinceLastExposureScores[3]` when days \>= 8.
+- `daysSinceLastExposureScores[4]` when days \>= 6.
+- `daysSinceLastExposureScores[5]` when days \>= 4.
+- `daysSinceLastExposureScores[6]` when days \>= 2.
+- `daysSinceLastExposureScores[7]` when days \>= 0.
+
+## See Also
+
+### Level Configuration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [attenuationLevelValues](attenuationlevelvalues.md): Deprecated. The level values for attenuation.
+- [durationLevelValues](durationlevelvalues.md): Deprecated. The level values for duration.
+- [transmissionRiskLevelValues](transmissionrisklevelvalues.md): Deprecated. The level values for transmission risk.
+- [metadata](metadata.md): Deprecated. The metadata you use to configure the exposure calculations.
+
+# Document: daysSinceLastExposureThreshold
+
+Source path: documentation/exposurenotification/enexposureconfiguration/dayssincelastexposurethreshold
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/dayssincelastexposurethreshold
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# daysSinceLastExposureThreshold (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The number of days to consider when calculating the risk level.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var daysSinceLastExposureThreshold: Int { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+The default value is 0, meaning no filtering is applied.
+
+## See Also
+
+### Configuring Duration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [immediateDurationWeight](immediatedurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at immediate distance.
+- [mediumDurationWeight](mediumdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at medium distance.
+- [nearDurationWeight](neardurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at close distance.
+- [otherDurationWeight](otherdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at a large distance.
+
+# daysSinceLastExposureThreshold (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The number of days to consider when calculating the risk level.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) NSInteger daysSinceLastExposureThreshold;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+The default value is 0, meaning no filtering is applied.
+
+## See Also
+
+### Configuring Duration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [immediateDurationWeight](immediatedurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at immediate distance.
+- [mediumDurationWeight](mediumdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at medium distance.
+- [nearDurationWeight](neardurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at close distance.
+- [otherDurationWeight](otherdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at a large distance.
+
+# Document: daysSinceLastExposureWeight
+
+Source path: documentation/exposurenotification/enexposureconfiguration/dayssincelastexposureweight
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/dayssincelastexposureweight
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# daysSinceLastExposureWeight (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a score for the days since the user’s exposure.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var daysSinceLastExposureWeight: Double { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+This weight parameter is not used.
+
+## See Also
+
+### Weight Configuration
+
+- [attenuationWeight](attenuationweight.md): Deprecated. The weight assigned to a score for the Bluetooth signal strength.
+- [durationWeight](durationweight.md): Deprecated. The weight assigned to a score for the duration of the user’s exposure.
+- [transmissionRiskWeight](transmissionriskweight.md): Deprecated. The weight assigned to a score for the affected user’s estimated risk of transmission.
+
+# daysSinceLastExposureWeight (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a score for the days since the user’s exposure.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) double daysSinceLastExposureWeight;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+This weight parameter is not used.
+
+## See Also
+
+### Weight Configuration
+
+- [attenuationWeight](attenuationweight.md): Deprecated. The weight assigned to a score for the Bluetooth signal strength.
+- [durationWeight](durationweight.md): Deprecated. The weight assigned to a score for the duration of the user’s exposure.
+- [transmissionRiskWeight](transmissionriskweight.md): Deprecated. The weight assigned to a score for the affected user’s estimated risk of transmission.
+
+# Document: durationLevelValues
+
+Source path: documentation/exposurenotification/enexposureconfiguration/durationlevelvalues
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/durationlevelvalues
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# durationLevelValues (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The level values for duration.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var durationLevelValues: [NSNumber] { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+This property contains eight levels, each defining a range of exposure duration:
+
+- `durationScores[0]` when duration equals 0.
+- `durationScores[1]` when duration \<= 5.
+- `durationScores[2]` when duration \<= 10.
+- `durationScores[3]` when duration \<= 15.
+- `durationScores[4]` when duration \<= 20.
+- `durationScores[5]` when duration \<= 25.
+- `durationScores[6]` when duration \<= 30.
+- `durationScores[7]` when duration  \> 30.
+
+## See Also
+
+### Level Configuration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [attenuationLevelValues](attenuationlevelvalues.md): Deprecated. The level values for attenuation.
+- [daysSinceLastExposureLevelValues](dayssincelastexposurelevelvalues.md): Deprecated. The level values for days since last exposure.
+- [transmissionRiskLevelValues](transmissionrisklevelvalues.md): Deprecated. The level values for transmission risk.
+- [metadata](metadata.md): Deprecated. The metadata you use to configure the exposure calculations.
+
+# durationLevelValues (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The level values for duration.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, copy, readwrite) NSArray<NSNumber *> * durationLevelValues;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+This property contains eight levels, each defining a range of exposure duration:
+
+- `durationScores[0]` when duration equals 0.
+- `durationScores[1]` when duration \<= 5.
+- `durationScores[2]` when duration \<= 10.
+- `durationScores[3]` when duration \<= 15.
+- `durationScores[4]` when duration \<= 20.
+- `durationScores[5]` when duration \<= 25.
+- `durationScores[6]` when duration \<= 30.
+- `durationScores[7]` when duration  \> 30.
+
+## See Also
+
+### Level Configuration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [attenuationLevelValues](attenuationlevelvalues.md): Deprecated. The level values for attenuation.
+- [daysSinceLastExposureLevelValues](dayssincelastexposurelevelvalues.md): Deprecated. The level values for days since last exposure.
+- [transmissionRiskLevelValues](transmissionrisklevelvalues.md): Deprecated. The level values for transmission risk.
+- [metadata](metadata.md): Deprecated. The metadata you use to configure the exposure calculations.
+
+# Document: durationWeight
+
+Source path: documentation/exposurenotification/enexposureconfiguration/durationweight
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/durationweight
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# durationWeight (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a score for the duration of the user’s exposure.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var durationWeight: Double { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+This weight parameter is not used.
+
+## See Also
+
+### Weight Configuration
+
+- [attenuationWeight](attenuationweight.md): Deprecated. The weight assigned to a score for the Bluetooth signal strength.
+- [daysSinceLastExposureWeight](dayssincelastexposureweight.md): Deprecated. The weight assigned to a score for the days since the user’s exposure.
+- [transmissionRiskWeight](transmissionriskweight.md): Deprecated. The weight assigned to a score for the affected user’s estimated risk of transmission.
+
+# durationWeight (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a score for the duration of the user’s exposure.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) double durationWeight;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+This weight parameter is not used.
+
+## See Also
+
+### Weight Configuration
+
+- [attenuationWeight](attenuationweight.md): Deprecated. The weight assigned to a score for the Bluetooth signal strength.
+- [daysSinceLastExposureWeight](dayssincelastexposureweight.md): Deprecated. The weight assigned to a score for the days since the user’s exposure.
+- [transmissionRiskWeight](transmissionriskweight.md): Deprecated. The weight assigned to a score for the affected user’s estimated risk of transmission.
+
+# Document: immediateDurationWeight
+
+Source path: documentation/exposurenotification/enexposureconfiguration/immediatedurationweight
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/immediatedurationweight
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# immediateDurationWeight (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a risk level indicating the duration of the user’s exposure at immediate distance.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var immediateDurationWeight: Double { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+## See Also
+
+### Configuring Duration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [mediumDurationWeight](mediumdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at medium distance.
+- [nearDurationWeight](neardurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at close distance.
+- [otherDurationWeight](otherdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at a large distance.
+- [daysSinceLastExposureThreshold](dayssincelastexposurethreshold.md): Deprecated. The number of days to consider when calculating the risk level.
+
+# immediateDurationWeight (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a risk level indicating the duration of the user’s exposure at immediate distance.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) double immediateDurationWeight;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+## See Also
+
+### Configuring Duration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [mediumDurationWeight](mediumdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at medium distance.
+- [nearDurationWeight](neardurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at close distance.
+- [otherDurationWeight](otherdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at a large distance.
+- [daysSinceLastExposureThreshold](dayssincelastexposurethreshold.md): Deprecated. The number of days to consider when calculating the risk level.
+
+# Document: infectiousnessForDaysSinceOnsetOfSymptoms
+
+Source path: documentation/exposurenotification/enexposureconfiguration/infectiousnessfordayssinceonsetofsymptoms
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/infectiousnessfordayssinceonsetofsymptoms
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# infectiousnessForDaysSinceOnsetOfSymptoms (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The mapping between the days since onset of symptoms to the degree of infectiousness.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var infectiousnessForDaysSinceOnsetOfSymptoms: [NSNumber : NSNumber]? { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+The dictionary key is the day since the onset of symptoms. The corresponding value is an [ENInfectiousness](../eninfectiousness.md) value. When the day is not known, use [ENDaysSinceOnsetOfSymptomsUnknown](../endayssinceonsetofsymptomsunknown.md) as the dictionary key, like this:
+
+```swift
+infectiousnessForDaysSinceOnsetOfSymptoms[ENDaysSinceOnsetOfSymptionsUnknown] = 
+        infectiousnessHighWeight;
+```
+
+You can’t change this property more often than once per week. During development, you can remove this limitation by adding the test entitlement `com.apple.developer.exposure-notification-test` to your project.
+
+> **Note**
+
+>  You must set this property when using the version 2 scoring algorithm.
+
+## See Also
+
+### Configuring Infectiousness
+
+- [infectiousnessHighWeight](infectiousnesshighweight.md): Deprecated. The weight to apply for severe infectiousness.
+- [infectiousnessStandardWeight](infectiousnessstandardweight.md): Deprecated. The weight to apply for mild infectiousness.
+- [ENDaysSinceOnsetOfSymptomsUnknown](../endayssinceonsetofsymptomsunknown.md): Deprecated. A value used when the number of days since onset of symptoms is unknown.
+
+# infectiousnessForDaysSinceOnsetOfSymptoms (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The mapping between the days since onset of symptoms to the degree of infectiousness.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, copy, readwrite, nullable) NSDictionary<NSNumber *,NSNumber *> * infectiousnessForDaysSinceOnsetOfSymptoms;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+The dictionary key is the day since the onset of symptoms. The corresponding value is an [ENInfectiousness](../eninfectiousness.md) value. When the day is not known, use [ENDaysSinceOnsetOfSymptomsUnknown](../endayssinceonsetofsymptomsunknown.md) as the dictionary key, like this:
+
+```swift
+infectiousnessForDaysSinceOnsetOfSymptoms[ENDaysSinceOnsetOfSymptionsUnknown] = 
+        infectiousnessHighWeight;
+```
+
+You can’t change this property more often than once per week. During development, you can remove this limitation by adding the test entitlement `com.apple.developer.exposure-notification-test` to your project.
+
+> **Note**
+
+>  You must set this property when using the version 2 scoring algorithm.
+
+## See Also
+
+### Configuring Infectiousness
+
+- [infectiousnessHighWeight](infectiousnesshighweight.md): Deprecated. The weight to apply for severe infectiousness.
+- [infectiousnessStandardWeight](infectiousnessstandardweight.md): Deprecated. The weight to apply for mild infectiousness.
+- [ENDaysSinceOnsetOfSymptomsUnknown](../endayssinceonsetofsymptomsunknown.md): Deprecated. A value used when the number of days since onset of symptoms is unknown.
+
+# Document: infectiousnessHighWeight
+
+Source path: documentation/exposurenotification/enexposureconfiguration/infectiousnesshighweight
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/infectiousnesshighweight
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# infectiousnessHighWeight (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight to apply for severe infectiousness.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var infectiousnessHighWeight: Double { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+The range of this value is 0-250%.
+
+## See Also
+
+### Configuring Infectiousness
+
+- [infectiousnessForDaysSinceOnsetOfSymptoms](infectiousnessfordayssinceonsetofsymptoms.md): Deprecated. The mapping between the days since onset of symptoms to the degree of infectiousness.
+- [infectiousnessStandardWeight](infectiousnessstandardweight.md): Deprecated. The weight to apply for mild infectiousness.
+- [ENDaysSinceOnsetOfSymptomsUnknown](../endayssinceonsetofsymptomsunknown.md): Deprecated. A value used when the number of days since onset of symptoms is unknown.
+
+# infectiousnessHighWeight (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight to apply for severe infectiousness.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) double infectiousnessHighWeight;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+The range of this value is 0-250%.
+
+## See Also
+
+### Configuring Infectiousness
+
+- [infectiousnessForDaysSinceOnsetOfSymptoms](infectiousnessfordayssinceonsetofsymptoms.md): Deprecated. The mapping between the days since onset of symptoms to the degree of infectiousness.
+- [infectiousnessStandardWeight](infectiousnessstandardweight.md): Deprecated. The weight to apply for mild infectiousness.
+- [ENDaysSinceOnsetOfSymptomsUnknown](../endayssinceonsetofsymptomsunknown.md): Deprecated. A value used when the number of days since onset of symptoms is unknown.
+
+# Document: infectiousnessStandardWeight
+
+Source path: documentation/exposurenotification/enexposureconfiguration/infectiousnessstandardweight
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/infectiousnessstandardweight
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# infectiousnessStandardWeight (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight to apply for mild infectiousness.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var infectiousnessStandardWeight: Double { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+The range of this value is 0-250%
+
+## See Also
+
+### Configuring Infectiousness
+
+- [infectiousnessForDaysSinceOnsetOfSymptoms](infectiousnessfordayssinceonsetofsymptoms.md): Deprecated. The mapping between the days since onset of symptoms to the degree of infectiousness.
+- [infectiousnessHighWeight](infectiousnesshighweight.md): Deprecated. The weight to apply for severe infectiousness.
+- [ENDaysSinceOnsetOfSymptomsUnknown](../endayssinceonsetofsymptomsunknown.md): Deprecated. A value used when the number of days since onset of symptoms is unknown.
+
+# infectiousnessStandardWeight (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight to apply for mild infectiousness.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) double infectiousnessStandardWeight;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+The range of this value is 0-250%
+
+## See Also
+
+### Configuring Infectiousness
+
+- [infectiousnessForDaysSinceOnsetOfSymptoms](infectiousnessfordayssinceonsetofsymptoms.md): Deprecated. The mapping between the days since onset of symptoms to the degree of infectiousness.
+- [infectiousnessHighWeight](infectiousnesshighweight.md): Deprecated. The weight to apply for severe infectiousness.
+- [ENDaysSinceOnsetOfSymptomsUnknown](../endayssinceonsetofsymptomsunknown.md): Deprecated. A value used when the number of days since onset of symptoms is unknown.
+
+# Document: mediumDurationWeight
+
+Source path: documentation/exposurenotification/enexposureconfiguration/mediumdurationweight
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/mediumdurationweight
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# mediumDurationWeight (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a risk level indicating the duration of the user’s exposure at medium distance.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var mediumDurationWeight: Double { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+## See Also
+
+### Configuring Duration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [immediateDurationWeight](immediatedurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at immediate distance.
+- [nearDurationWeight](neardurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at close distance.
+- [otherDurationWeight](otherdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at a large distance.
+- [daysSinceLastExposureThreshold](dayssincelastexposurethreshold.md): Deprecated. The number of days to consider when calculating the risk level.
+
+# mediumDurationWeight (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a risk level indicating the duration of the user’s exposure at medium distance.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) double mediumDurationWeight;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+## See Also
+
+### Configuring Duration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [immediateDurationWeight](immediatedurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at immediate distance.
+- [nearDurationWeight](neardurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at close distance.
+- [otherDurationWeight](otherdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at a large distance.
+- [daysSinceLastExposureThreshold](dayssincelastexposurethreshold.md): Deprecated. The number of days to consider when calculating the risk level.
+
+# Document: metadata
+
+Source path: documentation/exposurenotification/enexposureconfiguration/metadata
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/metadata
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# metadata (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The metadata you use to configure the exposure calculations.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var metadata: [AnyHashable : Any]? { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+Not used.
+
+## See Also
+
+### Level Configuration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [attenuationLevelValues](attenuationlevelvalues.md): Deprecated. The level values for attenuation.
+- [daysSinceLastExposureLevelValues](dayssincelastexposurelevelvalues.md): Deprecated. The level values for days since last exposure.
+- [durationLevelValues](durationlevelvalues.md): Deprecated. The level values for duration.
+- [transmissionRiskLevelValues](transmissionrisklevelvalues.md): Deprecated. The level values for transmission risk.
+
+# metadata (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The metadata you use to configure the exposure calculations.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, copy, readwrite, nullable) NSDictionary * metadata;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+Not used.
+
+## See Also
+
+### Level Configuration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [attenuationLevelValues](attenuationlevelvalues.md): Deprecated. The level values for attenuation.
+- [daysSinceLastExposureLevelValues](dayssincelastexposurelevelvalues.md): Deprecated. The level values for days since last exposure.
+- [durationLevelValues](durationlevelvalues.md): Deprecated. The level values for duration.
+- [transmissionRiskLevelValues](transmissionrisklevelvalues.md): Deprecated. The level values for transmission risk.
+
+# Document: minimumRiskScore
+
+Source path: documentation/exposurenotification/enexposureconfiguration/minimumriskscore
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/minimumriskscore
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# minimumRiskScore (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The value that is the user’s minimum risk score.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var minimumRiskScore: ENRiskScore { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+The framework excludes exposure incidents with scores lower than the value of this property. There is no default minimum value for this property.
+
+The framework doesn’t use this property when calculating [matchedKeyCount](../enexposuredetectionsummary/matchedkeycount.md) or [daysSinceLastExposure](../enexposuredetectionsummary/dayssincelastexposure.md).
+
+## See Also
+
+### Minimum Threshold Configuration
+
+- [minimumRiskScoreFullRange](minimumriskscorefullrange.md): Deprecated. The value that is the user’s full-range minimum risk score.
+
+# minimumRiskScore (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The value that is the user’s minimum risk score.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) ENRiskScore minimumRiskScore;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.5 and later.
+
+The framework excludes exposure incidents with scores lower than the value of this property. There is no default minimum value for this property.
+
+The framework doesn’t use this property when calculating [matchedKeyCount](../enexposuredetectionsummary/matchedkeycount.md) or [daysSinceLastExposure](../enexposuredetectionsummary/dayssincelastexposure.md).
+
+## See Also
+
+### Minimum Threshold Configuration
+
+- [minimumRiskScoreFullRange](minimumriskscorefullrange.md): Deprecated. The value that is the user’s full-range minimum risk score.
+
+# Document: minimumRiskScoreFullRange
+
+Source path: documentation/exposurenotification/enexposureconfiguration/minimumriskscorefullrange
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/minimumriskscorefullrange
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# minimumRiskScoreFullRange (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The value that is the user’s full-range minimum risk score.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var minimumRiskScoreFullRange: Double { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.6 and later.
+
+The framework excludes exposure incidents with scores lower than the value of this property. There is no default minimum value for this property. This value isn’t limited by [ENRiskScore](../enriskscore.md).
+
+The framework doesn’t use this property when calculating [matchedKeyCount](../enexposuredetectionsummary/matchedkeycount.md) or [daysSinceLastExposure](../enexposuredetectionsummary/dayssincelastexposure.md).
+
+## See Also
+
+### Minimum Threshold Configuration
+
+- [minimumRiskScore](minimumriskscore.md): Deprecated. The value that is the user’s minimum risk score.
+
+# minimumRiskScoreFullRange (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The value that is the user’s full-range minimum risk score.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) double minimumRiskScoreFullRange;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.6 and later.
+
+The framework excludes exposure incidents with scores lower than the value of this property. There is no default minimum value for this property. This value isn’t limited by [ENRiskScore](../enriskscore.md).
+
+The framework doesn’t use this property when calculating [matchedKeyCount](../enexposuredetectionsummary/matchedkeycount.md) or [daysSinceLastExposure](../enexposuredetectionsummary/dayssincelastexposure.md).
+
+## See Also
+
+### Minimum Threshold Configuration
+
+- [minimumRiskScore](minimumriskscore.md): Deprecated. The value that is the user’s minimum risk score.
+
+# Document: nearDurationWeight
+
+Source path: documentation/exposurenotification/enexposureconfiguration/neardurationweight
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/neardurationweight
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# nearDurationWeight (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a risk level indicating the duration of the user’s exposure at close distance.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var nearDurationWeight: Double { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+## See Also
+
+### Configuring Duration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [immediateDurationWeight](immediatedurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at immediate distance.
+- [mediumDurationWeight](mediumdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at medium distance.
+- [otherDurationWeight](otherdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at a large distance.
+- [daysSinceLastExposureThreshold](dayssincelastexposurethreshold.md): Deprecated. The number of days to consider when calculating the risk level.
+
+# nearDurationWeight (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a risk level indicating the duration of the user’s exposure at close distance.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) double nearDurationWeight;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+## See Also
+
+### Configuring Duration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [immediateDurationWeight](immediatedurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at immediate distance.
+- [mediumDurationWeight](mediumdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at medium distance.
+- [otherDurationWeight](otherdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at a large distance.
+- [daysSinceLastExposureThreshold](dayssincelastexposurethreshold.md): Deprecated. The number of days to consider when calculating the risk level.
+
+# Document: otherDurationWeight
+
+Source path: documentation/exposurenotification/enexposureconfiguration/otherdurationweight
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/otherdurationweight
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# otherDurationWeight (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a risk level indicating the duration of the user’s exposure at a large distance.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var otherDurationWeight: Double { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+## See Also
+
+### Configuring Duration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [immediateDurationWeight](immediatedurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at immediate distance.
+- [mediumDurationWeight](mediumdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at medium distance.
+- [nearDurationWeight](neardurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at close distance.
+- [daysSinceLastExposureThreshold](dayssincelastexposurethreshold.md): Deprecated. The number of days to consider when calculating the risk level.
+
+# otherDurationWeight (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a risk level indicating the duration of the user’s exposure at a large distance.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) double otherDurationWeight;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+## See Also
+
+### Configuring Duration
+
+- [attenuationDurationThresholds](attenuationdurationthresholds.md): Deprecated. The configurable signal-loss thresholds for calculating exposure risk.
+- [immediateDurationWeight](immediatedurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at immediate distance.
+- [mediumDurationWeight](mediumdurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at medium distance.
+- [nearDurationWeight](neardurationweight.md): Deprecated. The weight assigned to a risk level indicating the duration of the user’s exposure at close distance.
+- [daysSinceLastExposureThreshold](dayssincelastexposurethreshold.md): Deprecated. The number of days to consider when calculating the risk level.
+
+# Document: reportTypeConfirmedClinicalDiagnosisWeight
+
+Source path: documentation/exposurenotification/enexposureconfiguration/reporttypeconfirmedclinicaldiagnosisweight
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/reporttypeconfirmedclinicaldiagnosisweight
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# reportTypeConfirmedClinicalDiagnosisWeight (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a risk level based on a confirmed clinical diagnosis.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var reportTypeConfirmedClinicalDiagnosisWeight: Double { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+## See Also
+
+### Configuring Report Types
+
+- [reportTypeConfirmedTestWeight](reporttypeconfirmedtestweight.md): Deprecated. The weight assigned to a risk level based on a confirmed test.
+- [reportTypeRecursiveWeight](reporttyperecursiveweight.md): Deprecated. The weight assigned to a risk level based on an exposure to someone exposed to someone else.
+- [reportTypeSelfReportedWeight](reporttypeselfreportedweight.md): Deprecated. The weight assigned to a risk level based on a self-reported diagnoisis.
+- [reportTypeNoneMap](reporttypenonemap.md): Deprecated. The report type to map an unknown diagnosis to.
+
+# reportTypeConfirmedClinicalDiagnosisWeight (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a risk level based on a confirmed clinical diagnosis.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) double reportTypeConfirmedClinicalDiagnosisWeight;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+## See Also
+
+### Configuring Report Types
+
+- [reportTypeConfirmedTestWeight](reporttypeconfirmedtestweight.md): Deprecated. The weight assigned to a risk level based on a confirmed test.
+- [reportTypeRecursiveWeight](reporttyperecursiveweight.md): Deprecated. The weight assigned to a risk level based on an exposure to someone exposed to someone else.
+- [reportTypeSelfReportedWeight](reporttypeselfreportedweight.md): Deprecated. The weight assigned to a risk level based on a self-reported diagnoisis.
+- [reportTypeNoneMap](reporttypenonemap.md): Deprecated. The report type to map an unknown diagnosis to.
+
+# Document: reportTypeConfirmedTestWeight
+
+Source path: documentation/exposurenotification/enexposureconfiguration/reporttypeconfirmedtestweight
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/reporttypeconfirmedtestweight
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# reportTypeConfirmedTestWeight (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a risk level based on a confirmed test.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var reportTypeConfirmedTestWeight: Double { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+## See Also
+
+### Configuring Report Types
+
+- [reportTypeConfirmedClinicalDiagnosisWeight](reporttypeconfirmedclinicaldiagnosisweight.md): Deprecated. The weight assigned to a risk level based on a confirmed clinical diagnosis.
+- [reportTypeRecursiveWeight](reporttyperecursiveweight.md): Deprecated. The weight assigned to a risk level based on an exposure to someone exposed to someone else.
+- [reportTypeSelfReportedWeight](reporttypeselfreportedweight.md): Deprecated. The weight assigned to a risk level based on a self-reported diagnoisis.
+- [reportTypeNoneMap](reporttypenonemap.md): Deprecated. The report type to map an unknown diagnosis to.
+
+# reportTypeConfirmedTestWeight (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a risk level based on a confirmed test.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) double reportTypeConfirmedTestWeight;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+## See Also
+
+### Configuring Report Types
+
+- [reportTypeConfirmedClinicalDiagnosisWeight](reporttypeconfirmedclinicaldiagnosisweight.md): Deprecated. The weight assigned to a risk level based on a confirmed clinical diagnosis.
+- [reportTypeRecursiveWeight](reporttyperecursiveweight.md): Deprecated. The weight assigned to a risk level based on an exposure to someone exposed to someone else.
+- [reportTypeSelfReportedWeight](reporttypeselfreportedweight.md): Deprecated. The weight assigned to a risk level based on a self-reported diagnoisis.
+- [reportTypeNoneMap](reporttypenonemap.md): Deprecated. The report type to map an unknown diagnosis to.
+
+# Document: reportTypeNoneMap
+
+Source path: documentation/exposurenotification/enexposureconfiguration/reporttypenonemap
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/reporttypenonemap
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# reportTypeNoneMap (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The report type to map an unknown diagnosis to.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var reportTypeNoneMap: ENDiagnosisReportType { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+## See Also
+
+### Configuring Report Types
+
+- [reportTypeConfirmedClinicalDiagnosisWeight](reporttypeconfirmedclinicaldiagnosisweight.md): Deprecated. The weight assigned to a risk level based on a confirmed clinical diagnosis.
+- [reportTypeConfirmedTestWeight](reporttypeconfirmedtestweight.md): Deprecated. The weight assigned to a risk level based on a confirmed test.
+- [reportTypeRecursiveWeight](reporttyperecursiveweight.md): Deprecated. The weight assigned to a risk level based on an exposure to someone exposed to someone else.
+- [reportTypeSelfReportedWeight](reporttypeselfreportedweight.md): Deprecated. The weight assigned to a risk level based on a self-reported diagnoisis.
+
+# reportTypeNoneMap (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The report type to map an unknown diagnosis to.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) ENDiagnosisReportType reportTypeNoneMap;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+## See Also
+
+### Configuring Report Types
+
+- [reportTypeConfirmedClinicalDiagnosisWeight](reporttypeconfirmedclinicaldiagnosisweight.md): Deprecated. The weight assigned to a risk level based on a confirmed clinical diagnosis.
+- [reportTypeConfirmedTestWeight](reporttypeconfirmedtestweight.md): Deprecated. The weight assigned to a risk level based on a confirmed test.
+- [reportTypeRecursiveWeight](reporttyperecursiveweight.md): Deprecated. The weight assigned to a risk level based on an exposure to someone exposed to someone else.
+- [reportTypeSelfReportedWeight](reporttypeselfreportedweight.md): Deprecated. The weight assigned to a risk level based on a self-reported diagnoisis.
+
+# Document: reportTypeRecursiveWeight
+
+Source path: documentation/exposurenotification/enexposureconfiguration/reporttyperecursiveweight
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/reporttyperecursiveweight
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# reportTypeRecursiveWeight (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a risk level based on an exposure to someone exposed to someone else.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var reportTypeRecursiveWeight: Double { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+This property is unused.
+
+## See Also
+
+### Configuring Report Types
+
+- [reportTypeConfirmedClinicalDiagnosisWeight](reporttypeconfirmedclinicaldiagnosisweight.md): Deprecated. The weight assigned to a risk level based on a confirmed clinical diagnosis.
+- [reportTypeConfirmedTestWeight](reporttypeconfirmedtestweight.md): Deprecated. The weight assigned to a risk level based on a confirmed test.
+- [reportTypeSelfReportedWeight](reporttypeselfreportedweight.md): Deprecated. The weight assigned to a risk level based on a self-reported diagnoisis.
+- [reportTypeNoneMap](reporttypenonemap.md): Deprecated. The report type to map an unknown diagnosis to.
+
+# reportTypeRecursiveWeight (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a risk level based on an exposure to someone exposed to someone else.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) double reportTypeRecursiveWeight;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+This property is unused.
+
+## See Also
+
+### Configuring Report Types
+
+- [reportTypeConfirmedClinicalDiagnosisWeight](reporttypeconfirmedclinicaldiagnosisweight.md): Deprecated. The weight assigned to a risk level based on a confirmed clinical diagnosis.
+- [reportTypeConfirmedTestWeight](reporttypeconfirmedtestweight.md): Deprecated. The weight assigned to a risk level based on a confirmed test.
+- [reportTypeSelfReportedWeight](reporttypeselfreportedweight.md): Deprecated. The weight assigned to a risk level based on a self-reported diagnoisis.
+- [reportTypeNoneMap](reporttypenonemap.md): Deprecated. The report type to map an unknown diagnosis to.
+
+# Document: reportTypeSelfReportedWeight
+
+Source path: documentation/exposurenotification/enexposureconfiguration/reporttypeselfreportedweight
+Canonical documentation: https://developer.apple.com/documentation/exposurenotification/enexposureconfiguration/reporttypeselfreportedweight
+Description: Framework: Exposure Notification Kind: Instance Property Availability: iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+# reportTypeSelfReportedWeight (Swift)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a risk level based on a self-reported diagnoisis.
+
+> No longer supported.
+
+## Declaration
+
+```swift
+var reportTypeSelfReportedWeight: Double { get set }
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+## See Also
+
+### Configuring Report Types
+
+- [reportTypeConfirmedClinicalDiagnosisWeight](reporttypeconfirmedclinicaldiagnosisweight.md): Deprecated. The weight assigned to a risk level based on a confirmed clinical diagnosis.
+- [reportTypeConfirmedTestWeight](reporttypeconfirmedtestweight.md): Deprecated. The weight assigned to a risk level based on a confirmed test.
+- [reportTypeRecursiveWeight](reporttyperecursiveweight.md): Deprecated. The weight assigned to a risk level based on an exposure to someone exposed to someone else.
+- [reportTypeNoneMap](reporttypenonemap.md): Deprecated. The report type to map an unknown diagnosis to.
+
+# reportTypeSelfReportedWeight (Objective-C)
+
+**Framework:** Exposure Notification  
+**Kind:** Instance Property  
+**Availability:** iOS 12.5+ (deprecated in 27.0) · iPadOS 12.5+ (deprecated in 27.0) · Mac Catalyst 12.5+ (deprecated in 27.0)
+
+The weight assigned to a risk level based on a self-reported diagnoisis.
+
+> No longer supported.
+
+## Declaration
+
+```objectivec
+@property (nonatomic, assign, readwrite) double reportTypeSelfReportedWeight;
+```
+
+<a id="Discussion"></a>
+
+## Discussion
+
+> **Important**
+
+>  This property is available in iOS 12.5, and in iOS 13.7 and later.
+
+## See Also
+
+### Configuring Report Types
+
+- [reportTypeConfirmedClinicalDiagnosisWeight](reporttypeconfirmedclinicaldiagnosisweight.md): Deprecated. The weight assigned to a risk level based on a confirmed clinical diagnosis.
+- [reportTypeConfirmedTestWeight](reporttypeconfirmedtestweight.md): Deprecated. The weight assigned to a risk level based on a confirmed test.
+- [reportTypeRecursiveWeight](reporttyperecursiveweight.md): Deprecated. The weight assigned to a risk level based on an exposure to someone exposed to someone else.
+- [reportTypeNoneMap](reporttypenonemap.md): Deprecated. The report type to map an unknown diagnosis to.
 
 # Document: transmissionRiskLevelValues
 
@@ -20318,7 +23231,7 @@ When writing your report, please include the full version number in the title an
 
 ### iOS & iPadOS 27
 
-- [iOS & iPadOS 27.3 Beta 3 Release Notes](ios-ipados-release-notes/ios-ipados-27_3-release-notes.md): Update your apps to use new features, and test your apps against API changes.
+- [iOS & iPadOS 27.3 RC Release Notes](ios-ipados-release-notes/ios-ipados-27_3-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [iOS & iPadOS 27.2 Release Notes](ios-ipados-release-notes/ios-ipados-27_2-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [iOS & iPadOS 27 Release Notes](ios-ipados-release-notes/ios-ipados-27-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 
@@ -33411,7 +36324,7 @@ The iOS & iPadOS 27 SDK provides support to develop apps for iPhone and iPad run
 
 ### iOS & iPadOS 27
 
-- [iOS & iPadOS 27.3 Beta 3 Release Notes](ios-ipados-27_3-release-notes.md): Update your apps to use new features, and test your apps against API changes.
+- [iOS & iPadOS 27.3 RC Release Notes](ios-ipados-27_3-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [iOS & iPadOS 27.2 Release Notes](ios-ipados-27_2-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 
 # Document: iOS & iPadOS 27.2 Release Notes
@@ -33538,16 +36451,16 @@ The iOS & iPadOS 27.2 SDK provides support to develop apps for iPhone and iPad r
 
 ### iOS & iPadOS 27
 
-- [iOS & iPadOS 27.3 Beta 3 Release Notes](ios-ipados-27_3-release-notes.md): Update your apps to use new features, and test your apps against API changes.
+- [iOS & iPadOS 27.3 RC Release Notes](ios-ipados-27_3-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [iOS & iPadOS 27 Release Notes](ios-ipados-27-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 
-# Document: iOS & iPadOS 27.3 Beta 3 Release Notes
+# Document: iOS & iPadOS 27.3 RC Release Notes
 
 Source path: documentation/ios-ipados-release-notes/ios-ipados-27_3-release-notes
 Canonical documentation: https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27_3-release-notes
 Description: Kind: Article
 
-# iOS & iPadOS 27.3 Beta 3 Release Notes
+# iOS & iPadOS 27.3 RC Release Notes
 
 **Kind:** Article
 
@@ -33557,7 +36470,7 @@ Update your apps to use new features, and test your apps against API changes.
 
 ## Overview
 
-The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad running iOS & iPadOS 27.3 beta 3. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](https://developer.apple.com/documentation/Xcode-Release-Notes/xcode-27_3-release-notes).
+The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad running iOS & iPadOS 27.3 RC. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](https://developer.apple.com/documentation/Xcode-Release-Notes/xcode-27_3-release-notes).
 
 <a id="App-Intents"></a>
 
@@ -33575,9 +36488,9 @@ The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad r
 
 - Fixed: If you define `authenticationPolicy` on an `AppEntity` or `AppEntity` property that requires unlock, Siri AI might not request an unlock before it displays these entities. (190573761)
 
-<a id="Apple-Video-Podcasts-in-the-TV-App"></a>
+<a id="Apple-Video-Podcasts-in-the-Apple-TV-app"></a>
 
-### Apple Video Podcasts in the TV App
+### Apple Video Podcasts in the Apple TV app
 
 <a id="New-Features"></a>
 
@@ -33585,15 +36498,15 @@ The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad r
 
 - Apple Video Podcasts are now available in the Apple TV app. Watch full episodes of your favorite video podcasts, and pick up where you left off from Apple Podcasts. (192370477)
 
-<a id="CoreImage"></a>
+<a id="Core-Image"></a>
 
-### CoreImage
+### Core Image
 
 <a id="New-Features"></a>
 
 #### New Features
 
-- CIRAWFilter now relies on resources that aren’t included with the operating system. To download them, use the `downloadresources` and `downloadallresources` methods of CIRAWFilter. (190766743)
+- `CIRAWFilter` now relies on resources that aren’t included with the operating system. To download them, use the `downloadresources` and `downloadallresources` methods of `CIRAWFilter`. (190766743)
 
 <a id="Live-Caller-ID-Lookup"></a>
 
@@ -33638,7 +36551,7 @@ The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad r
 #### Known Issues
 
 - Siri AI on HomeView might not be set up properly when paired with an iPhone or iPad running the iOS or iPadOS 27.3 beta. (192952891)
-- Testing the Siri AI Developer Preview requires iOS, iPadOS, macOS, or visionOS 27.3 or later, on a device that supports Apple Intelligence, in a region where Apple Intelligence and Siri AI are available. On a device that meets these requirements, the Developer Preview is available for your app when you do either of the following:
+- The Siri AI Developer Preview is available for testing on devices that support Apple Intelligence running iOS, iPadOS, macOS, or visionOS 27.3 or later, in regions where Apple Intelligence and Siri AI are available. On a qualifying device, the Developer Preview is available for your app when you do either of the following:
 
   - Build your app with Xcode, sign it with a development profile, and run it on the device.
   - Distribute your app to internal testers in TestFlight.
@@ -65688,8 +68601,6 @@ If you are simply presenting a static list of stickers using the default browser
 - [NSCoding](https://developer.apple.com/documentation/foundation/nscoding)
 - [NSObjectProtocol](https://developer.apple.com/documentation/objectivec/nsobjectprotocol)
 - [NSTouchBarProvider](https://developer.apple.com/documentation/appkit/nstouchbarprovider)
-- [Sendable](https://developer.apple.com/documentation/swift/sendable)
-- [SendableMetatype](https://developer.apple.com/documentation/swift/sendablemetatype)
 - [UIAccessibilityIdentification](https://developer.apple.com/documentation/uikit/uiaccessibilityidentification)
 - [UIActivityItemsConfigurationProviding](https://developer.apple.com/documentation/uikit/uiactivityitemsconfigurationproviding)
 - [UIAppearance](https://developer.apple.com/documentation/uikit/uiappearance)
@@ -112307,19 +115218,19 @@ To get the PPG waveform, use the [normalizedReflectance](srphotoplethysmogramopt
 
 <a id="Interpret-second-generation-PPG-sensors-data"></a>
 
-### Interpret second-generation PPG sensors data
+## Interpret second-generation PPG sensors data
 
 Second-generation optical heart sensors, in Apple Watch 4, 5, SE 3 and SE models, use green or infrared (IR) LED lights paired with light-sensitive photodiodes.
 
 ![LED setup for Apple Watch 4, 5, SE 3, and SE models showing the location of the infrared LED lights.](https://developer.apple.com/images/com.apple.sensorkit/ppg-sensros-2@2x.png)
 
-The active photodiode’s indices show which photodiode or combination of photodiodes the Apple Watch uses. The light-sensitive photodiodes have different arrangements between the Apple Watch models:
+The active photodiode’s indices show which photodiode or combination of photodiodes Apple Watch uses. The light-sensitive photodiodes have different arrangements between the Apple Watch models:
 
 ![The photodiode layouts for the Apple Watch 4, 5, and SE models.](https://developer.apple.com/images/com.apple.sensorkit/ppg-sensros-1b@2x.png)
 
 ![The photodiode layout for the Apple Watch SE 3 Model](https://developer.apple.com/images/com.apple.sensorkit/ppg-sensros-1a@2x.png)
 
-For the second-generation sensors, the mapping of the optical heart sensor (SE, Series 4 and 5) emitter is:
+For the second-generation sensors, the mapping of the optical heart sensor (Apple Watch SE, Apple Watch Series 4, and Apple Watch Series 5) emitter is:
 
 | Emitter index | LED arrangement |
 | --- | --- |
@@ -112332,13 +115243,15 @@ For the second-generation sensors, the mapping of the optical heart sensor (SE, 
 
 <a id="Interpret-third-generation-PPG-sensors"></a>
 
-### Interpret third-generation PPG sensors
+## Interpret third-generation PPG sensors
 
-Third-generation optical heart sensor, in Apple Watch Series 6 and later, plus Apple Watch Ultra and Ultra 2, use an additional red LED with a different arrangement of emitters and photodiodes than the second-generation PPG sensors. The active photodiodes indices show which photodiode or combination of photodiodes the Apple Watch uses.
+Third-generation optical heart sensor, in Apple Watch Series 6 and later, plus Apple Watch Ultra and Apple Watch Ultra 2, use an additional red LED with a different arrangement of emitters and photodiodes than the second-generation PPG sensors. The active photodiode indices show which photodiode or combination of photodiodes Apple Watch uses.
 
-![Two diagrams of Apple Series 6 and later, plus Apple Watch Ultra and Ultra 2, that show the location of the emitters and photodiodes.](https://developer.apple.com/images/com.apple.sensorkit/media-4403033@2x.png)
+![The back of an Apple Watch showing the location of 13 emitters. Emitters 0 through 4 are infrared, emitters 5 through 8 are red, and emitters 9 through 12 are green.](https://developer.apple.com/images/com.apple.sensorkit/sensorkit-photoplethysmogram-figure-third-gen-1@2x.png)
 
-For the third-generation sensors, the mapping of the optical heart sensor (Series 6, 7, 8, 9, Ultra, and Ultra 2) emitter is:
+![The back of an Apple Watch showing the location of photodiodes 0 through 3.](https://developer.apple.com/images/com.apple.sensorkit/sensorkit-photoplethysmogram-figure-third-gen-2@2x.png)
+
+For the third-generation sensors, the mapping of the optical heart sensor (Apple Watch Series 6, Apple Watch Series 7, Apple Watch Series 8, Apple Watch Series 9, Apple Watch Ultra, and Apple Watch Ultra 2) emitter is:
 
 | Emitter index | LED arrangement |
 | --- | --- |
@@ -112355,6 +115268,33 @@ For the third-generation sensors, the mapping of the optical heart sensor (Serie
 | 10 | 10, Green (525 nm) |
 | 11 | 11, Green (525 nm) |
 | 12 | 12, Green (525 nm) |
+
+<a id="Interpret-fourth-generation-PPG-sensors"></a>
+
+## Interpret fourth-generation PPG sensors
+
+Fourth-generation optical heart sensors, in Apple Watch Series 12 and Apple Watch Ultra 4, use 12 emitters and 8 photodiodes. The emitters are infrared, red, and green LEDs. The active photodiode indices show which photodiode or combination of photodiodes Apple Watch uses.
+
+![The back of an Apple Watch showing the location of 12 emitters. Emitters 0 through 3 are infrared, emitters 4 through 7 are red, and emitters 8 through 11 are green.](https://developer.apple.com/images/com.apple.sensorkit/sensorkit-photoplethysmogram-fourth-generation-PPG-sensors@2x.png)
+
+![The back of an Apple Watch showing the location of photodiodes 0 through 7, arranged in a ring.](https://developer.apple.com/images/com.apple.sensorkit/sensorkit-photoplethysmogram-fourth-generation-PPG-sensors-2@2x.png)
+
+For the fourth-generation sensors, the mapping of the optical heart sensor (Apple Watch Series 12 and Apple Watch Ultra 4) emitter is:
+
+| Emitter index | LED arrangement (diagram) |
+| --- | --- |
+| 0 | 0, Infrared (850 nm) |
+| 1 | 1, Infrared (850 nm) |
+| 2 | 2, Infrared (850 nm) |
+| 3 | 3, Infrared (850 nm) |
+| 5 | 4, Red (660 nm) |
+| 6 | 5, Red (660 nm) |
+| 7 | 6, Red (660 nm) |
+| 8 | 7, Red (660 nm) |
+| 9 | 8, Green (525 nm) |
+| 10 | 9, Green (525 nm) |
+| 11 | 10, Green (525 nm) |
+| 12 | 11, Green (525 nm) |
 
 ## Topics
 
@@ -112428,19 +115368,19 @@ To get the PPG waveform, use the [normalizedReflectance](srphotoplethysmogramopt
 
 <a id="Interpret-second-generation-PPG-sensors-data"></a>
 
-### Interpret second-generation PPG sensors data
+## Interpret second-generation PPG sensors data
 
 Second-generation optical heart sensors, in Apple Watch 4, 5, SE 3 and SE models, use green or infrared (IR) LED lights paired with light-sensitive photodiodes.
 
 ![LED setup for Apple Watch 4, 5, SE 3, and SE models showing the location of the infrared LED lights.](https://developer.apple.com/images/com.apple.sensorkit/ppg-sensros-2@2x.png)
 
-The active photodiode’s indices show which photodiode or combination of photodiodes the Apple Watch uses. The light-sensitive photodiodes have different arrangements between the Apple Watch models:
+The active photodiode’s indices show which photodiode or combination of photodiodes Apple Watch uses. The light-sensitive photodiodes have different arrangements between the Apple Watch models:
 
 ![The photodiode layouts for the Apple Watch 4, 5, and SE models.](https://developer.apple.com/images/com.apple.sensorkit/ppg-sensros-1b@2x.png)
 
 ![The photodiode layout for the Apple Watch SE 3 Model](https://developer.apple.com/images/com.apple.sensorkit/ppg-sensros-1a@2x.png)
 
-For the second-generation sensors, the mapping of the optical heart sensor (SE, Series 4 and 5) emitter is:
+For the second-generation sensors, the mapping of the optical heart sensor (Apple Watch SE, Apple Watch Series 4, and Apple Watch Series 5) emitter is:
 
 | Emitter index | LED arrangement |
 | --- | --- |
@@ -112453,13 +115393,15 @@ For the second-generation sensors, the mapping of the optical heart sensor (SE, 
 
 <a id="Interpret-third-generation-PPG-sensors"></a>
 
-### Interpret third-generation PPG sensors
+## Interpret third-generation PPG sensors
 
-Third-generation optical heart sensor, in Apple Watch Series 6 and later, plus Apple Watch Ultra and Ultra 2, use an additional red LED with a different arrangement of emitters and photodiodes than the second-generation PPG sensors. The active photodiodes indices show which photodiode or combination of photodiodes the Apple Watch uses.
+Third-generation optical heart sensor, in Apple Watch Series 6 and later, plus Apple Watch Ultra and Apple Watch Ultra 2, use an additional red LED with a different arrangement of emitters and photodiodes than the second-generation PPG sensors. The active photodiode indices show which photodiode or combination of photodiodes Apple Watch uses.
 
-![Two diagrams of Apple Series 6 and later, plus Apple Watch Ultra and Ultra 2, that show the location of the emitters and photodiodes.](https://developer.apple.com/images/com.apple.sensorkit/media-4403033@2x.png)
+![The back of an Apple Watch showing the location of 13 emitters. Emitters 0 through 4 are infrared, emitters 5 through 8 are red, and emitters 9 through 12 are green.](https://developer.apple.com/images/com.apple.sensorkit/sensorkit-photoplethysmogram-figure-third-gen-1@2x.png)
 
-For the third-generation sensors, the mapping of the optical heart sensor (Series 6, 7, 8, 9, Ultra, and Ultra 2) emitter is:
+![The back of an Apple Watch showing the location of photodiodes 0 through 3.](https://developer.apple.com/images/com.apple.sensorkit/sensorkit-photoplethysmogram-figure-third-gen-2@2x.png)
+
+For the third-generation sensors, the mapping of the optical heart sensor (Apple Watch Series 6, Apple Watch Series 7, Apple Watch Series 8, Apple Watch Series 9, Apple Watch Ultra, and Apple Watch Ultra 2) emitter is:
 
 | Emitter index | LED arrangement |
 | --- | --- |
@@ -112476,6 +115418,33 @@ For the third-generation sensors, the mapping of the optical heart sensor (Serie
 | 10 | 10, Green (525 nm) |
 | 11 | 11, Green (525 nm) |
 | 12 | 12, Green (525 nm) |
+
+<a id="Interpret-fourth-generation-PPG-sensors"></a>
+
+## Interpret fourth-generation PPG sensors
+
+Fourth-generation optical heart sensors, in Apple Watch Series 12 and Apple Watch Ultra 4, use 12 emitters and 8 photodiodes. The emitters are infrared, red, and green LEDs. The active photodiode indices show which photodiode or combination of photodiodes Apple Watch uses.
+
+![The back of an Apple Watch showing the location of 12 emitters. Emitters 0 through 3 are infrared, emitters 4 through 7 are red, and emitters 8 through 11 are green.](https://developer.apple.com/images/com.apple.sensorkit/sensorkit-photoplethysmogram-fourth-generation-PPG-sensors@2x.png)
+
+![The back of an Apple Watch showing the location of photodiodes 0 through 7, arranged in a ring.](https://developer.apple.com/images/com.apple.sensorkit/sensorkit-photoplethysmogram-fourth-generation-PPG-sensors-2@2x.png)
+
+For the fourth-generation sensors, the mapping of the optical heart sensor (Apple Watch Series 12 and Apple Watch Ultra 4) emitter is:
+
+| Emitter index | LED arrangement (diagram) |
+| --- | --- |
+| 0 | 0, Infrared (850 nm) |
+| 1 | 1, Infrared (850 nm) |
+| 2 | 2, Infrared (850 nm) |
+| 3 | 3, Infrared (850 nm) |
+| 5 | 4, Red (660 nm) |
+| 6 | 5, Red (660 nm) |
+| 7 | 6, Red (660 nm) |
+| 8 | 7, Red (660 nm) |
+| 9 | 8, Green (525 nm) |
+| 10 | 9, Green (525 nm) |
+| 11 | 10, Green (525 nm) |
+| 12 | 11, Green (525 nm) |
 
 ## Topics
 
@@ -129810,6 +132779,10 @@ struct GeolocationPush
 
 ## Topics
 
+### Creating a geolocation push instance
+
+- [init(latitude:longitude:description:)](geolocationpush/init%28latitude_longitude_description_%29.md): Creates a geolocation push content instance with the given latitude and longitude.
+
 ### Accessing geolocation properties
 
 - [latitude](geolocationpush/latitude.md): The latitude of the location.
@@ -129818,10 +132791,6 @@ struct GeolocationPush
 ### Supporting RCS encryption
 
 - [isEndToEndEncrypted](geolocationpush/isendtoendencrypted.md): A Boolean value indicating whether this message is end-to-end encrypted.
-
-### Initializers
-
-- [init(latitude:longitude:description:)](geolocationpush/init%28latitude_longitude_description_%29.md): Creates a geolocation push content instance with the given latitude and longitude.
 
 ### Instance Properties
 
@@ -144574,7 +147543,7 @@ struct ViabilityNotification
 
 ## Topics
 
-### Instance Properties
+### Accessing notification properties
 
 - [cellularServiceID](viabilitynotification/cellularserviceid.md): The cellular service identifier associated with this notification.
 - [isViable](viabilitynotification/isviable.md): A Boolean value that indicates whether the device can peform RCS operations at this time.
@@ -144614,6 +147583,12 @@ The cellular service identifier associated with this notification.
 let cellularServiceID: CellularServiceID
 ```
 
+## See Also
+
+### Accessing notification properties
+
+- [isViable](isviable.md): A Boolean value that indicates whether the device can peform RCS operations at this time.
+
 # Document: isViable
 
 Source path: documentation/telephonymessagingkit/rcsservice/viabilitynotification/isviable
@@ -144633,6 +147608,12 @@ A Boolean value that indicates whether the device can peform RCS operations at t
 ```swift
 let isViable: Bool
 ```
+
+## See Also
+
+### Accessing notification properties
+
+- [cellularServiceID](cellularserviceid.md): The cellular service identifier associated with this notification.
 
 # Document: viabilityNotifications
 
@@ -155054,13 +158035,13 @@ static func addingConnections(from pairedDevices: WAPublisherListener.Devices) -
 
 ## Return Value
 
-A new `WAPublisherListener.Action` that configures the listener to accept network connections from specified paired devices.
+A new [WAPublisherListener.Action](../action.md) that configures the listener to accept network connections from specified paired devices.
 
 <a id="Discussion"></a>
 
 ## Discussion
 
-Set up your app’s first connection to a device using Wi-Fi Aware service discovery. Apps can do so by defining a single “control” service used for initial discovery and connection, and creating a `NetworkListener` for that service via [connecting(to:from:datapath:)](connecting%28to_from_datapath_%29.md). Subsequent connections may then use a `.addingConnections` `NetworkListener` to quickly connect without going through the service discovery process again.
+Set up your app’s first connection to a device using Wi-Fi Aware service discovery. Apps can do so by defining a single “control” service used for initial discovery and connection, and creating a [NetworkListener](https://developer.apple.com/documentation/network/networklistener) for that service via [connecting(to:from:datapath:)](connecting%28to_from_datapath_%29.md). Subsequent connections may then use a `.addingConnections` [NetworkListener](https://developer.apple.com/documentation/network/networklistener) to quickly connect without going through the service discovery process again.
 
 The framework limits the listener to accepting connections from the paired devices specified.
 

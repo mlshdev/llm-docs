@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/appintentstesting/anyappenum
 
 # AnyAppEnum
@@ -63,10 +63,14 @@ let priorityLevel = try highPriority.as(String.self)
 
 - [Copyable](https://developer.apple.com/documentation/swift/copyable)
 - [CustomStringConvertible](https://developer.apple.com/documentation/swift/customstringconvertible)
+- [Decodable](https://developer.apple.com/documentation/swift/decodable)
+- [Encodable](https://developer.apple.com/documentation/swift/encodable)
 - [Equatable](https://developer.apple.com/documentation/swift/equatable)
 - [Escapable](https://developer.apple.com/documentation/swift/escapable)
 - [IntentValueConvertible](https://developer.apple.com/documentation/appintents/intentvalueconvertible)
+- [IntentValueExpectation](intentvalueexpectation.md)
 - [IntentValueExpressing](https://developer.apple.com/documentation/appintents/intentvalueexpressing)
+- [ResolvableIntentValueExpectation](resolvableintentvalueexpectation.md)
 - [Sendable](https://developer.apple.com/documentation/swift/sendable)
 - [SendableMetatype](https://developer.apple.com/documentation/swift/sendablemetatype)
 

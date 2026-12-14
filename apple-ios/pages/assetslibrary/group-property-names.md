@@ -1,19 +1,19 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary/group-property-names
 
-# Group Property Names (Swift)
+# Group property names (Swift)
 
 **Framework:** Assets Library  
 **Kind:** API Collection
 
-Constants for the names of group properties, used by `ALAssetsGroup/value(forProperty:)`.
+Constants for the names of group properties, used by [valueForProperty:](alassetsgroup/valueforproperty_.md).
 
-# Group Property Names (Objective-C)
+# Group property names (Objective-C)
 
 **Framework:** Assets Library  
 **Kind:** API Collection
 
-Constants for the names of group properties, used by `ALAssetsGroup/value(forProperty:)`.
+Constants for the names of group properties, used by [valueForProperty:](alassetsgroup/valueforproperty_.md).
 
 ## Topics
 

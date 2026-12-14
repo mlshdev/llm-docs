@@ -1,19 +1,9 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary/assetslibrary-constants
 
-# AssetsLibrary Constants (Swift)
+# AssetsLibrary constants
 
-**Framework:** Assets Library  
-**Kind:** API Collection
-
-## See Also
-
-### Reference
-
-- [AssetsLibrary Enumerations](assetslibrary-enumerations.md)
-- [AssetsLibrary Data Types](assetslibrary-data-types.md)
-
-# AssetsLibrary Constants (Objective-C)
+**Interface language:** Objective-C
 
 **Framework:** Assets Library  
 **Kind:** API Collection
@@ -43,11 +33,11 @@
 - [ALAssetsGroupPropertyURL](alassetsgrouppropertyurl.md): Deprecated. Key to retrieve a URL that uniquely identifies the group.
 - [ALAssetsLibraryChangedNotification](alassetslibrarychangednotification.md): Deprecated. Sent when the contents of the assets library have changed from under the app that is using the data.
 - [ALAssetsLibraryErrorDomain](alassetslibraryerrordomain.md): Deprecated. Constant used by [NSError](https://developer.apple.com/documentation/foundation/nserror) to distinguish errors belonging to the AssetsLibrary domain.
-- [ALErrorInvalidProperty](alerrorinvalidproperty.md): Deprecated. Value returned by `ALAsset/value(forProperty:)` if the property you tried to access is invalid.
+- [ALErrorInvalidProperty](alerrorinvalidproperty.md): Deprecated. Value returned by [valueForProperty:](alasset/valueforproperty_.md) if the property you tried to access is invalid.
 
 ## See Also
 
 ### Reference
 
-- [AssetsLibrary Enumerations](assetslibrary-enumerations.md)
-- [AssetsLibrary Data Types](assetslibrary-data-types.md)
+- [AssetsLibrary enumerations](assetslibrary-enumerations.md)
+- [AssetsLibrary data types](assetslibrary-data-types.md)

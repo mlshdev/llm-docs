@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessoryfeature/featureid
 
 # featureID
@@ -14,6 +14,10 @@ A string for the feature type.
 ```swift
 static var featureID: String { get }
 ```
+
+## Mentioned In
+
+- [Sending data to an accessory in the background](../sending-data-to-an-accessory-in-the-background.md)
 
 <a id="discussion"></a>
 

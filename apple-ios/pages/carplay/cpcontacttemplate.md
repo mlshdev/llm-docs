@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cpcontacttemplate
 
 # CPContactTemplate (Swift)
@@ -14,6 +14,10 @@ A template that displays information about a person or a business.
 ```swift
 @MainActor class CPContactTemplate
 ```
+
+## Mentioned In
+
+- [Configuring your app’s navigation bar content](configuring-your-apps-navigation-bar-content.md)
 
 <a id="overview"></a>
 
@@ -57,8 +61,6 @@ To display a contact template, call your interface controller’s [pushTemplate(
 - [NSCoding](https://developer.apple.com/documentation/foundation/nscoding)
 - [NSObjectProtocol](https://developer.apple.com/documentation/objectivec/nsobjectprotocol)
 - [NSSecureCoding](https://developer.apple.com/documentation/foundation/nssecurecoding)
-- [Sendable](https://developer.apple.com/documentation/swift/sendable)
-- [SendableMetatype](https://developer.apple.com/documentation/swift/sendablemetatype)
 
 ## See Also
 
@@ -90,6 +92,10 @@ A template that displays information about a person or a business.
 ```objectivec
 @interface CPContactTemplate : CPTemplate
 ```
+
+## Mentioned In
+
+- [Configuring your app’s navigation bar content](configuring-your-apps-navigation-bar-content.md)
 
 <a id="overview"></a>
 

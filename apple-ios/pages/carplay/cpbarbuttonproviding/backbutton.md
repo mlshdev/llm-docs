@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cpbarbuttonproviding/backbutton
 
 # backButton (Swift)
@@ -14,6 +14,10 @@ A button you use to implement custom transitions.
 ```swift
 var backButton: CPBarButton? { get set }
 ```
+
+## Mentioned In
+
+- [Configuring your app’s navigation bar content](../configuring-your-apps-navigation-bar-content.md)
 
 <a id="discussion"></a>
 
@@ -45,6 +49,10 @@ A button you use to implement custom transitions.
 ```objectivec
 @property (nonatomic, strong, nullable) CPBarButton * backButton;
 ```
+
+## Mentioned In
+
+- [Configuring your app’s navigation bar content](../configuring-your-apps-navigation-bar-content.md)
 
 <a id="discussion"></a>
 

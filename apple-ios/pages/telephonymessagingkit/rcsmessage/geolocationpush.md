@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/telephonymessagingkit/rcsmessage/geolocationpush
 
 # RCSMessage.GeolocationPush
@@ -17,6 +17,10 @@ struct GeolocationPush
 
 ## Topics
 
+### Creating a geolocation push instance
+
+- [init(latitude:longitude:description:)](geolocationpush/init%28latitude_longitude_description_%29.md): Creates a geolocation push content instance with the given latitude and longitude.
+
 ### Accessing geolocation properties
 
 - [latitude](geolocationpush/latitude.md): The latitude of the location.
@@ -25,10 +29,6 @@ struct GeolocationPush
 ### Supporting RCS encryption
 
 - [isEndToEndEncrypted](geolocationpush/isendtoendencrypted.md): A Boolean value indicating whether this message is end-to-end encrypted.
-
-### Initializers
-
-- [init(latitude:longitude:description:)](geolocationpush/init%28latitude_longitude_description_%29.md): Creates a geolocation push content instance with the given latitude and longitude.
 
 ### Instance Properties
 

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cppointofinteresttemplate
 
 # CPPointOfInterestTemplate (Swift)
@@ -14,6 +14,10 @@ A template that displays a map with selectable points of interest.
 ```swift
 @MainActor class CPPointOfInterestTemplate
 ```
+
+## Mentioned In
+
+- [Configuring your app’s navigation bar content](configuring-your-apps-navigation-bar-content.md)
 
 <a id="overview"></a>
 
@@ -97,6 +101,10 @@ A template that displays a map with selectable points of interest.
 ```objectivec
 @interface CPPointOfInterestTemplate : CPTemplate
 ```
+
+## Mentioned In
+
+- [Configuring your app’s navigation bar content](configuring-your-apps-navigation-bar-content.md)
 
 <a id="overview"></a>
 

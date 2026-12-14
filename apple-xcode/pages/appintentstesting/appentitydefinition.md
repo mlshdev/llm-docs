@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/appintentstesting/appentitydefinition
 
 # AppEntityDefinition
@@ -72,11 +72,11 @@ let entity = landmarkEntity.makeReference(
 
 ### Instance Properties
 
-- [expect](appentitydefinition/expect.md): Beta. A callable that creates an entity expectation from value expectations for the entity’s properties.
+- [expect](appentitydefinition/expect.md): A callable that creates an entity expectation from value expectations for the entity’s properties.
 
 ### Instance Methods
 
-- [expectIdentifier(\_:)](appentitydefinition/expectidentifier%28__%29.md): Beta. Creates an expectation that an app entity is the instance with the specified identifier.
+- [expectIdentifier(\_:)](appentitydefinition/expectidentifier%28__%29.md): Creates an expectation that an app entity is the instance with the specified identifier.
 - [resolved(from:)](appentitydefinition/resolved%28from_%29-2fld0.md): Resolves an entity from an exported intent file through the entity type’s transferable conformance.
 - [resolved(from:)](appentitydefinition/resolved%28from_%29-4yp5n.md): Resolves an entity from a system intent value type through the entity type’s transferable conformance.
 - [resolved(from:)](appentitydefinition/resolved%28from_%29-7c04a.md): Resolves an entity from a transferable intent value type through the entity type’s transferable conformance.

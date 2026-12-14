@@ -1,9 +1,9 @@
-# Apple Xcode and developer tools snapshot-6bb1532b03d3: full documentation
+# Apple Xcode and developer tools snapshot-4800061331f8: full documentation
 
 Source: https://developer.apple.com/documentation/xcode
-Catalog snapshot: 6bb1532b03d3926068d90735187eda38862dcecfa0cfd2ccaae82490796174b1
-Content digest: ee20a4b01464caa985a09dd39085ff55a15f80d183a423cb1eff4c3be184c721
-Captured at: 2026-11-22T23:58:10.597Z
+Catalog snapshot: 4800061331f89f70c4745fad460691846630dd337a9c0767209d0c75422d17c5
+Content digest: 013214b5e455b341e6c735ce7867c983e6d8af85923a7e56b8e0a66c7207fcec
+Captured at: 2026-12-14T08:26:20.450Z
 Volume 1
 
 # Document: Analytics Reports
@@ -2415,6 +2415,11 @@ The Analytics Reports framework delivers new portions of report content as insta
 | Purchase Type | The type of purchase made by the user on the App Store. | `string` | ✔ | ✔ |
 | Content Name | The name of the content being purchased. For paid apps, the field will populate the name of app as set in App Store. For in-app purchases, the field will populate the name of the SKU as set in App Store Connect. | `string` | ✔ | ✔ |
 | Content Apple Identifier | Your content’s Apple ID. | `integer` | ✔ | ✔ |
+| Item Name | The name of the item the customer is purchasing, as provided by you through the Advanced Commerce API. When customers are purchasing more than one item as part of the purchase, this field is a pipe-separated (”\|”) array of product names. Same as `items.displayName`. The Item Name is URL-encoded so it is returned exactly as you provided it; use standard percent-decoding to read it. For example, `%20` represents a space. | `string` | ✔ | ✔ |
+| Item Identifier | The unique identifier of the item the customer is purchasing, as provided by you through the Advanced Commerce API. When customers are purchasing more than one item as part of the purchase, this field is a pipe-separated (”\|”)  array of product identifiers. Same as `items.SKU`. The Item Identifier is URL-encoded so it is returned exactly as you provided it; use standard percent-decoding to read it. For example, `%20` represents a space. | `string` | ✔ | ✔ |
+| Display Name | The name of the mini app SKU that the item being purchased is associated with, as provided by you through the Advanced Commerce API. Same as `descriptors.displayName`. The Display Name is URL-encoded so it is returned exactly as you provided it; use standard percent-decoding to read it. For example, `%20` represents a space. | `string` | ✔ | ✔ |
+| Partner Name | The name of the mini app partner or creator associated with the purchase, as provided by you through the Advanced Commerce API. Same as `partners.name`. The Partner Name is URL-encoded so it is returned exactly as you provided it; use standard percent-decoding to read it. For example, `%20` represents a space. | `string` | ✔ |  |
+| Partner Identifier | The unique identifier of the mini app partner associated with the purchase, as provided by you through the Advanced Commerce API. Same as `partners.id`. This Partner Identifier is URL-encoded so it is returned exactly as you provided it; use standard percent-decoding to read it. For example, `%20` represents a space. | `string` | ✔ |  |
 | Payment Method | The payment type used to charge the customer. | `string` | ✔ | ✔ |
 | Device | The device on which the purchase occurred. | `string` | ✔ | ✔ |
 | Platform Version | The OS version of the device on which the purchase occurred. | `string` | ✔ | ✔ |
@@ -10775,7 +10780,7 @@ The Analytics Reports framework delivers new portions of report content as insta
 | Event Grouping | Commitment-Based Payments | The number of commitment-based subscriptions that made their monthly payment. |
 | Event Grouping | Entered Billing Issue | The total number of subscriptions that entered a grace period or billing retry due to a billing issue. |
 | Event Grouping | Recoveries from Billing Issue | The number of subscriptions that Apple was able to recover following a billing issue. |
-| Event Grouping | Involuntary Churn | The number of subscriptions that were canceled at the end of the 60-day billing retry period. |
+| Event Grouping | Involuntary Churn | The number of subscriptions that were canceled at the end of the 60-day billing retry period. For commitment-based subscriptions, if the App Store is unable to recover the payment within 90 days, the commitment ends and you revoke service permanently for that transaction. |
 | Event Grouping | Voluntary Churn | The number of subscriptions that were canceled by the user. |
 | Event Grouping | Exits | The total number of subscriptions or offers that ended where another subscription or offer was started. |
 | Event Grouping | Extensions | The total number of subscriptions that were provided with a renewal extension. |
@@ -10810,6 +10815,9 @@ The Analytics Reports framework delivers new portions of report content as insta
 | Event Sub Type | Entered Billing Retry from Free Trial | The number of free trials that entered billing retry due to a billing issue at the time of renewal. |
 | Event Sub Type | Entered Billing Retry from Paid Offer | The number of paid offers that entered billing retry due to a billing issue at the time of renewal or conversion. |
 | Event Sub Type | Entered Billing Retry from Grace Period | The number of subscriptions that didn’t recover from a billing issue during the grace period and moved to billing retry. Apple will continue trying to recover these subscriptions during the billing retry period. |
+| Event Sub Type | Suspended from Full Price | The number of full price commitment-based subscriptions that failed to renew due to a billing issue. |
+| Event Sub Type | Suspended from Contingent Price | The number of contingent price commitment-based subscriptions that failed to renew due to a billing issue. |
+| Event Sub Type | Suspended from Preserved Price | The number of preserved price commitment-based subscriptions that failed to renew due to a billing issue. |
 | Event Sub Type | Full Price Recoveries from Grace Period | The number of subscriptions that were recovered to full price from a grace period. |
 | Event Sub Type | Contingent Price Recoveries from Grace Period | The number of subscriptions that were recovered to a contingent price from a grace period. |
 | Event Sub Type | Preserved Price Recoveries from Grace Period | The number of subscriptions that were recovered to a preserved price from a grace period. |
@@ -10820,11 +10828,14 @@ The Analytics Reports framework delivers new portions of report content as insta
 | Event Sub Type | Preserved Price Recoveries from Billing Retry | The number of preserved price subscriptions recovered from billing retry. |
 | Event Sub Type | Paid Offer Recoveries from Billing Retry | The number of paid offers that were started or renewed from billing retry. |
 | Event Sub Type | Free Trial Recoveries from Billing Retry | The number of free trials that were started from a billing retry. |
+| Event Sub Type | Full Price Recoveries from Suspended | The number of subscriptions that were recovered to full price from a suspended state. |
+| Event Sub Type | Contingent Price Recoveries from Suspended | The number of subscriptions that were recovered to a contingent price from a suspended state. |
+| Event Sub Type | Preserved Price Recoveries from Suspended | The number of subscriptions that were recovered to a preserved price from a suspended state. |
 | Event Sub Type | Involuntary Churn from Free Trials | The number of free trials that were canceled at the end of the 60-day billing retry period. |
 | Event Sub Type | Involuntary Churn from Paid Offers | The number of paid offers that were canceled at the end of the 60-day billing retry period. |
-| Event Sub Type | Involuntary Churn from Full Price | The number of full price subscriptions that were canceled at the end of the 60-day billing retry period. |
-| Event Sub Type | Involuntary Churn from Contingent Price | The number of contingent price subscriptions that were canceled at the end of the 60-day billing retry period. |
-| Event Sub Type | Involuntary Churn from Preserved Price | The number of preserved price subscriptions that were canceled at the end of the 60-day billing retry period. |
+| Event Sub Type | Involuntary Churn from Full Price | The number of full price subscriptions that were canceled at the end of the 60-day billing retry period. For commitment-based subscriptions, if the App Store is unable to recover the payment within 90 days, the commitment ends and you revoke service permanently for that transaction. |
+| Event Sub Type | Involuntary Churn from Contingent Price | The number of contingent price subscriptions that were canceled at the end of the 60-day billing retry period. For commitment-based subscriptions, if the App Store is unable to recover the payment within 90 days, the commitment ends and you revoke service permanently for that transaction. |
+| Event Sub Type | Involuntary Churn from Preserved Price | The number of preserved price subscriptions that were canceled at the end of the 60-day billing retry period. For commitment-based subscriptions, if the App Store is unable to recover the payment within 90 days, the commitment ends and you revoke service permanently for that transaction. |
 | Event Sub Type | Voluntary Churn from Free Trials | The number of free trials that were canceled by the user. |
 | Event Sub Type | Voluntary Churn from Paid Offers | The number of paid offers that were canceled by the user. |
 | Event Sub Type | Voluntary Churn from Full Price | The number of full price subscriptions that were canceled by the user. |
@@ -11994,21 +12005,25 @@ The [App Intents](https://developer.apple.com/documentation/appintents) framewor
 
 ### Protocols
 
-- [AppEntityExpectationProviding](appintentstesting/appentityexpectationproviding.md): Beta. A value expectation that checks an app entity’s type and, optionally, its identifier or property values.
-- [AppIntentExpectationProviding](appintentstesting/appintentexpectationproviding.md): Beta. A type that describes the app intent you expect, including its type and, optionally, its parameter values and result.
-- [IntentValueExpectation](appintentstesting/intentvalueexpectation.md): Beta. A type that describes the value you expect for an intent parameter, an app entity property, or an intent result.
-- [ResolvableAppEntityExpectation](appintentstesting/resolvableappentityexpectation.md): Beta. An entity expectation that checks an app entity as the caller passed it, before any query runs.
-- [ResolvableIntentValueExpectation](appintentstesting/resolvableintentvalueexpectation.md): Beta. A value expectation that checks a value as the caller passed it, before any query runs.
+- [AppEntityExpectationProviding](appintentstesting/appentityexpectationproviding.md): A value expectation that checks an app entity’s type and, optionally, its identifier or property values.
+- [AppIntentExpectationProviding](appintentstesting/appintentexpectationproviding.md): A type that describes the app intent you expect, including its type and, optionally, its parameter values and result.
+- [IntentValueExpectation](appintentstesting/intentvalueexpectation.md): A type that describes the value you expect for an intent parameter, an app entity property, or an intent result.
+- [ResolvableAppEntityExpectation](appintentstesting/resolvableappentityexpectation.md): An entity expectation that checks an app entity as the caller passed it, before any query runs.
+- [ResolvableIntentValueExpectation](appintentstesting/resolvableintentvalueexpectation.md): A value expectation that checks a value as the caller passed it, before any query runs.
+- [TransientAppEntityExpectationProviding](appintentstesting/transientappentityexpectationproviding.md): A value expectation that checks a transient app entity’s type and, optionally, its property values.
 
 ### Structures
 
-- [AppEntityExpectation](appintentstesting/appentityexpectation.md): Beta. An expectation that checks an app entity’s type, its property values, and, optionally, its instance identifier.
-- [AppEntityIdentifierExpectation](appintentstesting/appentityidentifierexpectation.md): Beta. An expectation that checks whether an app entity is a specific instance by comparing its type and identifier.
-- [AppIntentExpectation](appintentstesting/appintentexpectation.md): Beta. An expectation that checks an app intent’s parameters and, optionally, the result the intent returns.
-- [IntentValueExpectationCallable](appintentstesting/intentvalueexpectationcallable.md): Beta. A value that you call with labeled value expectations to create an expectation on the corresponding parameters or properties.
-- [PredicateExpectation](appintentstesting/predicateexpectation.md): Beta. A value expectation that checks a value of any convertible type against a predicate.
-- [PrimitiveExpectation](appintentstesting/primitiveexpectation.md): Beta. A value expectation that checks whether a value is present or whether its string content matches.
-- [SkillDefinition](appintentstesting/skilldefinition.md): Beta. A definition that identifies one of an app’s skills by the app’s bundle identifier and the skill’s name.
+- [AppEntityExpectation](appintentstesting/appentityexpectation.md): An expectation that checks an app entity’s type, its property values, and, optionally, its instance identifier.
+- [AppEntityIdentifierExpectation](appintentstesting/appentityidentifierexpectation.md): An expectation that checks whether an app entity is a specific instance by comparing its type and identifier.
+- [AppIntentExpectation](appintentstesting/appintentexpectation.md): An expectation that checks an app intent’s parameters and, optionally, the result the intent returns.
+- [IntentValueExpectationCallable](appintentstesting/intentvalueexpectationcallable.md): A value that you call with labeled value expectations to create an expectation on the corresponding parameters or properties.
+- [PredicateExpectation](appintentstesting/predicateexpectation.md): A value expectation that checks a value of any convertible type against a predicate.
+- [PrimitiveExpectation](appintentstesting/primitiveexpectation.md): A value expectation that checks whether a value is present or whether its string content matches.
+- [ResolvableTransientAppEntityExpectation](appintentstesting/resolvabletransientappentityexpectation.md): An expectation that checks a transient app entity’s type and property values as the caller passed them.
+- [SkillDefinition](appintentstesting/skilldefinition.md): A definition that identifies one of an app’s skills by the app’s bundle identifier and the skill’s name.
+- [TransientAppEntityExpectation](appintentstesting/transientappentityexpectation.md): An expectation that checks a transient app entity’s type and property values, including properties that hold an entity checked by an [AppEntityExpectation](appintentstesting/appentityexpectation.md).
+- [TransientAppEntityExpectationCallable](appintentstesting/transientappentityexpectationcallable.md): A value that you call with labeled property expectations to create a transient app entity expectation.
 
 # Document: AnyAppEntity
 
@@ -12417,10 +12432,14 @@ let priorityLevel = try highPriority.as(String.self)
 
 - [Copyable](https://developer.apple.com/documentation/swift/copyable)
 - [CustomStringConvertible](https://developer.apple.com/documentation/swift/customstringconvertible)
+- [Decodable](https://developer.apple.com/documentation/swift/decodable)
+- [Encodable](https://developer.apple.com/documentation/swift/encodable)
 - [Equatable](https://developer.apple.com/documentation/swift/equatable)
 - [Escapable](https://developer.apple.com/documentation/swift/escapable)
 - [IntentValueConvertible](https://developer.apple.com/documentation/appintents/intentvalueconvertible)
+- [IntentValueExpectation](intentvalueexpectation.md)
 - [IntentValueExpressing](https://developer.apple.com/documentation/appintents/intentvalueexpressing)
+- [ResolvableIntentValueExpectation](resolvableintentvalueexpectation.md)
 - [Sendable](https://developer.apple.com/documentation/swift/sendable)
 - [SendableMetatype](https://developer.apple.com/documentation/swift/sendablemetatype)
 
@@ -13402,11 +13421,11 @@ let entity = landmarkEntity.makeReference(
 
 ### Instance Properties
 
-- [expect](appentitydefinition/expect.md): Beta. A callable that creates an entity expectation from value expectations for the entity’s properties.
+- [expect](appentitydefinition/expect.md): A callable that creates an entity expectation from value expectations for the entity’s properties.
 
 ### Instance Methods
 
-- [expectIdentifier(\_:)](appentitydefinition/expectidentifier%28__%29.md): Beta. Creates an expectation that an app entity is the instance with the specified identifier.
+- [expectIdentifier(\_:)](appentitydefinition/expectidentifier%28__%29.md): Creates an expectation that an app entity is the instance with the specified identifier.
 - [resolved(from:)](appentitydefinition/resolved%28from_%29-2fld0.md): Resolves an entity from an exported intent file through the entity type’s transferable conformance.
 - [resolved(from:)](appentitydefinition/resolved%28from_%29-4yp5n.md): Resolves an entity from a system intent value type through the entity type’s transferable conformance.
 - [resolved(from:)](appentitydefinition/resolved%28from_%29-7c04a.md): Resolves an entity from a transferable intent value type through the entity type’s transferable conformance.
@@ -13737,13 +13756,13 @@ An entity query, configured for string-based searching.
 
 Source path: documentation/appintentstesting/appentitydefinition/expect
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/appentitydefinition/expect
-Description: Framework: App Intents Testing Kind: Instance Property Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Instance Property Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # expect
 
 **Framework:** App Intents Testing  
 **Kind:** Instance Property  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 A callable that creates an entity expectation from value expectations for the entity’s properties.
 
@@ -13770,13 +13789,13 @@ let expectation = eventEntityDefinition.expect(
 
 Source path: documentation/appintentstesting/appentitydefinition/expectidentifier(_:)
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/appentitydefinition/expectidentifier(_:)
-Description: Framework: App Intents Testing Kind: Instance Method Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Instance Method Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # expectIdentifier(\_:)
 
 **Framework:** App Intents Testing  
 **Kind:** Instance Method  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 Creates an expectation that an app entity is the instance with the specified identifier.
 
@@ -14192,13 +14211,13 @@ An array of view annotations, with selection state and entity data.
 
 Source path: documentation/appintentstesting/appentityexpectation
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/appentityexpectation
-Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # AppEntityExpectation
 
 **Framework:** App Intents Testing  
 **Kind:** Structure  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 An expectation that checks an app entity’s type, its property values, and, optionally, its instance identifier.
 
@@ -14240,13 +14259,13 @@ Pass an entity expectation to an intent’s result expectation, or wherever a pr
 
 Source path: documentation/appintentstesting/appentityexpectationproviding
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/appentityexpectationproviding
-Description: Framework: App Intents Testing Kind: Protocol Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Protocol Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # AppEntityExpectationProviding
 
 **Framework:** App Intents Testing  
 **Kind:** Protocol  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 A value expectation that checks an app entity’s type and, optionally, its identifier or property values.
 
@@ -14286,13 +14305,13 @@ You get entity expectations from entity definitions. Don’t declare new conform
 
 Source path: documentation/appintentstesting/appentityidentifierexpectation
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/appentityidentifierexpectation
-Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # AppEntityIdentifierExpectation
 
 **Framework:** App Intents Testing  
 **Kind:** Structure  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 An expectation that checks whether an app entity is a specific instance by comparing its type and identifier.
 
@@ -14324,7 +14343,7 @@ To also check the instance’s properties, call `expect` on it, which returns an
 
 ### Instance Properties
 
-- [expect](appentityidentifierexpectation/expect.md): Beta. A callable that creates an entity expectation for the current instance from value expectations for its properties.
+- [expect](appentityidentifierexpectation/expect.md): A callable that creates an entity expectation for the current instance from value expectations for its properties.
 
 ## Relationships
 
@@ -14341,13 +14360,13 @@ To also check the instance’s properties, call `expect` on it, which returns an
 
 Source path: documentation/appintentstesting/appentityidentifierexpectation/expect
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/appentityidentifierexpectation/expect
-Description: Framework: App Intents Testing Kind: Instance Property Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Instance Property Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # expect
 
 **Framework:** App Intents Testing  
 **Kind:** Instance Property  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 A callable that creates an entity expectation for the current instance from value expectations for its properties.
 
@@ -14431,6 +14450,8 @@ let redCase = colorEnum.makeCase("red") // Matches `Color.red`.
 - [Encodable](https://developer.apple.com/documentation/swift/encodable)
 - [Equatable](https://developer.apple.com/documentation/swift/equatable)
 - [Escapable](https://developer.apple.com/documentation/swift/escapable)
+- [IntentValueExpectation](intentvalueexpectation.md)
+- [ResolvableIntentValueExpectation](resolvableintentvalueexpectation.md)
 - [Sendable](https://developer.apple.com/documentation/swift/sendable)
 - [SendableMetatype](https://developer.apple.com/documentation/swift/sendablemetatype)
 
@@ -14597,11 +14618,11 @@ let intent = orderIntent.makeIntent(
 
 ### Instance Properties
 
-- [expect](appintentdefinition/expect.md): Beta. A callable that creates an intent expectation from value expectations for the intent’s parameters.
+- [expect](appintentdefinition/expect.md): A callable that creates an intent expectation from value expectations for the intent’s parameters.
 
 ### Instance Methods
 
-- [result(\_:)](appintentdefinition/result%28__%29.md): Beta. Creates an intent expectation that checks the result the intent returns, but none of its parameters.
+- [result(\_:)](appintentdefinition/result%28__%29.md): Creates an intent expectation that checks the result the intent returns, but none of its parameters.
 
 ## Relationships
 
@@ -14652,13 +14673,13 @@ let bundleIdentifier: String
 
 Source path: documentation/appintentstesting/appintentdefinition/expect
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/appintentdefinition/expect
-Description: Framework: App Intents Testing Kind: Instance Property Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Instance Property Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # expect
 
 **Framework:** App Intents Testing  
 **Kind:** Instance Property  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 A callable that creates an intent expectation from value expectations for the intent’s parameters.
 
@@ -14755,13 +14776,13 @@ let intent = exampleIntentDefinition.makeIntent(
 
 Source path: documentation/appintentstesting/appintentdefinition/result(_:)
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/appintentdefinition/result(_:)
-Description: Framework: App Intents Testing Kind: Instance Method Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Instance Method Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # result(\_:)
 
 **Framework:** App Intents Testing  
 **Kind:** Instance Method  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 Creates an intent expectation that checks the result the intent returns, but none of its parameters.
 
@@ -14803,13 +14824,13 @@ let isSatisfied = try await expectation.isSatisfied(
 
 Source path: documentation/appintentstesting/appintentexpectation
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/appintentexpectation
-Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # AppIntentExpectation
 
 **Framework:** App Intents Testing  
 **Kind:** Structure  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 An expectation that checks an app intent’s parameters and, optionally, the result the intent returns.
 
@@ -14843,7 +14864,7 @@ let isSatisfied = try await expectation.isSatisfied(
 
 ### Instance Methods
 
-- [result(\_:)](appintentexpectation/result%28__%29.md): Beta. Returns an intent expectation that also requires the intent’s result to satisfy the value expectation you specify.
+- [result(\_:)](appintentexpectation/result%28__%29.md): Returns an intent expectation that also requires the intent’s result to satisfy the value expectation you specify.
 
 ## Relationships
 
@@ -14857,13 +14878,13 @@ let isSatisfied = try await expectation.isSatisfied(
 
 Source path: documentation/appintentstesting/appintentexpectation/result(_:)
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/appintentexpectation/result(_:)
-Description: Framework: App Intents Testing Kind: Instance Method Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Instance Method Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # result(\_:)
 
 **Framework:** App Intents Testing  
 **Kind:** Instance Method  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 Returns an intent expectation that also requires the intent’s result to satisfy the value expectation you specify.
 
@@ -14899,13 +14920,13 @@ let expectation = createEventIntentDefinition
 
 Source path: documentation/appintentstesting/appintentexpectationproviding
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/appintentexpectationproviding
-Description: Framework: App Intents Testing Kind: Protocol Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Protocol Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # AppIntentExpectationProviding
 
 **Framework:** App Intents Testing  
 **Kind:** Protocol  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 A type that describes the app intent you expect, including its type and, optionally, its parameter values and result.
 
@@ -14936,7 +14957,7 @@ let isSatisfied = try await expectation.isSatisfied(by: intent)
 
 ### Instance Methods
 
-- [isSatisfied(by:result:)](appintentexpectationproviding/issatisfied%28by_result_%29.md): Beta. Returns a Boolean value that indicates whether an intent and its optional result meet the requirements of the expectation.
+- [isSatisfied(by:result:)](appintentexpectationproviding/issatisfied%28by_result_%29.md): Returns a Boolean value that indicates whether an intent and its optional result meet the requirements of the expectation.
 
 ## Relationships
 
@@ -14954,13 +14975,13 @@ let isSatisfied = try await expectation.isSatisfied(by: intent)
 
 Source path: documentation/appintentstesting/appintentexpectationproviding/issatisfied(by:result:)
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/appintentexpectationproviding/issatisfied(by:result:)
-Description: Framework: App Intents Testing Kind: Instance Method Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Instance Method Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # isSatisfied(by:result:)
 
 **Framework:** App Intents Testing  
 **Kind:** Instance Method  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 Returns a Boolean value that indicates whether an intent and its optional result meet the requirements of the expectation.
 
@@ -15654,7 +15675,7 @@ let enumCase = definitions.enums["CoffeeSizeEnum"]
 
 ### Instance Properties
 
-- [skills](intentdefinitions/skills.md): Beta. The definitions of the app’s skills, keyed by skill name.
+- [skills](intentdefinitions/skills.md): The definitions of the app’s skills, keyed by skill name.
 
 ## Relationships
 
@@ -15919,13 +15940,13 @@ let orderIntent = definitions.intents[
 
 Source path: documentation/appintentstesting/intentdefinitions/skills
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/intentdefinitions/skills
-Description: Framework: App Intents Testing Kind: Instance Property Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Instance Property Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # skills
 
 **Framework:** App Intents Testing  
 **Kind:** Instance Property  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 The definitions of the app’s skills, keyed by skill name.
 
@@ -16038,13 +16059,13 @@ let landmarkQuery = definitions.valueQueries[
 
 Source path: documentation/appintentstesting/intentvalueexpectation
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/intentvalueexpectation
-Description: Framework: App Intents Testing Kind: Protocol Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Protocol Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # IntentValueExpectation
 
 **Framework:** App Intents Testing  
 **Kind:** Protocol  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 A type that describes the value you expect for an intent parameter, an app entity property, or an intent result.
 
@@ -16074,19 +16095,19 @@ let isSatisfied = try await expectation.isSatisfied(by: event)
 
 ### Instance Methods
 
-- [isSatisfied(by:)](intentvalueexpectation/issatisfied%28by_%29.md): Beta. Returns a Boolean value that indicates whether a value meets the requirements of the expectation.
+- [isSatisfied(by:)](intentvalueexpectation/issatisfied%28by_%29.md): Returns a Boolean value that indicates whether a value meets the requirements of the expectation.
 
 ### Type Properties
 
-- [isNil](intentvalueexpectation/isnil.md): Beta. Conforms when `Self` is `PrimitiveExpectation`. An expectation that requires a parameter, property, or result to have no value.
-- [notNil](intentvalueexpectation/notnil.md): Beta. Conforms when `Self` is `PrimitiveExpectation`. An expectation that requires a parameter, property, or result to have a value.
+- [isNil](intentvalueexpectation/isnil.md): Conforms when `Self` is `PrimitiveExpectation`. An expectation that requires a parameter, property, or result to have no value.
+- [notNil](intentvalueexpectation/notnil.md): Conforms when `Self` is `PrimitiveExpectation`. An expectation that requires a parameter, property, or result to have a value.
 
 ### Type Methods
 
-- [contains(\_:)](intentvalueexpectation/contains%28__%29.md): Beta. Conforms when `Self` is `PrimitiveExpectation`. Creates an expectation that requires the value to be a string that contains a substring.
-- [contains(regex:)](intentvalueexpectation/contains%28regex_%29.md): Beta. Conforms when `Self` is `PrimitiveExpectation`. Creates an expectation that requires the value to be a string that contains a match for a regular expression.
-- [equals(\_:)](intentvalueexpectation/equals%28__%29.md): Beta. Conforms when `Self` is `PrimitiveExpectation`. Creates an expectation that requires the value to be a string that equals a specified string.
-- [matches(\_:requirement:)](intentvalueexpectation/matches%28__requirement_%29.md): Beta. Conforms when `Self` is `PredicateExpectation`. Creates an expectation that requires the value to satisfy a predicate, with an optional description of the check.
+- [contains(\_:)](intentvalueexpectation/contains%28__%29.md): Conforms when `Self` is `PrimitiveExpectation`. Creates an expectation that requires the value to be a string that contains a substring.
+- [contains(regex:)](intentvalueexpectation/contains%28regex_%29.md): Conforms when `Self` is `PrimitiveExpectation`. Creates an expectation that requires the value to be a string that contains a match for a regular expression.
+- [equals(\_:)](intentvalueexpectation/equals%28__%29.md): Conforms when `Self` is `PrimitiveExpectation`. Creates an expectation that requires the value to be a string that equals a specified string.
+- [matches(\_:requirement:)](intentvalueexpectation/matches%28__requirement_%29.md): Conforms when `Self` is `PredicateExpectation`. Creates an expectation that requires the value to satisfy a predicate, with an optional description of the check.
 
 ## Relationships
 
@@ -16100,26 +16121,32 @@ let isSatisfied = try await expectation.isSatisfied(by: event)
 - [AppEntityExpectationProviding](appentityexpectationproviding.md)
 - [ResolvableAppEntityExpectation](resolvableappentityexpectation.md)
 - [ResolvableIntentValueExpectation](resolvableintentvalueexpectation.md)
+- [TransientAppEntityExpectationProviding](transientappentityexpectationproviding.md)
 
 ### Conforming Types
 
+- [AnyAppEnum](anyappenum.md)
 - [AppEntityDefinition](appentitydefinition.md)
 - [AppEntityExpectation](appentityexpectation.md)
 - [AppEntityIdentifierExpectation](appentityidentifierexpectation.md)
+- [AppEnumDefinition](appenumdefinition.md)
 - [PredicateExpectation](predicateexpectation.md)
 - [PrimitiveExpectation](primitiveexpectation.md)
+- [ResolvableTransientAppEntityExpectation](resolvabletransientappentityexpectation.md)
+- [TransientAppEntityDefinition](transientappentitydefinition.md)
+- [TransientAppEntityExpectation](transientappentityexpectation.md)
 
 # Document: contains(_:)
 
 Source path: documentation/appintentstesting/intentvalueexpectation/contains(_:)
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/intentvalueexpectation/contains(_:)
-Description: Framework: App Intents Testing Kind: Type Method Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Type Method Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # contains(\_:)
 
 **Framework:** App Intents Testing  
 **Kind:** Type Method  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 Creates an expectation that requires the value to be a string that contains a substring.
 
@@ -16149,13 +16176,13 @@ The comparison is exact and case-sensitive. A value that isn’t a string doesn�
 
 Source path: documentation/appintentstesting/intentvalueexpectation/contains(regex:)
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/intentvalueexpectation/contains(regex:)
-Description: Framework: App Intents Testing Kind: Type Method Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Type Method Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # contains(regex:)
 
 **Framework:** App Intents Testing  
 **Kind:** Type Method  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 Creates an expectation that requires the value to be a string that contains a match for a regular expression.
 
@@ -16185,13 +16212,13 @@ The regular expression can match anywhere in the string, so `.contains(regex: "B
 
 Source path: documentation/appintentstesting/intentvalueexpectation/equals(_:)
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/intentvalueexpectation/equals(_:)
-Description: Framework: App Intents Testing Kind: Type Method Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Type Method Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # equals(\_:)
 
 **Framework:** App Intents Testing  
 **Kind:** Type Method  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 Creates an expectation that requires the value to be a string that equals a specified string.
 
@@ -16221,13 +16248,13 @@ The comparison is exact and case-sensitive. A value that isn’t a string doesn�
 
 Source path: documentation/appintentstesting/intentvalueexpectation/isnil
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/intentvalueexpectation/isnil
-Description: Framework: App Intents Testing Kind: Type Property Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Type Property Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # isNil
 
 **Framework:** App Intents Testing  
 **Kind:** Type Property  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 An expectation that requires a parameter, property, or result to have no value.
 
@@ -16247,13 +16274,13 @@ Use this expectation to check that a value is absent. To leave a value unchecked
 
 Source path: documentation/appintentstesting/intentvalueexpectation/issatisfied(by:)
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/intentvalueexpectation/issatisfied(by:)
-Description: Framework: App Intents Testing Kind: Instance Method Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Instance Method Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # isSatisfied(by:)
 
 **Framework:** App Intents Testing  
 **Kind:** Instance Method  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 Returns a Boolean value that indicates whether a value meets the requirements of the expectation.
 
@@ -16283,13 +16310,13 @@ Use this method to check an intent parameter value, an app entity property value
 
 Source path: documentation/appintentstesting/intentvalueexpectation/matches(_:requirement:)
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/intentvalueexpectation/matches(_:requirement:)
-Description: Framework: App Intents Testing Kind: Type Method Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Type Method Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # matches(\_:requirement:)
 
 **Framework:** App Intents Testing  
 **Kind:** Type Method  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 Creates an expectation that requires the value to satisfy a predicate, with an optional description of the check.
 
@@ -16320,13 +16347,13 @@ Use this method for values that aren’t strings. A predicate on a non-optional 
 
 Source path: documentation/appintentstesting/intentvalueexpectation/notnil
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/intentvalueexpectation/notnil
-Description: Framework: App Intents Testing Kind: Type Property Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Type Property Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # notNil
 
 **Framework:** App Intents Testing  
 **Kind:** Type Property  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 An expectation that requires a parameter, property, or result to have a value.
 
@@ -16346,13 +16373,13 @@ Use this expectation to check that a value is present without checking its conte
 
 Source path: documentation/appintentstesting/intentvalueexpectationcallable
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/intentvalueexpectationcallable
-Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # IntentValueExpectationCallable
 
 **Framework:** App Intents Testing  
 **Kind:** Structure  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 A value that you call with labeled value expectations to create an expectation on the corresponding parameters or properties.
 
@@ -16381,7 +16408,7 @@ let expectation = createEventIntentDefinition.expect(
 
 ### Instance Methods
 
-- [dynamicallyCall(withKeywordArguments:)](intentvalueexpectationcallable/dynamicallycall%28withkeywordarguments_%29.md): Beta. Creates an expectation from value expectations that you label with parameter or property names.
+- [dynamicallyCall(withKeywordArguments:)](intentvalueexpectationcallable/dynamicallycall%28withkeywordarguments_%29.md): Creates an expectation from value expectations that you label with parameter or property names.
 
 ## Relationships
 
@@ -16394,13 +16421,13 @@ let expectation = createEventIntentDefinition.expect(
 
 Source path: documentation/appintentstesting/intentvalueexpectationcallable/dynamicallycall(withkeywordarguments:)
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/intentvalueexpectationcallable/dynamicallycall(withkeywordarguments:)
-Description: Framework: App Intents Testing Kind: Instance Method Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Instance Method Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # dynamicallyCall(withKeywordArguments:)
 
 **Framework:** App Intents Testing  
 **Kind:** Instance Method  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 Creates an expectation from value expectations that you label with parameter or property names.
 
@@ -16682,13 +16709,13 @@ let name: String = try result.items[0].name
 
 Source path: documentation/appintentstesting/predicateexpectation
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/predicateexpectation
-Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # PredicateExpectation
 
 **Framework:** App Intents Testing  
 **Kind:** Structure  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 A value expectation that checks a value of any convertible type against a predicate.
 
@@ -16729,13 +16756,13 @@ let expectation = createEventIntentDefinition.expect(
 
 Source path: documentation/appintentstesting/primitiveexpectation
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/primitiveexpectation
-Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # PrimitiveExpectation
 
 **Framework:** App Intents Testing  
 **Kind:** Structure  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 A value expectation that checks whether a value is present or whether its string content matches.
 
@@ -16777,13 +16804,13 @@ let expectation = createEventIntentDefinition.expect(
 
 Source path: documentation/appintentstesting/resolvableappentityexpectation
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/resolvableappentityexpectation
-Description: Framework: App Intents Testing Kind: Protocol Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Protocol Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # ResolvableAppEntityExpectation
 
 **Framework:** App Intents Testing  
 **Kind:** Protocol  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 An entity expectation that checks an app entity as the caller passed it, before any query runs.
 
@@ -16820,13 +16847,13 @@ You get resolvable entity expectations from entity definitions. Don’t declare 
 
 Source path: documentation/appintentstesting/resolvableintentvalueexpectation
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/resolvableintentvalueexpectation
-Description: Framework: App Intents Testing Kind: Protocol Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Protocol Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # ResolvableIntentValueExpectation
 
 **Framework:** App Intents Testing  
 **Kind:** Protocol  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 A value expectation that checks a value as the caller passed it, before any query runs.
 
@@ -16858,10 +16885,52 @@ You get resolvable expectations from the framework, such as [contains(\_:)](inte
 
 ### Conforming Types
 
+- [AnyAppEnum](anyappenum.md)
 - [AppEntityDefinition](appentitydefinition.md)
 - [AppEntityIdentifierExpectation](appentityidentifierexpectation.md)
+- [AppEnumDefinition](appenumdefinition.md)
 - [PredicateExpectation](predicateexpectation.md)
 - [PrimitiveExpectation](primitiveexpectation.md)
+- [ResolvableTransientAppEntityExpectation](resolvabletransientappentityexpectation.md)
+- [TransientAppEntityDefinition](transientappentitydefinition.md)
+
+# Document: ResolvableTransientAppEntityExpectation
+
+Source path: documentation/appintentstesting/resolvabletransientappentityexpectation
+Canonical documentation: https://developer.apple.com/documentation/appintentstesting/resolvabletransientappentityexpectation
+Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
+
+# ResolvableTransientAppEntityExpectation
+
+**Framework:** App Intents Testing  
+**Kind:** Structure  
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
+
+An expectation that checks a transient app entity’s type and property values as the caller passed them.
+
+## Declaration
+
+```swift
+struct ResolvableTransientAppEntityExpectation
+```
+
+<a id="overview"></a>
+
+## Overview
+
+You can pass it as an intent parameter expectation, as an intent result expectation, or wherever a property holds a transient entity.
+
+You don’t create one directly. Call [expect](transientappentitydefinition/expect.md) with property expectations that all conform to [ResolvableIntentValueExpectation](resolvableintentvalueexpectation.md). To check a property with an [AppEntityExpectation](appentityexpectation.md), see [TransientAppEntityExpectation](transientappentityexpectation.md).
+
+## Relationships
+
+### Conforms To
+
+- [IntentValueExpectation](intentvalueexpectation.md)
+- [ResolvableIntentValueExpectation](resolvableintentvalueexpectation.md)
+- [Sendable](https://developer.apple.com/documentation/swift/sendable)
+- [SendableMetatype](https://developer.apple.com/documentation/swift/sendablemetatype)
+- [TransientAppEntityExpectationProviding](transientappentityexpectationproviding.md)
 
 # Document: ResolvedIntentResult
 
@@ -17172,13 +17241,13 @@ let items: DynamicPropertyPathCollection
 
 Source path: documentation/appintentstesting/skilldefinition
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/skilldefinition
-Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # SkillDefinition
 
 **Framework:** App Intents Testing  
 **Kind:** Structure  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 A definition that identifies one of an app’s skills by the app’s bundle identifier and the skill’s name.
 
@@ -17203,8 +17272,8 @@ let planTripSkill = definitions.skills["plan-trip"]
 
 ### Instance Properties
 
-- [bundleIdentifier](skilldefinition/bundleidentifier.md): Beta. The bundle identifier of the app that includes this skill.
-- [skillName](skilldefinition/skillname.md): Beta. The skill’s name.
+- [bundleIdentifier](skilldefinition/bundleidentifier.md): The bundle identifier of the app that includes this skill.
+- [skillName](skilldefinition/skillname.md): The skill’s name.
 
 ## Relationships
 
@@ -17220,13 +17289,13 @@ let planTripSkill = definitions.skills["plan-trip"]
 
 Source path: documentation/appintentstesting/skilldefinition/bundleidentifier
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/skilldefinition/bundleidentifier
-Description: Framework: App Intents Testing Kind: Instance Property Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Instance Property Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # bundleIdentifier
 
 **Framework:** App Intents Testing  
 **Kind:** Instance Property  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 The bundle identifier of the app that includes this skill.
 
@@ -17240,13 +17309,13 @@ let bundleIdentifier: String
 
 Source path: documentation/appintentstesting/skilldefinition/skillname
 Canonical documentation: https://developer.apple.com/documentation/appintentstesting/skilldefinition/skillname
-Description: Framework: App Intents Testing Kind: Instance Property Availability: iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+Description: Framework: App Intents Testing Kind: Instance Property Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 # skillName
 
 **Framework:** App Intents Testing  
 **Kind:** Instance Property  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 The skill’s name.
 
@@ -17578,6 +17647,10 @@ let entity = sessionEntity.makeEntity(
 - [bundleIdentifier](transientappentitydefinition/bundleidentifier.md): The bundle identifier of the app that contains this entity.
 - [typeIdentifier](transientappentitydefinition/typeidentifier.md): The entity type’s identifier.
 
+### Instance Properties
+
+- [expect](transientappentitydefinition/expect.md): A callable that creates a transient app entity expectation from labeled property expectations.
+
 ### Instance Methods
 
 - [resolved(from:)](transientappentitydefinition/resolved%28from_%29-1lap2.md): Resolves a transient entity from a transferable intent value type through the entity type’s `Transferable` conformance.
@@ -17596,8 +17669,11 @@ let entity = sessionEntity.makeEntity(
 - [Copyable](https://developer.apple.com/documentation/swift/copyable)
 - [Equatable](https://developer.apple.com/documentation/swift/equatable)
 - [Escapable](https://developer.apple.com/documentation/swift/escapable)
+- [IntentValueExpectation](intentvalueexpectation.md)
+- [ResolvableIntentValueExpectation](resolvableintentvalueexpectation.md)
 - [Sendable](https://developer.apple.com/documentation/swift/sendable)
 - [SendableMetatype](https://developer.apple.com/documentation/swift/sendablemetatype)
+- [TransientAppEntityExpectationProviding](transientappentityexpectationproviding.md)
 
 ## See Also
 
@@ -17651,6 +17727,32 @@ let bundleIdentifier: String
 ### Identifying the entity
 
 - [typeIdentifier](typeidentifier.md): The entity type’s identifier.
+
+# Document: expect
+
+Source path: documentation/appintentstesting/transientappentitydefinition/expect
+Canonical documentation: https://developer.apple.com/documentation/appintentstesting/transientappentitydefinition/expect
+Description: Framework: App Intents Testing Kind: Instance Property Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
+
+# expect
+
+**Framework:** App Intents Testing  
+**Kind:** Instance Property  
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
+
+A callable that creates a transient app entity expectation from labeled property expectations.
+
+## Declaration
+
+```swift
+var expect: TransientAppEntityExpectationCallable { get }
+```
+
+<a id="discussion"></a>
+
+## Discussion
+
+Call `expect` with a labeled argument for each property you want to check. Omit a property or pass `nil` to leave it unchecked, and pass [isNil](../intentvalueexpectation/isnil.md) to expect it to be absent.
 
 # Document: isInstance(_:)
 
@@ -17862,6 +17964,193 @@ let typeIdentifier: String
 ### Identifying the entity
 
 - [bundleIdentifier](bundleidentifier.md): The bundle identifier of the app that contains this entity.
+
+# Document: TransientAppEntityExpectation
+
+Source path: documentation/appintentstesting/transientappentityexpectation
+Canonical documentation: https://developer.apple.com/documentation/appintentstesting/transientappentityexpectation
+Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
+
+# TransientAppEntityExpectation
+
+**Framework:** App Intents Testing  
+**Kind:** Structure  
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
+
+An expectation that checks a transient app entity’s type and property values, including properties that hold an entity checked by an [AppEntityExpectation](appentityexpectation.md).
+
+## Declaration
+
+```swift
+struct TransientAppEntityExpectation
+```
+
+<a id="overview"></a>
+
+## Overview
+
+You don’t create one directly. [expect](transientappentitydefinition/expect.md) returns this type when any property expectation isn’t a [ResolvableIntentValueExpectation](resolvableintentvalueexpectation.md). Pass it to an intent’s result expectation or wherever a property holds a transient entity. An intent parameter doesn’t accept it.
+
+## Relationships
+
+### Conforms To
+
+- [IntentValueExpectation](intentvalueexpectation.md)
+- [Sendable](https://developer.apple.com/documentation/swift/sendable)
+- [SendableMetatype](https://developer.apple.com/documentation/swift/sendablemetatype)
+- [TransientAppEntityExpectationProviding](transientappentityexpectationproviding.md)
+
+# Document: TransientAppEntityExpectationCallable
+
+Source path: documentation/appintentstesting/transientappentityexpectationcallable
+Canonical documentation: https://developer.apple.com/documentation/appintentstesting/transientappentityexpectationcallable
+Description: Framework: App Intents Testing Kind: Structure Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
+
+# TransientAppEntityExpectationCallable
+
+**Framework:** App Intents Testing  
+**Kind:** Structure  
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
+
+A value that you call with labeled property expectations to create a transient app entity expectation.
+
+## Declaration
+
+```swift
+@dynamicCallable struct TransientAppEntityExpectationCallable
+```
+
+<a id="overview"></a>
+
+## Overview
+
+Get one from [expect](transientappentitydefinition/expect.md) and call it like a method. The call returns a [ResolvableTransientAppEntityExpectation](resolvabletransientappentityexpectation.md) when every argument conforms to [ResolvableIntentValueExpectation](resolvableintentvalueexpectation.md), and a [TransientAppEntityExpectation](transientappentityexpectation.md) otherwise.
+
+## Topics
+
+### Instance Methods
+
+- [dynamicallyCall(withKeywordArguments:)](transientappentityexpectationcallable/dynamicallycall%28withkeywordarguments_%29-76dd7.md): Creates an expectation from property expectations that you label with property names.
+- [dynamicallyCall(withKeywordArguments:)](transientappentityexpectationcallable/dynamicallycall%28withkeywordarguments_%29-78p7c.md): Creates an expectation when at least one argument isn’t a [ResolvableIntentValueExpectation](resolvableintentvalueexpectation.md).
+
+## Relationships
+
+### Conforms To
+
+- [Sendable](https://developer.apple.com/documentation/swift/sendable)
+- [SendableMetatype](https://developer.apple.com/documentation/swift/sendablemetatype)
+
+# Document: dynamicallyCall(withKeywordArguments:)
+
+Source path: documentation/appintentstesting/transientappentityexpectationcallable/dynamicallycall(withkeywordarguments:)-76dd7
+Canonical documentation: https://developer.apple.com/documentation/appintentstesting/transientappentityexpectationcallable/dynamicallycall(withkeywordarguments:)-76dd7
+Description: Framework: App Intents Testing Kind: Instance Method Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
+
+# dynamicallyCall(withKeywordArguments:)
+
+**Framework:** App Intents Testing  
+**Kind:** Instance Method  
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
+
+Creates an expectation from property expectations that you label with property names.
+
+## Declaration
+
+```swift
+func dynamicallyCall(withKeywordArguments args: KeyValuePairs<String, (any ResolvableIntentValueExpectation)?>) -> ResolvableTransientAppEntityExpectation
+```
+
+## Parameters
+
+- `args`: The property expectations, keyed by argument label. A `nil` value leaves the property unchecked.
+
+<a id="return-value"></a>
+
+## Return Value
+
+An expectation that checks each labeled property.
+
+<a id="discussion"></a>
+
+## Discussion
+
+You don’t call this method directly. Swift calls it when you call the callable with labeled arguments. Give every argument a label, and use each label only once; otherwise, the method stops with a precondition failure.
+
+# Document: dynamicallyCall(withKeywordArguments:)
+
+Source path: documentation/appintentstesting/transientappentityexpectationcallable/dynamicallycall(withkeywordarguments:)-78p7c
+Canonical documentation: https://developer.apple.com/documentation/appintentstesting/transientappentityexpectationcallable/dynamicallycall(withkeywordarguments:)-78p7c
+Description: Framework: App Intents Testing Kind: Instance Method Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
+
+# dynamicallyCall(withKeywordArguments:)
+
+**Framework:** App Intents Testing  
+**Kind:** Instance Method  
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
+
+Creates an expectation when at least one argument isn’t a [ResolvableIntentValueExpectation](../resolvableintentvalueexpectation.md).
+
+## Declaration
+
+```swift
+func dynamicallyCall(withKeywordArguments args: KeyValuePairs<String, (any IntentValueExpectation)?>) -> TransientAppEntityExpectation
+```
+
+## Parameters
+
+- `args`: The property expectations, keyed by argument label. A `nil` value leaves the property unchecked.
+
+<a id="return-value"></a>
+
+## Return Value
+
+An expectation that checks each labeled property.
+
+<a id="discussion"></a>
+
+## Discussion
+
+You don’t call this method directly. Swift calls it when you pass a property expectation that isn’t resolvable, such as an [AppEntityExpectation](../appentityexpectation.md). Give every argument a label, and use each label only once; otherwise, the method stops with a precondition failure. An intent parameter doesn’t accept the returned expectation.
+
+# Document: TransientAppEntityExpectationProviding
+
+Source path: documentation/appintentstesting/transientappentityexpectationproviding
+Canonical documentation: https://developer.apple.com/documentation/appintentstesting/transientappentityexpectationproviding
+Description: Framework: App Intents Testing Kind: Protocol Availability: iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
+
+# TransientAppEntityExpectationProviding
+
+**Framework:** App Intents Testing  
+**Kind:** Protocol  
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
+
+A value expectation that checks a transient app entity’s type and, optionally, its property values.
+
+## Declaration
+
+```swift
+protocol TransientAppEntityExpectationProviding : IntentValueExpectation
+```
+
+<a id="overview"></a>
+
+## Overview
+
+Create one by calling [expect](transientappentitydefinition/expect.md), or use a [TransientAppEntityDefinition](transientappentitydefinition.md) directly to check only the entity’s type. Don’t declare new conformances to this protocol.
+
+## Relationships
+
+### Inherits From
+
+- [IntentValueExpectation](intentvalueexpectation.md)
+- [Sendable](https://developer.apple.com/documentation/swift/sendable)
+- [SendableMetatype](https://developer.apple.com/documentation/swift/sendablemetatype)
+
+### Conforming Types
+
+- [ResolvableTransientAppEntityExpectation](resolvabletransientappentityexpectation.md)
+- [TransientAppEntityDefinition](transientappentitydefinition.md)
+- [TransientAppEntityExpectation](transientappentityexpectation.md)
 
 # Document: ViewAnnotation
 
@@ -97851,7 +98140,7 @@ note: 'Example.xcframework' is missing architecture(s) required by this target
 'ExampleApp')
 ```
 
-If the library named in the error message is from a vendor, see [Update pre-compiled libraries from vendors](tn3117-resolving-build-errors-for-apple-silicon.md#Update-pre-compiled-libraries-from-vendors). If you have source code for the library, rebuild the library as an XCFramework with support for the simulator on Apple silicon. To learn how to build an XCFramework, see [Creating a multiplatform binary framework bundle](../xcode/creating-a-multi-platform-binary-framework-bundle.md).
+If the library named in the error message is from a vendor, see [Update pre-compiled libraries from vendors](tn3117-resolving-build-errors-for-apple-silicon.md#Update-pre-compiled-libraries-from-vendors). If you have source code for the library, rebuild the library as an XCFramework with support for the simulator on Apple silicon. To learn how to build an XCFramework, see [Creating a multiplatform binary framework bundle](../xcode/creating-a-multiplatform-binary-framework-bundle.md).
 
 > **Important**
 
@@ -123381,7 +123670,7 @@ For information about Xcode Cloud releases, see [Xcode Cloud release notes](http
 
 ### Xcode 27
 
-- [Xcode 27.3 Beta 2 Release Notes](xcode-release-notes/xcode-27_3-release-notes.md): Update your apps to use new features, and test your apps against API changes.
+- [Xcode 27.3 RC Release Notes](xcode-release-notes/xcode-27_3-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [Xcode 27.2 Release Notes](xcode-release-notes/xcode-27_2-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [Xcode 27.1 Release Notes](xcode-release-notes/xcode-27_1-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [Xcode 27 Release Notes](xcode-release-notes/xcode-27-release-notes.md): Update your apps to use new features, and test your apps against API changes.
@@ -129387,7 +129676,7 @@ Xcode 12 includes SDKs for iOS 14, iPadOS 14, tvOS 14, watchOS 7, and macOS Cata
   **Workaround**: Set “Supports Running Without iOS App Installation” in the General settings for the WatchKit App Extension’s build target.
 - On macOS 11, Xcode may crash when you click the “View Device Logs” button for a device you select in the Devices and Simulators window. (66303792)
 
-  **Workaround**: Xcode copies logs from connected mobile devices to a local directory. For information about how to manually retrieve crash and energy logs, see [Find device crash and energy logs on a Mac or Windows computer](https://help.apple.com/xcode/mac/current/#/dev0f3181c2c). To retrieve other types of logs, use the workflows described in [Acquiring crash reports and diagnostic logs](../xcode/acquiring-crash-reports-and-diagnostic-logs.md).
+  **Workaround**: Xcode copies logs from connected mobile devices to a local directory. For information about how to manually retrieve crash and energy logs, see [Find device crash and energy logs on a Mac or Windows computer](https://help.apple.com/xcode/mac/current/#/dev0f3181c2c). To retrieve other types of logs, use the workflows described in [Diagnosing issues using crash reports and device logs](../xcode/diagnosing-issues-using-crash-reports-and-device-logs.md).
 - On macOS 11, Xcode may crash when you open the Devices and Simulators window. (66932201, 67336055)
 
   **Workaround**: Make sure that you have trusted all mobile devices paired with the Mac, physically disconnect any devices that you don’t wish to use for development, and set “Show scroll bars” to Always in the General pane of System Preferences.
@@ -145184,7 +145473,7 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 
 ### Xcode 27
 
-- [Xcode 27.3 Beta 2 Release Notes](xcode-27_3-release-notes.md): Update your apps to use new features, and test your apps against API changes.
+- [Xcode 27.3 RC Release Notes](xcode-27_3-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [Xcode 27.2 Release Notes](xcode-27_2-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [Xcode 27.1 Release Notes](xcode-27_1-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 
@@ -145250,7 +145539,7 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 
 ### Xcode 27
 
-- [Xcode 27.3 Beta 2 Release Notes](xcode-27_3-release-notes.md): Update your apps to use new features, and test your apps against API changes.
+- [Xcode 27.3 RC Release Notes](xcode-27_3-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [Xcode 27.2 Release Notes](xcode-27_2-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [Xcode 27 Release Notes](xcode-27-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 
@@ -145440,17 +145729,17 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 
 ### Xcode 27
 
-- [Xcode 27.3 Beta 2 Release Notes](xcode-27_3-release-notes.md): Update your apps to use new features, and test your apps against API changes.
+- [Xcode 27.3 RC Release Notes](xcode-27_3-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [Xcode 27.1 Release Notes](xcode-27_1-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [Xcode 27 Release Notes](xcode-27-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 
-# Document: Xcode 27.3 Beta 2 Release Notes
+# Document: Xcode 27.3 RC Release Notes
 
 Source path: documentation/xcode-release-notes/xcode-27_3-release-notes
 Canonical documentation: https://developer.apple.com/documentation/xcode-release-notes/xcode-27_3-release-notes
 Description: Kind: Article
 
-# Xcode 27.3 Beta 2 Release Notes
+# Xcode 27.3 RC Release Notes
 
 **Kind:** Article
 
@@ -145460,13 +145749,43 @@ Update your apps to use new features, and test your apps against API changes.
 
 ## Overview
 
-Xcode 27.3 beta 2 includes Swift 6.4 and SDKs for iOS 27.3, iPadOS 27.3, tvOS 27.3, watchOS 27.3, macOS 27.3, and visionOS 27.3. Xcode 27.3 beta 2 supports on-device debugging in iOS 17 and later, tvOS 17 and later, watchOS 10 and later, and visionOS. Xcode 27.3 beta 2 requires a Mac running macOS Tahoe 26.6 or later.
+Xcode 27.3 RC includes Swift 6.4 and SDKs for iOS 27.3, iPadOS 27.3, tvOS 27.3, watchOS 27.3, macOS 27.3, and visionOS 27.3. Xcode 27.3 RC supports on-device debugging in iOS 17 and later, tvOS 17 and later, watchOS 10 and later, and visionOS. Xcode 27.3 RC requires a Mac running macOS Tahoe 26.6 or later.
 
 See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more about compatible platforms and deployment targets.
+
+<a id="Coding-Intelligence"></a>
+
+### Coding Intelligence
+
+<a id="New-Features"></a>
+
+#### New Features
+
+- GitHub Copilot is now available in the coding assistant. (185837709)
+
+<a id="Known-Issues"></a>
+
+#### Known Issues
+
+- Plugins installed in directory paths that contain spaces might trigger hook errors. (193328250)
+
+  **Workaround:** Install plugins in a directory whose path doesn’t contain spaces.
 
 <a id="Device-Hub"></a>
 
 ### Device Hub
+
+<a id="New-Features"></a>
+
+#### New Features
+
+- You can now drag items onto a device in Device Hub. Drop an app (`.app` or `.ipa`) to install it, or drop a link to open it on the device. On iOS simulators, drop any other file to save it with the Files app. (179246120) (FB23037189)
+
+<a id="Resolved-Issues"></a>
+
+#### Resolved Issues
+
+- Device Hub now supports using option-drag to simulate two-finger touch gestures for iPhones and iPads. (169537162)
 
 <a id="Known-Issues"></a>
 
@@ -145487,11 +145806,12 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 
 - A new Standard Input File option in Launch Options lets a process launched on your Mac read its standard input from a file, matching `xctrace record --target-stdin`. (73743507)
 - The Source Viewer now has copy buttons for copying the current function or the entire file along with its cost annotations. (166028723)
-- The Time Profiler and Display instruments now include summary views that show the average CPU usage and average frame time for the selected time range. (FB23507969) (181104725) (FB23507969)
-- `xctrace record --recording-options` and `--show-recording-options` now support the Allocations, Leaks, and VM Tracker instruments, so their recording options can be configured from the command line. (FB23554683) (181351150) (FB23554683)
+- The Time Profiler and Display instruments now include summary views that show the average CPU usage and average frame time for the selected time range. (181104725) (FB23507969)
+- `xctrace record --recording-options` and `--show-recording-options` now support the Allocations, Leaks, and VM Tracker instruments, so their recording options can be configured from the command line. (181351150) (FB23554683)
 - The new `xctrace triage` subcommand generates a report of the hangs in your trace. It combines data from multiple instruments into a concise overview of each hang, along with the context you need to investigate it. (182217728)
 - A new ‘Always import as this template’ checkbox in File → Import to Template… makes Instruments use the chosen template every time you open that type of file. You can change the template later under Templates for Import in Settings → General. (184136239)
 - The `xctrace` command-line tool can now export call trees, summaries, lists, and cost-annotated source code from traces, in plain text or Markdown. Use the new filtering, sorting, and data mining options to narrow the output to what you need. (184951123)
+- `xctrace show` can now print object graphs, such as the SwiftUI Cause & Effect Graph or the Swift Tasks Task Forest, using `--object-graph <name>`. Choose nodes with `--seed <id>` and `--depth <count>`. Use `--format markdown` for a document that draws the graph as a Mermaid diagram and lists details such as backtraces, or `--format json` for scripts. (185731918)
 - `xctrace list templates` and `xctrace list instruments` now print a description of each template or instrument when you add the `--verbose` (`-v`) flag. (188404842)
 - The Recording Information panel now includes a Target CPU Cores row showing the CPU core layout of the target device, and `xctrace export --toc` includes the same data in a new `cpu-cores` element. (188637563)
 
@@ -145501,18 +145821,20 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 
 - Fixed an issue where the Allocations instrument would show 0 bytes in the Self Bytes column for allocation functions like `malloc` when Invert Call Tree was enabled. (125683004)
 - Fixed an issue where the Processor Trace instrument would occasionally show “-0.0000” in the Instructions Per Cycle column. (149570087)
-- Fixed an issue where `xctrace symbolicate` would leave some symbols unresolved, even when other symbols from the same library were resolved successfully. (FB17511755) (150743344) (FB17511755)
+- Fixed an issue where `xctrace symbolicate` would leave some symbols unresolved, even when other symbols from the same library were resolved successfully. (150743344) (FB17511755)
 - Fixed an issue where an app bundle couldn’t be chosen as a launch target, and dragging one from Finder could select a different copy of the app with the same bundle identifier. (161272736)
 - Fixed: The Power Profiler instrument no longer reports a 0% battery drain rate while the device is connected to power, and shows the rate as unavailable instead. To measure battery drain, record a ‘Performance Trace’ on the iOS device and open the resulting .atrc file in Instruments. (163944448)
 - Fixed an issue where `xctrace record --launch` would also start a second, suspended copy of the app, leaving an extra Dock icon and a lingering process after recording. (174176781)
 - Fixed an issue where call trees could intermittently be missing a small number of samples. (184136318)
-- Fixed: Improved the performance of processing SwiftUI instrument data, which could previously take a very long time or appear stuck after recording or importing a trace. (184293877)
+- Improved the performance of processing SwiftUI instrument data, which could previously take a very long time or appear stuck after recording or importing a trace. (184293877)
 - Fixed an issue where reopening a file that was still being imported would start a second import instead of bringing the existing import progress to the front. (185058492)
 - Fixed an issue where pressing the arrow keys in the Call Tree could leave the selection and scroll position of the weight columns out of sync with the symbol names. (186292599)
 - Fixed an issue where windowed mode was unavailable for the RealityKit Trace template. (186506854)
 - Fixed an issue where Instruments would hang when resizing the inspector while viewing a call tree. (187518651)
 - Fixed a crash that occurred when stopping a recording that included the Network Connections instrument. (188127762)
 - Fixed a crash that occurred when recording with the CPU Counters instrument in the Discarded guided mode. (188841714)
+- Fixed an issue where tapping events and intervals in the timeline and flame graph would not select them when using a touch-enabled display, such as a MacBook with PROLED display or Sidecar. (190050770)
+- Fixed an issue where `xctrace record --attach` would fail with “Cannot find process for provided pid” when the target device was specified by its UDID. (191118993) (FB25339861)
 - Fixed an issue where stopping a recording in immediate mode could discard the recorded data, causing the saved trace to open without any data. (FB25375680) (191979844)
 - Fixed an issue where Instruments would hang when opening traces of processes that created a very large number of threads. (191997867)
 - Fixed an issue where `xctrace import` could hang instead of reporting an error when the input file could not be accessed. (192011544)
@@ -145521,7 +145843,7 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 
 #### Deprecations
 
-- The View Body and View Properties instruments have been removed. To profile SwiftUI apps, use the SwiftUI instrument, which supports iOS 26, iPadOS 26, macOS 26, tvOS 26, watchOS 26, visionOS 26, and later. (188227249)
+- Xcode no longer includes the View Body and View Properties instruments. To profile SwiftUI apps, use the SwiftUI instrument, which supports iOS 26, iPadOS 26, macOS 26, tvOS 26, watchOS 26, visionOS 26, and later. (188227249)
 
 <a id="Localization"></a>
 
@@ -145547,15 +145869,35 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 
 ### Previews
 
+<a id="New-Features"></a>
+
+#### New Features
+
+- RenderPreview MCP tool snapshot filenames and metadata now include the applied overrides. (176531615)
+- RenderPreview MCP tool now supports interactive delayed snapshots for macOS previews. (181244878)
+- The canvas device picker now includes an iPhone Duo category. (192300926)
+
 <a id="Resolved-Issues"></a>
 
 #### Resolved Issues
 
+- A clearer error is now shown when the sandbox blocks a library from loading in a preview. (147269145)
+- macOS widget previews now fail with a clear error. (178635433)
+- Fixed a crash that could occur when building a preview after the workspace closes. (183679367)
+- Fixed excessive processing time for source files that contain long operator chains. (184132564)
 - Previews now render correctly on iPhone Duo. (185995983)
 - Fixed: Xcode could crash when a preview updated after its scheme was reloaded from disk. (187067572)
+- Fixed an issue where previews refreshed unnecessarily when an Xcode project or workspace had not changed. (187278576) (FB24753484)
+- Previews now refresh when asset catalog contents change on disk. (187456273) (FB24785391)
+- Fixed an issue where the RenderPreview MCP tool could report no previews before they finished loading. (188424749)
+- Fixed an issue where the RenderPreview MCP tool could render a different preview than the one requested. (188817121)
+- Fixed a crash that could occur when changing code while in the Resizable Canvas mode. (189463909)
 - Fixed: Previewing on a device could erase the app’s existing data. (190012895) (FB25185762)
 - Fixed: Snapshots from the RenderPreview MCP tool could have the wrong resolution when the image was downscaled. (190043246)
 - Fixed: The software keyboard did not work in previews running on an iOS device. (190043382)
+- Fixed: Previews could fail for newly added files in file system synchronized folders with a “Could not find target description” error. (191245654)
+- The RenderPreview MCP tool can now select child and multi-select preview variants like iPhone Duo’s Inner Display Partially Open option or Widget’s Small’s different rendering options. (191843675)
+- The RenderPreview MCP tool now writes files with simple, URL-style names that are easier for LLMs to interact with. (192494743)
 
 <a id="Simulator"></a>
 
@@ -145566,6 +145908,7 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 #### Resolved Issues
 
 - Simulator runtime authenticity validation has been improved. As part of this effort, Xcode now includes checks that protect simulator runtimes from modification. Users who have relaxed their filesystem permissions on `/Library`, `/Library/Developer`, or `/Library/Developer/CoreSimulator` might find that simulators are not discovered. To fix this, restore permissions and ownership back to shipping defaults (`root:wheel 755`). (187122954)
+- Fixed: Simulator runtimes might be inaccessible to users who are in the `daemon` group. User accounts should not be added to the `daemon` group. (190649396)
 - Fixed: Standby mode might render fully blank. (192294186)
 
 <a id="Known-Issues"></a>
@@ -145574,88 +145917,13 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 
 - A simulator device might be shut down without warning if its runtime was mounted as a disk image and subsequently remounted as a cryptex. (191574717) (FB25398296)
 
-<a id="Xcode"></a>
-
-### Xcode
-
-<a id="New-Features"></a>
-
-#### New Features
-
-- Xcode now includes two Apple specialists for coding agents. The `xctrace` specialists helps agents use the tool’s new export and filtering options to navigate trace data. The hangs specialist helps agents find hangs in your traces and fix them. (187385971)
-
-<a id="Updates-in-Xcode-273-Beta"></a>
-
-## Updates in Xcode 27.3 Beta
-
-<a id="Coding-Intelligence"></a>
-
-### Coding Intelligence
-
-<a id="New-Features-in-Xcode-273-Beta"></a>
-
-#### New Features in Xcode 27.3 Beta
-
-- GitHub Copilot is now available in the coding assistant. (185837709)
-
-<a id="Device-Hub"></a>
-
-### Device Hub
-
-<a id="New-Features-in-Xcode-273-Beta"></a>
-
-#### New Features in Xcode 27.3 Beta
-
-- You can now drag items onto a device in Device Hub. Drop an app (`.app` or `.ipa`) to install it, or drop a link to open it on the device. On iOS simulators, drop any other file to save it with the Files app. (179246120) (FB23037189)
-
-<a id="Resolved-Issues-in-Xcode-273-Beta"></a>
-
-#### Resolved Issues in Xcode 27.3 Beta
-
-- Device Hub now supports using option-drag to simulate two-finger touch gestures for iPhones and iPads. (169537162)
-
-<a id="Previews"></a>
-
-### Previews
-
-<a id="New-Features-in-Xcode-273-Beta"></a>
-
-#### New Features in Xcode 27.3 Beta
-
-- RenderPreview MCP tool snapshot filenames and metadata now include the applied overrides. (176531615)
-- RenderPreview MCP tool now supports interactive delayed snapshots for macOS previews. (181244878)
-
-<a id="Resolved-Issues-in-Xcode-273-Beta"></a>
-
-#### Resolved Issues in Xcode 27.3 Beta
-
-- A clearer error is now shown when the sandbox blocks a library from loading in a preview. (147269145)
-- macOS widget previews now fail with a clear error. (178635433)
-- Fixed a crash that could occur when building a preview after the workspace closes. (183679367)
-- Fixed excessive processing time for source files that contain long operator chains. (184132564)
-- Fixed an issue where previews refreshed unnecessarily when an Xcode project or workspace had not changed. (187278576) (FB24753484)
-- Previews now refresh when asset catalog contents change on disk. (187456273) (FB24785391)
-- Fixed an issue where the RenderPreview MCP tool could report no previews before they finished loading. (188424749)
-- Fixed an issue where the RenderPreview MCP tool could render a different preview than the one requested. (188817121)
-- Fixed a crash that could occur when changing code while in the Resizable Canvas mode. (189463909)
-
-<a id="Simulator"></a>
-
-### Simulator
-
-<a id="Resolved-Issues-in-Xcode-273-Beta"></a>
-
-#### Resolved Issues in Xcode 27.3 Beta
-
-- Fixed: Simulator runtimes might be inaccessible to users who are in the `daemon` group. (User accounts should not be added to the `daemon` group.) (190649396)
-
 <a id="Swift-Testing"></a>
 
 ### Swift Testing
 
-<a id="New-Features-in-Xcode-273-Beta"></a>
+<a id="New-Features"></a>
 
-#### New Features in Xcode 27.3 Beta
+#### New Features
 
 - Xcode now supports writing UI tests with Swift Testing and `XCUIAutomation`. (95593221)
 
@@ -145663,9 +145931,9 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 
 ### UI Automation
 
-<a id="New-Features-in-Xcode-273-Beta"></a>
+<a id="New-Features"></a>
 
-#### New Features in Xcode 27.3 Beta
+#### New Features
 
 - `XCUIAutomation` supports setting the hinge angle on iPhone Duo with a new `XCUIHinge` class. (187479559)
 
@@ -145673,9 +145941,9 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 
 ### Xcode AEA
 
-<a id="New-Features-in-Xcode-273-Beta"></a>
+<a id="New-Features"></a>
 
-#### New Features in Xcode 27.3 Beta
+#### New Features
 
 - Xcode is now available as an Apple Encrypted Archive (`.aea`). If you’re installing Xcode from the command line, use `archiveutil extractXcodeAEA` to extract the Xcode archive.
 
@@ -145905,128 +146173,6 @@ If you need to receive location updates when your app is in the background, use 
 ### Networking and location
 
 - [Reducing networking and Bluetooth power usage](reducing-networking-and-bluetooth-power-usage.md): Schedule requests strategically and minimize background network activity to decrease your app’s energy use.
-
-# Document: Acquiring crash reports and diagnostic logs
-
-Source path: documentation/xcode/acquiring-crash-reports-and-diagnostic-logs
-Canonical documentation: https://developer.apple.com/documentation/xcode/acquiring-crash-reports-and-diagnostic-logs
-Description: Kind: Article
-
-# Acquiring crash reports and diagnostic logs
-
-**Kind:** Article
-
-Gather crash reports and device logs from the App Store, TestFlight, and directly from devices.
-
-<a id="Overview"></a>
-
-## Overview
-
-After your app is distributed to customers, learn ways to improve it by collecting crash reports and diagnostic logs. If a customer reports an issue with your app, use the Crashes organizer in Xcode to get a report about the issue, as described in [How are reports created?](https://help.apple.com/xcode/mac/current/#/dev675635e70) If the Crashes organizer doesn’t contain the diagnostic information you need or is unavailable to you, the customer can collect logs from their device and share them directly with you to resolve the issue. Once you have a crash report, you may need to add identifiable symbol information to the crash report—see [Adding identifiable symbol names to a crash report](adding-identifiable-symbol-names-to-a-crash-report.md) for more information.
-
-For issues that aren’t crashes, inspect the operating system’s console log to find important information for diagnosing the issue’s source.
-
-<a id="Collect-crash-reports-from-TestFlight-and-the-App-Store"></a>
-
-### Collect crash reports from TestFlight and the App Store
-
-TestFlight and the App Store collect crash reports for every submitted version of your app. Crash reports automatically contain identifiable symbol information if you include symbol information when submitting a build to the App Store. Review [Building your app to include debugging information](building-your-app-to-include-debugging-information.md) for the recommended settings.
-
-The Crashes organizer presents crash reports from customers who share diagnostic and usage information, as described in [Share crash, energy, and metrics data with developers](https://help.apple.com/xcode/mac/current/#/deve2819c518). TestFlight users of your app automatically share crash reports with you, regardless of the device settings for sharing diagnostic and use data. If no crash reports appear in the Crashes organizer, see [If no crash, energy, or metrics reports appear in the organizer](https://help.apple.com/xcode/mac/current/#/dev9a80ab71d) to enable collection of crash reports from your customers.
-
-The following crash report types aren’t available through the Crashes organizer, but are available by other means. See [Transfer crash reports and device logs to a Mac](acquiring-crash-reports-and-diagnostic-logs.md#Transfer-crash-reports-and-device-logs-to-a-Mac) and [Locate crash reports and memory logs on the device](acquiring-crash-reports-and-diagnostic-logs.md#Locate-crash-reports-and-memory-logs-on-the-device).
-
-- Watchdog events, such as those from slow app launch times
-- Invalid code-signature crashes
-- Thermal events, where a device overheats because an app uses too much CPU
-- Jetsam events, where an app has high memory use
-
-<a id="Get-coding-assistant-recommendations-for-crash-issues"></a>
-
-### Get coding assistant recommendations for crash issues
-
-After selecting a crash report in the Crashes organizer, click Generate Recommendations in the Inspector to get assisted triage in Xcode. After selecting a workspace, Xcode opens your project and pastes the crash stack trace into coding assistant to help you identify and fix the root cause of the crash.
-
-![A screenshot showing the Generate Recommendations button in the Inspector of the Crashes reports pane in Xcode Organizer.](https://developer.apple.com/images/com.apple.Xcode/acquiring-crash-reports-and-diagnostic-logs-1@2x.png)
-
-<a id="Transfer-crash-reports-and-device-logs-to-a-Mac"></a>
-
-### Transfer crash reports and device logs to a Mac
-
-If you have access to the device on which your app crashes, you can transfer diagnostic logs by connecting the device to your Mac. You can view these logs using the Devices and Simulators window in Xcode, described in [About Devices and Simulators window](https://help.apple.com/xcode/mac/current/#/dev7b20475ba).
-
-If a customer reports a crash, they can transfer the crash report to either a Mac or Windows computer. See [Find device crash and energy logs on a Mac or Windows computer](https://help.apple.com/xcode/mac/current/#/dev0f3181c2c).
-
-<a id="Locate-crash-reports-and-memory-logs-on-the-device"></a>
-
-### Locate crash reports and memory logs on the device
-
-If a customer reports a crash in your app and you don’t have a crash report for it in the Crashes organizer, ask the customer to e-mail you the crash report from their device.
-
-> **Note**
-
-> Crash reports from watchOS are available on the paired iPhone.
-
-To locate and email crash reports for iOS, iPadOS, tvOS, visionOS, and watchOS apps:
-
-1. Open the Analytics & Improvements section of Settings on the device. See [Share analytics, diagnostics, and usage information with Apple](https://support.apple.com/en-us/HT202100).
-2. Tap Analytics Data.
-3. Locate the log for your app. The log name starts with `<AppBinaryName>_<DateTime>` for crash reports, or `JetsamEvent_<DateTime>` for high-memory use crashes.
-4. Select the desired log.
-5. Tap the Share icon, and select Mail to send the crash report as a mail attachment.
-
-To locate and email crash reports for macOS and Mac Catalyst apps:
-
-1. Open the Console app, from Applications \> Utilities in Finder.
-2. Select *Crash Reports*.
-3. Locate crash reports for your app in the list. Logs are listed by your app’s binary name.
-4. Right-click the desired log’s file name.
-5. Select Reveal in Finder.
-6. Drag the file displayed in Finder to Mail to send the crash report as a mail attachment.
-
-<a id="Create-a-crash-report-while-debugging"></a>
-
-### Create a crash report while debugging
-
-If you encounter a crash while debugging your app using Xcode, the debugger intercepts the crash so you can inspect your app’s state. If you’d like to gather the full crash report for the issue, detach the debugger, either by using the Debug \> Detach menu item in Xcode, or by issuing the `detach` command in the debugging console. This allows the app to finish crashing and lets the operating system generate the crash report. See [Locate crash reports and memory logs on the device](acquiring-crash-reports-and-diagnostic-logs.md#Locate-crash-reports-and-memory-logs-on-the-device) for how to collect the crash report file.
-
-<a id="Access-device-console-logs"></a>
-
-### Access device console logs
-
-If a customer reports an issue in your app that isn’t a crash, look at the device’s console log for additional information about the issue.
-
-To access a device’s console logs:
-
-1. For iOS, iPadOS, tvOS, and visionOS issues, connect the device to your Mac. For watchOS issues, install the logging profile to the paired iPhone and then connect the iPhone to your Mac. See [Profiles and Logs](https://developer.apple.com/bug-reporting/profiles-and-logs/?name=sysdiagnose&platform=watchos) to download the profile. For macOS issues, proceed to the next step.
-2. On the Mac, open the Console app, from Applications \> Utilities in Finder.
-3. Select the device in the Console sidebar.
-4. Reproduce the issue and note the exact time.
-5. Look for logs that pertain to the issue from around the time you reproduced the issue.
-6. Use information from the log as clues to further guide your investigation of the issue.
-
-<a id="Share-crash-reports-to-receive-help"></a>
-
-### Share crash reports to receive help
-
-If you need assistance debugging a crash, extract crash reports from the Xcode organizer to share. In the Xcode organizer, Control-click the crash and choose Show in Finder to reveal the Xcode crashpoint document (`.xccrashpoint`) in Finder. Then, Control-click on that document and choose Show Package Contents. In the resulting Finder window, find a crash report (`.crash`) that matches the crash you’re investigating.
-
-When you post to the [Developer Forums](https://developer.apple.com/forums/), include the complete crash report as a text attachment. This preserves all diagnostic information while avoiding cluttered discussion threads. If you want to highlight a specific section, include that snippet in the main body using a code block with triple backticks (\`\`\`).
-
-Use Apple crash reports whenever possible, as third-party crash reports may omit necessary information. Always symbolicate your crash report before sharing it, otherwise the report shows hexadecimal addresses instead of function names and line numbers, making diagnosis more difficult. For symbolication information, see [Adding identifiable symbol names to a crash report](adding-identifiable-symbol-names-to-a-crash-report.md).
-
-Crash reports commonly have `.crash` and `.ips` file extensions. If you have an `.ips` file, post that instead of a `.crash` file when available. Some forums allow `.crash` files but not `.ips` files. To ensure your crash report posts, change the `.ips` extension to `.txt` before uploading. If the forum alerts you about having “sensitive language” in your crash report, attach it to a reply instead of your initial post. If you still can’t post your crash report directly, upload it to a file sharing service and include the URL in your post.
-
-Always look for and redact sensitive information in your shared crash reports. Replace your app name and bundle ID throughout the crash report with redacted characters that maintain the original length of the text to keep text properly aligned, while maintaining the distinction between them. For example, replace `MyApp` with `MmVvv` and `com.company.myapp` with `com.ccccccc.mmmm`.
-
-## See Also
-
-### Related Documentation
-
-- [Adding identifiable symbol names to a crash report](adding-identifiable-symbol-names-to-a-crash-report.md): Replace hexadecimal addresses in a crash report with function names and line numbers that correspond to your app’s code.
-- [Identifying the cause of common crashes](identifying-the-cause-of-common-crashes.md): Find patterns in crash reports that identify common problems, and investigate the issue based on the pattern.
-- [Analyzing a crash report](analyzing-a-crash-report.md): Identify clues in a crash report that help you diagnose problems.
-- [Identifying high-memory use with jetsam event reports](identifying-high-memory-use-with-jetsam-event-reports.md): Discover why the operating system terminated your app when available memory was low.
 
 # Document: Acquiring operating system symbol information
 
@@ -147674,10 +147820,10 @@ When creating a new project in Xcode 16 and later, choose a Testing System from 
 
 Xcode includes two testing frameworks:
 
-- **[Swift Testing](../testing.md)**: A newer, modern testing framework that takes advantage of the powerful and expressive language capabilities of the Swift programming language. Writing tests requires less code to maintain and provides more actionable feedback. Use it for your unit tests and integration tests that call your code directly.
-- **[XCTest](../xctest.md)**: A widely used and well established testing framework with support to write unit tests, integration tests, UI test and performance tests.
+- **[Swift Testing](../testing.md)**: A newer, modern testing framework that takes advantage of the powerful and expressive language capabilities of the Swift programming language. Writing tests requires less code to maintain and provides more actionable feedback. Use it for your unit tests and integration tests that call your code directly, and for UI tests that use [XCUIAutomation](../xcuiautomation.md).
+- **[XCTest](../xctest.md)**: A widely used and well established testing framework with support to write unit tests, integration tests, UI tests, and performance tests.
 
-The options for testing system are Swift Test with XCTest UI Tests and XCTests for Unit and UI Tests. After making a selection, Xcode adds two types of test targets to your project, one for your unit tests with a name ending in “Tests” and one for your UI tests with a name ending in “UITests”. You’ll find the matching name for each of these targets in the Project navigator, along with a template file you can use to start writing your first tests. Your testing system choice impacts the primary framework Xcode includes in the file template for unit tests. Previous versions of Xcode included these targets when you enabled the Include Tests option when creating a new project and included file templates that use XCTest.
+The testing system options are Swift Testing and XCTest. After making a selection, Xcode adds two types of test targets to your project, one for your unit tests with a name ending in “Tests” and one for your UI tests with a name ending in “UITests”. Xcode also creates a folder for both of these targets in the Project navigator, each containing a template file you can use to start writing your first tests. Your testing system choice impacts the primary framework Xcode includes in the file template for unit tests. Previous versions of Xcode included these targets when you enabled the Include Tests option when creating a new project and included file templates that use XCTest.
 
 <a id="Add-a-new-testing-target"></a>
 
@@ -147754,44 +147900,44 @@ Rather than trying to cover every different condition or boundary case as with u
 
 ### Write a UI test
 
-UI tests work in a different way from unit and integration tests. The XCTest UI Test template for new files contains the common starting points for UI tests. You implement the UI tests for your app using XCTest in a subclass of [XCTestCase](../xctest/xctestcase.md). Rather than executing your app’s code directly, they use the app’s user-interface controls to determine whether the user can complete a specific task using the app.
+UI tests work in a different way from unit and integration tests. The UI test template for new files contains the common starting points for UI tests. You implement the UI tests for your app using Swift Testing and [XCUIAutomation](../xcuiautomation.md). Rather than executing your app’s code directly, they use the app’s user-interface controls to determine whether the user can complete a specific task using the app.
 
 Create UI tests to verify that the app can accomplish a tasks in response to user interactions, and that bugs haven’t been introduced that break the behavior of UI controls. UI tests that replicate real user activities provide confidence that the app can be used for its intended task. A UI test for a document-based app might verify that the user can create a new document, edit its content, then delete the document.
 
-To create a UI test in a method on an `XCTestCase` subclass, record your interaction with the app using the Record UI Test feature in Xcode. Design UI tests to replicate the most critical workflows that would affect users if they broke, and to replay reported bugs to avoid regressions.
+To create a UI test in a function marked with `@Test`, record your interaction with the app using the Record UI Test feature in Xcode. Design UI tests to replicate the most critical workflows that would affect users if they broke, and to replay reported bugs to avoid regressions.
 
 ![Image showing the Record UI Tests button in Xcode.](https://developer.apple.com/images/com.apple.Xcode/adding-tests-to-your-xcode-project-ui-record@2x.png)
 
 When recording a workflow that exercises the functionality you’re testing, use the test assertion functions to ensure that the final state of the UI is what you’d expect, given the actions performed during the recorded interaction.
 
 ```swift
-class MyUITests: XCTestCase {
+import Testing
+import XCUIAutomation
+
+@MainActor
+struct MyUITests {
     let app = XCUIApplication()
 
-    // MARK: - Setup and Teardown
-        
-    override func setUp() {
-        super.setUp()
-        // In UI tests, it's prudent to stop the test immediately if a failure occurs.
-        continueAfterFailure = false
-        // UI tests must launch the app that they test. Do this in setup to ensure that it the app launches for each test method.
-        XCUIApplication().launch()
+    // UI tests must launch the app that they test. Do this in init to ensure that the app launches for each test.
+    init() {
+        app.launch()
     }
 
-    override func tearDown() {
-        // Put teardown code here. The test runner calls this method after the invocation of each test method in the class.
-        super.tearDown()
-    }
-    
-    func testAddition() {
+    @Test
+    func addition() throws {
         // Perform UI actions to accomplish a task.
         // Check the expected state UI value.
-        if let value = app.<ui_type>[<ui_identifier>].value as? String {
-            XCTAssertTrue(value = /* … */, "The function didn't return the expected result")
-        }        
+        let value = try #require(app.<ui_type>[<ui_identifier>].value as? String)
+        #expect(value == /* … */, "The function didn't return the expected result")
     }
 }
 ```
+
+Most of [XCUIAutomation](../xcuiautomation.md) requires a main actor, so mark UI test suites or functions with `@MainActor`. Xcode runs UI tests serially. If an XCUIAutomation operation fails, for example because an element doesn’t exist, the test ends immediately and Xcode relaunches the test runner to run the remaining tests. Relaunching reinitializes global values, which can repeat their side effects.
+
+> **Note**
+
+> You can still write UI tests using XCTest in a subclass of [XCTestCase](../xctest/xctestcase.md). Existing XCTest UI tests and Swift Testing tests continue to work in the same UI test bundle.
 
 Where UI tests imitate complex workflows with multiple distinct steps, use [XCTActivity](../xctest/xctactivity.md) to organize and name the shared steps. Create helper methods to share implementations of activities that you use in multiple tests.
 
@@ -149487,6 +149633,13 @@ The Call Tree view shows a top-down tree of the processor cycles and instruction
 
 ![An Instruments screenshot of the Call Tree view showing a flame graph for a traced app.](https://developer.apple.com/images/com.apple.Xcode/processor-trace-flame-graph@2x.png)
 
+Processor Trace provides two flame graph visualizations, and they answer different questions:
+
+- **Detail area flame graph**: An aggregated view. Each block’s width shows the percentage of time the process spends in that backtrace across the entire trace, or across the time range you select in the timeline. This flame graph doesn’t show when each call happens, so use it to find where your app spends the most time overall.
+- **Timeline flame graph**: A time-accurate view. It shows each individual function call at the moment it runs on a thread. Use it to see the order and duration of calls, as described in the next section.
+
+For more information about reading, navigating, and comparing flame graphs, see [Analyzing CPU profiles with call tree views](analyzing-cpu-profiles-with-call-tree-views.md).
+
 The Summary: Function Calls view shows an aggregation of the functions that your app runs during the recording, along with statistics that include the number of times the app runs each function, the active duration of the function, and the number of instructions the processor uses running each function. The list of functions includes library code, as well as functions that the compiler synthesizes. Use this view to get an overview of where your app spends its time and to prioritize deeper investigation into specific functions.
 
 The Function Calls view shows a list of all the functions that Instruments traces during the recording, along with their duration, the thread they run on, and the number of instructions. Use this view to explore thread backtraces of individual calls to certain functions, or to focus the inspection range in Instruments on the duration of a single function call.
@@ -149495,7 +149648,7 @@ The Function Calls view shows a list of all the functions that Instruments trace
 
 ## View a time-ordered flow of function calls
 
-Click the disclosure triangle next to your target process’s name in the timeline to see a list of the threads that Instruments traces in that process, along with a visualization in the timeline of the functions that are active in each thread. Select the timeline track for a thread, then choose View \> Selected Track \> Size to Fit to expand the track and display the names of active functions in their entries in the timeline. Use this view to understand which function is running in your app’s thread, and correlate that information with other events in the Instruments timeline.
+Click the disclosure triangle next to your target process’s name in the timeline to see a list of the threads that Instruments traces in that process, along with a time-accurate flame graph in the timeline that shows each function call active in each thread at the moment it runs, rather than aggregating calls like the flame graph in the detail area. Select the timeline track for a thread, then choose View \> Selected Track \> Size to Fit to expand the track and display the names of active functions in their entries in the timeline. Use this view to understand which function is running in your app’s thread, and correlate that information with other events in the Instruments timeline.
 
 ![An Instruments screenshot of the timeline view showing the active functions on the main thread of a traced app.](https://developer.apple.com/images/com.apple.Xcode/processor-trace-function-flow@2x.png)
 
@@ -157367,7 +157520,7 @@ For more information on archiving your app for distribution, see [Distributing y
 
 ### Reports
 
-- [Diagnosing issues using crash reports and device logs](diagnosing-issues-using-crash-reports-and-device-logs.md): Use crash reports and device logs to debug app issues.
+- [Diagnosing issues using crash reports and device logs](diagnosing-issues-using-crash-reports-and-device-logs.md): Use crash reports and device logs from the App Store, TestFlight, and your devices to debug app issues.
 
 # Document: Building your project with embedded shader sources
 
@@ -157485,7 +157638,7 @@ Organize code and resources in bundles and frameworks.
 ### Frameworks
 
 - [Creating a static framework](creating-a-static-framework.md): Configure your project to build a new static framework.
-- [Creating a multiplatform binary framework bundle](creating-a-multi-platform-binary-framework-bundle.md): Combine variants of a binary framework or library into an XCFramework bundle that supports multiple platforms.
+- [Creating a multiplatform binary framework bundle](creating-a-multiplatform-binary-framework-bundle.md): Combine variants of a binary framework or library into an XCFramework bundle that supports multiple platforms.
 - [Identifying and addressing framework module issues](identifying-and-addressing-framework-module-issues.md): Detect and fix common problems found in framework modules with the module verifier.
 
 ## See Also
@@ -157955,13 +158108,23 @@ Use Device Hub to capture screenshots and record videos of your app in action to
 
 To take a screenshot, run your app on a simulated or physical device in Device Hub. Navigate to the place in your app where you want to capture a screenshot. Then click the Screenshot button below the device in the canvas. Device Hub captures the screenshot at the full resolution of the simulated or physical device, regardless of the display resolution of your Mac. Device Hub saves the screenshot to the Desktop folder on your Mac.
 
+> **Note**
+
+> When you capture screenshots or record videos from a physical device, the device lists the files in its recent activity. For more information, see [Interacting with your app in Device Hub](interacting-with-your-app-in-device-hub.md).
+
 ![A screenshot of Device Hub showing a compact window of an iPhone simulator running the Landmarks sample code app with the Screenshot and Record button below the device.](https://developer.apple.com/images/com.apple.Xcode/capture-device-screenshot-and-video@2x.png)
 
 <a id="Record-videos-on-simulated-devices"></a>
 
 ## Record videos on simulated devices
 
-To record a video of your app, run your app on a simulated device in Device Hub and navigate to where you want to the video to start. Click the Record button below the device in the canvas or choose Controls \> Record Screen. Then begin interacting with your app while recording. To stop the recording, click the Stop button below the device or choose Controls \> Stop Recording. Device Hub saves the video file to your Desktop folder. The filename begins with `Screen Recording` followed by the device name and timestamp.
+To record a video of your app, run your app on a simulated device in Device Hub and navigate to where you want to the video to start. Click the Record button below the device in the canvas or choose Controls \> Record Screen. Then begin interacting with your app while recording. To stop the recording, click the Stop button below the device or choose Controls \> Stop Recording. Device Hub saves the video file to your Desktop folder by default. The filename begins with `Screen Recording` followed by the device name and timestamp.
+
+<a id="Locate-saved-screenshot-and-video-files"></a>
+
+## Locate saved screenshot and video files
+
+To open the saved file in Finder, click the arrow in the popover that momentarily appears above the Screenshot and Record Screen buttons. Alternatively, you can drag the thumbnail from the popover into another app and drop the file there. To change where Device Hub saves files, or to copy each file to the clipboard automatically, choose Device Hub \> Settings and click Capture.
 
 ## See Also
 
@@ -160359,6 +160522,12 @@ Restart a simulated device to simulate turning off and turning back on a device.
 
 To reset a simulated device (erase all contents and settings), shut down the device and then choose Device \> Reset Content and Settings.
 
+<a id="Drag-apps-and-files-to-Device-Hub"></a>
+
+## Drag apps and files to Device Hub
+
+Dragging items onto a device in Device Hub adds them to the simulator environment. Drop an app (.app or .ipa) to install it on the simulator. On iOS simulators, drop any other file to save it in the Files app.
+
 ## See Also
 
 ### Device interactions
@@ -161641,7 +161810,7 @@ To create a group library that organizes your dependencies in your top level fra
 To create a mergeable library that you can distribute as a binary package rather than as source:
 
 - Enable the Build Mergeable Library build setting on your library target.
-- Create an XCFramework from an archive of your library. For more information, see [Creating a multiplatform binary framework bundle](creating-a-multi-platform-binary-framework-bundle.md).
+- Create an XCFramework from an archive of your library. For more information, see [Creating a multiplatform binary framework bundle](creating-a-multiplatform-binary-framework-bundle.md).
 
 When you include your mergeable library in an XCFramework, Xcode adds the key `MergeableMetadata` to the XCFramework’s `Info.plist` file to indicate to other projects that your library in the XCFramework is mergeable. You can only use XCFrameworks with mergeable metadata in Xcode 15 and later; in earlier versions, Xcode returns a build error.
 
@@ -162303,8 +162472,8 @@ To configure a workflow to send a build notification to a Slack channel:
 
 # Document: Creating a multiplatform binary framework bundle
 
-Source path: documentation/xcode/creating-a-multi-platform-binary-framework-bundle
-Canonical documentation: https://developer.apple.com/documentation/xcode/creating-a-multi-platform-binary-framework-bundle
+Source path: documentation/xcode/creating-a-multiplatform-binary-framework-bundle
+Canonical documentation: https://developer.apple.com/documentation/xcode/creating-a-multiplatform-binary-framework-bundle
 Description: Kind: Article
 
 # Creating a multiplatform binary framework bundle
@@ -162317,35 +162486,35 @@ Combine variants of a binary framework or library into an XCFramework bundle tha
 
 ## Overview
 
-An XCFramework bundle, or *artifact*, is a binary package created by Xcode that includes the frameworks and libraries necessary to build for multiple platforms (iOS, iPadOS, macOS, tvOS, visionOS, watchOS, and DriverKit), including Simulator builds. The frameworks can be static or dynamic and also include headers.
+You can use the XCFrameworks format to distribute binary libraries to developers. An XCFramework bundle, or *artifact*, is a binary package that includes the frameworks and libraries necessary to build for multiple platforms (iOS, iPadOS, macOS, tvOS, visionOS, watchOS, and DriverKit), including simulator builds. The frameworks can be static or dynamic and also include headers.
 
-Include an XCFramework bundle inside a Swift package to distribute code in binary form for use in other projects. For more information, see [Distributing binary frameworks as Swift packages](distributing-binary-frameworks-as-swift-packages.md).
+To distribute code in binary form for use in other projects, include an XCFramework bundle inside a Swift package. For more information, see [Distributing binary frameworks as Swift packages](distributing-binary-frameworks-as-swift-packages.md).
 
 > **Related sessions from WWDC19**
 
-> Session 417: [Binary Frameworks in Swift](https://developer.apple.com/videos/play/wwdc2019/416)
+> Session 416: [Binary Frameworks in Swift](https://developer.apple.com/videos/play/wwdc2019/416)
 
 <a id="Set-up-the-project"></a>
 
-### Set up the project
+## Set up the project
 
 To set up your project for creating an XCFramework, ensure your Xcode project has a scheme that builds only the framework target and its dependencies.
 
 Configure these build settings on your target:
 
-- Set the [Build Libraries for Distribution](build-settings-reference.md#Build-Libraries-for-Distribution) build setting to Yes. For Swift, this enables support for library evolution and generation of a module interface file.
-- Set the [Skip Install](build-settings-reference.md#Skip-Install) build setting to No. If enabled, the built products aren‘t included in the archives.
+- Set the [Build Libraries for Distribution](build-settings-reference.md#Build-Libraries-for-Distribution) build setting to Yes. For Swift, this enables library evolution and generation of a module interface file.
+- Set the [Skip Install](build-settings-reference.md#Skip-Install) build setting to No. If you enable Skip Install, the built products aren‘t included in the archives.
 - Leave the [Architectures](build-settings-reference.md#Architectures) build setting unset. The predefined value configures the target to build a universal binary for all the possible architectures the target platform uses.
 
 For more information, see [Customizing the build schemes for a project](customizing-the-build-schemes-for-a-project.md) and [Configuring the build settings of a target](configuring-the-build-settings-of-a-target.md).
 
 <a id="Create-archives-for-frameworks-or-libraries"></a>
 
-### Create archives for frameworks or libraries
+## Create archives for frameworks or libraries
 
-Create an archive of your framework or library for each platform you wish to support by running `xcodebuild` in Terminal using the `archive` build action.
+Create an archive of your framework or library for each platform you wish to support by entering `xcodebuild` in Terminal using the `archive` build action.
 
-The following command archives a framework for the iOS platform:
+For example, archive a framework for the iOS platform:
 
 ```
 xcodebuild archive 
@@ -162355,25 +162524,25 @@ xcodebuild archive
     -archivePath "archives/MyFramework"
 ```
 
-The system determines the architectures and SDK according to build settings when running the command with the `-destination` flag, like the example above. Avoid common errors by using this flag rather than `-arch` and `-sdk`.
+The system determines the architectures and SDK according to build settings when running the command with the `-destination` option. Avoid common errors by using `-destination` rather than `-arch` and `-sdk` options.
 
-To build an archive for a different platform, adjust the value for `-destination`. Replacing this value with `"generic/platform=iOS Simulator"` creates an archive for Simulator.
+To build an archive for a different platform, change the value of the `-destination` option. For example, to create an archive of an iOS simulator build, pass `"generic/platform=iOS Simulator"` instead.
 
-An XCFramework can contain versions of your framework built for macOS with and without Mac Catalyst. To generate an archive for the Mac Catalyst variant, use `"generic/platform=macOS,variant=Mac Catalyst"`, adding the the variant type to the `-destination` value.
+An XCFramework can contain versions of your framework built for macOS with and without Mac Catalyst. To generate an archive for the Mac Catalyst variant, add the variant type to the `-destination` option as in `"generic/platform=macOS,variant=Mac Catalyst"`.
 
-To see an extensive list of all the command options, execute `xcodebuild` with the `-help` flag.
+To see a list of all the command options, enter `xcodebuild` with the `-help` option.
 
 > **Note**
 
-> Clients of your XCFramework need it to support all the possible architectures the platform uses. As platforms move forward to adopt new architectures, such as the adoption of Apple silicon by macOS and iOS Simulator, keep the binaries your XCFramework includes up to date by rebuilding the frameworks and libraries to include new architectures. To determine the architectures of a binary, see [Determine the architectures a binary supports](creating-a-multi-platform-binary-framework-bundle.md#Determine-the-architectures-a-binary-supports).
+> Support all the possible architectures a platform uses in your XCFramework. Rebuild your frameworks and libraries to keep your XCFramework binaries current with new architectures. To show the architectures a binary supports, see [Determine the architectures a binary supports](creating-a-multiplatform-binary-framework-bundle.md#Determine-the-architectures-a-binary-supports).
 
 <a id="Generate-the-XCFramework-bundle"></a>
 
-### Generate the XCFramework bundle
+## Generate the XCFramework bundle
 
-To package the built content of a given framework or library for multiple platforms and variants into a single XCFramework bundle, execute `xcodebuild` with the `-create-xcframework` option.
+To package the built content of a given framework or library for multiple platforms and variants into a single XCFramework bundle, enter `xcodebuild` with the `-create-xcframework` option in Terminal.
 
-The following command creates an XCFramework with variants for iOS, iOS Simulator, macOS, and Mac Catalyst:
+For example, create an XCFramework with variants for iOS, iOS simulators, macOS, and Mac Catalyst:
 
 ```
 xcodebuild -create-xcframework
@@ -162384,9 +162553,9 @@ xcodebuild -create-xcframework
     -output xcframeworks/MyFramework.xcframework
 ```
 
-To include a static library file (`.a` file), replace `-framework` with `-library` in the command above.
+To include a static library file (`.a` file), replace the `-framework` option with `-library` option.
 
-If the content you wish to include exists outside of an archive, provide paths for the instances of `-framework` or `-library` and include paths to headers using the additional `-headers` flag.
+If you want to include content outside of an archive, provide paths for the `-framework` or `-library` options and include paths to headers using the `-headers` option.
 
 ```
 xcodebuild -create-xcframework
@@ -162397,7 +162566,7 @@ xcodebuild -create-xcframework
     -output xcframeworks/MyLibrary.xcframework
 ```
 
-To see all the options the XCFramework utility supports, execute:
+To see all the options for creating XCFramework bundles, enter:
 
 ```
 xcodebuild -create-xcframework -help
@@ -162405,44 +162574,40 @@ xcodebuild -create-xcframework -help
 
 <a id="Sign-the-XCFramework-bundle"></a>
 
-### Sign the XCFramework bundle
+## Sign the XCFramework bundle
 
-Signing your XCFramework using your code signing identity informs developers who use your framework that it came from you and that it hasn’t been tampered with since you added the signature. To sign your framework, run the following command:
+Signing your XCFramework using your code signing identity informs developers who use your framework that it came from you and that it hasn’t been tampered with since you added the signature. To sign your framework, enter the following command in Terminal:
 
 ```
 % codesign --timestamp -s <identity> xcframeworks/MyLibrary.xcframework
 ```
 
-To sign a framework for distribution as a member of the Apple Developer Program, your code signing identity should be an Apple Distribution or Apple Development identity. To sign a framework for distribution as a member of an Enterprise Program, use an iOS Distribution or iOS App Development identity. You don’t need to supply the full name of your code signing identity after the `-s` option. Use a string that uniquely identifies the code signing identity in the keychain you use to sign the XCFramework. For more information on the `codesign` tool, see the codesign man (manual) page.
-
-> **Important**
-
->  If you revoke a certificate for a code signing identity that you use to sign frameworks for distribution, sign the framework with a different code signing identity that isn’t revoked and share that version with developers who use your framework. The Xcode build system fails with an error when it encounters a framework with a code signature that contains a revoked certificate.
+For more information on the `codesign` tool, see the codesign man (manual) page. For more information on managing certificates, see [Certificates overview](https://developer.apple.com/help/account/certificates/certificates-overview) in  Developer Account Help.
 
 <a id="Avoid-issues-when-using-alternate-build-systems"></a>
 
-### Avoid issues when using alternate build systems
+## Avoid issues when using alternate build systems
 
 When using an alternative build system, common for open source projects, follow a similar process to compile the source code into static library files, using one binary per platform, or *destination*. Use the files to create the XCFramework.
 
-- For each library and each platform, build a binary static libary file (`.a` file) that includes slices for all the possible architectures the platform uses.
-- Specify the path to each of the binaries you create in a call to `xcodebuild -create-xcframework` to generate the XCFramework.
+- For each library and each platform, build a binary static library file (`.a` file) that includes slices for all the possible architectures the platform uses.
+- Specify the path to each of the binaries you create by entering `xcodebuild -create-xcframework` to generate the XCFramework.
 
-Avoid wrapping a static library in a `.framework` bundle and omitting the `.a` extension. Use the `-library` flag to create an XCFramework with a static library; see the example above under [Generate the XCFramework bundle](creating-a-multi-platform-binary-framework-bundle.md#Generate-the-XCFramework-bundle).
+Avoid wrapping a static library in a `.framework` bundle and omitting the `.a` extension. Use the `-library` option to create an XCFramework with a static library. For more information, see [Generate the XCFramework bundle](creating-a-multiplatform-binary-framework-bundle.md#Generate-the-XCFramework-bundle).
 
-Avoid using tools such as `lipo` to combine architecture slices built for iOS and iOS Simulator into a single binary. The static library files for iOS and iOS Simulator must remain seperate. For an XCFramework that supports iOS and iOS Simulator, you produce at least two binary static library files. The binary iOS devices use is built for ARM64. The universal binary for Simulator includes slices for x86_64 and ARM64 for Apple silicon.
+Avoid using tools such as `lipo` to combine architecture slices built for iOS and iOS simulators into a single binary. The static library files for iOS and iOS simulators must remain separate. For an XCFramework that supports iOS and iOS simulators, you produce at least two binary static library files. The binary iOS devices use is built for the `arm64` architecture. The universal binary for simulators includes slices for the `x86_64` and `arm64` architectures for Apple silicon.
 
-Avoid using dynamic library files (`.dylib` files) for dynamic linking. An XCFramework can include dynamic library files, but only macOS supports these libraries for dynamic linking. Dynamic linking on iOS, iPadOS, tvOS, visionOS, and watchOS requires the XCFramework to contain `.framework` bundles.
+Avoid using dynamic library files (`.dylib` files) for dynamic linking. An XCFramework bundle can include dynamic library files, but only macOS supports these libraries for dynamic linking. Dynamic linking on iOS, iPadOS, tvOS, visionOS, and watchOS requires the XCFramework bundle to contain `.framework` bundles.
 
-If you have further questions on how to compile the library to meet these goals, work with support for the library vendor.
+If you have further questions about compiling the library to meet these goals, contact the library vendor’s support team.
 
 <a id="Determine-the-architectures-a-binary-supports"></a>
 
-### Determine the architectures a binary supports
+## Determine the architectures a binary supports
 
 Projects that link to your XCFramework require that it contains universal binaries covering the architectures each platform builds for.
 
-To determine the architectures an existing binary includes, execute `file` from Terminal and provide the path to the binary.
+To determine the architectures an existing binary includes, enter `file` with the path to the binary in Terminal.
 
 ```
 file <PathToFramework>/<FrameworkName>.framework/<FrameworkName>
@@ -162458,216 +162623,3 @@ file <PathToLibrary>/libMyLibrary.a
 
 - [Creating a static framework](creating-a-static-framework.md): Configure your project to build a new static framework.
 - [Identifying and addressing framework module issues](identifying-and-addressing-framework-module-issues.md): Detect and fix common problems found in framework modules with the module verifier.
-
-# Document: Creating a SpriteKit particle emitter in Xcode
-
-Source path: documentation/xcode/creating-a-spritekit-particle-emitter-in-xcode
-Canonical documentation: https://developer.apple.com/documentation/xcode/creating-a-spritekit-particle-emitter-in-xcode
-Description: Kind: Article
-
-# Creating a SpriteKit particle emitter in Xcode
-
-**Kind:** Article
-
-Add particle effects to your app by creating repeatable particles.
-
-<a id="Overview"></a>
-
-## Overview
-
-Use the SpriteKit particle emitter editor to experiment with SpriteKit particle effects and see the results immediately. The visual interface separates the task of designing particle effects from the programming, so artists can create effects independent of your code.
-
-![Screenshot of Xcode with a SpriteKit particle emitter file selected in the Project navigator. The editor area displays a preview of the particle emitter, and the Attributes inspector displays editable information about the particles.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-editor@2x.png)
-
-The editor lets you modify many of the properties of a particle emitter, including:
-
-- Where the emitter creates particles
-- The number of particles the emitter creates
-- The rotation, size, and movement of particles
-- How each particle changes throughout its lifetime
-
-<a id="Add-a-particle-emitter-resource-file-to-your-project"></a>
-
-### Add a particle emitter resource file to your project
-
-1. Choose File \> New \> File from Template.
-2. Choose Resource \> SpriteKit Particle File, and click Next.
-3. Select one of the preinstalled particle emitter textures, and click Next.
-4. In the next sheet, choose a location and enter a filename.
-5. Select the checkbox associated with your project and click Create. Xcode creates a particle emitter file with the extension `.sks`.
-6. Select the new particle emitter file in the Project navigator. Xcode opens the file in the particle emitter editor.
-
-<a id="Add-a-particle-emitter-to-a-scene"></a>
-
-### Add a particle emitter to a scene
-
-The SpriteKit particle emitter editor displays a preview of the emitter, but doesn’t add the emitter to your SpriteKit scene. Use code to add your particle emitter to a scene, or use the SpriteKit scene editor to create a reference node that points to your particle emitter file. When the scene is loaded, your particle emitter is rendered as child of the reference node.
-
-To add a reference node for your particle emitter to a SpriteKit scene:
-
-1. In the Project navigator, select the scene file.
-2. Click the Library button (+) in the toolbar, then drag a reference node from the library to your scene.
-3. Select the reference node and open the Attributes inspector.
-4. Enter a name in the Name field.
-5. In the Reference pop-up field, choose the particle emitter file.
-
-![Screenshot of the Attributes inspector in a SpriteKit scene with the reference node selected. A section named Reference contains the fields Name, Parent, and Reference.](https://developer.apple.com/images/com.apple.Xcode/sk-se-referencenode@2x.png)
-
-<a id="Choose-the-shape-of-a-particle"></a>
-
-### Choose the shape of a particle
-
-Choose the shape of your particle by selecting a texture. Each particle that the emitter creates is based on a texture image that can be a solid shape or a complex picture. You can use any image associated with the project as a particle texture. The system applies all the particle emitter’s modifications to the selected image.
-
-In the Texture pop-up field, choose a particle texture. Keep in mind that the larger or more complex a particle image is, the more resources it uses. Use the smallest and least complex image possible for the desired effect.
-
-![Screenshot of the Attributes inspector that shows a field named Texture with the value spark.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-texture@2x.png)
-
-<a id="Change-the-particles-color"></a>
-
-### Change the particle’s color
-
-You can change the color of a particle throughout its lifetime and determine how a particle blends in with other images.
-
-Use the *Color Blend* fields to control how the particle blends its color with its texture’s inherent color.
-
-In the Color Blend fields, click the minus (—) or plus (+) button, or double-click in the fields and enter the color blend values.
-
-![Screenshot of the Attributes inspector that shows a section named Color Blend with the fields Factor, Range, and Speed.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-colorblend@2x.png)
-
-- **`Factor`**: The average starting value of the blend factor. This value corresponds to the particle emitter’s [particleColorBlendFactor](https://developer.apple.com/documentation/spritekit/skemitternode/particlecolorblendfactor) property. The valid interval of values is from `0.0` up to and including `1.0`. A value above or below that interval is clamped to the minimum (`0.0`) if below or the maximum (`1.0`) if above. The default value is `0.0`, which means that the texture is used as is, ignoring the particle’s color. Otherwise, the texture is blended with the color.
-- **`Range`**: The range value creating a random variance of the starting color blend for each particle. This value corresponds to the particle emitter’s [particleColorBlendFactorRange](https://developer.apple.com/documentation/spritekit/skemitternode/particlecolorblendfactorrange) property.
-- **`Speed`**: The rate at which to modify the color blend for each particle, measured in change per second. This value corresponds to the particle emitter’s [particleColorBlendFactorSpeed](https://developer.apple.com/documentation/spritekit/skemitternode/particlecolorblendfactorspeed) property.
-
-Use the *Color Ramp* field to change the color of a particle throughout its life cycle. You can have a particle go through as many color changes as you want during a particle’s life cycle. The particle changes colors based on the space between color sliders.
-
-In the Color Ramp field, click anywhere in the field to add a new color slider to the color ramp. To create an immediate change of color, place two color sliders on top of each other so there’s no space between them on the color ramp.
-
-![Screenshot of the Attributes inspector that shows a field named Color Ramp with two color sliders.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-colorramp@2x.png)
-
-Use the *Blend Mode* field to determine how each particle blends with other images in your app. This value corresponds to [SKBlendMode](https://developer.apple.com/documentation/spritekit/skblendmode) enumeration. The default value is [SKBlendMode.alpha](https://developer.apple.com/documentation/spritekit/skblendmode/alpha).
-
-In the Blend Mode pop-up field, select one of the options.
-
-![Screenshot of the Attributes inspector that shows a field named Blend Mode with the value Add.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-blendmode@2x.png)
-
-Use the *Alpha* fields to modify the particle’s transparency. The particle’s color is the result of multiplying the particle’s alpha value with the texture and color blending state. The particle color is then blended with the parent’s framebuffer before the particle is displayed.
-
-In the Alpha fields, click the minus (—) or plus (+) button, or double-click in the fields and enter the alpha values.
-
-![Screenshot of the Attributes inspector that shows a section named Alpha with the fields Start, Range, and Speed.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-alpha@2x.png)
-
-- **`Start`**: The average starting transparency value applied to each particle. This value corresponds to the particle emitter’s [particleAlpha](https://developer.apple.com/documentation/spritekit/skemitternode/particlealpha) property. The default value is `1.0`.
-- **`Range`**: The range of allowed random values for the particle’s starting alpha value. This value corresponds to the particle emitter’s [particleAlphaRange](https://developer.apple.com/documentation/spritekit/skemitternode/particlealpharange) property. The default value is `0.0`.
-- **`Speed`**: The rate at which the alpha value changes, measured in change per second. This value corresponds to the particle emitter’s [particleAlphaSpeed](https://developer.apple.com/documentation/spritekit/skemitternode/particlealphaspeed) property.
-
-Use the *Background* field to change the background color shown in the Xcode preview to help you visualize how the emitter will look in different environments.
-
-In the Background pop-up menu, choose a color. If the color you want to use isn’t listed, choose Other to bring up the Colors window. To create an emitter with no background color, set the opacity in the Colors window to `0`.
-
-![Screenshot of the Attributes inspector that shows a field named Background with a color value.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-background@2x.png)
-
-The color you pick for the background persists until you change it again. Xcode saves the background color when you build the app, but doesn’t use the color at runtime.
-
-<a id="Specify-the-movement-and-physics-reactions"></a>
-
-### Specify the movement and physics reactions
-
-You can control different aspects of where a particle is created and the speed and angle at which the particle moves after creation.
-
-The *Position Range* fields define the area in which the emitter creates particles. Particles are created within the rectangle centered on the position defined in the scene and bounded by the position range values.
-
-In the Position Range fields, click the minus (—) or plus (+) button, or double-click in the fields and enter a value.
-
-![Screenshot of the Attributes inspector that shows a section named Position Range with the fields X, Y, and Z position.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-positionrange@2x.png)
-
-- **`X and Y`**: These values create the vector corresponding to the particle emitter’s [particlePositionRange](https://developer.apple.com/documentation/spritekit/skemitternode/particlepositionrange) property. The default value is (`0.0`, `0.0`).
-- **`Z position`**: The value corresponding to the [particleZPosition](https://developer.apple.com/documentation/spritekit/skemitternode/particlezposition) property. The default value is `0.0`.
-
-The *Angle* fields control the direction, in degrees, that particles move away from the emitter. Entering `0` degrees moves the particles directly to the right. The degrees work on a counterclockwise rotation, so entering `90` in the Start field sends the particles to the top of the screen.
-
-In the Angle fields, click the minus (—) or plus (+) button, or double-click in the fields and enter the angle values.
-
-![Screenshot of the Attributes inspector that shows a section named Angle with the fields Start and Range.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-angle@2x.png)
-
-- **`Start`**: The average initial direction of a particle. This value corresponds to the particle emitter’s [emissionAngle](https://developer.apple.com/documentation/spritekit/skemitternode/emissionangle) property.
-- **`Range`**: The range of allowed random values for particle’s direction at birth. This value corresponds to the particle emitter’s [emissionAngleRange](https://developer.apple.com/documentation/spritekit/skemitternode/emissionanglerange) property.
-
-> **Tip**
-
-> Degrees versus radians — the particle emitter inspector displays degrees when presenting an angle to the user. However, these degrees are converted into radians to match the SpriteKit API when the app is built.
-
-The *Speed* fields define how fast the particle is moving, in points per second, at the instance of creation.
-
-In the Speed fields, click the minus (—) or plus (+) buttons, or double-click in the fields and enter the speed values. The start and range values correspond to the particle emitter’s [particleSpeed](https://developer.apple.com/documentation/spritekit/skemitternode/particlespeed) and [particleSpeedRange](https://developer.apple.com/documentation/spritekit/skemitternode/particlespeedrange) properties.
-
-![Screenshot of the Attributes inspector that shows a section named Speed with the fields Start and Range.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-speed@2x.png)
-
-The *Acceleration* fields modify the velocity of a particle after it is created. You can use this to simulate an overall gravity effect, wind blowing smoke from a fire, or other effects.
-
-In the Acceleration fields, click the minus (—) or plus (+) button, or double-click in the fields and enter the acceleration values.
-
-![Screenshot of the Attributes inspector that shows a section named Acceleration with the fields X and Y.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-acceleration@2x.png)
-
-- **`X`**: Specifies acceleration along the horizontal axis. This value corresponds to the particle emitter’s [xAcceleration](https://developer.apple.com/documentation/spritekit/skemitternode/xacceleration) property.
-- **`Y`**: Specifies acceleration along the vertical axis. This value corresponds to the particle emitter’s [yAcceleration](https://developer.apple.com/documentation/spritekit/skemitternode/yacceleration) property.
-
-Use the *Field Mask* field to specify the categories of physics fields that can exert forces on your particles. By default, particles are not affected by physics fields. The value you provide corresponds to the particle emitter’s [fieldBitMask](https://developer.apple.com/documentation/spritekit/skemitternode/fieldbitmask) property.
-
-In the Field Mask field, double-click in the field and enter a field mask value, or click the up or down arrow to change the value.
-
-![Screenshot of the Attributes inspector that shows a field named Field Mask with the value 0.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-fieldmask@2x.png)
-
-<a id="Adjust-the-size-and-rotation-of-particles"></a>
-
-### Adjust the size and rotation of particles
-
-You can adjust a particle’s size during its lifetime and control the speed and direction in which the particle rotates when the emitter creates it.
-
-The *Scale* fields manipulate the default size to determine the size of each particle at birth and whether the particle expands or shrinks during its lifetime. The default size of a particle is equal to the size of the particle’s texture, measured in points.
-
-In the Scale fields, click the minus (—) or plus (+) button, or double-click in the fields and enter the values.
-
-![Screenshot of the Attributes inspector that shows a section named Scale with the fields Start, Range, and Speed.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-scale@2x.png)
-
-- **`Start`**: The average starting scale for each particle, corresponding to the particle emitter’s [particleScale](https://developer.apple.com/documentation/spritekit/skemitternode/particlescale) property. The default value of `1.0` maintains the initial size of the particles. Values greater than `0.0` and less than `1.0` reduce the size of the particles, and values greater than `1.0` increase the size of the particles.
-- **`Range`**: The range of allowed random values that modify the scale value. The range value corresponds to the particle emitter’s [particleScaleRange](https://developer.apple.com/documentation/spritekit/skemitternode/particlescalerange) property. The default value of `0.0` has no effect on the scale value.
-- **`Speed`**: The rate at which the scale factor changes per second, corresponding to the particle emitter’s [particleScaleSpeed](https://developer.apple.com/documentation/spritekit/skemitternode/particlescalespeed) property. The default value of `0.0` has no effect on the scale value.
-
-The *Rotation* fields control the speed and direction that the particles rotate when rendered in a scene. You can use these fields to simulate falling leaves, spinning snowflakes, and any object that needs to rotate.
-
-In the Rotation fields, click the minus (—) or plus (+) button, or double-click in the fields and enter the rotation values.
-
-![Screenshot of the Attributes inspector that shows a section named Rotation with the fields Start, Range, and Speed.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-rotation@2x.png)
-
-- **`Start`**: The average initial rotation of a particle, expressed as an angle in radians. This value corresponds to the particle emitter’s [particleRotation](https://developer.apple.com/documentation/spritekit/skemitternode/particlerotation) property.
-- **`Range`**: The range of allowed random values, expressed as an angle in radians. This value corresponds to the particle emitter’s [particleRotationRange](https://developer.apple.com/documentation/spritekit/skemitternode/particlerotationrange) property.
-- **`Speed`**: A particle’s rate of rotation, expressed in radians per second. This value corresponds to the [particleRotationSpeed](https://developer.apple.com/documentation/spritekit/skemitternode/particlerotationspeed) property.
-
-<a id="Specify-the-life-cycle-for-particles"></a>
-
-### Specify the life cycle for particles
-
-You can manage how many particles are created, the maximum number of particles created, and the length of time that each particle is alive.
-
-> **Important**
-
-> The number of particles the emitter creates and how long they are onscreen directly affect the performance of your app.
-
-The *Emitter* fields control how often particles are created and the maximum number of particles created.
-
-In the Emitter fields, the minus (—) or plus (+) button, or double-click in the fields and enter a value.
-
-![Screenshot of the Attributes inspector that shows a section named Emitter with the fields Birthrate and Maximum.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-emitter@2x.png)
-
-- **`Birthrate`**: The number of particles created per second. This value corresponds to the particle emitter’s [particleBirthRate](https://developer.apple.com/documentation/spritekit/skemitternode/particlebirthrate) property. The default value is `0.0`.
-- **`Maximum`**: The maximum number of particles created. The default value is `0`, which indicates that the emitter creates an endless stream of particles. The maximum value corresponds to the particle emitter’s [numParticlesToEmit](https://developer.apple.com/documentation/spritekit/skemitternode/numparticlestoemit) property.
-
-The *Lifetime* fields control how long, in seconds, each individual particle is onscreen.
-
-In the Lifetime fields, click the minus (—) or plus (+) button, or double-click in the fields and enter a value.
-
-![Screenshot of the Attributes inspector that shows a section named Lifetime with the fields Start and Range.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-lifetime@2x.png)
-
-- **`Start`**: The average starting value, corresponding to the particle emitter’s [particleLifetime](https://developer.apple.com/documentation/spritekit/skemitternode/particlelifetime) property.
-- **`Range`**: The range of allowed random values for a particle’s lifetime, corresponding to the particle emitter’s [particleLifetimeRange](https://developer.apple.com/documentation/spritekit/skemitternode/particlelifetimerange) property.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary/alassetpropertytype
 
 # ALAssetPropertyType
@@ -20,7 +20,7 @@ extern NSString * const ALAssetPropertyType;
 
 ## Discussion
 
-Possible values are given in [Asset Types](asset-types.md).
+Possible values are given in [Asset types](asset-types.md).
 
 ## See Also
 

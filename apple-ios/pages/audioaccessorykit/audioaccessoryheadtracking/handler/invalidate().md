@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/audioaccessorykit/audioaccessoryheadtracking/handler/invalidate()
 
 # invalidate()
@@ -7,7 +7,7 @@
 **Kind:** Instance Method  
 **Availability:** iOS 27.0+
 
-Called when the head-tracking session has been invalidated.
+Notifies the handler when the head-tracking session ends.
 
 ## Declaration
 
@@ -19,4 +19,10 @@ func invalidate()
 
 ## Discussion
 
-After this is called, no further state updates will be delivered on this handler, and the session is no longer valid for forwarding sensor data.
+The system calls this method when the session ends. Release the session associated to the original [activate(for:)](activate%28for_%29.md) call; after the invocation of this method, the handler no longer receives state or forwards sensor data.
+
+## See Also
+
+### Handling the session life cycle
+
+- [activate(for:)](activate%28for_%29.md): Notifies the handler that a head-tracking session starts.

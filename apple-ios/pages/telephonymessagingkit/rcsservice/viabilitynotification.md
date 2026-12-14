@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/telephonymessagingkit/rcsservice/viabilitynotification
 
 # RCSService.ViabilityNotification
@@ -17,7 +17,7 @@ struct ViabilityNotification
 
 ## Topics
 
-### Instance Properties
+### Accessing notification properties
 
 - [cellularServiceID](viabilitynotification/cellularserviceid.md): The cellular service identifier associated with this notification.
 - [isViable](viabilitynotification/isviable.md): A Boolean value that indicates whether the device can peform RCS operations at this time.

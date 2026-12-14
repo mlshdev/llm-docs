@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/audioaccessorykit/accessorycontroldevice/error
 
 # AccessoryControlDevice.Error
@@ -40,3 +40,9 @@ Use error cases to identify the cause of failures when registering devices or up
 - [LocalizedError](https://developer.apple.com/documentation/foundation/localizederror)
 - [Sendable](https://developer.apple.com/documentation/swift/sendable)
 - [SendableMetatype](https://developer.apple.com/documentation/swift/sendablemetatype)
+
+## See Also
+
+### Errors
+
+- [AudioAccessoryError](../audioaccessoryerror.md): An error that occurs when the system can’t forward a frame of head-tracking sensor data to the Spatial Audio renderer.

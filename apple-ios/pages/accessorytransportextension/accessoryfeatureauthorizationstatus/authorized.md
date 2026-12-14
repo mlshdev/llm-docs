@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessoryfeatureauthorizationstatus/authorized
 
 # AccessoryFeatureAuthorizationStatus.authorized
 
 **Framework:** Accessory Transport Extension  
 **Kind:** Case  
-**Availability:** iOS 27.3+ beta
+**Availability:** iOS 27.3+
 
 A value that indicates your extension authorizes the feature.
 
@@ -19,5 +19,5 @@ case authorized
 
 ### Determining the authorization status
 
-- [AccessoryFeatureAuthorizationStatus.unknown](unknown.md): Beta. A value that indicates the system doesn’t have an authorization record for the accessory feature.
-- [AccessoryFeatureAuthorizationStatus.unauthorized](unauthorized.md): Beta. A value that indicates your extension hasn’t authorized the feature.
+- [AccessoryFeatureAuthorizationStatus.unknown](unknown.md): A value that indicates the system doesn’t have an authorization record for the accessory feature.
+- [AccessoryFeatureAuthorizationStatus.unauthorized](unauthorized.md): A value that indicates your extension hasn’t authorized the feature.

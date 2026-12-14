@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary/alasset
 
 # ALAsset
@@ -30,28 +30,34 @@ Assets can have multiple representations, for example a photo which was captured
 
 ## Topics
 
+### Asset properties
+
+- [valueForProperty:](alasset/valueforproperty_.md): Deprecated. Returns the value for a given property.
+- [editable](alasset/editable.md): Deprecated. Indicates whether the asset is editable.
+- [originalAsset](alasset/originalasset.md): Deprecated. The original version of the asset.
+
+### Accessing representations
+
+- [defaultRepresentation](alasset/defaultrepresentation.md): Deprecated. Returns an asset representation object for the default representation.
+- [representationForUTI:](alasset/representationforuti_.md): Deprecated. Returns an asset representation object for a given representation UTI.
+- [thumbnail](alasset/thumbnail.md): Deprecated. Returns a thumbnail representation of the asset.
+- [aspectRatioThumbnail](alasset/aspectratiothumbnail.md): Deprecated. Returns an aspect ratio thumbnail of the asset.
+
+### Setting new image and video data
+
+- [setImageData:metadata:completionBlock:](alasset/setimagedata_metadata_completionblock_.md): Deprecated. Replaces the image data in the receiver with given image data
+- [setVideoAtPath:completionBlock:](alasset/setvideoatpath_completionblock_.md): Deprecated. Replaces the video data in receiver with the video at a given URL.
+
+### Saving to the Saved Photos album
+
+- [writeModifiedImageDataToSavedPhotosAlbum:metadata:completionBlock:](alasset/writemodifiedimagedatatosavedphotosalbum_metadata_completionblock_.md): Deprecated. Saves image data to the Saved Photos album.
+- [writeModifiedVideoAtPathToSavedPhotosAlbum:completionBlock:](alasset/writemodifiedvideoatpathtosavedphotosalbum_completionblock_.md): Deprecated. Saves the video at a specified path to the Saved Photos album.
+
 ### Constants
 
-- [Property Keys](property-keys.md): Constants for the keys for the properties you can get from an asset.
-- [Invalid Property Value](invalid-property-value.md): A constant to indicate that a property accessed by `ALAsset/value(forProperty:)` is invalid.
-- [Asset Types](asset-types.md): Constants that specify the type of an asset.
-
-### Instance Properties
-
-- [editable](alasset/editable.md): Deprecated.
-- [originalAsset](alasset/originalasset.md): Deprecated.
-
-### Instance Methods
-
-- [aspectRatioThumbnail](alasset/aspectratiothumbnail.md): Deprecated.
-- [defaultRepresentation](alasset/defaultrepresentation.md): Deprecated.
-- [representationForUTI:](alasset/representationforuti_.md): Deprecated.
-- [setImageData:metadata:completionBlock:](alasset/setimagedata_metadata_completionblock_.md): Deprecated.
-- [setVideoAtPath:completionBlock:](alasset/setvideoatpath_completionblock_.md): Deprecated.
-- [thumbnail](alasset/thumbnail.md): Deprecated.
-- [valueForProperty:](alasset/valueforproperty_.md): Deprecated.
-- [writeModifiedImageDataToSavedPhotosAlbum:metadata:completionBlock:](alasset/writemodifiedimagedatatosavedphotosalbum_metadata_completionblock_.md): Deprecated.
-- [writeModifiedVideoAtPathToSavedPhotosAlbum:completionBlock:](alasset/writemodifiedvideoatpathtosavedphotosalbum_completionblock_.md): Deprecated.
+- [Property keys](property-keys.md): Constants for the keys for the properties you can get from an asset.
+- [Invalid property value](invalid-property-value.md): A constant to indicate that a property accessed by [valueForProperty:](alasset/valueforproperty_.md) is invalid.
+- [Asset types](asset-types.md): Constants that specify the type of an asset.
 
 ## Relationships
 

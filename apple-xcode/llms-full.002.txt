@@ -1,10 +1,223 @@
-# Apple Xcode and developer tools snapshot-6bb1532b03d3: full documentation
+# Apple Xcode and developer tools snapshot-4800061331f8: full documentation
 
 Source: https://developer.apple.com/documentation/xcode
-Catalog snapshot: 6bb1532b03d3926068d90735187eda38862dcecfa0cfd2ccaae82490796174b1
-Content digest: ee20a4b01464caa985a09dd39085ff55a15f80d183a423cb1eff4c3be184c721
-Captured at: 2026-11-22T23:58:10.597Z
+Catalog snapshot: 4800061331f89f70c4745fad460691846630dd337a9c0767209d0c75422d17c5
+Content digest: 013214b5e455b341e6c735ce7867c983e6d8af85923a7e56b8e0a66c7207fcec
+Captured at: 2026-12-14T08:26:20.450Z
 Volume 2
+
+# Document: Creating a SpriteKit particle emitter in Xcode
+
+Source path: documentation/xcode/creating-a-spritekit-particle-emitter-in-xcode
+Canonical documentation: https://developer.apple.com/documentation/xcode/creating-a-spritekit-particle-emitter-in-xcode
+Description: Kind: Article
+
+# Creating a SpriteKit particle emitter in Xcode
+
+**Kind:** Article
+
+Add particle effects to your app by creating repeatable particles.
+
+<a id="Overview"></a>
+
+## Overview
+
+Use the SpriteKit particle emitter editor to experiment with SpriteKit particle effects and see the results immediately. The visual interface separates the task of designing particle effects from the programming, so artists can create effects independent of your code.
+
+![Screenshot of Xcode with a SpriteKit particle emitter file selected in the Project navigator. The editor area displays a preview of the particle emitter, and the Attributes inspector displays editable information about the particles.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-editor@2x.png)
+
+The editor lets you modify many of the properties of a particle emitter, including:
+
+- Where the emitter creates particles
+- The number of particles the emitter creates
+- The rotation, size, and movement of particles
+- How each particle changes throughout its lifetime
+
+<a id="Add-a-particle-emitter-resource-file-to-your-project"></a>
+
+### Add a particle emitter resource file to your project
+
+1. Choose File \> New \> File from Template.
+2. Choose Resource \> SpriteKit Particle File, and click Next.
+3. Select one of the preinstalled particle emitter textures, and click Next.
+4. In the next sheet, choose a location and enter a filename.
+5. Select the checkbox associated with your project and click Create. Xcode creates a particle emitter file with the extension `.sks`.
+6. Select the new particle emitter file in the Project navigator. Xcode opens the file in the particle emitter editor.
+
+<a id="Add-a-particle-emitter-to-a-scene"></a>
+
+### Add a particle emitter to a scene
+
+The SpriteKit particle emitter editor displays a preview of the emitter, but doesn’t add the emitter to your SpriteKit scene. Use code to add your particle emitter to a scene, or use the SpriteKit scene editor to create a reference node that points to your particle emitter file. When the scene is loaded, your particle emitter is rendered as child of the reference node.
+
+To add a reference node for your particle emitter to a SpriteKit scene:
+
+1. In the Project navigator, select the scene file.
+2. Click the Library button (+) in the toolbar, then drag a reference node from the library to your scene.
+3. Select the reference node and open the Attributes inspector.
+4. Enter a name in the Name field.
+5. In the Reference pop-up field, choose the particle emitter file.
+
+![Screenshot of the Attributes inspector in a SpriteKit scene with the reference node selected. A section named Reference contains the fields Name, Parent, and Reference.](https://developer.apple.com/images/com.apple.Xcode/sk-se-referencenode@2x.png)
+
+<a id="Choose-the-shape-of-a-particle"></a>
+
+### Choose the shape of a particle
+
+Choose the shape of your particle by selecting a texture. Each particle that the emitter creates is based on a texture image that can be a solid shape or a complex picture. You can use any image associated with the project as a particle texture. The system applies all the particle emitter’s modifications to the selected image.
+
+In the Texture pop-up field, choose a particle texture. Keep in mind that the larger or more complex a particle image is, the more resources it uses. Use the smallest and least complex image possible for the desired effect.
+
+![Screenshot of the Attributes inspector that shows a field named Texture with the value spark.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-texture@2x.png)
+
+<a id="Change-the-particles-color"></a>
+
+### Change the particle’s color
+
+You can change the color of a particle throughout its lifetime and determine how a particle blends in with other images.
+
+Use the *Color Blend* fields to control how the particle blends its color with its texture’s inherent color.
+
+In the Color Blend fields, click the minus (—) or plus (+) button, or double-click in the fields and enter the color blend values.
+
+![Screenshot of the Attributes inspector that shows a section named Color Blend with the fields Factor, Range, and Speed.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-colorblend@2x.png)
+
+- **`Factor`**: The average starting value of the blend factor. This value corresponds to the particle emitter’s [particleColorBlendFactor](https://developer.apple.com/documentation/spritekit/skemitternode/particlecolorblendfactor) property. The valid interval of values is from `0.0` up to and including `1.0`. A value above or below that interval is clamped to the minimum (`0.0`) if below or the maximum (`1.0`) if above. The default value is `0.0`, which means that the texture is used as is, ignoring the particle’s color. Otherwise, the texture is blended with the color.
+- **`Range`**: The range value creating a random variance of the starting color blend for each particle. This value corresponds to the particle emitter’s [particleColorBlendFactorRange](https://developer.apple.com/documentation/spritekit/skemitternode/particlecolorblendfactorrange) property.
+- **`Speed`**: The rate at which to modify the color blend for each particle, measured in change per second. This value corresponds to the particle emitter’s [particleColorBlendFactorSpeed](https://developer.apple.com/documentation/spritekit/skemitternode/particlecolorblendfactorspeed) property.
+
+Use the *Color Ramp* field to change the color of a particle throughout its life cycle. You can have a particle go through as many color changes as you want during a particle’s life cycle. The particle changes colors based on the space between color sliders.
+
+In the Color Ramp field, click anywhere in the field to add a new color slider to the color ramp. To create an immediate change of color, place two color sliders on top of each other so there’s no space between them on the color ramp.
+
+![Screenshot of the Attributes inspector that shows a field named Color Ramp with two color sliders.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-colorramp@2x.png)
+
+Use the *Blend Mode* field to determine how each particle blends with other images in your app. This value corresponds to [SKBlendMode](https://developer.apple.com/documentation/spritekit/skblendmode) enumeration. The default value is [SKBlendMode.alpha](https://developer.apple.com/documentation/spritekit/skblendmode/alpha).
+
+In the Blend Mode pop-up field, select one of the options.
+
+![Screenshot of the Attributes inspector that shows a field named Blend Mode with the value Add.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-blendmode@2x.png)
+
+Use the *Alpha* fields to modify the particle’s transparency. The particle’s color is the result of multiplying the particle’s alpha value with the texture and color blending state. The particle color is then blended with the parent’s framebuffer before the particle is displayed.
+
+In the Alpha fields, click the minus (—) or plus (+) button, or double-click in the fields and enter the alpha values.
+
+![Screenshot of the Attributes inspector that shows a section named Alpha with the fields Start, Range, and Speed.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-alpha@2x.png)
+
+- **`Start`**: The average starting transparency value applied to each particle. This value corresponds to the particle emitter’s [particleAlpha](https://developer.apple.com/documentation/spritekit/skemitternode/particlealpha) property. The default value is `1.0`.
+- **`Range`**: The range of allowed random values for the particle’s starting alpha value. This value corresponds to the particle emitter’s [particleAlphaRange](https://developer.apple.com/documentation/spritekit/skemitternode/particlealpharange) property. The default value is `0.0`.
+- **`Speed`**: The rate at which the alpha value changes, measured in change per second. This value corresponds to the particle emitter’s [particleAlphaSpeed](https://developer.apple.com/documentation/spritekit/skemitternode/particlealphaspeed) property.
+
+Use the *Background* field to change the background color shown in the Xcode preview to help you visualize how the emitter will look in different environments.
+
+In the Background pop-up menu, choose a color. If the color you want to use isn’t listed, choose Other to bring up the Colors window. To create an emitter with no background color, set the opacity in the Colors window to `0`.
+
+![Screenshot of the Attributes inspector that shows a field named Background with a color value.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-background@2x.png)
+
+The color you pick for the background persists until you change it again. Xcode saves the background color when you build the app, but doesn’t use the color at runtime.
+
+<a id="Specify-the-movement-and-physics-reactions"></a>
+
+### Specify the movement and physics reactions
+
+You can control different aspects of where a particle is created and the speed and angle at which the particle moves after creation.
+
+The *Position Range* fields define the area in which the emitter creates particles. Particles are created within the rectangle centered on the position defined in the scene and bounded by the position range values.
+
+In the Position Range fields, click the minus (—) or plus (+) button, or double-click in the fields and enter a value.
+
+![Screenshot of the Attributes inspector that shows a section named Position Range with the fields X, Y, and Z position.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-positionrange@2x.png)
+
+- **`X and Y`**: These values create the vector corresponding to the particle emitter’s [particlePositionRange](https://developer.apple.com/documentation/spritekit/skemitternode/particlepositionrange) property. The default value is (`0.0`, `0.0`).
+- **`Z position`**: The value corresponding to the [particleZPosition](https://developer.apple.com/documentation/spritekit/skemitternode/particlezposition) property. The default value is `0.0`.
+
+The *Angle* fields control the direction, in degrees, that particles move away from the emitter. Entering `0` degrees moves the particles directly to the right. The degrees work on a counterclockwise rotation, so entering `90` in the Start field sends the particles to the top of the screen.
+
+In the Angle fields, click the minus (—) or plus (+) button, or double-click in the fields and enter the angle values.
+
+![Screenshot of the Attributes inspector that shows a section named Angle with the fields Start and Range.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-angle@2x.png)
+
+- **`Start`**: The average initial direction of a particle. This value corresponds to the particle emitter’s [emissionAngle](https://developer.apple.com/documentation/spritekit/skemitternode/emissionangle) property.
+- **`Range`**: The range of allowed random values for particle’s direction at birth. This value corresponds to the particle emitter’s [emissionAngleRange](https://developer.apple.com/documentation/spritekit/skemitternode/emissionanglerange) property.
+
+> **Tip**
+
+> Degrees versus radians — the particle emitter inspector displays degrees when presenting an angle to the user. However, these degrees are converted into radians to match the SpriteKit API when the app is built.
+
+The *Speed* fields define how fast the particle is moving, in points per second, at the instance of creation.
+
+In the Speed fields, click the minus (—) or plus (+) buttons, or double-click in the fields and enter the speed values. The start and range values correspond to the particle emitter’s [particleSpeed](https://developer.apple.com/documentation/spritekit/skemitternode/particlespeed) and [particleSpeedRange](https://developer.apple.com/documentation/spritekit/skemitternode/particlespeedrange) properties.
+
+![Screenshot of the Attributes inspector that shows a section named Speed with the fields Start and Range.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-speed@2x.png)
+
+The *Acceleration* fields modify the velocity of a particle after it is created. You can use this to simulate an overall gravity effect, wind blowing smoke from a fire, or other effects.
+
+In the Acceleration fields, click the minus (—) or plus (+) button, or double-click in the fields and enter the acceleration values.
+
+![Screenshot of the Attributes inspector that shows a section named Acceleration with the fields X and Y.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-acceleration@2x.png)
+
+- **`X`**: Specifies acceleration along the horizontal axis. This value corresponds to the particle emitter’s [xAcceleration](https://developer.apple.com/documentation/spritekit/skemitternode/xacceleration) property.
+- **`Y`**: Specifies acceleration along the vertical axis. This value corresponds to the particle emitter’s [yAcceleration](https://developer.apple.com/documentation/spritekit/skemitternode/yacceleration) property.
+
+Use the *Field Mask* field to specify the categories of physics fields that can exert forces on your particles. By default, particles are not affected by physics fields. The value you provide corresponds to the particle emitter’s [fieldBitMask](https://developer.apple.com/documentation/spritekit/skemitternode/fieldbitmask) property.
+
+In the Field Mask field, double-click in the field and enter a field mask value, or click the up or down arrow to change the value.
+
+![Screenshot of the Attributes inspector that shows a field named Field Mask with the value 0.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-fieldmask@2x.png)
+
+<a id="Adjust-the-size-and-rotation-of-particles"></a>
+
+### Adjust the size and rotation of particles
+
+You can adjust a particle’s size during its lifetime and control the speed and direction in which the particle rotates when the emitter creates it.
+
+The *Scale* fields manipulate the default size to determine the size of each particle at birth and whether the particle expands or shrinks during its lifetime. The default size of a particle is equal to the size of the particle’s texture, measured in points.
+
+In the Scale fields, click the minus (—) or plus (+) button, or double-click in the fields and enter the values.
+
+![Screenshot of the Attributes inspector that shows a section named Scale with the fields Start, Range, and Speed.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-scale@2x.png)
+
+- **`Start`**: The average starting scale for each particle, corresponding to the particle emitter’s [particleScale](https://developer.apple.com/documentation/spritekit/skemitternode/particlescale) property. The default value of `1.0` maintains the initial size of the particles. Values greater than `0.0` and less than `1.0` reduce the size of the particles, and values greater than `1.0` increase the size of the particles.
+- **`Range`**: The range of allowed random values that modify the scale value. The range value corresponds to the particle emitter’s [particleScaleRange](https://developer.apple.com/documentation/spritekit/skemitternode/particlescalerange) property. The default value of `0.0` has no effect on the scale value.
+- **`Speed`**: The rate at which the scale factor changes per second, corresponding to the particle emitter’s [particleScaleSpeed](https://developer.apple.com/documentation/spritekit/skemitternode/particlescalespeed) property. The default value of `0.0` has no effect on the scale value.
+
+The *Rotation* fields control the speed and direction that the particles rotate when rendered in a scene. You can use these fields to simulate falling leaves, spinning snowflakes, and any object that needs to rotate.
+
+In the Rotation fields, click the minus (—) or plus (+) button, or double-click in the fields and enter the rotation values.
+
+![Screenshot of the Attributes inspector that shows a section named Rotation with the fields Start, Range, and Speed.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-rotation@2x.png)
+
+- **`Start`**: The average initial rotation of a particle, expressed as an angle in radians. This value corresponds to the particle emitter’s [particleRotation](https://developer.apple.com/documentation/spritekit/skemitternode/particlerotation) property.
+- **`Range`**: The range of allowed random values, expressed as an angle in radians. This value corresponds to the particle emitter’s [particleRotationRange](https://developer.apple.com/documentation/spritekit/skemitternode/particlerotationrange) property.
+- **`Speed`**: A particle’s rate of rotation, expressed in radians per second. This value corresponds to the [particleRotationSpeed](https://developer.apple.com/documentation/spritekit/skemitternode/particlerotationspeed) property.
+
+<a id="Specify-the-life-cycle-for-particles"></a>
+
+### Specify the life cycle for particles
+
+You can manage how many particles are created, the maximum number of particles created, and the length of time that each particle is alive.
+
+> **Important**
+
+> The number of particles the emitter creates and how long they are onscreen directly affect the performance of your app.
+
+The *Emitter* fields control how often particles are created and the maximum number of particles created.
+
+In the Emitter fields, the minus (—) or plus (+) button, or double-click in the fields and enter a value.
+
+![Screenshot of the Attributes inspector that shows a section named Emitter with the fields Birthrate and Maximum.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-emitter@2x.png)
+
+- **`Birthrate`**: The number of particles created per second. This value corresponds to the particle emitter’s [particleBirthRate](https://developer.apple.com/documentation/spritekit/skemitternode/particlebirthrate) property. The default value is `0.0`.
+- **`Maximum`**: The maximum number of particles created. The default value is `0`, which indicates that the emitter creates an endless stream of particles. The maximum value corresponds to the particle emitter’s [numParticlesToEmit](https://developer.apple.com/documentation/spritekit/skemitternode/numparticlestoemit) property.
+
+The *Lifetime* fields control how long, in seconds, each individual particle is onscreen.
+
+In the Lifetime fields, click the minus (—) or plus (+) button, or double-click in the fields and enter a value.
+
+![Screenshot of the Attributes inspector that shows a section named Lifetime with the fields Start and Range.](https://developer.apple.com/images/com.apple.Xcode/sk-pe-lifetime@2x.png)
+
+- **`Start`**: The average starting value, corresponding to the particle emitter’s [particleLifetime](https://developer.apple.com/documentation/spritekit/skemitternode/particlelifetime) property.
+- **`Range`**: The range of allowed random values for a particle’s lifetime, corresponding to the particle emitter’s [particleLifetimeRange](https://developer.apple.com/documentation/spritekit/skemitternode/particlelifetimerange) property.
 
 # Document: Creating a standalone Swift package with Xcode
 
@@ -257,7 +470,7 @@ Configure your project to build a new static framework.
 
 In Xcode 15 or later, you can use a static framework to bundle resources with a static library. A static framework is a framework bundle whose main binary is a static archive. When a client links and embeds the framework, Xcode 15 or later omits the main binary from the embedded framework bundle because it’s already statically linked into the client. To create a static framework in Xcode, create a new framework target, configure the new target as a static framework target, and add all your source files and resources to the new framework target. Build, analyze, and test your static framework for each platform that it supports.
 
-To distribute your static framework, configure its target for distribution in Xcode, then create an archive of your framework for each platform that it supports. Package all variants of your framework into an XCFramework bundle that you can sign. For more information about configuring and archiving your static framework for distribution, and creating an XCFramework bundle, see [Creating a multiplatform binary framework bundle](creating-a-multi-platform-binary-framework-bundle.md). Xcode verifies if your static framework’s code signature is tampered or becomes invalid. For more information about verifying XCFrameworks, see [Verifying the origin of your XCFrameworks](verifying-the-origin-of-your-xcframeworks.md).
+To distribute your static framework, configure its target for distribution in Xcode, then create an archive of your framework for each platform that it supports. Package all variants of your framework into an XCFramework bundle that you can sign. For more information about configuring and archiving your static framework for distribution, and creating an XCFramework bundle, see [Creating a multiplatform binary framework bundle](creating-a-multiplatform-binary-framework-bundle.md). Xcode verifies if your static framework’s code signature is tampered or becomes invalid. For more information about verifying XCFrameworks, see [Verifying the origin of your XCFrameworks](verifying-the-origin-of-your-xcframeworks.md).
 
 <a id="Add-a-new-framework-target-to-your-project"></a>
 
@@ -365,7 +578,7 @@ To embed your static framework in an app:
 
 ### Frameworks
 
-- [Creating a multiplatform binary framework bundle](creating-a-multi-platform-binary-framework-bundle.md): Combine variants of a binary framework or library into an XCFramework bundle that supports multiple platforms.
+- [Creating a multiplatform binary framework bundle](creating-a-multiplatform-binary-framework-bundle.md): Combine variants of a binary framework or library into an XCFramework bundle that supports multiple platforms.
 - [Identifying and addressing framework module issues](identifying-and-addressing-framework-module-issues.md): Detect and fix common problems found in framework modules with the module verifier.
 
 # Document: Creating a workflow that builds your app for distribution
@@ -417,6 +630,52 @@ If your workflow includes a post-action that notarizes your app, you can downloa
 - [Developing a workflow strategy for Xcode Cloud](developing-a-workflow-strategy-for-xcode-cloud.md): Review how you can best create custom Xcode Cloud workflows to refine your continuous integration and delivery practice.
 - [Xcode Cloud workflow reference](xcode-cloud-workflow-reference.md): Configure metadata, start conditions, actions, post-actions, and more to create custom Xcode Cloud workflows.
 - [Understanding Xcode Cloud infrastructure validation builds](understanding-infrastructure-validation-builds.md): Learn about infrastructure validation builds and whether you need to opt out.
+
+# Document: Creating an archive of your app
+
+Source path: documentation/xcode/creating-an-archive-of-your-app
+Canonical documentation: https://developer.apple.com/documentation/xcode/creating-an-archive-of-your-app
+Description: Kind: Article
+
+# Creating an archive of your app
+
+**Kind:** Article
+
+Build an archive of your app that Xcode can package for distribution.
+
+<a id="Overview"></a>
+
+## Overview
+
+Before you start distributing your app, you need to create an archive of your app. An *archive* is a build of your app, including debugging information, that Xcode stores in a bundle. When you distribute your app, Xcode repackages the archive’s contents for the distribution method you select.
+
+<a id="Create-an-archive"></a>
+
+## Create an archive
+
+In the project window, choose a target and a run destination from the Scheme toolbar menu. Choose Product \> Archive to build the target. Xcode displays the archive in the Archives organizer.
+
+![A screenshot of the Archives organizer showing a selected archive and the Distribute App button.](https://developer.apple.com/images/com.apple.Xcode/creating-an-archive-of-your-app@2x.png)
+
+If you choose a simulator as the run destination, Xcode builds an archive matching the build-only device type for that simulator.
+
+For an app built with Mac Catalyst, create separate archives for the iPad and Mac Catalyst builds. When creating the archive for the Mac Catalyst build, choose the run destination that includes Mac Catalyst in its name.
+
+For an app built with Designed for iPad, create a single archive using iPad as the run destination or any run destination that includes Designed for iPad in its name. These run destinations produce the same archive.
+
+<a id="Manage-archives-in-the-Organizer"></a>
+
+## Manage archives in the Organizer
+
+View the archives for apps in the Archives organizer. Choose Window \> Organizer, choose your app from the pop-up menu at the top of the sidebar, and click Archives in the sidebar under Products. Xcode displays the archives for the app in the detail area on the right.
+
+## See Also
+
+### Essentials
+
+- [Joining the Apple Developer Program](joining-the-apple-developer-program.md): Enroll in the Apple Developer Program to distribute your app and add capabilities.
+- [Preparing your app for distribution](preparing-your-app-for-distribution.md): Configure the information property list and add icons before you distribute your app.
+- [Changing the bundle identifier](changing-the-bundle-identifier.md): Modify your app’s bundle identifier and update it anywhere it appears.
 
 # Document: Creating an Xcode project for an app
 
@@ -2448,6 +2707,81 @@ For script actions, Xcode exposes the build settings for one of the scheme’s s
 - [Running custom scripts during a build](running-custom-scripts-during-a-build.md): Execute custom shell scripts during the build process, and run tools or other commands that your project requires.
 - [Running code on a specific platform or OS version](running-code-on-a-specific-version.md): Add conditional compilation markers around code that requires a particular family of devices or minimum operating system version to run.
 
+# Document: Customizing your distribution method
+
+Source path: documentation/xcode/customizing-your-distribution-method
+Canonical documentation: https://developer.apple.com/documentation/xcode/customizing-your-distribution-method
+Description: Kind: Article
+
+# Customizing your distribution method
+
+**Kind:** Article
+
+Manage distribution settings yourself instead of choosing presets with common configurations.
+
+<a id="Overview"></a>
+
+## Overview
+
+To modify specific distribution settings, use the custom distribution method.
+
+In the Archives organizer, select the archive you want to distribute, and then click Distribute App. In the sheet that appears, select Custom and then click Distribute. In the next sheet, select the distribution method to customize and click Next.
+
+![A screenshot of the “Select a method for distribution” sheet in the Archives organizer showing the App Store Connect method selected and the Next button below.](https://developer.apple.com/images/com.apple.Xcode/select-custom-distribution-method@2x.png)
+
+In the following sheets, customize settings depending on the distribution method you select. For more information on the distribution methods, see [Distribution](distribution.md).
+
+<a id="Select-a-destination-option"></a>
+
+## Select a destination option
+
+For the App Store Connect and Direct Distribution methods, select a destination option as well.
+
+For App Store Connect, choose whether to upload your build to App Store Connect, or export and upload it later.
+
+For Direct Distribution, choose whether to upload your macOS app to the Apple notary service, or export your app without notarizing it.
+
+<a id="Choose-App-Store-and-TestFlight-options"></a>
+
+## Choose App Store and TestFlight options
+
+For App Store Connect or TestFlight Internal Only, choose from these App Store Connect distribution options:
+
+- **Upload your app’s symbols**: Allows Apple to provide you with symbolicated crash logs and other diagnostic information. A symbolicated log replaces memory addresses in logs with human-readable function names and line numbers. The symbols can also be useful in compatibility testing of your app with Apple products and services.
+- **Manage version and build number**: Allows Xcode to update the build number of all the content in your archive.
+- **TestFlight internal testing only**: Prepares the app for distribution through TestFlight and restricts access to your team. Use this option to prevent a development build of your app from being submitted to the App Store.
+
+<a id="Select-code-signing-options"></a>
+
+## Select code signing options
+
+If the distribution method involves code signing, select either “Automatically manage signing”, to let Xcode manage code signing for you, or “Manually manage signing”.
+
+If you select “Manually manage signing”, create provisioning profiles yourself in your [developer account](https://developer.apple.com/programs/). For more information, see the Provisioning Profiles section of [Developer Account Help](https://developer.apple.com/help/account/).
+
+To download provisioning profiles in Xcode, select your account in Xcode \> Settings \> Apple Accounts, select your team, and click the Download Manual Profiles button.
+
+<a id="Enable-app-thinning-and-on-demand-resources"></a>
+
+## Enable app thinning and on-demand resources
+
+For distribution methods that don’t upload builds to App Store Connect, configure app thinning and on-demand resources settings. For more information about app thinning and on-demand resources, see [Reducing your app’s size](reducing-your-app-s-size.md) and [Doing advanced optimization to further reduce your app’s size](doing-advanced-optimization-to-further-reduce-your-app-s-size.md).
+
+<a id="Export-or-upload-your-build"></a>
+
+## Export or upload your build
+
+For App Store Connect distribution, click Upload in the last sheet to distribute your app using TestFlight or the App Store. Otherwise, click Export in the last sheet to save the files on disk.
+
+## See Also
+
+### Distribution and release
+
+- [Distributing your app for beta testing and releases](distributing-your-app-for-beta-testing-and-releases.md): Upload your archive using Xcode, share it with testers through TestFlight, and submit it to App Review.
+- [Distributing apps to your development devices](distributing-apps-to-your-development-devices.md): Test apps on your own devices that you register in your developer account.
+- [Locating device identifiers](locating-device-identifiers.md): Get the unique identifier for a device before registering it in your developer account.
+- [Packaging Mac software for distribution](packaging-mac-software-for-distribution.md): Build a zip archive, disk image, or installer package for distributing your Mac software.
+
 # Document: Customizing your workspace using themes
 
 Source path: documentation/xcode/customizing-your-workspace-using-themes
@@ -2723,7 +3057,7 @@ Identify and address issues in your app using the Xcode debugger, Xcode Organize
 ### Reports
 
 - [Building your app to include debugging information](building-your-app-to-include-debugging-information.md): Configure Xcode to produce the symbol information for debugging and crash reports.
-- [Diagnosing issues using crash reports and device logs](diagnosing-issues-using-crash-reports-and-device-logs.md): Use crash reports and device logs to debug app issues.
+- [Diagnosing issues using crash reports and device logs](diagnosing-issues-using-crash-reports-and-device-logs.md): Use crash reports and device logs from the App Store, TestFlight, and your devices to debug app issues.
 
 ### Entitlements
 
@@ -3823,11 +4157,11 @@ To annotate your content with an overlay, click the Debug Visualizations button 
 
 Source path: documentation/xcode/diagnosing-issues-using-crash-reports-and-device-logs
 Canonical documentation: https://developer.apple.com/documentation/xcode/diagnosing-issues-using-crash-reports-and-device-logs
-Description: Use crash reports and device logs to debug app issues.
+Description: Use crash reports and device logs from the App Store, TestFlight, and your devices to debug app issues.
 
 # Diagnosing issues using crash reports and device logs
 
-Use crash reports and device logs to debug app issues.
+Use crash reports and device logs from the App Store, TestFlight, and your devices to debug app issues.
 
 <a id="Overview"></a>
 
@@ -3850,11 +4184,27 @@ Crash reports are the most common type of log you’ll use when diagnosing an is
 To debug a problem using a crash report:
 
 1. [Build your app with symbol information](building-your-app-to-include-debugging-information.md#Build-your-app-with-symbol-information) and retain the Xcode archive before distributing the app.
-2. Retrieve a crash report for an issue. See [Acquiring crash reports and diagnostic logs](acquiring-crash-reports-and-diagnostic-logs.md) for the different ways you can retrieve crash reports.
+2. Retrieve a crash report for an issue from the Crashes organizer in Xcode, or directly from the device on which the crash occurred.
 3. Convert the hexadecimal addresses into symbol names for your app, as described in [Adding identifiable symbol names to a crash report](adding-identifiable-symbol-names-to-a-crash-report.md).
 4. Determine if the crash fits any of the patterns in [Identifying the cause of common crashes](identifying-the-cause-of-common-crashes.md). Consult [Analyzing a crash report](analyzing-a-crash-report.md) and [Examining the fields in a crash report](examining-the-fields-in-a-crash-report.md) for additional insight on the issue.
 5. Update your code to fix the issue.
 6. Add tests with the [XCTest](../xctest.md) framework to ensure the issue doesn’t reoccur in the future.
+
+<a id="Retrieve-crash-reports-from-TestFlight-and-the-App-Store"></a>
+
+### Retrieve crash reports from TestFlight and the App Store
+
+TestFlight and the App Store collect crash reports for every submitted version of your app. Use the Crashes organizer in Xcode to view crash reports from customers who share diagnostic and usage information. TestFlight testers automatically share crash reports with you, regardless of their device settings for sharing diagnostic and usage data. Crash reports automatically contain identifiable symbol information if you include symbol information when submitting a build. For more information, see [Building your app to include debugging information](building-your-app-to-include-debugging-information.md).
+
+The Crashes organizer doesn’t include watchdog events, invalid code-signature crashes, thermal events, or jetsam events. Retrieve those reports directly from a device.
+
+<a id="Retrieve-crash-reports-from-a-device"></a>
+
+### Retrieve crash reports from a device
+
+If you have access to the device on which your app crashed, connect it to your Mac, click the Reports tab in Device Hub, and choose Crashes from the Inspector menu. For more information, see [Device Hub](device-hub.md) and [Managing your simulated and physical devices in Device Hub](managing-your-simulated-and-physical-devices-in-device-hub.md).
+
+If you don’t have access to the device, ask the customer to send you the crash report. Crash reports from Apple Watch are available on the paired iPhone.
 
 <a id="Uncover-memory-inefficiencies-using-jetsam-event-reports"></a>
 
@@ -3862,7 +4212,7 @@ To debug a problem using a crash report:
 
 Ensure that your apps use memory efficiently. When an app on iOS, iPadOS, tvOS, visionOS, or watchOS uses memory inefficiently, less memory is available for other apps to remain in memory in the background. This lower available memory limits how quickly a user can switch between apps, because apps can’t resume from memory and must first complete a full app launch.
 
-When the operating system experiences low-memory conditions, and requires more memory than is currently free, the device’s operating system can terminate apps to reclaim the memory they’re using. A jetsam event report describes the system-memory conditions under which the operating system  terminated an app. See [Locate crash reports and memory logs on the device](acquiring-crash-reports-and-diagnostic-logs.md#Locate-crash-reports-and-memory-logs-on-the-device) for how to access these logs and [Identifying high-memory use with jetsam event reports](identifying-high-memory-use-with-jetsam-event-reports.md) for information on interpreting a jetsam event report.
+When the operating system experiences low-memory conditions, and requires more memory than is currently free, the device’s operating system can terminate apps to reclaim the memory they’re using. A jetsam event report describes the system-memory conditions under which the operating system terminated an app. The Crashes organizer doesn’t include jetsam event reports, so retrieve them directly from a device. For information on interpreting a jetsam event report, see [Identifying high-memory use with jetsam event reports](identifying-high-memory-use-with-jetsam-event-reports.md).
 
 Jetsam event reports don’t contain stack traces of executing threads in an app, but they do contain additional system information about memory use. When your app crashes due to memory pressure, see [Gathering information about memory use](gathering-information-about-memory-use.md) to understand your app’s memory use patterns, and [Responding to low-memory warnings](responding-to-low-memory-warnings.md) to learn when to lower your memory use.
 
@@ -3870,7 +4220,7 @@ Jetsam event reports don’t contain stack traces of executing threads in an app
 
 ### Diagnose problems using device console logs
 
-Apple devices maintain a continuous in-memory transcript of operations in the operating system and individual apps. These logs can be reviewed after an issue occurs. Some issues, such as problems installing an app, can be diagnosed by reviewing the operating system logs using the Console app on macOS. See [Access device console logs](acquiring-crash-reports-and-diagnostic-logs.md#Access-device-console-logs) for instructions on accessing a device’s console log.
+Apple devices maintain a continuous in-memory transcript of operations in the operating system and individual apps. These logs can be reviewed after an issue occurs. Some issues, such as problems installing an app, can be diagnosed by reviewing the operating system logs using the Console app on macOS.
 
 Add log messages for your app to the operating system’s log with the [Logging](https://developer.apple.com/documentation/os/logging) framework. The logs you provide can contain additional grouping and labeling information to assist with tracing an issue from the original user action. This information is useful for diagnosing complex interactions, such as debugging the interaction between your app and one of its app extensions.
 
@@ -3878,11 +4228,15 @@ Add log messages for your app to the operating system’s log with the [Logging]
 
 > Don’t include privacy-sensitive information in your logs.
 
+<a id="Share-crash-reports-to-receive-help"></a>
+
+### Share crash reports to receive help
+
+If you need assistance debugging a crash, include the complete, symbolicated crash report when you post to the [Developer Forums](https://developer.apple.com/forums/). To get a crash report from the Crashes organizer, Control-click the crash and choose Show in Finder. To find the `.crash` report inside, Control-click the `.xccrashpoint` document and choose Show Package Contents. For symbolication, see [Adding identifiable symbol names to a crash report](adding-identifiable-symbol-names-to-a-crash-report.md).
+
+If you have an `.ips` file, post that instead of a `.crash` file when available. If the forum doesn’t accept `.ips` files, change the extension to `.txt` before uploading. Always redact sensitive information, such as your app name and bundle ID, from shared crash reports.
+
 ## Topics
-
-### Essentials
-
-- [Acquiring crash reports and diagnostic logs](acquiring-crash-reports-and-diagnostic-logs.md): Gather crash reports and device logs from the App Store, TestFlight, and directly from devices.
 
 ### Crash reports
 
@@ -4274,9 +4628,11 @@ Test apps on your own devices that you register in your developer account.
 
 Before collecting feedback from beta testers using TestFlight, you can distribute builds to a limited set of testers on known devices without having to go through beta app review.
 
-First, use either Xcode or your [developer account](https://developer.apple.com/programs/) to register the devices that you want to test with. Consider that your team has a limited number of devices per product family per year for both development and testing. Then archive and export your app for distribution.
+First, use either Xcode or your [developer account](https://developer.apple.com/programs/) to register the devices that you want to test with. Consider that your team has a limited number of devices per product family per year for both development and testing. To restrict your team’s ability to register devices and create App IDs, see [Automatic Signing Controls](https://developer.apple.com/help/account/access/automatic-signing-controls).
 
-Alternatively, distribute your app to testers using TestFlight. For more information, see [Distributing your app for beta testing and releases](distributing-your-app-for-beta-testing-and-releases.md).
+Then archive and export your app for distribution. To create an archive of the version you want to distribute, see [Creating an archive of your app](creating-an-archive-of-your-app.md).
+
+To distribute your app to testers using TestFlight instead, see [Distributing your app for beta testing and releases](distributing-your-app-for-beta-testing-and-releases.md).
 
 <a id="Register-devices-automatically-in-Xcode"></a>
 
@@ -4286,7 +4642,7 @@ Xcode can manage the certificates, identifiers, and profiles for you.
 
 First, use Device Hub to pair your physical devices with your Mac, either wirelessly or with a cable. For more information, see [Managing your simulated and physical devices in Device Hub](managing-your-simulated-and-physical-devices-in-device-hub.md).
 
-The first time you run your app on a physical device, set up code signing in the Signing & Capabilities pane of the project editor. For more information, see doc:running-your-app-on-simulated-or-physical-devices#set-up-cod-signing-for-physical-devices.
+The first time you run your app on a physical device, set up code signing in the Signing & Capabilities pane of the project editor. For more information, see [Set up code signing for physical devices](running-your-app-on-simulated-or-physical-devices.md#Set-up-code-signing-for-physical-devices).
 
 To register devices using Xcode, toggle on “Automatically manage signing” under Signing. For each device, choose it as the run destination, click the Register Device button under Signing or in the popover if it appears, and click Run. Xcode registers and adds the device to the provisioning profile.
 
@@ -4302,18 +4658,6 @@ Then upload a file containing the device names and identifiers to your developer
 
 For more information on managing your devices, including disabling devices you no longer use, see [Devices overview](https://developer.apple.com/help/account/devices/devices-overview) in Developer Account Help.
 
-<a id="Create-an-app-archive"></a>
-
-## Create an app archive
-
-In the project window, choose a target and a run destination from the Scheme toolbar menu. Choose Product \> Archive to build the target. Xcode then displays the archive in the Archives organizer. If you select a simulator for your run destination, Xcode builds an archive matching the build-only device type for that simulator.
-
-![A screenshot of the Archives organizer showing an archive selected and Distribute App button.](https://developer.apple.com/images/com.apple.Xcode/distributing-apps-archives-organizer@2x.png)
-
-> **Note**
-
-> For an app built with Mac Catalyst, create separate archives for the iPad and Mac Catalyst builds. When creating the archive for the Mac Catalyst build, choose the run destination that includes Mac Catalyst in its name. For an app built with Designed for iPad, create a single archive using iPad as the run destination or any run destination that includes Designed for iPad in its name. These run destinations produce the same archive.
-
 <a id="Export-the-app-archive"></a>
 
 ## Export the app archive
@@ -4324,6 +4668,8 @@ In the Archives organizer, export a version of the app to distribute to testers:
 2. Select Release Testing or Debugging as the method of distribution and then click Distribute.
 3. Review the build details in the next sheet and click Export.
 4. Select a location to save the exported app and click Export.
+
+![A screenshot of the “Select a method for distribution” sheet in the Archives organizer showing the Release Testing method selected and the Distribute button below.](https://developer.apple.com/images/com.apple.Xcode/select-export-distribution-method@2x.png)
 
 Xcode creates a folder that contains a few files. For iOS, iPadOS, tvOS, visionOS, or watchOS apps, the folder contains the iOS Package Archive file (with an `.ipa` extension). For macOS apps, it contains the app bundle.
 
@@ -4357,9 +4703,10 @@ Then choose your custom provisioning profile when you export your archive for di
 
 ### Distribution and release
 
-- [Distributing your app for beta testing and releases](distributing-your-app-for-beta-testing-and-releases.md): Release your app to beta testers and users.
+- [Distributing your app for beta testing and releases](distributing-your-app-for-beta-testing-and-releases.md): Upload your archive using Xcode, share it with testers through TestFlight, and submit it to App Review.
 - [Locating device identifiers](locating-device-identifiers.md): Get the unique identifier for a device before registering it in your developer account.
 - [Packaging Mac software for distribution](packaging-mac-software-for-distribution.md): Build a zip archive, disk image, or installer package for distributing your Mac software.
+- [Customizing your distribution method](customizing-your-distribution-method.md): Manage distribution settings yourself instead of choosing presets with common configurations.
 
 # Document: Distributing binary frameworks as Swift packages
 
@@ -4394,7 +4741,7 @@ To distribute code in binary form as a Swift package, create an XCFramework bund
 - When you host the binaries on a server, create a ZIP archive with the XCFramework in its root directory and make it available publicly.
 - If the XCFramework is available locally and included in the package’s Git repository, you don’t need to create a compressed archive and can reference the XCFramework directly.
 
-To learn more about creating an XCFramework bundle, see [Creating a multiplatform binary framework bundle](creating-a-multi-platform-binary-framework-bundle.md).
+To learn more about creating an XCFramework bundle, see [Creating a multiplatform binary framework bundle](creating-a-multiplatform-binary-framework-bundle.md).
 
 <a id="Declare-a-binary-target-in-the-package-manifest"></a>
 
@@ -4598,168 +4945,74 @@ Description: Kind: Article
 
 **Kind:** Article
 
-Release your app to beta testers and users.
+Upload your archive using Xcode, share it with testers through TestFlight, and submit it to App Review.
 
 <a id="Overview"></a>
 
 ## Overview
 
-After you thoroughly test your app in Xcode, distribute it to beta testers or release it to users to run on their personal devices. Choose a distribution method based on your app’s platform and development stage, and whether you belong to the Apple Developer Program. Before you release your app to users, distribute your final build using one of the beta test methods.
+> **Important**
 
-If necessary, review [Preparing your app for distribution](preparing-your-app-for-distribution.md) to complete the configuration of your project, before following these distribution steps.
+> Enroll in the [Apple Developer Program](https://developer.apple.com/programs/) to access TestFlight and distribute your app through the [App Store](https://www.apple.com/app-store/). For more information, see [Joining the Apple Developer Program](joining-the-apple-developer-program.md).
 
-> **Related sessions from WWDC23**
+After you thoroughly test your app in Xcode and on your own devices, distribute it to beta testers using TestFlight. You invite your team or the public to be beta testers. Then view crashes and feedback directly in Xcode. When you’re ready, submit your final build to App Review and publish it on the App Store. You use Xcode to upload your builds to App Store Connect. Then manage the beta testing and release details in App Store Connect.
 
-> Session 10224: [Simplify distribution in Xcode and Xcode Cloud](https://developer.apple.com/videos/play/wwdc2023/10224)
+Before you upload builds, complete Xcode project configuration steps so that your build passes App Store Connect validation checks. For more information, see [Preparing your app for distribution](preparing-your-app-for-distribution.md).
 
-<a id="Join-the-Apple-Developer-Program"></a>
+For all distribution methods, you first create an archive of the version you want to distribute. For more information, see [Creating an archive of your app](creating-an-archive-of-your-app.md).
 
-### Join the Apple Developer Program
+After you upload your build, you perform the rest of the publication steps in App Store Connect:
 
-Distribution methods range from exporting your app for test devices to uploading it to App Store Connect. You can use TestFlight to distribute beta builds to testers and collect feedback. If you want to distribute your app to registered devices, to beta testers using TestFlight, or through the App Store, join the Apple Developer Program. After you join the Apple Developer Program, Apple creates an App Store Connect account for you and you can start uploading builds.
+- For more information on the beta testing process, see [TestFlight Overview](https://developer.apple.com/help/app-store-connect/test-a-beta-version/overview-of-testflight) in App Store Connect Help.
+- For more information on the review process, see [Overview of submitting for review](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/overview-of-submitting-for-review).
+- For more information on making your app available on the App Store, see [Overview of publishing your app on the App Store](https://developer.apple.com/help/app-store-connect/manage-your-apps-availability/overview-of-publishing-your-app-on-the-app-store).
 
-Joining the Apple Developer Program provides access to the distribution methods, as well as capabilities you can add to your app. A capability grants your app access to an app service provided by Apple, such as CloudKit, Game Center, or In-App Purchase. To learn more about capabilities, see [Adding capabilities to your app](adding-capabilities-to-your-app.md).
+<a id="Validate-your-app"></a>
 
-Xcode uses cloud-managed signing certificates to automatically code sign your app. These signing certificates are associated with your Apple Developer Account, you can manage access to these certificates in App Store Connect. For information on managing access to certificate resources for your team, see [Add and edit users](https://developer.apple.com/help/app-store-connect/manage-your-team/add-and-edit-users).
+## Validate your app
 
-To learn more about enrolling in the program, see [Apple Developer Program](https://developer.apple.com/programs/).
+Before you upload your build to App Store Connect, confirm that it’s ready to distribute through TestFlight or submit to the App Store by validating it.
 
-<a id="Combine-multiplatform-apps-in-a-project-or-purchase"></a>
+In the Archives organizer, select your archive in the sidebar and click Validate App in the inspector. In the next sheet, select the Validate option and click the Validate button in the bottom-right corner.
 
-### Combine multiplatform apps in a project or purchase
+If you need an app record in App Store Connect to continue, Xcode asks you for information to create this record for you. Verify the information in the sheet that appears, such as the app name and bundle ID, and then click Next.
 
-If you offer related apps on different platforms, combine them in one Xcode project or App Store purchase to make installation more convenient for users. To allow your customers to purchase related apps together from the App Store as a universal purchase or app bundle, see [Offering Universal Purchase](https://developer.apple.com/support/universal-purchase/).
+Xcode performs an initial automated validation and reports any issues. Fix issues, such as missing information property list keys, before you upload builds to App Store Connect.
 
-<a id="Create-an-archive-of-your-app"></a>
+Click Done to dismiss the validation sheet.
 
-### Create an archive of your app
+<a id="Select-a-method-for-distribution-and-upload-your-build"></a>
 
-To use any of the distribution methods, first create an archive of your app. An *archive* is a build of your app, including debugging information, that Xcode stores in a bundle. Xcode repackages the archive’s contents based on the distribution configuration you choose for your distribution.
+## Select a method for distribution and upload your build
 
-In the main window of your Xcode project, choose a scheme and a run destination to build for from the Scheme toolbar menu. Then, choose Product \> Archive to build the targets included in that scheme, for the class of device you select, and create an archive that appears in the Archives organizer.
+In the Archives organizer, select the archive you want to distribute in the detail area and click Distribute App in the inspector. In the sheet that appears, select a distribution method and click Distribute.
 
-![Screenshot of the Archives organizer showing an archive selected and Distribute App button.](https://developer.apple.com/images/com.apple.Xcode/distributing-your-app-for-beta-testing-and-releases-1@2x.png)
+![A screenshot of the “Select a method for distribution” sheet in the Archives organizer showing the App Store Connect method selected and the Distribute button below.](https://developer.apple.com/images/com.apple.Xcode/select-app-store-distribution-method@2x.png)
 
-You can open the Archives organizer directly by choosing Window \> Organizer. If you want to confirm your app is ready to submit to TestFlight or the App Store without submitting it yet, select your archive and then click Validate App. Xcode will perform a limited, automated initial validation of the app and provide feedback.
-
-For a Mac app built with Mac Catalyst, create separate archives for the iPad and Mac version. When creating the archive for the Mac version, choose My Mac as the run destination.
-
-> **Note**
-
-> Earlier versions of Xcode didn’t allow you to build an archive with a simulator set as the run destination. In Xcode 15 and later, choosing to build an archive with a simulator as the run destination builds an archive with all the CPU architectures necessary to run on that class of device.
-
-<a id="Select-a-method-for-distribution"></a>
-
-### Select a method for distribution
-
-You can export the archive or upload it to App Store Connect. If you export the archive, you can distribute it outside of the App Store. Otherwise, upload the archive to App Store Connect to distribute it through TestFlight or the App Store.
-
-From the Organizer window in Xcode, select Archives in the sidebar and click Distribute App.
-
-![Screenshot of the Archives organizer showing the Select a method for distribution dialog with the preconfigured TestFlight & App Store option selected.](https://developer.apple.com/images/com.apple.Xcode/distributing-your-app-for-beta-testing-and-releases-2@2x.png)
-
-Select one of the following options to distribute using recommended settings:
-
-- **TestFlight & App Store**: Default settings to distribute through TestFlight and submit to the App Store. Use this option to update the build number of the content in your archive, perform automatic code signing, and upload your app with symbols.
-- **TestFlight Internal Only**: Default settings to distribute through TestFlight and restrict access to your team. Use this option to prevent a development build of your app from being submitted to the App Store.
-- **Release Testing**: Default settings to distribute a version to test before release. Use this option to perform automatic code signing similar to the App Store distribution option and export to install on devices your team registers with App Store Connect. This distribution method isn’t available for apps built for Mac.
-- **Enterprise**: Default settings to distribute to members of your organization. Use this option if you’re a part of the [Apple Developer Enterprise Program](https://developer.apple.com/programs/enterprise). This distribution method isn’t available for apps built for Mac.
-- **Direct Distribution**: Default settings to distribute a macOS app directly. Use this option to notarize a Developer ID app for direct distribution. This distribution method is only available for apps built for Mac.
-- **Debugging**: Default settings to distribute a version for debugging. Use this option to export a version to install and debug on devices your team registers with App Store Connect. This enables sandbox testing environments for some [Capabilities](capabilities.md) that support them.
-
-After selecting a distribution option, click the Distribute button. Xcode begins processing, packaging, and uploading. Click the link at the end to access the builds page for the app on App Store Connect or click the Export button to access the assets locally.
+- To share your app with internal testers through TestFlight, select TestFlight Internal Only. Then manage internal testers in App Store Connect. For more information, see [Add internal testers](https://developer.apple.com/help/app-store-connect/test-a-beta-version/add-internal-testers).
+- To share with external testers or submit to the App Store, select App Store Connect. Then manage your external testers and builds in App Store Connect. For more information, see [Invite external testers](https://developer.apple.com/help/app-store-connect/test-a-beta-version/invite-external-testers) and [View builds and metadata](https://developer.apple.com/help/app-store-connect/manage-builds/view-builds-and-metadata).
 
 > **Note**
 
-> Before you upload your app to the App Store for the first time, create an app record to register your app with App Store Connect. If you haven’t done this already, Xcode asks you for the information it needs to create this record for you. For more information, see [Create an app record](https://developer.apple.com/help/app-store-connect/create-an-app-record/add-a-new-app).
+> If you use TestFlight to distribute your final build, submit that build directly to App Review in App Store Connect instead of uploading it again using Xcode. For more information, see [Choose a build to submit](https://developer.apple.com/help/app-store-connect/manage-builds/choose-a-build-to-submit).
 
-<a id="Create-a-custom-distribution"></a>
+If Xcode prompts you to create an app record, verify the information and click Next.
 
-### Create a custom distribution
-
-To begin a custom distribution, which allows you to configure your own settings, click the Custom option.
-
-![Screenshot of the distribution method selection step showing the Ad Hoc distribution selected.](https://developer.apple.com/images/com.apple.Xcode/distributing-your-app-for-beta-testing-and-releases-3@2x.png)
-
-Select from the following distribution methods:
-
-- **App Store Connect**: Distribute using TestFlight or through the App Store.
-- **Ad Hoc**: Distribute to a limited number of devices you register in App Store Connect. For more information on distributing to devices you register, see [Distributing apps to your development devices](distributing-apps-to-your-development-devices.md).
-- **Enterprise**: Distribute to members of your organization if you’re a part of the [Apple Developer Enterprise Program](https://developer.apple.com/programs/enterprise) and are ready to release your app to users in your organization.
-- **Developer ID**: Distribute a macOS app outside the App Store that is notarized by Apple or signed with a Developer ID. This distribution method is only available for apps built for Mac.
-- **Development**: Distribute to a limited number of devices you register in App Store Connect. For more information on distributing to devices you register, see [Distributing apps to your development devices](distributing-apps-to-your-development-devices.md).
-- **Copy App**: Distribute a macOS app without code signing. This distribution method is only available for apps built for Mac.
-
-If you choose App Store Connect or Developer ID as your distribution method, you select a destination option as well. You can choose to upload your build to the App Store, or Export your build locally to upload later.
-
-![Screenshot of the distribution flow showing destination options with options to Upload or Export. Upload is selected.](https://developer.apple.com/images/com.apple.Xcode/distributing-your-app-for-beta-testing-and-releases-4@2x.png)
-
-When distributing your app on TestFlight or the App Store, choose how to manage symbols and build numbers:
-
-![Screenshot of the distribution flow showing App Store Connect distribution options with checkboxes to Upload you app’s symbols, Manage version and build numbers, and TestFlight internal testing only. The Upload you app’s symbols and Manage version and build numbers checkboxes are selected.](https://developer.apple.com/images/com.apple.Xcode/distributing-your-app-for-beta-testing-and-releases-5@2x.png)
-
-- **Strip Swift symbols**: Reduces the size of your app by stripping symbols from Swift standard libraries. This setting is only available if your project has embedded swift libraries.
-- **Upload your app’s symbols**: Allows Apple to provide you with symbolicated crash logs and other diagnostic information. A symbolicated log replaces memory addresses in logs with human-readable function names and line numbers. The symbols can also be useful in compatibility testing of your app with Apple products and services.
-- **Manage version and build number**: Allows Xcode to update the build number of all the content in your archive.
-- **TestFlight internal testing only**: Prepares the app for distribution through TestFlight and restricts access to your team. Use this option to prevent a development build of your app from being submitted to the App Store.
-
-When selecting a distribution method that involves code signing, select a method for code signing.
-
-![Screenshot of the distribution flow showing checkboxes for Automatic manage signing and Manually manage signing distribution. The Automatic manage signing checkbox is selected.](https://developer.apple.com/images/com.apple.Xcode/distributing-your-app-for-beta-testing-and-releases-6@2x.png)
-
-Choosing “Automatically manage signing” allows Xcode to manage signing for you. To manually sign your app, you use signing certificates. For information on sharing signing certificates, see [Synchronizing code signing identities with your developer account](sharing-your-teams-signing-certificates.md).
-
-When packaging for self distribution using the Ad Hoc or Development option, choose whether to enable or disable App Thinning and configure on-demand resources settings. For more information about App Thinning and on-demand resources, see [Reducing your app’s size](reducing-your-app-s-size.md) and [Doing advanced optimization to further reduce your app’s size](doing-advanced-optimization-to-further-reduce-your-app-s-size.md).
-
-![Screenshot of the distribution flow showing the Ad Hoc distribution settings. The dialog includes the App Thinning pop-up menu with the option None chosen and Additional Options that includes a checkbox with the label Include manifest for over-the-air installation.](https://developer.apple.com/images/com.apple.Xcode/distributing-your-app-for-beta-testing-and-releases-7@2x.png)
-
-<a id="Distribute-a-beta-version"></a>
-
-### Distribute a beta version
-
-To distribute a beta version of your app to offer a preview of an upcoming release, choose a distribution method that aligns with your testing resources:
-
-- Distribute a beta version of your app to internal and external testers using TestFlight. The TestFlight app allows invited users to install, beta test, provide feedback, and get updates of your app. Apple distributes the beta version for you, you manage the builds and users in App Store Connect. To learn more, see [TestFlight overview](https://developer.apple.com/help/app-store-connect/test-a-beta-version/overview-of-testflight).
-- Distribute a beta version to registered devices in your developer account. Choose this option only if you can reserve a portion of your limited development devices for beta testing. To learn more, see [Distributing apps to your development devices](distributing-apps-to-your-development-devices.md).
-- For macOS apps, distribute an Apple-notarized build to testers before you distribute the app through the App Store. To learn more, see [Notarizing macOS software before distribution](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution).
-
-![Screenshot of App Store Connect showing builds that were uploaded from Xcode.](https://developer.apple.com/images/com.apple.Xcode/distributing-your-app-for-beta-testing-and-releases-8@2x.png)
-
-<a id="Publish-on-the-App-Store"></a>
-
-### Publish on the App Store
-
-After beta testing your final build, submit it to App Review, then offer it on the App Store. For more information about the publishing process, see [Overview of publishing an app](https://developer.apple.com/help/app-store-connect/manage-your-apps-availability/overview-of-publishing-your-app).
-
-Go to [App Review](https://developer.apple.com/app-store/review/) to review the App Store and Human Interface Guidelines. For platform specific guidance, see [Submit your apps today](https://developer.apple.com/app-store/submitting).
-
-You may need to enter additional information in App Store Connect before you can submit your app to App Review. After your app is uploaded or released, you can’t change some of this metadata, so it’s important to choose your settings carefully. For more information about this metadata, go to [Required, localizable, and editable properties](https://developer.apple.com/help/app-store-connect/reference/required-localizable-and-editable-properties) in App Store Connect Help.
-
-If you used TestFlight to distribute a beta version, and entered the additional information required by App Store for a release, just submit the last build that appears in App Store Connect to App Review.
-
-![Screenshot of App Store Connect showing the version information and Submit for Review button.](https://developer.apple.com/images/com.apple.Xcode/distributing-your-app-for-beta-testing-and-releases-9@2x.png)
-
-If you didn’t distribute the final build using TestFlight, prepare your app for distribution and create an archive of your app. Validate the archive and fix any validation errors before continuing. Then, upload it to App Store Connect and wait for it to pass the App Store Connect validation tests.
-
-To submit the build to App Review, go to [Submit for review](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-for-review).
-
-<a id="Distribute-outside-of-the-App-Store"></a>
-
-### Distribute outside of the App Store
-
-For macOS apps, you can export a notarized app for distribution outside of the App Store, but you may first need to disable capabilities that require the Apple Developer Program membership first, then distribute the app yourself to users. Notarize all software that you distribute outside of the App Store. This includes system extensions and drivers. To learn more, see [Notarizing macOS software before distribution](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution).
-
-<a id="Distribute-enterprise-apps"></a>
-
-### Distribute enterprise apps
-
-There are also several options for distributing business, customized, or in-house apps as well. For details, see [Find the best way to reach your users](https://developer.apple.com/business/distribute/). If you join the [Apple Developer Enterprise Program](https://developer.apple.com/programs/enterprise/), see [Develop and distribute an enterprise app](https://help.apple.com/xcode/mac/current/#/devba5e7054d) for enterprise-specific Xcode steps to export your app.
+Xcode begins processing, packaging, and uploading your build. Fix any validation errors that appear and upload the build again. When the upload finishes, click the link at the end of the process to access the builds page for the app in App Store Connect, or click the Export button to access the assets locally.
 
 <a id="Review-crash-diagnostic-and-metrics-reports"></a>
 
-### Review crash, diagnostic, and metrics reports
+## Review crash, diagnostic, and metrics reports
 
-If you distribute your app using TestFlight or through the App Store, you can view crash and diagnostic reports that Apple generates for you in the organizer. You can also use the organizer to review feedback from beta testers. If you distribute your app through the App Store, you can view metrics reports in the organizer too. For more information, see [Acquiring crash reports and diagnostic logs](acquiring-crash-reports-and-diagnostic-logs.md) and [Viewing and responding to feedback from beta testers](viewing-and-responding-to-feedback.md). For more information about performance improvements, see [Improving your app’s performance](improving-your-app-s-performance.md) and [Analyzing the performance of your shipping app](analyzing-the-performance-of-your-shipping-app.md).
+If you distribute your app using TestFlight or through the App Store, view crash and diagnostic reports that Apple generates for you in the organizer. Reports are available for people who agree to share diagnostics and usage data with app developers. For TestFlight, view feedback from beta testers and for the App Store, view metrics reports in the organizer too.
+
+For more information on analyzing crash reports, see [Diagnosing issues using crash reports and device logs](diagnosing-issues-using-crash-reports-and-device-logs.md) and to follow up on feedback, see [Viewing and responding to feedback from beta testers](viewing-and-responding-to-feedback.md). To view metrics, see [Improving your app’s performance](improving-your-app-s-performance.md) and [Analyzing the performance of your shipping app](analyzing-the-performance-of-your-shipping-app.md).
+
+<a id="Combine-multiplatform-apps-in-a-project-or-purchase"></a>
+
+## Combine multiplatform apps in a project or purchase
+
+If you offer related apps on different platforms, combine them in one Xcode project or App Store purchase before you upload your app to make installation more convenient for people. To allow your customers to purchase related apps together from the App Store as a universal purchase or app bundle, see [Offering Universal Purchase](https://developer.apple.com/support/universal-purchase/).
 
 ## See Also
 
@@ -4768,6 +5021,7 @@ If you distribute your app using TestFlight or through the App Store, you can vi
 - [Distributing apps to your development devices](distributing-apps-to-your-development-devices.md): Test apps on your own devices that you register in your developer account.
 - [Locating device identifiers](locating-device-identifiers.md): Get the unique identifier for a device before registering it in your developer account.
 - [Packaging Mac software for distribution](packaging-mac-software-for-distribution.md): Build a zip archive, disk image, or installer package for distributing your Mac software.
+- [Customizing your distribution method](customizing-your-distribution-method.md): Manage distribution settings yourself instead of choosing presets with common configurations.
 
 # Document: Distributing your Xcode Cloud builds through TestFlight
 
@@ -4851,19 +5105,52 @@ Description: Prepare your app and share it with your team, beta testers, and cus
 
 Prepare your app and share it with your team, beta testers, and customers.
 
+<a id="overview"></a>
+
+## Overview
+
+Xcode provides distribution methods for every stage of developing, testing, and releasing your app, including TestFlight and App Store distribution.
+
+> **Note**
+
+> You need an Apple Developer Program membership to use these methods and add some capabilities to your app. For more information, see [Joining the Apple Developer Program](joining-the-apple-developer-program.md).
+
+<a id="Distribution-methods"></a>
+
+## Distribution methods
+
+To distribute your app, you create an archive, select a distribution method, and then follow distribution-specific steps.
+
+Choose a distribution method based on your app’s platform and development stage. To test your app in real world-scenarios on physical devices, distribute it to your own devices or upload builds to App Store Connect and distribute them through TestFlight. Then submit the last build you test to the App Store.
+
+The possible distribution methods are:
+
+- **App Store Connect**: Distribute builds for testing through TestFlight or submit release builds to the App Store. For more information, see [Distributing your app for beta testing and releases](distributing-your-app-for-beta-testing-and-releases.md).
+- **TestFlight Internal Only**: Distribute builds for testing through TestFlight to select team members. For more information, see [Distributing your app for beta testing and releases](distributing-your-app-for-beta-testing-and-releases.md).
+- **Release Testing**: Distribute your iOS, iPadOS, tvOS, visionOS, or watchOS builds for testing on your own devices. For more information, see [Distributing apps to your development devices](distributing-apps-to-your-development-devices.md).
+- **Enterprise**: Distribute your iOS, iPadOS, tvOS, visionOS, or watchOS app to members of your organization through the [Apple Developer Enterprise Program](https://developer.apple.com/programs/enterprise).
+- **Direct Distribution**: Distribute a notarized macOS app directly to people without going through TestFlight or the App Store. For more information, see [Notarizing macOS software before distribution](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution).
+- **Debugging**: Distribute builds for debugging on your own devices. This enables sandbox testing environments for some [Capabilities](capabilities.md) that support them. For more information, see [Distributing apps to your development devices](distributing-apps-to-your-development-devices.md).
+- **Custom**: Distribute your app with custom settings. For more information, see [Customizing your distribution method](customizing-your-distribution-method.md).
+
+If you use Xcode Cloud, you can create workflows that distribute builds through TestFlight and submit builds to the App Store for you. For more information, see [Distributing your Xcode Cloud builds through TestFlight](distributing-your-xcode-cloud-builds-through-testflight.md).
+
 ## Topics
 
 ### Essentials
 
+- [Joining the Apple Developer Program](joining-the-apple-developer-program.md): Enroll in the Apple Developer Program to distribute your app and add capabilities.
 - [Preparing your app for distribution](preparing-your-app-for-distribution.md): Configure the information property list and add icons before you distribute your app.
 - [Changing the bundle identifier](changing-the-bundle-identifier.md): Modify your app’s bundle identifier and update it anywhere it appears.
+- [Creating an archive of your app](creating-an-archive-of-your-app.md): Build an archive of your app that Xcode can package for distribution.
 
 ### Distribution and release
 
-- [Distributing your app for beta testing and releases](distributing-your-app-for-beta-testing-and-releases.md): Release your app to beta testers and users.
+- [Distributing your app for beta testing and releases](distributing-your-app-for-beta-testing-and-releases.md): Upload your archive using Xcode, share it with testers through TestFlight, and submit it to App Review.
 - [Distributing apps to your development devices](distributing-apps-to-your-development-devices.md): Test apps on your own devices that you register in your developer account.
 - [Locating device identifiers](locating-device-identifiers.md): Get the unique identifier for a device before registering it in your developer account.
 - [Packaging Mac software for distribution](packaging-mac-software-for-distribution.md): Build a zip archive, disk image, or installer package for distributing your Mac software.
+- [Customizing your distribution method](customizing-your-distribution-method.md): Manage distribution settings yourself instead of choosing presets with common configurations.
 
 ### Code signing
 
@@ -4877,7 +5164,7 @@ Prepare your app and share it with your team, beta testers, and customers.
 ### Testing
 
 - [Testing a release build](testing-a-release-build.md): Run your app in simulated user environments to discover and identify deployment errors.
-- [Testing a beta OS](testing-a-beta-os.md): Manage unintended differences in your app by testing beta operating-system (OS) releases.
+- [Testing your app on beta software](testing-your-app-on-beta-software.md): Run your app on beta software to identify and fix issues before the operating system ships.
 
 ### Feedback
 
@@ -6259,7 +6546,7 @@ Grant or deny permission for locally installed apps to run in iOS, iPadOS, watch
 
 ## Overview
 
-Enable Developer Mode on a device to run your app on the device through Xcode. Developer Mode protects people from inadvertently installing potentially harmful software, and reduces attack vectors exposed by developer-only functionality.
+Turn on Developer Mode on a device to run your app on the device through Xcode. Developer Mode protects people from inadvertently installing potentially harmful software, and reduces attack vectors exposed by developer-only functionality.
 
 The feature doesn’t affect ordinary installation techniques, such as buying apps from the App Store or participating in a TestFlight team. Instead, Developer Mode focuses on scenarios like building and running an app from Xcode, or installing an `.ipa` file with [Apple Configurator](https://apps.apple.com/app/id1037126344). In these cases, the device explicitly asks the person using it to confirm that they’re a developer, and aware of the risks of installing development-signed software.
 
@@ -6269,7 +6556,7 @@ After you turn on Developer Mode, Developer settings appear on the device that h
 
 > **Note**
 
-> Developer Mode only appears in Settings if you initiate pairing or if you previously paired the device to a Mac. In tvOS, there’s no Developer Mode. Just pair your Apple TV using Device Hub and Developer Settings appear on the device.
+> Developer Mode only appears in Settings if you initiate pairing or if you previously paired the device to a Mac. For more information, see [Managing your simulated and physical devices in Device Hub](managing-your-simulated-and-physical-devices-in-device-hub.md). In tvOS, there’s no Developer Mode. Just pair your Apple TV using Device Hub and Developer Settings appear on the device.
 
 <a id="Turn-on-Developer-Mode-in-iOS-iPadOS-watchOS-and-visionOS"></a>
 
@@ -7231,7 +7518,15 @@ Xcode includes built-in expertise that can guide agents to use the best APIs and
 
 For example, when you enter a prompt that includes translating part of your app, Xcode performs localization steps and employs translation subagents. When you enter prompts that include a request to plan, Xcode automatically enters plan mode for exploring ideas without modifying your code.
 
-Alternatively, explicitly invoke a skill using a slash command, such as `/plan` for plan mode. To discover all the skills available in Xcode, type the slash (`/`) character in the message text field and scroll through the list in the pop-up menu. To exit plan mode that’s a workflow skill, type `/exit` and choose `/exit-plan` from the pop-up menu.
+To make sure an agent uses a skill, type the slash (`/`) character in the message text field and choose a skill from the pop-up menu that appears. For example, choose `plan` to start planning and choose `exit-plan` to end planning.
+
+To export skills available in Xcode, enter this command in Terminal:
+
+```shell
+% xcrun agent skills export
+```
+
+To learn more about a skill in Xcode, ask your agent to describe it or give you example prompts that use it.
 
 <a id="Customize-agent-environments"></a>
 
@@ -7239,11 +7534,10 @@ Alternatively, explicitly invoke a skill using a slash command, such as `/plan` 
 
 Using product-specific configuration files, you can customize agents beyond the options available in Intelligence settings and the coding assistant. For example, you can set a default model, add additional Model Context Protocol (MCP) servers, and create your own skills.
 
-Place the configuration files in agent-specific subfolders in the `~/Library/Developer/Xcode/CodingAssistant` folder that Xcode uses exclusively. For example, place Claude Agent, Codex, and Gemini configuration files in the following folders:
+Place the configuration files in agent-specific subfolders in the `~/Library/Developer/Xcode/CodingAssistant` folder that Xcode uses exclusively. For example, place Claude Agent and Codex configuration files in the following folders:
 
 - `~/Library/Developer/Xcode/CodingAssistant/ClaudeAgentConfig`
 - `~/Library/Developer/Xcode/CodingAssistant/codex`
-- `~/Library/Developer/Xcode/CodingAssistant/gemini`
 
 > **Note**
 
@@ -8216,7 +8510,7 @@ A jetsam event report contains a `processes` array, with each item in the array 
 
 > **Important**
 
-> If your app crashed, but the jettisoned process isn’t your app, then the crash isn’t due to memory pressure. To diagnose your app’s issue, see [Acquiring crash reports and diagnostic logs](acquiring-crash-reports-and-diagnostic-logs.md) to locate its crash report.
+> If your app crashed, but the jettisoned process isn’t your app, then the crash isn’t due to memory pressure. To diagnose your app’s issue, see [Diagnosing issues using crash reports and device logs](diagnosing-issues-using-crash-reports-and-device-logs.md) to locate its crash report.
 
 This example is one process entry in the `processes` array:
 
@@ -10761,6 +11055,34 @@ A device mount point contains one or more of these domain-specific subfolders: `
 
 > Physical device mount points also appear in Finder under Locations in the sidebar with the device name.
 
+<a id="Collect-diagnostics-from-devices"></a>
+
+## Collect diagnostics from devices
+
+Use the `devicectl diagnose` command to gather diagnostic information from your Mac and from devices that have a mounted Developer Disk Image. The command creates a `.zip` file that includes a sysdiagnose for your Mac and for each device, which you can attach when you file a bug report:
+
+```shell
+% devicectl diagnose
+```
+
+Collecting diagnostics can take several minutes. When the command finishes, it writes the archive to your temporary directory and shows it in Finder. To save the archive to a different location, use the `--archive-destination` option followed by the path for the `.zip` file:
+
+```shell
+% devicectl diagnose --archive-destination <path>
+```
+
+By default, `devicectl diagnose` collects diagnostics from all of your connected devices. To limit collection to specific devices, add the `--devices` option followed by the UUID, ECID, UDID, or name of a device. To target more than one device, supply the option and an identifier once for each device.
+
+```shell
+% devicectl diagnose --devices <uuid|ecid|udid|name>
+```
+
+When the command finishes, it lists the devices that it captured a sysdiagnose from. If you have an issue with a device that isn’t in the list, capture a sysdiagnose from that device separately.
+
+The diagnostic files may contain personal information found on your devices. Apple uses the diagnostic files in accordance with its privacy policy. For more information, see [Apple Privacy Policy](https://www.apple.com/privacy).
+
+To send feedback and report bugs, use [Feedback Assistant](https://developer.apple.com/bug-reporting/).
+
 # Document: Interacting with previews in the canvas
 
 Source path: documentation/xcode/interacting-with-previews-in-the-canvas
@@ -10937,6 +11259,7 @@ To ensure your iOS app adapts seamlessly to both iPhone Duo displays, simulate f
 - To close the iPhone Duo, click the Closed button on the right of the Rotate Right button.
 - To partially open the iPhone Duo, click the Partially Open button in the middle of the three device pose buttons.
 - To fully open the iPhone Duo, click the Open button on the far right.
+- To activate StandBy on iPhone Duo, choose Device \> Show Standby.
 
 To fold the device to any angle, hold the Option key while dragging the slider that appears below the bezel.
 
@@ -10954,6 +11277,7 @@ Use the pointer, trackpad or Magic Mouse, keyboard, and menu items to make gestu
 | Double-tap | Double-click. |
 | Touch and hold | Click and hold. |
 | Activate Siri | Hold the Sleep/Wake button on the device bezel or choose Controls \> Siri. |
+| Simulate fall | Choose Device \> Simulate Fall, then choose Confirmed, Dismissed, Rejected, or Unresponsive. For more information, see [CMFallDetectionManager](https://developer.apple.com/documentation/coremotion/cmfalldetectionmanager). |
 
 Activate device buttons using menu items or by clicking on parts of the device bezel:
 
@@ -10981,9 +11305,25 @@ Use the pointer, keyboard, and menu items to make gestures on a simulated tvOS d
 
 <a id="Slow-down-animations-to-diagnose-problems"></a>
 
-### Slow down animations to diagnose problems
+## Slow down animations to diagnose problems
 
 You can slow down the rate of animations to help identify any layout, logic, or performance issues that interfere with smooth animations. To turn on or off slow animations, choose Device \> Slow Animations.
+
+<a id="Observe-your-app-under-memory-pressure"></a>
+
+## Observe your app under memory pressure
+
+You can simulate a low-memory condition to observe how your app behaves. To simulate a memory pressure notification in Device Hub, choose Device \> Simulate Memory Warning. For more information, see [Responding to low-memory warnings](responding-to-low-memory-warnings.md).
+
+<a id="Exercise-keyboard-features"></a>
+
+## Exercise keyboard features
+
+The Device \> Keyboard submenu provides several keyboard features:
+
+- Toggle the device software keyboard with the Toggle Software Keyboard item.
+- Capture keyboard input with the Keyboard Capture item.
+- Simulate a hardware keyboard with the Simulate Hardware Keyboard item.
 
 <a id="Handle-camera-and-microphone-access-conflicts-on-physical-devices"></a>
 
@@ -10996,6 +11336,18 @@ Before you can start interacting with a physical device in Device Hub, quit any 
 While you interact with the device, lower-priority apps that access the camera or microphone, such as Camera and Voice Memos, don’t have access to those sensors and may record silence and empty video.
 
 If you launch higher-priority apps on the device that access the camera or microphone, such as Phone or FaceTime, Device Hub stops the interaction. To continue interacting with the device, quit the apps that use the camera or microphone on the device and click View Screen in Device Hub again.
+
+<a id="Monitor-and-turn-off-remote-control-on-physical-devices"></a>
+
+## Monitor and turn off remote control on physical devices
+
+While you view or interact with a physical device in Device Hub, the device displays an indicator that your Mac is controlling it. A person using the device can see which Mac is connected and end the session from the device and Device Hub stops the interaction.
+
+When a physical device stops a session, it unpairs the device in Device Hub. To use it in Device Hub, pair the device again.
+
+The device’s recent activity lists the paired computers that have access and the screenshots and video recordings that you capture in Device Hub. A person using the device can share or export this activity. To capture screenshots and recordings, see [Capturing screenshots and videos from devices](capturing-screenshots-and-videos-from-devices.md).
+
+Screenshots and recordings can include personal information that appears on the device. Get permission from the device’s owner before you control or record a device that isn’t yours and capture only what you need. For steps on iPhone to review activity and manage access, see [Manage Device Hub access on your iPhone](https://support.apple.com/guide/personal-safety/ips37dbab2a1/web) in the Apple Personal Safety User Guide.
 
 ## See Also
 
@@ -12216,6 +12568,46 @@ To learn more, see [Debugging the shaders within a draw command or compute dispa
 - [Optimizing GPU performance](optimizing-gpu-performance.md): Find and address performance bottlenecks using the Metal debugger.
 - [Debugging with interactive command-line tools](debugging-with-interactive-command-line-tools.md): Investigate rendering issues in GPU traces without leaving the Terminal.
 - [Investigating GPU issues with AI agents](investigating-gpu-issues-with-ai-agents.md): Find the root cause of an issue in a large GPU trace by handing the trace to an AI agent for autonomous investigation.
+
+# Document: Joining the Apple Developer Program
+
+Source path: documentation/xcode/joining-the-apple-developer-program
+Canonical documentation: https://developer.apple.com/documentation/xcode/joining-the-apple-developer-program
+Description: Kind: Article
+
+# Joining the Apple Developer Program
+
+**Kind:** Article
+
+Enroll in the Apple Developer Program to distribute your app and add capabilities.
+
+<a id="Overview"></a>
+
+## Overview
+
+Join the [Apple Developer Program](https://developer.apple.com/programs/) to access distribution methods, such as [TestFlight](https://developer.apple.com/testflight/) and the [App Store](https://www.apple.com/app-store/), and to add capabilities to your app, such as CloudKit, Game Center, or In-App Purchase. To enroll in the program, see [Become a member](https://developer.apple.com/programs/enroll/). For more information about capabilities, see [Adding capabilities to your app](adding-capabilities-to-your-app.md).
+
+Xcode automatically manages code signing assets in your [developer account](https://developer.apple.com/account/). For more information about  creating profiles for manual code signing, see the Provisioning Profiles section of [Developer Account Help](https://developer.apple.com/help/account/).
+
+After you join the Apple Developer Program, you get access to App Store Connect, where you add team members, enter app information, distribute beta versions, and submit apps for review.
+
+<a id="Manage-your-team"></a>
+
+## Manage your team
+
+If you enroll in the Apple Developer Program as an organization, you manage your team in App Store Connect and some settings in your developer account.
+
+To manage your team’s access to App Store Connect and your developer account, see [Add and edit users](https://developer.apple.com/help/app-store-connect/manage-your-team/add-and-edit-users) in App Store Connect Help.
+
+To restrict your team’s ability to register devices and create App IDs using Xcode, see [Automatic Signing Controls](https://developer.apple.com/help/account/access/automatic-signing-controls).
+
+## See Also
+
+### Essentials
+
+- [Preparing your app for distribution](preparing-your-app-for-distribution.md): Configure the information property list and add icons before you distribute your app.
+- [Changing the bundle identifier](changing-the-bundle-identifier.md): Modify your app’s bundle identifier and update it anywhere it appears.
+- [Creating an archive of your app](creating-an-archive-of-your-app.md): Build an archive of your app that Xcode can package for distribution.
 
 # Document: Localization
 
@@ -13882,7 +14274,7 @@ In the Device Hub sidebar, only the simulators that you add here or that you pre
 
 ![A screenshot of the Device Hub expanded window showing simulated and physical devices in the sidebar with the filter menu displaying, an Apple TV device in the canvas in the middle, and the settings inspector on the right.](https://developer.apple.com/images/com.apple.Xcode/device-hub-manage-devices@2x.png)
 
-To see the status of a device, select it in the sidebar and any issues appear in the canvas on the right. If you’re currently running an app on the device or you started a simulated device, the device screen appears instead. To explore more information about a device in the inspector, click the Info button in the far right of the toolbar.
+To see the status of a device, select it in the sidebar and any issues appear in the canvas on the right. If an app is running on the device or you start a simulator, the device screen appears in the canvas instead. To explore more information about a device in the inspector, click the Info button in the far right of the toolbar.
 
 For information on running your app on devices that you manage in Device Hub, see [Running your app on simulated or physical devices](running-your-app-on-simulated-or-physical-devices.md).
 
@@ -13908,24 +14300,28 @@ To remove a simulator from Device Hub, Control-click it in the sidebar and choos
 
 > Upgrade your iPhone or iPad to iOS or iPadOS 27 or later to wirelessly pair it; otherwise, use a cable.
 
-First, ensure that the device is on the same Wi-Fi network as your Mac so that it can discover it.
+First, ensure that the device and your Mac are on the same Wi-Fi network so that your Mac can discover the device.
 
-Then click the Add Device button (+) in the toolbar and choose Pair Nearby Device… from the pop-up menu. Then choose the type of device from the buttons at the top of the sheet and follow the instructions that appear. For example, you may need to enable Developer Mode on the device before you can continue.
+Next, click the Add Device button (+) in the toolbar and choose Pair Nearby Device… from the pop-up menu. Choose the type of device from the buttons at the top of the sheet and follow the instructions that appear.
 
-For devices that you’re pairing for the first time, the Developer Mode setting may not appear on the device until you begin the pairing process in Device Hub. To pair an Apple Watch, enable Developer Mode on both the companion iPhone and the Apple Watch. For more information, see [Enabling Developer Mode on a device](enabling-developer-mode-on-a-device.md).
+Developer Mode may not be available on a device until you initiate the pairing process for the first time. For more information, see [Enabling Developer Mode on a device](enabling-developer-mode-on-a-device.md).
 
 For tvOS and visionOS devices, make sure that your Wi-Fi network has IPv6 enabled. Then broadcast the device to the target Mac over the local network:
 
 - In visionOS, choose Settings \> General \> Remote Devices.
 - In tvOS, choose Settings \> Remotes and Devices \> Remote App and Devices.
 
-If a dialog appears on your Mac asking you to allow it to find devices, click Allow. In the Device Hub sheet, select the device that it discovers and click Next. In the next sheet, enter the PIN that appears on your device.
+If a dialog appears on your Mac asking you to allow it to find devices, click Allow. In the Device Hub sheet, select the discovered device and click Next. In the next sheet, enter the PIN that appears on your device.
 
 ![A screenshot of the sheet that appears when you wirelessly pair a physical device with Apple TV selected and the device-specific instructions below.](https://developer.apple.com/images/com.apple.Xcode/wirelessly-pair-device@2x.png)
 
-When the Trust This Computer dialog appears on the device, tap Trust. For an Apple Watch connected to an iPhone, tap Trust on both the iPhone and the Apple Watch. If you accidentally dismiss the trust dialog, or the device doesn’t immediately appear in Device Hub after you tap Trust, try restarting the device.
+When the Trust This Computer dialog appears on the device, tap Trust. If you accidentally dismiss the trust dialog, or the device doesn’t immediately appear in Device Hub after you tap Trust, try restarting the device.
 
-After completing the steps, the device appears in the Device Hub sidebar. If you upgrade the operating system later, you’ll need to pair the device again. To explicitly unpair a device, Control-click the device in the sidebar and choose Unpair.
+After you complete the steps, the device appears in the Device Hub sidebar. If you upgrade the operating system later, pair the device again. To unpair a device, Control-click it in the sidebar and choose Unpair.
+
+> **Note**
+
+> When pairing a watchOS device, the companion iPhone doesn’t need to be present. For earlier versions of watchOS, Xcode requires the companion iPhone to remain physically connected to your Mac to run your app on any model of Apple Watch.
 
 <a id="Pair-devices-using-a-cable"></a>
 
@@ -13933,15 +14329,9 @@ After completing the steps, the device appears in the Device Hub sidebar. If you
 
 Connect the device with an appropriate cable to your Mac. If a Trust This Computer dialog appears on the device, tap Trust.
 
-In Device Hub, select the device in the sidebar and follow the instructions in the canvas. If a Pair button appears, click it. If necessary, enable Developer Mode on the device. For more information, see [Enabling Developer Mode on a device](enabling-developer-mode-on-a-device.md).
+In Device Hub, select the device in the sidebar and follow the instructions in the canvas. If a Pair button appears, click it. Pairing turns on access to Developer Mode on the device. For more information, see [Enabling Developer Mode on a device](enabling-developer-mode-on-a-device.md).
 
-For Apple Watch, pair the companion iPhone first. For Apple Watch Series 5 or older, make sure that your Mac is connected to the same Bonjour-compatible Wi-Fi network as your watch. Otherwise, your Apple Watch doesn’t appear.
-
-After completing the steps, the device appears under Available in the Device Hub sidebar and a View Screen button appears in the canvas. You can disconnect the physical cable and run apps on the device through Xcode using Wi-Fi with IPv6 enabled on the same network as your Mac.
-
-> **Note**
-
-> For earlier versions of iOS, Xcode requires your iPhone to remain physically connected to your Mac to run your app on any model of Apple Watch.
+After you complete the steps, the device appears under Available in the Device Hub sidebar and a View Screen button appears in the canvas. You can disconnect the physical cable and run apps on the device through Xcode using Wi-Fi with IPv6 enabled on the same network as your Mac.
 
 ## See Also
 
@@ -15841,9 +16231,10 @@ For products that you distribute as zip files or disk image files, consider thes
 
 ### Distribution and release
 
-- [Distributing your app for beta testing and releases](distributing-your-app-for-beta-testing-and-releases.md): Release your app to beta testers and users.
+- [Distributing your app for beta testing and releases](distributing-your-app-for-beta-testing-and-releases.md): Upload your archive using Xcode, share it with testers through TestFlight, and submit it to App Review.
 - [Distributing apps to your development devices](distributing-apps-to-your-development-devices.md): Test apps on your own devices that you register in your developer account.
 - [Locating device identifiers](locating-device-identifiers.md): Get the unique identifier for a device before registering it in your developer account.
+- [Customizing your distribution method](customizing-your-distribution-method.md): Manage distribution settings yourself instead of choosing presets with common configurations.
 
 # Document: Performance and metrics
 
@@ -16489,7 +16880,9 @@ To learn more, see [Complying with Encryption Export Regulations](https://develo
 
 ### Essentials
 
+- [Joining the Apple Developer Program](joining-the-apple-developer-program.md): Enroll in the Apple Developer Program to distribute your app and add capabilities.
 - [Changing the bundle identifier](changing-the-bundle-identifier.md): Modify your app’s bundle identifier and update it anywhere it appears.
+- [Creating an archive of your app](creating-an-archive-of-your-app.md): Build an archive of your app that Xcode can package for distribution.
 
 # Document: Preparing your app to be the default web browser
 
@@ -18992,6 +19385,10 @@ iOS sends your app a warning when its memory use approaches the limit of availab
 - iOS posts [didReceiveMemoryWarningNotification](https://developer.apple.com/documentation/uikit/uiapplication/didreceivememorywarningnotification) to the default notification center.
 - Dispatch queues receive an event with source type [DISPATCH_SOURCE_TYPE_MEMORYPRESSURE](https://developer.apple.com/documentation/dispatch/dispatch_source_type_memorypressure).
 
+> **Note**
+
+> To simulate a memory pressure notification in Device Hub, choose Device \> Simulate Memory Warning.
+
 The operating system sends low-memory warnings using a best-effort approach, and your app needs to respond to them as quickly as possible. If memory demand on the system increases faster than the warnings relieve memory pressure, the system may not have time to send the low-memory warnings and wait for apps to respond. When this occurs, the system resorts to jettisoning apps to reclaim their memory and recording the reason in a log file, as described in [Identifying high-memory use with jetsam event reports](identifying-high-memory-use-with-jetsam-event-reports.md).
 
 Make sure your app changes its approach for allocating memory when it receives a memory warning—adopting a conservative policy of looking for opportunities to release objects or reduce their size as it uses them. If your app allocates large amounts of memory at once and crashes before it receives the low-memory warning during the large allocation, modify your code to slowly allocate the necessary memory, so the system has adequate time to free memory from across the system.
@@ -21224,12 +21621,15 @@ When testing your app’s location-handling logic, you don’t need to use [CLLo
 In your UI automation tests, update the simulated device location by setting the shared [XCUIDevice](../xcuiautomation/xcuidevice.md) location to an instance of [XCUILocation](../xcuiautomation/xcuilocation.md).
 
 ```swift
-import XCTest
+import Testing
+import XCUIAutomation
 import CoreLocation
 
-final class SampleAppTests: XCTestCase {
+@MainActor
+struct SampleAppTests {
 
-  func testExample() throws {
+  @Test
+  func example() {
     XCUIDevice.shared.location = XCUILocation(location: CLLocation(latitude: 37.334886, longitude: -122.008988))
 	// Launch your app and run the test.
   }
@@ -22200,7 +22600,7 @@ Develop and run tests to detect logic failures, UI problems, and performance reg
 
 An important part of software development is testing your code. To catch issues early and deliver the highest quality products, use the frameworks and features Xcode provides to develop tests, understand code coverage, and evaluate your test results.
 
-Xcode 16 and later includes [Swift Testing](../testing.md), a new testing framework you can use to write unit tests that takes advantage of the powerful and expressive language capabilities of Swift with output that is expressive and actionable. Xcode continues to include [XCTest](../xctest.md) to facilitate writing UI tests that control your app’s UI using [XCUIAutomation](../xcuiautomation.md). A good testing strategy combines multiple types of tests, to maximize the benefits of each.
+Xcode 16 and later includes [Swift Testing](../testing.md), a new testing framework you can use to write unit tests that takes advantage of the powerful and expressive language capabilities of Swift with output that is expressive and actionable. You can also use Swift Testing to write UI tests that control your app’s UI using [XCUIAutomation](../xcuiautomation.md). Xcode continues to include [XCTest](../xctest.md) for existing tests and for performance tests. A good testing strategy combines multiple types of tests, to maximize the benefits of each.
 
 Aim for a “pyramid” distribution of tests, as shown in the figure below. Include a large number of fast, well-isolated unit tests to cover your app’s logic, a smaller number of integration tests to demonstrate that smaller parts connect together properly, and UI tests to assert the correct behavior of common use cases.
 
@@ -22243,70 +22643,6 @@ In addition to the test pyramid, write performance tests to provide regression c
 - [Device Hub](device-hub.md): Manage the simulated and physical devices that you use to test your app.
 - [Debugging](debugging.md): Identify and address issues in your app using the Xcode debugger, Xcode Organizer, Metal debugger, and Instruments.
 - [Performance and metrics](performance-and-metrics.md): Measure, investigate, and address the use of system resources and issues impacting performance using Instruments and Xcode Organizer.
-
-# Document: Testing a beta OS
-
-Source path: documentation/xcode/testing-a-beta-os
-Canonical documentation: https://developer.apple.com/documentation/xcode/testing-a-beta-os
-Description: Kind: Article
-
-# Testing a beta OS
-
-**Kind:** Article
-
-Manage unintended differences in your app by testing beta operating-system (OS) releases.
-
-<a id="Overview"></a>
-
-## Overview
-
-To catch API issues or incompatibilities, test your app on every released beta version during the beta release cycle. Beta software can introduce new issues in your app. To reduce the likelihood that these issues will impact your customers, identify, report, and address them as early in the beta release cycle as possible.  As the beta release cycle progresses, and Apple promotes the beta to Release Candidate, making changes without causing other instabilities becomes more difficult, so report issues as soon as you identify them.
-
-<a id="Install-the-beta-OS"></a>
-
-### Install the beta OS
-
-To begin testing your app on a beta OS, download and install the beta OS on a device you plan to use for testing.  Test your app on the beta OS for each platform on which your app is available: Mac, Apple TV, Apple Watch, iPhone or iPad. To find the latest beta OS for each platform, and information about preparing to install the beta OS, see [Using Apple Beta Software](https://developer.apple.com/support/beta-software/).
-
-<a id="Install-your-app"></a>
-
-### Install your app
-
-To find the problems that your users might experience on the new version of the OS in your current app, install the current version of your app on your test device, either from the [App Store](https://www.apple.com/app-store/) or from [TestFlight](https://developer.apple.com/testflight/). Rebuilding your app using the beta SDK might introduce further changes that your customers don’t experience in the current version of your app.
-
-<a id="Test-for-changes-in-API-behavior"></a>
-
-### Test for changes in API behavior
-
-The behavior of APIs in system frameworks that you use can change between releases. To identify changes in behavior, thoroughly test your app by exercising all code paths in your app. Test your app for each major OS version it supports, on at least one device for each family of devices that your customers use. Device families have the same architecture, screen resolution, and hardware capabilities. At a minimum, test your iOS, iPadOS, tvOS, visionOS, and watchOS apps using Simulator. However, Simulator provides limited testing coverage and is not a substitute for physical hardware with real memory and performance constraints.
-
-If you don’t notice any issues or changes in API behavior, then you don’t need to make any changes to your app, but you still need to test each beta OS release. If you notice a change in the behavior in some part of your app, it might be caused by a change in API behavior in the beta OS.
-
-Once you identify a change in your app’s behavior, locate the portion of your code that relates to that behavior. In this portion of code, identify the system framework APIs involved, and then report the change in API behavior using [Feedback Assistant](https://developer.apple.com/bug-reporting/). When you submit your feedback, include a runnable Xcode project that reproduces the problem, and provide a clear description of the issue with details about the differences between the observed behavior and the expected behavior.
-
-Remember to update your feedback for each subsequent beta release. Reporting issues early and often throughout the beta release cycle provides the best chance for issue resolution before the OS revision goes public.
-
-<a id="Address-changes-in-API-behavior"></a>
-
-### Address changes in API behavior
-
-If your observed change in behavior results from a bug in your code, you can directly address the issue. To debug the issue, rebuild your app using the Xcode beta that contains the SDK for the beta OS you’re testing.
-
-Rebuilding your app using a new SDK can cause further changes in API behavior, so after rebuilding follow the same beta-testing procedure to identify and report new changes. Additionally, rebuilding your app using a new SDK can cause changes when your app runs on older operating systems. To avoid missing issues that might occur on a unique device configuration, test on each device configuration your customers may have whenever you rebuild your app with a new SDK.
-
-The [Developer Forums](https://developer.apple.com/forums/) are a great resource to discuss potential workarounds and solutions for issues in your code.
-
-> **Important**
-
-> Report all issues using Feedback Assistant. Discussing an issue on a Developer Forum is helpful as a second step after you report the issue.
-
-If you identify a change in API behavior that reproduces on the older, non-beta OS, report the issue using [Feedback Assistant](https://developer.apple.com/bug-reporting/). Mention all OS versions that can reproduce the issue in your feedback, and also include a runnable Xcode project that demonstrates the issue. If you require assistance while investigating a workaround for the issue, [Submit a Developer Technical Support Incident](https://developer.apple.com/support/technical/) to get help from Apple’s Developer Technical Support Group (DTS).
-
-## See Also
-
-### Testing
-
-- [Testing a release build](testing-a-release-build.md): Run your app in simulated user environments to discover and identify deployment errors.
 
 # Document: Testing a release build
 
@@ -22485,7 +22821,7 @@ To learn more about testing languages and regions, see [Testing localizations wh
 For issues that continue to surface in only the release build, open an Apple Developer Technical Support (DTS) case by submitting a [Technical Support Incident](https://developer.apple.com/support/technical/). To facilitate review of the issue, provide DTS with:
 
 - Details about the problem and the steps you followed to reproduce or resolve the error
-- For crashes, a log that contains human-readable function references; see [Acquiring crash reports and diagnostic logs](acquiring-crash-reports-and-diagnostic-logs.md)
+- For crashes, a crash report that contains human-readable function references. For more information, see [Adding identifiable symbol names to a crash report](adding-identifiable-symbol-names-to-a-crash-report.md)
 - The build UUID of the app archive you’re testing
 
 To retrieve the archived app’s build UUID, run the Terminal command:
@@ -22498,7 +22834,7 @@ To retrieve the archived app’s build UUID, run the Terminal command:
 
 ### Testing
 
-- [Testing a beta OS](testing-a-beta-os.md): Manage unintended differences in your app by testing beta operating-system (OS) releases.
+- [Testing your app on beta software](testing-your-app-on-beta-software.md): Run your app on beta software to identify and fix issues before the operating system ships.
 
 # Document: Testing in-app purchases with StoreKit transaction manager in Xcode
 
@@ -22659,6 +22995,58 @@ To use the Language & Region settings on the device, choose System Language and 
 ### Testing
 
 - [Previewing localizations](previewing-localizations.md): Test localizations in the SwiftUI preview or the Interface Builder preview.
+
+# Document: Testing your app on beta software
+
+Source path: documentation/xcode/testing-your-app-on-beta-software
+Canonical documentation: https://developer.apple.com/documentation/xcode/testing-your-app-on-beta-software
+Description: Kind: Article
+
+# Testing your app on beta software
+
+**Kind:** Article
+
+Run your app on beta software to identify and fix issues before the operating system ships.
+
+<a id="Overview"></a>
+
+## Overview
+
+Beta software lets you find and fix compatibility issues before customers update. Install beta operating systems on physical devices, test both your shipping app and a build of your app made with the beta SDK, and report issues to Apple through Feedback Assistant.
+
+<a id="Install-beta-software-on-physical-devices"></a>
+
+## Install beta software on physical devices
+
+Test on at least one physical device for each platform your app supports, and include devices with different screen sizes and hardware capabilities when your app depends on them. Consider adding concrete guidance, such as the oldest supported and newest hardware.
+
+To install beta software on your test devices, see [Installing and using Apple beta software](https://developer.apple.com/support/beta-software/).
+
+<a id="Test-your-app-on-physical-and-simulated-devices"></a>
+
+## Test your app on physical and simulated devices
+
+To find problems that customers might experience on the new operating system version, install the current release of your app on physical devices running the beta operating system. Download your app from the [App Store](https://www.apple.com/app-store/) or [TestFlight](https://developer.apple.com/testflight/).
+
+Then test a build of your app using the beta SDK on simulated and physical devices running the beta operating system. For more information on configuring simulated devices, see [Device Hub](device-hub.md).
+
+<a id="Send-feedback-to-Apple"></a>
+
+## Send feedback to Apple
+
+Reporting issues early and often throughout the beta release cycle provides the best chance for issue resolution before the Apple release candidate build.
+
+To report feedback about a specific build, select the build in the sidebar of the Report navigator, and then choose Help \> Provide Feedback. Xcode prepopulates the form with relevant information, details describing the build, and the system-generated logs and artifacts relevant to triaging issues related to builds. Enter additional information in the form and click Submit Report.
+
+To report feedback that’s unrelated to a specific build, choose Help \> Provide Feedback from anywhere in Xcode, or open [Feedback Assistant](https://developer.apple.com/bug-reporting/).
+
+After you submit feedback, use the [Developer Forums](https://developer.apple.com/forums/) to discuss workarounds and solutions.  If you’re a member of the Apple Developer Program, you can also request developer tools support. For more information, see [Code-level support](https://developer.apple.com/support/technical/).
+
+## See Also
+
+### Testing
+
+- [Testing a release build](testing-a-release-build.md): Run your app in simulated user environments to discover and identify deployment errors.
 
 # Document: Thread leaks
 
@@ -29840,11 +30228,11 @@ Create and run unit tests, performance tests, and UI tests for your Xcode projec
 
 Use the XCTest framework to write unit tests for your Xcode projects that integrate seamlessly with Xcode’s testing workflow.
 
-Tests assert that certain conditions are satisfied during code execution, and record test failures (with optional messages) if those conditions aren’t satisfied. Tests can also measure the performance of blocks of code to check for performance regressions. Use XCTest in combination with [XCUIAutomation](xcuiautomation.md) to interact with an application’s UI and validate user interaction flows. For more information, see [Recording UI automation for testing](xcuiautomation/recording-ui-automation-for-testing.md).
+Tests assert that certain conditions are satisfied during code execution, and record test failures (with optional messages) if those conditions aren’t satisfied. Tests can also measure the performance of blocks of code to check for performance regressions. Use [XCUIAutomation](xcuiautomation.md) from Swift Testing or XCTest to interact with an application’s UI and validate user interaction flows. For more information, see [Recording UI automation for testing](xcuiautomation/recording-ui-automation-for-testing.md).
 
 > **Tip**
 
->  Xcode 16 and later includes Swift Testing, a framework for writing unit tests that takes advantage of the powerful capabilities of the Swift programming language. Consider using Swift Testing for new unit test development and migrating existing tests as described in [Migrating a test from XCTest](testing/migratingfromxctest.md). A test target can contain tests using both Swift Testing and XCTest, however don’t mix API from the two frameworks in the same test. Continue to use XCTest for user interface tests and [Performance Tests](xctest/performance-tests.md).
+>  Xcode 16 and later includes Swift Testing, a framework for writing unit tests that takes advantage of the powerful capabilities of the Swift programming language. Swift Testing also supports UI tests that use XCUIAutomation. Consider using Swift Testing for new unit test and UI test development and migrating existing tests as described in [Migrating a test from XCTest](testing/migratingfromxctest.md). A test target can contain tests using both Swift Testing and XCTest, however don’t mix API from the two frameworks in the same test. Continue to use XCTest for [Performance Tests](xctest/performance-tests.md).
 
 ## Topics
 
@@ -29912,11 +30300,11 @@ Create and run unit tests, performance tests, and UI tests for your Xcode projec
 
 Use the XCTest framework to write unit tests for your Xcode projects that integrate seamlessly with Xcode’s testing workflow.
 
-Tests assert that certain conditions are satisfied during code execution, and record test failures (with optional messages) if those conditions aren’t satisfied. Tests can also measure the performance of blocks of code to check for performance regressions. Use XCTest in combination with [XCUIAutomation](xcuiautomation.md) to interact with an application’s UI and validate user interaction flows. For more information, see [Recording UI automation for testing](xcuiautomation/recording-ui-automation-for-testing.md).
+Tests assert that certain conditions are satisfied during code execution, and record test failures (with optional messages) if those conditions aren’t satisfied. Tests can also measure the performance of blocks of code to check for performance regressions. Use [XCUIAutomation](xcuiautomation.md) from Swift Testing or XCTest to interact with an application’s UI and validate user interaction flows. For more information, see [Recording UI automation for testing](xcuiautomation/recording-ui-automation-for-testing.md).
 
 > **Tip**
 
->  Xcode 16 and later includes Swift Testing, a framework for writing unit tests that takes advantage of the powerful capabilities of the Swift programming language. Consider using Swift Testing for new unit test development and migrating existing tests as described in [Migrating a test from XCTest](testing/migratingfromxctest.md). A test target can contain tests using both Swift Testing and XCTest, however don’t mix API from the two frameworks in the same test. Continue to use XCTest for user interface tests and [Performance Tests](xctest/performance-tests.md).
+>  Xcode 16 and later includes Swift Testing, a framework for writing unit tests that takes advantage of the powerful capabilities of the Swift programming language. Swift Testing also supports UI tests that use XCUIAutomation. Consider using Swift Testing for new unit test and UI test development and migrating existing tests as described in [Migrating a test from XCTest](testing/migratingfromxctest.md). A test target can contain tests using both Swift Testing and XCTest, however don’t mix API from the two frameworks in the same test. Continue to use XCTest for [Performance Tests](xctest/performance-tests.md).
 
 ## Topics
 
@@ -39181,13 +39569,13 @@ Use teardown blocks to write test-specific teardown code alongside associated se
 
 Source path: documentation/xctest/xctestcase/addteardownblock(_:)-2guon
 Canonical documentation: https://developer.apple.com/documentation/xctest/xctestcase/addteardownblock(_:)-2guon
-Description: Framework: XCTest Kind: Instance Method Availability: iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · tvOS 13.0+ · watchOS 6.0+
+Description: Framework: XCTest Kind: Instance Method Availability: iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · macOS 10.15+ · tvOS 13.0+ · watchOS 6.0+
 
 # addTeardownBlock(\_:)
 
 **Framework:** XCTest  
 **Kind:** Instance Method  
-**Availability:** iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · tvOS 13.0+ · watchOS 6.0+
+**Availability:** iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · macOS 10.15+ · tvOS 13.0+ · watchOS 6.0+
 
 Registers a block of teardown code to run after the current test method ends.
 
@@ -39228,13 +39616,13 @@ Use teardown blocks to write test-specific teardown code alongside associated se
 
 Source path: documentation/xctest/xctestcase/addteardownblock(_:)-5zw6c
 Canonical documentation: https://developer.apple.com/documentation/xctest/xctestcase/addteardownblock(_:)-5zw6c
-Description: Framework: XCTest Kind: Instance Method Availability: iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · tvOS 13.0+ · watchOS 6.0+
+Description: Framework: XCTest Kind: Instance Method Availability: iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · macOS 10.15+ · tvOS 13.0+ · watchOS 6.0+
 
 # addTeardownBlock(\_:)
 
 **Framework:** XCTest  
 **Kind:** Instance Method  
-**Availability:** iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · tvOS 13.0+ · watchOS 6.0+
+**Availability:** iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · macOS 10.15+ · tvOS 13.0+ · watchOS 6.0+
 
 Registers a block of teardown code to run after the current test method ends.
 
@@ -40397,13 +40785,13 @@ Creates and returns an expectation associated with the test case that a specific
 
 Source path: documentation/xctest/xctestcase/fulfillment(of:timeout:enforceorder:)
 Canonical documentation: https://developer.apple.com/documentation/xctest/xctestcase/fulfillment(of:timeout:enforceorder:)
-Description: Framework: XCTest Kind: Instance Method Availability: iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · tvOS 13.0+ · watchOS 6.0+
+Description: Framework: XCTest Kind: Instance Method Availability: iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · macOS 10.15+ · tvOS 13.0+ · watchOS 6.0+
 
 # fulfillment(of:timeout:enforceOrder:)
 
 **Framework:** XCTest  
 **Kind:** Instance Method  
-**Availability:** iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · tvOS 13.0+ · watchOS 6.0+
+**Availability:** iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · macOS 10.15+ · tvOS 13.0+ · watchOS 6.0+
 
 Waits on a group of expectations for up to the specified timeout, optionally enforcing their order of fulfillment.
 
@@ -40707,13 +41095,13 @@ Invoking a test performs its setup, invocation, and teardown. In general this sh
 
 Source path: documentation/xctest/xctestcase/keyvalueobservingexpectation(for:keypath:expectedvalue:)
 Canonical documentation: https://developer.apple.com/documentation/xctest/xctestcase/keyvalueobservingexpectation(for:keypath:expectedvalue:)
-Description: Framework: XCTest Kind: Instance Method Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 27.0) · tvOS (deprecated in 17.0) · visionOS (depre…
+Description: Framework: XCTest Kind: Instance Method Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 14.0) · tvOS (deprecated in 17.0) · visionOS (depre…
 
 # keyValueObservingExpectation(for:keyPath:expectedValue:) (Swift)
 
 **Framework:** XCTest  
 **Kind:** Instance Method  
-**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 27.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
+**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 14.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
 
 Creates an expectation that uses Key-Value Observing to observe a value until it matches an expected value.
 
@@ -40810,13 +41198,13 @@ Creates an [XCTestExpectation](../xctestexpectation.md) that uses Key Value Obse
 
 Source path: documentation/xctest/xctestcase/keyvalueobservingexpectation(for:keypath:handler:)
 Canonical documentation: https://developer.apple.com/documentation/xctest/xctestcase/keyvalueobservingexpectation(for:keypath:handler:)
-Description: Framework: XCTest Kind: Instance Method Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 27.0) · tvOS (deprecated in 17.0) · visionOS (depre…
+Description: Framework: XCTest Kind: Instance Method Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 14.0) · tvOS (deprecated in 17.0) · visionOS (depre…
 
 # keyValueObservingExpectation(for:keyPath:handler:) (Swift)
 
 **Framework:** XCTest  
 **Kind:** Instance Method  
-**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 27.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
+**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 14.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
 
 Creates an expectation that uses Key-Value Observing to observe a value and respond to changes in that value by calling a provided handler.
 
@@ -41342,10 +41730,6 @@ Records an issue during test execution.
 
 ```swift
 func record(_ issue: XCTIssue)
-```
-
-```swift
-func record(_ issue: XCTIssueReference)
 ```
 
 ## Parameters
@@ -44146,10 +44530,6 @@ Notifies the observer when a test case reports an issue.
 optional func testCase(_ testCase: XCTestCase, didRecord issue: XCTIssue)
 ```
 
-```swift
-optional func testCase(_ testCase: XCTestCase, didRecord issue: XCTIssueReference)
-```
-
 ## Parameters
 
 - `testCase`: The test case with the issue.
@@ -44608,10 +44988,6 @@ Notifies the observer when a test suite reports an issue.
 
 ```swift
 optional func testSuite(_ testSuite: XCTestSuite, didRecord issue: XCTIssue)
-```
-
-```swift
-optional func testSuite(_ testSuite: XCTestSuite, didRecord issue: XCTIssueReference)
 ```
 
 ## Parameters
@@ -46213,10 +46589,6 @@ Records an issue during test execution for the test run.
 
 ```swift
 func record(_ issue: XCTIssue)
-```
-
-```swift
-func record(_ issue: XCTIssueReference)
 ```
 
 ## Parameters
@@ -48104,10 +48476,6 @@ The issue that fulfills the expected failure.
 var issue: XCTIssue { get }
 ```
 
-```swift
-@NSCopying var issue: XCTIssueReference { get }
-```
-
 ## See Also
 
 ### Detailing Expected Failure
@@ -48383,10 +48751,6 @@ A block of code that determines whether the test issue fulfills the expected fai
 
 ```swift
 var issueMatcher: (XCTIssue) -> Bool { get set }
-```
-
-```swift
-var issueMatcher: (XCTIssueReference) -> Bool { get set }
 ```
 
 <a id="Discussion"></a>
@@ -51119,13 +51483,13 @@ typealias SynchronousFilter = @Sendable (T, NSKeyValueObservedChange<V>) -> Bool
 
 Source path: documentation/xctest/xctkvoexpectation
 Canonical documentation: https://developer.apple.com/documentation/xctest/xctkvoexpectation
-Description: Framework: XCTest Kind: Class Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 27.0) · tvOS (deprecated in 17.0) · visionOS (deprecated in 1…
+Description: Framework: XCTest Kind: Class Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 14.0) · tvOS (deprecated in 17.0) · visionOS (deprecated in 1…
 
 # XCTKVOExpectation (Swift)
 
 **Framework:** XCTest  
 **Kind:** Class  
-**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 27.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
+**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 14.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
 
 An expectation that a specific key-value observing (KVO) condition fulfills.
 
@@ -51235,13 +51599,13 @@ Apple discourages the use of this symbol in Swift. Use [XCTKeyPathExpectation](x
 
 Source path: documentation/xctest/xctkvoexpectation/expectedvalue
 Canonical documentation: https://developer.apple.com/documentation/xctest/xctkvoexpectation/expectedvalue
-Description: Framework: XCTest Kind: Instance Property Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 27.0) · tvOS (deprecated in 17.0) · visionOS (dep…
+Description: Framework: XCTest Kind: Instance Property Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 14.0) · tvOS (deprecated in 17.0) · visionOS (dep…
 
 # expectedValue (Swift)
 
 **Framework:** XCTest  
 **Kind:** Instance Property  
-**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 27.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
+**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 14.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
 
 The value that the key path’s specified property must equal to fulfill the expectation.
 
@@ -51286,13 +51650,13 @@ The value that the key path’s specified property must equal to fulfill the exp
 
 Source path: documentation/xctest/xctkvoexpectation/handler-swift.property
 Canonical documentation: https://developer.apple.com/documentation/xctest/xctkvoexpectation/handler-swift.property
-Description: Framework: XCTest Kind: Instance Property Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 27.0) · tvOS (deprecated in 17.0) · visionOS (dep…
+Description: Framework: XCTest Kind: Instance Property Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 14.0) · tvOS (deprecated in 17.0) · visionOS (dep…
 
 # handler (Swift)
 
 **Framework:** XCTest  
 **Kind:** Instance Property  
-**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 27.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
+**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 14.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
 
 An optional handler that performs custom evaluation of changes to the observed key path.
 
@@ -51415,13 +51779,13 @@ Your custom handler returns [true](https://developer.apple.com/documentation/swi
 
 Source path: documentation/xctest/xctkvoexpectation/init(keypath:object:)
 Canonical documentation: https://developer.apple.com/documentation/xctest/xctkvoexpectation/init(keypath:object:)
-Description: Framework: XCTest Kind: Initializer Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 27.0) · tvOS (deprecated in 17.0) · visionOS (deprecate…
+Description: Framework: XCTest Kind: Initializer Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 14.0) · tvOS (deprecated in 17.0) · visionOS (deprecate…
 
 # init(keyPath:object:) (Swift)
 
 **Framework:** XCTest  
 **Kind:** Initializer  
-**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 27.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
+**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 14.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
 
 Creates an expectation that any KVO change to the specified key path of the observed object fulfills.
 
@@ -51496,13 +51860,13 @@ The inclusion of the [NSKeyValueObservingOptionNew](https://developer.apple.com/
 
 Source path: documentation/xctest/xctkvoexpectation/init(keypath:object:expectedvalue:)
 Canonical documentation: https://developer.apple.com/documentation/xctest/xctkvoexpectation/init(keypath:object:expectedvalue:)
-Description: Framework: XCTest Kind: Initializer Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 27.0) · tvOS (deprecated in 17.0) · visionOS (deprecate…
+Description: Framework: XCTest Kind: Initializer Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 14.0) · tvOS (deprecated in 17.0) · visionOS (deprecate…
 
 # init(keyPath:object:expectedValue:) (Swift)
 
 **Framework:** XCTest  
 **Kind:** Initializer  
-**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 27.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
+**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 14.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
 
 Creates an expectation a KVO change fulfills when it causes the specified key path of the observed object to have an expected value.
 
@@ -51581,13 +51945,13 @@ The inclusion of the [NSKeyValueObservingOptionInitial](https://developer.apple.
 
 Source path: documentation/xctest/xctkvoexpectation/init(keypath:object:expectedvalue:options:)
 Canonical documentation: https://developer.apple.com/documentation/xctest/xctkvoexpectation/init(keypath:object:expectedvalue:options:)
-Description: Framework: XCTest Kind: Initializer Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 27.0) · tvOS (deprecated in 17.0) · visionOS (deprecate…
+Description: Framework: XCTest Kind: Initializer Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 14.0) · tvOS (deprecated in 17.0) · visionOS (deprecate…
 
 # init(keyPath:object:expectedValue:options:) (Swift)
 
 **Framework:** XCTest  
 **Kind:** Initializer  
-**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 27.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
+**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 14.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
 
 Creates an expectation with custom observation options that a KVO change fulfills when it causes the specified key path of the observed object to have an expected value.
 
@@ -51644,13 +52008,13 @@ Creates an expectation with custom observation options that a KVO change fulfill
 
 Source path: documentation/xctest/xctkvoexpectation/keypath
 Canonical documentation: https://developer.apple.com/documentation/xctest/xctkvoexpectation/keypath
-Description: Framework: XCTest Kind: Instance Property Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 27.0) · tvOS (deprecated in 17.0) · visionOS (dep…
+Description: Framework: XCTest Kind: Instance Property Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 14.0) · tvOS (deprecated in 17.0) · visionOS (dep…
 
 # keyPath (Swift)
 
 **Framework:** XCTest  
 **Kind:** Instance Property  
-**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 27.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
+**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 14.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
 
 The key path the system observes for KVO changes.
 
@@ -51695,13 +52059,13 @@ The key path the system observes for KVO changes.
 
 Source path: documentation/xctest/xctkvoexpectation/observedobject
 Canonical documentation: https://developer.apple.com/documentation/xctest/xctkvoexpectation/observedobject
-Description: Framework: XCTest Kind: Instance Property Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 27.0) · tvOS (deprecated in 17.0) · visionOS (dep…
+Description: Framework: XCTest Kind: Instance Property Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 14.0) · tvOS (deprecated in 17.0) · visionOS (dep…
 
 # observedObject (Swift)
 
 **Framework:** XCTest  
 **Kind:** Instance Property  
-**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 27.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
+**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 14.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
 
 The object that the system observes for KVO changes.
 
@@ -51746,13 +52110,13 @@ The object that the system observes for KVO changes.
 
 Source path: documentation/xctest/xctkvoexpectation/options
 Canonical documentation: https://developer.apple.com/documentation/xctest/xctkvoexpectation/options
-Description: Framework: XCTest Kind: Instance Property Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 27.0) · tvOS (deprecated in 17.0) · visionOS (dep…
+Description: Framework: XCTest Kind: Instance Property Availability: iOS (deprecated in 17.0) · iPadOS (deprecated in 17.0) · Mac Catalyst (deprecated in 17.0) · macOS (deprecated in 14.0) · tvOS (deprecated in 17.0) · visionOS (dep…
 
 # options (Swift)
 
 **Framework:** XCTest  
 **Kind:** Instance Property  
-**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 27.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
+**Availability:** iOS  (deprecated in 17.0) · iPadOS  (deprecated in 17.0) · Mac Catalyst  (deprecated in 17.0) · macOS  (deprecated in 14.0) · tvOS  (deprecated in 17.0) · visionOS  (deprecated in 1.0) · watchOS  (deprecated in 26.0)
 
 The key-value observing options the expectation uses when registering for observation.
 
@@ -58325,13 +58689,13 @@ The array will be empty until the waiter has started waiting, even if expectatio
 
 Source path: documentation/xctest/xctwaiter/fulfillment(of:timeout:enforceorder:)-swift.method
 Canonical documentation: https://developer.apple.com/documentation/xctest/xctwaiter/fulfillment(of:timeout:enforceorder:)-swift.method
-Description: Framework: XCTest Kind: Instance Method Availability: iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · tvOS 13.0+ · watchOS 6.0+
+Description: Framework: XCTest Kind: Instance Method Availability: iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · macOS 10.15+ · tvOS 13.0+ · watchOS 6.0+
 
 # fulfillment(of:timeout:enforceOrder:)
 
 **Framework:** XCTest  
 **Kind:** Instance Method  
-**Availability:** iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · tvOS 13.0+ · watchOS 6.0+
+**Availability:** iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · macOS 10.15+ · tvOS 13.0+ · watchOS 6.0+
 
 Waits on a group of expectations for up to the specified timeout, optionally enforcing their order of fulfillment.
 
@@ -58409,13 +58773,13 @@ Expectations can only appear in the array once. The call may return before the t
 
 Source path: documentation/xctest/xctwaiter/fulfillment(of:timeout:enforceorder:)-swift.type.method
 Canonical documentation: https://developer.apple.com/documentation/xctest/xctwaiter/fulfillment(of:timeout:enforceorder:)-swift.type.method
-Description: Framework: XCTest Kind: Type Method Availability: iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · tvOS 13.0+ · watchOS 6.0+
+Description: Framework: XCTest Kind: Type Method Availability: iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · macOS 10.15+ · tvOS 13.0+ · watchOS 6.0+
 
 # fulfillment(of:timeout:enforceOrder:)
 
 **Framework:** XCTest  
 **Kind:** Type Method  
-**Availability:** iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · tvOS 13.0+ · watchOS 6.0+
+**Availability:** iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · macOS 10.15+ · tvOS 13.0+ · watchOS 6.0+
 
 Creates a waiter that waits on group of expectations for up to the specified timeout, optionally enforcing their order of fulfillment.
 
@@ -60190,7 +60554,7 @@ Replicate sequences of interactions and make sure that your app’s user interfa
 
 ## Overview
 
-UI testing lets you verify that when you change parts of your app’s data model, your app’s view controllers, views, and controls respond appropriately. You can also create test cases to manipulate your app’s views and controls, as if a person is interacting with your interface. Use the XCUIAutomation framework to control your app’s user interface and inspect its state. Use [XCTest](xctest.md) to write tests that control your app using XCUIAutomation, and check if your app’s state matches your expectations.
+UI testing lets you verify that when you change parts of your app’s data model, your app’s view controllers, views, and controls respond appropriately. You can also create tests to manipulate your app’s views and controls, as if a person is interacting with your interface. Use the XCUIAutomation framework to control your app’s user interface and inspect its state. Use [Swift Testing](testing.md) to write tests that control your app using XCUIAutomation, and check if your app’s state matches your expectations. You can also use [XCTest](xctest.md) for existing UI tests.
 
 > **Note**
 
@@ -60260,7 +60624,7 @@ Replicate sequences of interactions and make sure that your app’s user interfa
 
 ## Overview
 
-UI testing lets you verify that when you change parts of your app’s data model, your app’s view controllers, views, and controls respond appropriately. You can also create test cases to manipulate your app’s views and controls, as if a person is interacting with your interface. Use the XCUIAutomation framework to control your app’s user interface and inspect its state. Use [XCTest](xctest.md) to write tests that control your app using XCUIAutomation, and check if your app’s state matches your expectations.
+UI testing lets you verify that when you change parts of your app’s data model, your app’s view controllers, views, and controls respond appropriately. You can also create tests to manipulate your app’s views and controls, as if a person is interacting with your interface. Use the XCUIAutomation framework to control your app’s user interface and inspect its state. Use [Swift Testing](testing.md) to write tests that control your app using XCUIAutomation, and check if your app’s state matches your expectations. You can also use [XCTest](xctest.md) for existing UI tests.
 
 > **Note**
 
@@ -60357,17 +60721,21 @@ Capture and replay interaction sequences to verify your app’s behavior.
 
 When you write UI tests with XCUIAutomation, you use [XCUIElementQuery](xcuielementquery.md) to find the elements in your app that your test interacts with. You can write your own element queries, but doing so can be difficult if you aren’t familiar with the UI framework’s element hierarchy. Use UI recording to replicate your app interactions so that Xcode constructs the element queries for you.
 
-<a id="Create-a-test-class-and-test-method"></a>
+<a id="Create-a-test-suite-and-test-function"></a>
 
-### Create a test class and test method
+### Create a test suite and test function
 
-In the UI automation test target for your app, create a class that subclasses [XCTestCase](../xctest/xctestcase.md). Then add a test method with no parameters, and a name that begins with the word `test`. For more information on test methods, see [Defining Test Cases and Test Methods](../xctest/defining-test-cases-and-test-methods.md).
+In the UI automation test target for your app, import `Testing` and `XCUIAutomation`, and create a structure marked with `@MainActor`. Then add a function marked with `@Test`. For more information on writing tests, see [Defining test functions](../testing/definingtests.md).
+
+> **Note**
+
+> To write UI tests with XCTest instead, create a class that subclasses [XCTestCase](../xctest/xctestcase.md), and add a test method with no parameters and a name that begins with the word `test`. For more information, see [Defining Test Cases and Test Methods](../xctest/defining-test-cases-and-test-methods.md).
 
 <a id="Record-your-interaction-with-your-app"></a>
 
 ### Record your interaction with your app
 
-Click in the test method body at the line where you want to record your test’s interactions with your app, and click the record button (red dot) at the edge of the editor.
+Click in the test function body at the line where you want to record your test’s interactions with your app, and click the record button (red dot) at the edge of the editor.
 
 ![A screenshot of Xcode, showing the Record UI Test button in the editor sidebar.](https://developer.apple.com/images/com.apple.xcuiautomation/recording-ui-automation-xcode@2x.png)
 
@@ -60395,11 +60763,11 @@ To commit your choice of element query, double-click the entry in the disclosure
 
 ### Verify the state of your app
 
-In your test method, after the interactions that Xcode recorded, add assertions to verify that your app’s UI is in the expected state following the interactions. Use element queries to find UI elements, and assertion macros from [XCTest](../xctest.md) to assert that the elements have the expected properties.
+In your test function, after the interactions that Xcode recorded, add expectations to verify that your app’s UI is in the expected state following the interactions. Use element queries to find UI elements, and the `#expect` and `#require` macros from [Swift Testing](../testing.md) to check that the elements have the expected properties. If you use XCTest, use its assertion functions instead.
 
 > **Note**
 
->  A test method that doesn’t contain any assertions passes if it runs to completion without throwing any errors. Use this to test that recorded interactions in your app are still possible in updated versions, and that the app doesn’t crash when you interact with it.
+>  A test function that doesn’t contain any expectations passes if it runs to completion without throwing any errors. Use this to test that recorded interactions in your app are still possible in updated versions, and that the app doesn’t crash when you interact with it.
 
 <a id="Interact-with-multiple-apps"></a>
 
@@ -64514,10 +64882,12 @@ This example shows a test that determines whether the action button is available
 
 ```swift
 @MainActor
-func testPressingActionButton() throws {
+@Test
+func pressingActionButton() throws {
     let device = XCUIDevice.shared
-    try XCTSkipUnless(device.hasHardwareButton(.action),
-                  "The device doesn't have an action button.")
+    guard device.hasHardwareButton(.action) else {
+        try Test.cancel("The device doesn't have an action button.")
+    }
     let app = XCUIApplication()
     app.launch()
     device.press(.action)
@@ -64626,10 +64996,12 @@ This example shows a test that determines whether the action button is available
 
 ```swift
 @MainActor
-func testPressingActionButton() throws {
+@Test
+func pressingActionButton() throws {
     let device = XCUIDevice.shared
-    try XCTSkipUnless(device.hasHardwareButton(.action),
-                  "The device doesn't have an action button.")
+    guard device.hasHardwareButton(.action) else {
+        try Test.cancel("The device doesn't have an action button.")
+    }
     let app = XCUIApplication()
     app.launch()
     device.press(.action)
@@ -64970,7 +65342,7 @@ let previousAppearance = XCUIDevice.shared.appearance
 XCUIDevice.shared.appearance = .dark
 ```
 
-Set the property once in your test fixture’s setup or intialization code to set an appearance for all the test methods in that fixture.
+Set the property in your test suite’s initializer, or in [setUp()](../../xctest/xctest/setup%28%29.md) if you use XCTest, to set an appearance for all the tests in that suite.
 
 ## See Also
 
@@ -65004,7 +65376,7 @@ let previousAppearance = XCUIDevice.shared.appearance
 XCUIDevice.shared.appearance = .dark
 ```
 
-Set the property once in your test fixture’s setup or intialization code to set an appearance for all the test methods in that fixture.
+Set the property in your test suite’s initializer, or in [setUp](../../xctest/xctest/setup%28%29.md) if you use XCTest, to set an appearance for all the tests in that suite.
 
 ## See Also
 
@@ -65594,7 +65966,7 @@ let location = XCUILocation(location: CLLocation(
 XCUIDevice.shared.location = location
 ```
 
-Set the property once in your test fixture’s setup or intialization code to set a proxy location for all the test methods in that fixture.
+Set the property in your test suite’s initializer, or in [setUp()](../../xctest/xctest/setup%28%29.md) if you use XCTest, to set a proxy location for all the tests in that suite.
 
 ## See Also
 
@@ -65633,7 +66005,7 @@ let location = XCUILocation(location: CLLocation(
 XCUIDevice.shared.location = location
 ```
 
-Set the property once in your test fixture’s setup or intialization code to set a proxy location for all the test methods in that fixture.
+Set the property in your test suite’s initializer, or in [setUp](../../xctest/xctest/setup%28%29.md) if you use XCTest, to set a proxy location for all the tests in that suite.
 
 ## See Also
 
@@ -65672,7 +66044,7 @@ To simulate a change in the physical orientation of a device under test, set the
 XCUIDevice.shared.orientation = .landscapeRight
 ```
 
-Set the property once in your test fixture’s setup or intialization code to set an orientation for all the test methods in that fixture.
+Set the property in your test suite’s initializer, or in [setUp()](../../xctest/xctest/setup%28%29.md) if you use XCTest, to set an orientation for all the tests in that suite.
 
 Available in iOS.
 
@@ -65707,7 +66079,7 @@ To simulate a change in the physical orientation of a device under test, set the
 XCUIDevice.shared.orientation = .landscapeRight
 ```
 
-Set the property once in your test fixture’s setup or intialization code to set an orientation for all the test methods in that fixture.
+Set the property in your test suite’s initializer, or in [setUp](../../xctest/xctest/setup%28%29.md) if you use XCTest, to set an orientation for all the tests in that suite.
 
 Available in iOS.
 
@@ -78394,12 +78766,13 @@ For example, this test uses an element query to find the “Add Book” button, 
 
 ```swift
 @MainActor
-func testClickingAddCreatesAnUntitledBook() throws {
+@Test
+func clickingAddCreatesAnUntitledBook() {
     let app = XCUIApplication()
     app.launch()
     let list = app.windows["Reading Journal"]
     list.toolbars.children(matching: .button)["Add Book"].click()
-    XCTAssertEqual(list.outlines["Sidebar"].cells.containing(.button, identifier:"Untitled Book").count, 1)
+    #expect(list.outlines["Sidebar"].cells.containing(.button, identifier:"Untitled Book").count == 1)
 }
 ```
 
@@ -78489,12 +78862,13 @@ For example, this test uses an element query to find the “Add Book” button, 
 
 ```swift
 @MainActor
-func testClickingAddCreatesAnUntitledBook() throws {
+@Test
+func clickingAddCreatesAnUntitledBook() {
     let app = XCUIApplication()
     app.launch()
     let list = app.windows["Reading Journal"]
     list.toolbars.children(matching: .button)["Add Book"].click()
-    XCTAssertEqual(list.outlines["Sidebar"].cells.containing(.button, identifier:"Untitled Book").count, 1)
+    #expect(list.outlines["Sidebar"].cells.containing(.button, identifier:"Untitled Book").count == 1)
 }
 ```
 
@@ -93999,7 +94373,9 @@ Screenshots capture the current UI state of classes that conform to the [XCUIScr
 The following code demonstrates taking screenshots of a screen and a UI element:
 
 ```swift
-func testTakeScreenshots() {
+@MainActor
+@Test
+func takeScreenshots() {
 
     // Take a screenshot of the current device's main screen.
     let mainScreenScreenshot = XCUIScreen.main.screenshot()
@@ -94011,6 +94387,8 @@ func testTakeScreenshots() {
 
 }
 ```
+
+If you use [Swift Testing](../testing.md) for your UI automation tests, you can attach data from a screenshot of your app’s UI to a test for later analysis. Call [record(\_:named:sourceLocation:)](../testing/attachment/record%28__named_sourcelocation_%29.md) with a value that conforms to [Attachable](../testing/attachable.md).
 
 If you use [XCTest](../xctest.md) for your UI automation tests, you can attach a screenshot of your app’s UI to a test or activity to store it for later analysis. Create an attachment for a screenshot by calling the [XCTAttachment](../xctest/xctattachment.md) initializer [init(screenshot:)](../xctest/xctattachment/init%28screenshot_%29.md) or [init(screenshot:quality:)](../xctest/xctattachment/init%28screenshot_quality_%29.md). Add the attachment to a test or activity by calling the [XCTActivity](../xctest/xctactivity.md) method [add(\_:)](../xctest/xctactivity/add%28__%29.md). For more information, see [Adding Attachments to Tests, Activities, and Issues](../xctest/adding-attachments-to-tests-activities-and-issues.md).
 
@@ -94067,7 +94445,9 @@ Screenshots capture the current UI state of classes that conform to the [XCUIScr
 The following code demonstrates taking screenshots of a screen and a UI element:
 
 ```swift
-func testTakeScreenshots() {
+@MainActor
+@Test
+func takeScreenshots() {
 
     // Take a screenshot of the current device's main screen.
     let mainScreenScreenshot = XCUIScreen.main.screenshot()
@@ -94079,6 +94459,8 @@ func testTakeScreenshots() {
 
 }
 ```
+
+If you use [Swift Testing](../testing.md) for your UI automation tests, you can attach data from a screenshot of your app’s UI to a test for later analysis. Call [record(\_:named:sourceLocation:)](../testing/attachment/record%28__named_sourcelocation_%29.md) with a value that conforms to [Attachable](../testing/attachable.md).
 
 If you use [XCTest](../xctest.md) for your UI automation tests, you can attach a screenshot of your app’s UI to a test or activity to store it for later analysis. Create an attachment for a screenshot by calling the [XCTAttachment](../xctest/xctattachment.md) initializer [attachmentWithScreenshot:](../xctest/xctattachment/init%28screenshot_%29.md) or [attachmentWithScreenshot:quality:](../xctest/xctattachment/init%28screenshot_quality_%29.md). Add the attachment to a test or activity by calling the [XCTActivity](../xctest/xctactivity.md) method [addAttachment:](../xctest/xctactivity/add%28__%29.md). For more information, see [Adding Attachments to Tests, Activities, and Issues](../xctest/adding-attachments-to-tests-activities-and-issues.md).
 

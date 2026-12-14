@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device
 
 # Enabling Developer Mode on a device
@@ -11,7 +11,7 @@ Grant or deny permission for locally installed apps to run in iOS, iPadOS, watch
 
 ## Overview
 
-Enable Developer Mode on a device to run your app on the device through Xcode. Developer Mode protects people from inadvertently installing potentially harmful software, and reduces attack vectors exposed by developer-only functionality.
+Turn on Developer Mode on a device to run your app on the device through Xcode. Developer Mode protects people from inadvertently installing potentially harmful software, and reduces attack vectors exposed by developer-only functionality.
 
 The feature doesn’t affect ordinary installation techniques, such as buying apps from the App Store or participating in a TestFlight team. Instead, Developer Mode focuses on scenarios like building and running an app from Xcode, or installing an `.ipa` file with [Apple Configurator](https://apps.apple.com/app/id1037126344). In these cases, the device explicitly asks the person using it to confirm that they’re a developer, and aware of the risks of installing development-signed software.
 
@@ -21,7 +21,7 @@ After you turn on Developer Mode, Developer settings appear on the device that h
 
 > **Note**
 
-> Developer Mode only appears in Settings if you initiate pairing or if you previously paired the device to a Mac. In tvOS, there’s no Developer Mode. Just pair your Apple TV using Device Hub and Developer Settings appear on the device.
+> Developer Mode only appears in Settings if you initiate pairing or if you previously paired the device to a Mac. For more information, see [Managing your simulated and physical devices in Device Hub](managing-your-simulated-and-physical-devices-in-device-hub.md). In tvOS, there’s no Developer Mode. Just pair your Apple TV using Device Hub and Developer Settings appear on the device.
 
 <a id="Turn-on-Developer-Mode-in-iOS-iPadOS-watchOS-and-visionOS"></a>
 

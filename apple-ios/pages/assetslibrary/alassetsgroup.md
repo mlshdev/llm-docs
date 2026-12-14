@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary/alassetsgroup
 
 # ALAssetsGroup
@@ -30,25 +30,31 @@ Assets groups themselves are synced via iTunes, created to hold the user’s sav
 
 ## Topics
 
+### Enumerating assets
+
+- [enumerateAssetsUsingBlock:](alassetsgroup/enumerateassetsusingblock_.md): Deprecated. Invokes a given block using each of the assets in the group.
+- [enumerateAssetsWithOptions:usingBlock:](alassetsgroup/enumerateassetswithoptions_usingblock_.md): Deprecated. Invokes a given block using each of the assets in the group.
+- [enumerateAssetsAtIndexes:options:usingBlock:](alassetsgroup/enumerateassetsatindexes_options_usingblock_.md): Deprecated. Invokes a given block using each of the assets in the group at specified indexes.
+
+### Adding assets
+
+- [addAsset:](alassetsgroup/addasset_.md): Deprecated. Adds an existing asset to the receiver.
+- [editable](alassetsgroup/editable.md): Deprecated. Indicates whether the application can edit the group.
+
+### Filtering
+
+- [numberOfAssets](alassetsgroup/numberofassets.md): Deprecated. Returns the number of assets in the group that match the current filter.
+- [setAssetsFilter:](alassetsgroup/setassetsfilter_.md): Deprecated. Sets the filter for the group.
+
+### Accessing properties
+
+- [valueForProperty:](alassetsgroup/valueforproperty_.md): Deprecated. Returns the group’s value for a given property.
+- [posterImage](alassetsgroup/posterimage.md): Deprecated. Returns the group’s poster image
+
 ### Constants
 
 - [ALAssetsGroupEnumerationResultsBlock](alassetsgroupenumerationresultsblock.md): Deprecated. Signature for the block executed during enumeration of assets.
-- [Group Property Names](group-property-names.md): Constants for the names of group properties, used by `ALAssetsGroup/value(forProperty:)`.
-
-### Instance Properties
-
-- [editable](alassetsgroup/editable.md): Deprecated.
-
-### Instance Methods
-
-- [addAsset:](alassetsgroup/addasset_.md): Deprecated.
-- [enumerateAssetsAtIndexes:options:usingBlock:](alassetsgroup/enumerateassetsatindexes_options_usingblock_.md): Deprecated.
-- [enumerateAssetsUsingBlock:](alassetsgroup/enumerateassetsusingblock_.md): Deprecated.
-- [enumerateAssetsWithOptions:usingBlock:](alassetsgroup/enumerateassetswithoptions_usingblock_.md): Deprecated.
-- [numberOfAssets](alassetsgroup/numberofassets.md): Deprecated.
-- [posterImage](alassetsgroup/posterimage.md): Deprecated.
-- [setAssetsFilter:](alassetsgroup/setassetsfilter_.md): Deprecated.
-- [valueForProperty:](alassetsgroup/valueforproperty_.md): Deprecated.
+- [Group property names](group-property-names.md): Constants for the names of group properties, used by [valueForProperty:](alassetsgroup/valueforproperty_.md).
 
 ## Relationships
 

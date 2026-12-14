@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary/alassetsgroupenumerationresultsblock
 
 # ALAssetsGroupEnumerationResultsBlock
@@ -37,4 +37,4 @@ If the application is not given access to the data, `result` is `nil`, `index` i
 
 ### Constants
 
-- [Group Property Names](group-property-names.md): Constants for the names of group properties, used by `ALAssetsGroup/value(forProperty:)`.
+- [Group property names](group-property-names.md): Constants for the names of group properties, used by [valueForProperty:](alassetsgroup/valueforproperty_.md).

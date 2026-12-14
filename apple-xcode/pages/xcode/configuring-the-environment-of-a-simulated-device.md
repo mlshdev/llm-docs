@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcode/configuring-the-environment-of-a-simulated-device
 
 # Configuring the environment of a simulated device
@@ -68,6 +68,12 @@ Device Hub keeps track of the most recent selections for input and for output. D
 Restart a simulated device to simulate turning off and turning back on a device. Click the More button (…) in the toolbar above a simulator and choose Shut Down or Restart. Alternatively, Control-click a device in the sidebar and choose Shut Down or Restart from the contextual menu.
 
 To reset a simulated device (erase all contents and settings), shut down the device and then choose Device \> Reset Content and Settings.
+
+<a id="Drag-apps-and-files-to-Device-Hub"></a>
+
+## Drag apps and files to Device Hub
+
+Dragging items onto a device in Device Hub adds them to the simulator environment. Drop an app (.app or .ipa) to install it on the simulator. On iOS simulators, drop any other file to save it in the Files app.
 
 ## See Also
 

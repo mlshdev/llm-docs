@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension
 
 # Accessory Transport Extension
@@ -87,5 +87,5 @@ Your app defines the purpose of the exchanged data and its format; the system ca
 ### Background work
 
 - [Sending data to an accessory in the background](accessorytransportextension/sending-data-to-an-accessory-in-the-background.md): Move data between your accessory and your app when a person’s device is asleep or your app is in the background.
-- [AccessoryWorker](accessorytransportextension/accessoryworker.md): Beta. A feature that carries data between your data provider and transport extensions.
-- [AccessoryGPUWorker](accessorytransportextension/accessorygpuworker.md): Beta. A feature for GPU work that carries data between your data provider and transport extensions.
+- [AccessoryWorker](accessorytransportextension/accessoryworker.md): A feature that carries data between your data provider and transport extensions.
+- [AccessoryGPUWorker](accessorytransportextension/accessorygpuworker.md): A feature for GPU work that carries data between your data provider and transport extensions.

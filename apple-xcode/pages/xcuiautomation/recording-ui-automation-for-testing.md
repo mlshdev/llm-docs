@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcuiautomation/recording-ui-automation-for-testing
 
 # Recording UI automation for testing
@@ -16,17 +16,21 @@ Capture and replay interaction sequences to verify your app’s behavior.
 
 When you write UI tests with XCUIAutomation, you use [XCUIElementQuery](xcuielementquery.md) to find the elements in your app that your test interacts with. You can write your own element queries, but doing so can be difficult if you aren’t familiar with the UI framework’s element hierarchy. Use UI recording to replicate your app interactions so that Xcode constructs the element queries for you.
 
-<a id="Create-a-test-class-and-test-method"></a>
+<a id="Create-a-test-suite-and-test-function"></a>
 
-### Create a test class and test method
+### Create a test suite and test function
 
-In the UI automation test target for your app, create a class that subclasses [XCTestCase](../xctest/xctestcase.md). Then add a test method with no parameters, and a name that begins with the word `test`. For more information on test methods, see [Defining Test Cases and Test Methods](../xctest/defining-test-cases-and-test-methods.md).
+In the UI automation test target for your app, import `Testing` and `XCUIAutomation`, and create a structure marked with `@MainActor`. Then add a function marked with `@Test`. For more information on writing tests, see [Defining test functions](../testing/definingtests.md).
+
+> **Note**
+
+> To write UI tests with XCTest instead, create a class that subclasses [XCTestCase](../xctest/xctestcase.md), and add a test method with no parameters and a name that begins with the word `test`. For more information, see [Defining Test Cases and Test Methods](../xctest/defining-test-cases-and-test-methods.md).
 
 <a id="Record-your-interaction-with-your-app"></a>
 
 ### Record your interaction with your app
 
-Click in the test method body at the line where you want to record your test’s interactions with your app, and click the record button (red dot) at the edge of the editor.
+Click in the test function body at the line where you want to record your test’s interactions with your app, and click the record button (red dot) at the edge of the editor.
 
 ![A screenshot of Xcode, showing the Record UI Test button in the editor sidebar.](https://developer.apple.com/images/com.apple.xcuiautomation/recording-ui-automation-xcode@2x.png)
 
@@ -54,11 +58,11 @@ To commit your choice of element query, double-click the entry in the disclosure
 
 ### Verify the state of your app
 
-In your test method, after the interactions that Xcode recorded, add assertions to verify that your app’s UI is in the expected state following the interactions. Use element queries to find UI elements, and assertion macros from [XCTest](../xctest.md) to assert that the elements have the expected properties.
+In your test function, after the interactions that Xcode recorded, add expectations to verify that your app’s UI is in the expected state following the interactions. Use element queries to find UI elements, and the `#expect` and `#require` macros from [Swift Testing](../testing.md) to check that the elements have the expected properties. If you use XCTest, use its assertion functions instead.
 
 > **Note**
 
->  A test method that doesn’t contain any assertions passes if it runs to completion without throwing any errors. Use this to test that recorded interactions in your app are still possible in updated versions, and that the app doesn’t crash when you interact with it.
+>  A test function that doesn’t contain any expectations passes if it runs to completion without throwing any errors. Use this to test that recorded interactions in your app are still possible in updated versions, and that the app doesn’t crash when you interact with it.
 
 <a id="Interact-with-multiple-apps"></a>
 

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xctest
 
 # XCTest (Swift)
@@ -15,11 +15,11 @@ Create and run unit tests, performance tests, and UI tests for your Xcode projec
 
 Use the XCTest framework to write unit tests for your Xcode projects that integrate seamlessly with Xcode’s testing workflow.
 
-Tests assert that certain conditions are satisfied during code execution, and record test failures (with optional messages) if those conditions aren’t satisfied. Tests can also measure the performance of blocks of code to check for performance regressions. Use XCTest in combination with [XCUIAutomation](xcuiautomation.md) to interact with an application’s UI and validate user interaction flows. For more information, see [Recording UI automation for testing](xcuiautomation/recording-ui-automation-for-testing.md).
+Tests assert that certain conditions are satisfied during code execution, and record test failures (with optional messages) if those conditions aren’t satisfied. Tests can also measure the performance of blocks of code to check for performance regressions. Use [XCUIAutomation](xcuiautomation.md) from Swift Testing or XCTest to interact with an application’s UI and validate user interaction flows. For more information, see [Recording UI automation for testing](xcuiautomation/recording-ui-automation-for-testing.md).
 
 > **Tip**
 
->  Xcode 16 and later includes Swift Testing, a framework for writing unit tests that takes advantage of the powerful capabilities of the Swift programming language. Consider using Swift Testing for new unit test development and migrating existing tests as described in [Migrating a test from XCTest](testing/migratingfromxctest.md). A test target can contain tests using both Swift Testing and XCTest, however don’t mix API from the two frameworks in the same test. Continue to use XCTest for user interface tests and [Performance Tests](xctest/performance-tests.md).
+>  Xcode 16 and later includes Swift Testing, a framework for writing unit tests that takes advantage of the powerful capabilities of the Swift programming language. Swift Testing also supports UI tests that use XCUIAutomation. Consider using Swift Testing for new unit test and UI test development and migrating existing tests as described in [Migrating a test from XCTest](testing/migratingfromxctest.md). A test target can contain tests using both Swift Testing and XCTest, however don’t mix API from the two frameworks in the same test. Continue to use XCTest for [Performance Tests](xctest/performance-tests.md).
 
 ## Topics
 
@@ -87,11 +87,11 @@ Create and run unit tests, performance tests, and UI tests for your Xcode projec
 
 Use the XCTest framework to write unit tests for your Xcode projects that integrate seamlessly with Xcode’s testing workflow.
 
-Tests assert that certain conditions are satisfied during code execution, and record test failures (with optional messages) if those conditions aren’t satisfied. Tests can also measure the performance of blocks of code to check for performance regressions. Use XCTest in combination with [XCUIAutomation](xcuiautomation.md) to interact with an application’s UI and validate user interaction flows. For more information, see [Recording UI automation for testing](xcuiautomation/recording-ui-automation-for-testing.md).
+Tests assert that certain conditions are satisfied during code execution, and record test failures (with optional messages) if those conditions aren’t satisfied. Tests can also measure the performance of blocks of code to check for performance regressions. Use [XCUIAutomation](xcuiautomation.md) from Swift Testing or XCTest to interact with an application’s UI and validate user interaction flows. For more information, see [Recording UI automation for testing](xcuiautomation/recording-ui-automation-for-testing.md).
 
 > **Tip**
 
->  Xcode 16 and later includes Swift Testing, a framework for writing unit tests that takes advantage of the powerful capabilities of the Swift programming language. Consider using Swift Testing for new unit test development and migrating existing tests as described in [Migrating a test from XCTest](testing/migratingfromxctest.md). A test target can contain tests using both Swift Testing and XCTest, however don’t mix API from the two frameworks in the same test. Continue to use XCTest for user interface tests and [Performance Tests](xctest/performance-tests.md).
+>  Xcode 16 and later includes Swift Testing, a framework for writing unit tests that takes advantage of the powerful capabilities of the Swift programming language. Swift Testing also supports UI tests that use XCUIAutomation. Consider using Swift Testing for new unit test and UI test development and migrating existing tests as described in [Migrating a test from XCTest](testing/migratingfromxctest.md). A test target can contain tests using both Swift Testing and XCTest, however don’t mix API from the two frameworks in the same test. Continue to use XCTest for [Performance Tests](xctest/performance-tests.md).
 
 ## Topics
 

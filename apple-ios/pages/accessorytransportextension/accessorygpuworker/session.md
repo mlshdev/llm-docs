@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessorygpuworker/session
 
 # AccessoryGPUWorker.Session
 
 **Framework:** Accessory Transport Extension  
 **Kind:** Class  
-**Availability:** iOS 27.3+ beta
+**Availability:** iOS 27.3+
 
 A class that represents the data provider within a session.
 
@@ -25,8 +25,8 @@ The system creates an instance of this class when the transport extension’s [A
 
 ### Sending data
 
-- [send(data:)](session/send%28data_%29.md): Beta. Sends data to the transport extension within a session.
-- [send(message:)](session/send%28message_%29.md): Beta. Sends a message to the transport extension.
+- [send(data:)](session/send%28data_%29.md): Sends data to the transport extension within a session.
+- [send(message:)](session/send%28message_%29.md): Sends a message to the transport extension.
 
 ## Relationships
 
@@ -42,4 +42,4 @@ The system creates an instance of this class when the transport extension’s [A
 
 ### Handling data-provider sessions
 
-- [AccessoryGPUWorker.Handler](handler.md): Beta. A handler type for the session’s data provider.
+- [AccessoryGPUWorker.Handler](handler.md): A handler type for the session’s data provider.

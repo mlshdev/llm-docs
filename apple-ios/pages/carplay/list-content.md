@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/list-content
 
 # Supporting types for lists
@@ -66,6 +66,7 @@ Each[CPListImageRowItem](cplistimagerowitem.md) object in your list contains one
 
 ### Lists
 
+- [Creating a list-based interface for your CarPlay app](creating-a-list-based-interface-for-your-carplay-app.md): Display content as a scrollable list of rows, and configure each row with a single item or multiple items.
 - [CPListTemplate](cplisttemplate.md): A template that displays a single-column list of items in one of several visual styles.
 - [CPListSection](cplistsection.md): A container that groups related items in a list interface.
 - [CPListItem](cplistitem.md): A selectable row in a list interface.

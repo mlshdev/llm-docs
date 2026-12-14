@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessorytransportsession/error/invalidated
 
 # AccessoryTransportSession.Error.invalidated
@@ -20,5 +20,5 @@ case invalidated
 ### Identifying session errors
 
 - [AccessoryTransportSession.Error.unsupported](unsupported.md): An error that indicates a client-provided value or operation isn’t supported.
-- [AccessoryTransportSession.Error.unavailable](unavailable.md): Beta. An error that indicates the feature isn’t available on the device.
+- [AccessoryTransportSession.Error.unavailable](unavailable.md): An error that indicates the system can’t run the feature on the device.
 - [AccessoryTransportSession.Error.unknown](unknown.md): An error that indicates a failure with an unknown cause.

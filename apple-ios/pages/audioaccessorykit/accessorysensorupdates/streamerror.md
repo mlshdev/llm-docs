@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/audioaccessorykit/accessorysensorupdates/streamerror
 
 # AccessorySensorUpdates.StreamError
@@ -6,6 +6,8 @@
 **Framework:** AudioAccessoryKit  
 **Kind:** Enumeration  
 **Availability:** iOS 27.0+
+
+An error that a sensor update sequence throws when it can’t continue delivering data.
 
 ## Declaration
 
@@ -15,9 +17,9 @@ enum StreamError
 
 ## Topics
 
-### Enumeration Cases
+### Error cases
 
-- [AccessorySensorUpdates.StreamError.connectionLost](streamerror/connectionlost.md): The XPC connection was permanently lost; the stream is finished.
+- [AccessorySensorUpdates.StreamError.connectionLost](streamerror/connectionlost.md): A value that indicates that the stream ends because the XPC connection fails.
 
 ## Relationships
 

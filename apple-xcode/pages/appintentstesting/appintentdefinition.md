@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/appintentstesting/appintentdefinition
 
 # AppIntentDefinition
@@ -51,11 +51,11 @@ let intent = orderIntent.makeIntent(
 
 ### Instance Properties
 
-- [expect](appintentdefinition/expect.md): Beta. A callable that creates an intent expectation from value expectations for the intent’s parameters.
+- [expect](appintentdefinition/expect.md): A callable that creates an intent expectation from value expectations for the intent’s parameters.
 
 ### Instance Methods
 
-- [result(\_:)](appintentdefinition/result%28__%29.md): Beta. Creates an intent expectation that checks the result the intent returns, but none of its parameters.
+- [result(\_:)](appintentdefinition/result%28__%29.md): Creates an intent expectation that checks the result the intent returns, but none of its parameters.
 
 ## Relationships
 

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/now-playing-support
 
 # Now Playing supporting types
@@ -48,5 +48,6 @@ Display the standard buttons in your Now Playing interface. If your app manages 
 
 ### Now playing
 
+- [Configuring the Now Playing interface for your app](configuring-the-now-playing-interface-for-your-app.md): Configure the Now Playing interface with controls that manage playback or show sporting event information.
 - [CPNowPlayingTemplate](cpnowplayingtemplate.md): A shared system template that shows the currently selected audio content and offers controls to manage playback.
 - [CPNowPlayingTemplateObserver](cpnowplayingtemplateobserver.md): Methods for responding to interactions with buttons in the Now Playing template.

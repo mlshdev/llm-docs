@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple watchOS snapshot-5f92c53b717b; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple watchOS snapshot-af66971da7c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/watchos-apps/creating-an-intuitive-and-effective-ui-in-watchos-10
 
 # Creating an intuitive and effective UI in watchOS 10

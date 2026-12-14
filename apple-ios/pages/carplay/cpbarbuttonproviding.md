@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cpbarbuttonproviding
 
 # CPBarButtonProviding (Swift)
@@ -14,6 +14,10 @@ The interface templates you use to manage buttons in the navigation bar.
 ```swift
 protocol CPBarButtonProviding : NSObjectProtocol
 ```
+
+## Mentioned In
+
+- [Configuring your app’s navigation bar content](configuring-your-apps-navigation-bar-content.md)
 
 <a id="overview"></a>
 
@@ -57,6 +61,7 @@ System-provided templates adopt this protocol to support the addition of buttons
 
 ### Navigation bar
 
+- [Configuring your app’s navigation bar content](configuring-your-apps-navigation-bar-content.md): Add custom actions to the system-provided navigation bar, and change the behavior of the back button.
 - [CPBarButton](cpbarbutton.md): A button that appears in a navigation bar.
 - [CPMessageComposeBarButton](cpmessagecomposebarbutton.md): A button that activates Siri and initiates the process for composing a message.
 
@@ -73,6 +78,10 @@ The interface templates you use to manage buttons in the navigation bar.
 ```objectivec
 @protocol CPBarButtonProviding <NSObject>
 ```
+
+## Mentioned In
+
+- [Configuring your app’s navigation bar content](configuring-your-apps-navigation-bar-content.md)
 
 <a id="overview"></a>
 
@@ -116,5 +125,6 @@ System-provided templates adopt this protocol to support the addition of buttons
 
 ### Navigation bar
 
+- [Configuring your app’s navigation bar content](configuring-your-apps-navigation-bar-content.md): Add custom actions to the system-provided navigation bar, and change the behavior of the back button.
 - [CPBarButton](cpbarbutton.md): A button that appears in a navigation bar.
 - [CPMessageComposeBarButton](cpmessagecomposebarbutton.md): A button that activates Siri and initiates the process for composing a message.

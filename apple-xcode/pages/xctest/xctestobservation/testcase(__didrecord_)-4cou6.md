@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xctest/xctestobservation/testcase(_:didrecord:)-4cou6
 
 # testCase(\_:didRecord:) (Swift)
@@ -12,10 +12,6 @@ Notifies the observer when a test case reports an issue.
 
 ```swift
 optional func testCase(_ testCase: XCTestCase, didRecord issue: XCTIssue)
-```
-
-```swift
-optional func testCase(_ testCase: XCTestCase, didRecord issue: XCTIssueReference)
 ```
 
 ## Parameters

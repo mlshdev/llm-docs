@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cpbarbuttonproviding/trailingnavigationbarbuttons
 
 # trailingNavigationBarButtons (Swift)
@@ -14,6 +14,10 @@ Additional buttons to display at the trailing edge of the navigation bar.
 ```swift
 var trailingNavigationBarButtons: [CPBarButton] { get set }
 ```
+
+## Mentioned In
+
+- [Configuring your app’s navigation bar content](../configuring-your-apps-navigation-bar-content.md)
 
 <a id="discussion"></a>
 
@@ -43,6 +47,10 @@ Additional buttons to display at the trailing edge of the navigation bar.
 ```objectivec
 @property (nonatomic, strong) NSArray<CPBarButton *> * trailingNavigationBarButtons;
 ```
+
+## Mentioned In
+
+- [Configuring your app’s navigation bar content](../configuring-your-apps-navigation-bar-content.md)
 
 <a id="discussion"></a>
 

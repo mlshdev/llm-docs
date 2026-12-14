@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary/alassetsgroup/numberofassets
 
 # numberOfAssets
@@ -8,8 +8,26 @@
 **Framework:** Assets Library  
 **Kind:** Instance Method
 
+Returns the number of assets in the group that match the current filter.
+
 ## Declaration
 
 ```objectivec
 - (NSInteger) numberOfAssets;
 ```
+
+<a id="return-value"></a>
+
+## Return Value
+
+The number of assets in the group that match the current filter. If no filter is set, returns the count of all assets in the group.
+
+<a id="Discussion"></a>
+
+## Discussion
+
+## See Also
+
+### Filtering
+
+- [setAssetsFilter:](setassetsfilter_.md): Deprecated. Sets the filter for the group.

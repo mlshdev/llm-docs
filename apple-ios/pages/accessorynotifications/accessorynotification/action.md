@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorynotifications/accessorynotification/action
 
 # AccessoryNotification.Action
@@ -20,6 +20,7 @@ struct Action
 ### Creating an action
 
 - [init(identifier:title:type:)](action/init%28identifier_title_type_%29.md): Initializes a notification action with the given identifier, title, and type.
+- [init(identifier:title:type:isDestructive:)](action/init%28identifier_title_type_isdestructive_%29.md): Initializes a notification action with an identifier, title, type, and destructive state.
 
 ### Identifying an action
 
@@ -31,13 +32,9 @@ struct Action
 - [type](action/type.md): A type for the action.
 - [AccessoryNotification.Action.ActionType](action/actiontype.md): The types of actions available for a notification.
 
-### Initializers
+### Distinguishing destructive actions
 
-- [init(identifier:title:type:isDestructive:)](action/init%28identifier_title_type_isdestructive_%29.md): Beta.
-
-### Instance Properties
-
-- [isDestructive](action/isdestructive.md): Beta. Whether this action performs a destructive task.
+- [isDestructive](action/isdestructive.md): A Boolean value that indicates whether the action performs a destructive task.
 
 ## Relationships
 

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcode/simulating-location-in-tests
 
 # Simulating location in tests
@@ -59,12 +59,15 @@ When testing your app’s location-handling logic, you don’t need to use [CLLo
 In your UI automation tests, update the simulated device location by setting the shared [XCUIDevice](../xcuiautomation/xcuidevice.md) location to an instance of [XCUILocation](../xcuiautomation/xcuilocation.md).
 
 ```swift
-import XCTest
+import Testing
+import XCUIAutomation
 import CoreLocation
 
-final class SampleAppTests: XCTestCase {
+@MainActor
+struct SampleAppTests {
 
-  func testExample() throws {
+  @Test
+  func example() {
     XCUIDevice.shared.location = XCUILocation(location: CLLocation(latitude: 37.334886, longitude: -122.008988))
 	// Launch your app and run the test.
   }

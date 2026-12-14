@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessoryfeaturesession
 
 # AccessoryFeatureSession
@@ -52,6 +52,6 @@ Hold the session weakly in your handler and use it to send data to the transport
 
 ### Managing feature sessions
 
-- [AccessoryFeatureSessionHandler](accessoryfeaturesessionhandler.md): Beta. A protocol that receives events from a data provider extension’s feature session.
-- [AccessoryFeatureRuntimeSession](accessoryfeatureruntimesession.md): Beta. A protocol that represents a feature session’s transport extension.
-- [AccessoryFeatureRuntimeSessionHandler](accessoryfeatureruntimesessionhandler.md): Beta. A protocol that receives events from a transport extension’s feature session.
+- [AccessoryFeatureSessionHandler](accessoryfeaturesessionhandler.md): A protocol that receives events from a data provider extension’s feature session.
+- [AccessoryFeatureRuntimeSession](accessoryfeatureruntimesession.md): A protocol that represents a feature session’s transport extension.
+- [AccessoryFeatureRuntimeSessionHandler](accessoryfeatureruntimesessionhandler.md): A protocol that receives events from a transport extension’s feature session.

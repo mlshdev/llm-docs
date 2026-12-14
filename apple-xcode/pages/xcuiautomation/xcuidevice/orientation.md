@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcuiautomation/xcuidevice/orientation
 
 # orientation (Swift)
@@ -25,7 +25,7 @@ To simulate a change in the physical orientation of a device under test, set the
 XCUIDevice.shared.orientation = .landscapeRight
 ```
 
-Set the property once in your test fixture’s setup or intialization code to set an orientation for all the test methods in that fixture.
+Set the property in your test suite’s initializer, or in [setUp()](../../xctest/xctest/setup%28%29.md) if you use XCTest, to set an orientation for all the tests in that suite.
 
 Available in iOS.
 
@@ -60,7 +60,7 @@ To simulate a change in the physical orientation of a device under test, set the
 XCUIDevice.shared.orientation = .landscapeRight
 ```
 
-Set the property once in your test fixture’s setup or intialization code to set an orientation for all the test methods in that fixture.
+Set the property in your test suite’s initializer, or in [setUp](../../xctest/xctest/setup%28%29.md) if you use XCTest, to set an orientation for all the tests in that suite.
 
 Available in iOS.
 

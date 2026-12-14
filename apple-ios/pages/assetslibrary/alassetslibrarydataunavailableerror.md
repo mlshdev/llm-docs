@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary/alassetslibrarydataunavailableerror
 
 # ALAssetsLibraryDataUnavailableError (Swift)
@@ -19,7 +19,7 @@ var ALAssetsLibraryDataUnavailableError: Int { get }
 
 ## Discussion
 
-This error may be returned in the [ALAssetsLibraryAccessFailureBlock](alassetslibraryaccessfailureblock.md) for `ALAssetsLibrary/enumerateGroups(withTypes:using:failureBlock:)` and `ALAssetsLibrary/asset(for:resultBlock:failureBlock:)`; and in the completion blocks for `ALAssetsLibrary/writeImage(toSavedPhotosAlbum:orientation:completionBlock:)` and `ALAssetsLibrary/writeImage(toSavedPhotosAlbum:orientation:completionBlock:)`; as well as in the completion selector for [UIImageWriteToSavedPhotosAlbum(\_:\_:\_:\_:)](https://developer.apple.com/documentation/uikit/uiimagewritetosavedphotosalbum%28_:_:_:_:%29) and [UISaveVideoAtPathToSavedPhotosAlbum(\_:\_:\_:\_:)](https://developer.apple.com/documentation/uikit/uisavevideoatpathtosavedphotosalbum%28_:_:_:_:%29).
+This error may be returned in the [ALAssetsLibraryAccessFailureBlock](alassetslibraryaccessfailureblock.md) for [enumerateGroupsWithTypes:usingBlock:failureBlock:](alassetslibrary/enumerategroupswithtypes_usingblock_failureblock_.md) and [assetForURL:resultBlock:failureBlock:](alassetslibrary/assetforurl_resultblock_failureblock_.md); and in the completion blocks for [writeImageToSavedPhotosAlbum:orientation:completionBlock:](alassetslibrary/writeimagetosavedphotosalbum_orientation_completionblock_.md) and [writeImageToSavedPhotosAlbum:orientation:completionBlock:](alassetslibrary/writeimagetosavedphotosalbum_orientation_completionblock_.md); as well as in the completion selector for [UIImageWriteToSavedPhotosAlbum(\_:\_:\_:\_:)](https://developer.apple.com/documentation/uikit/uiimagewritetosavedphotosalbum%28_:_:_:_:%29) and [UISaveVideoAtPathToSavedPhotosAlbum(\_:\_:\_:\_:)](https://developer.apple.com/documentation/uikit/uisavevideoatpathtosavedphotosalbum%28_:_:_:_:%29).
 
 ## See Also
 
@@ -52,7 +52,7 @@ ALAssetsLibraryDataUnavailableError
 
 ## Discussion
 
-This error may be returned in the [ALAssetsLibraryAccessFailureBlock](alassetslibraryaccessfailureblock.md) for `ALAssetsLibrary/enumerateGroups(withTypes:using:failureBlock:)` and `ALAssetsLibrary/asset(for:resultBlock:failureBlock:)`; and in the completion blocks for `ALAssetsLibrary/writeImage(toSavedPhotosAlbum:orientation:completionBlock:)` and `ALAssetsLibrary/writeImage(toSavedPhotosAlbum:orientation:completionBlock:)`; as well as in the completion selector for [UIImageWriteToSavedPhotosAlbum](https://developer.apple.com/documentation/uikit/uiimagewritetosavedphotosalbum%28_:_:_:_:%29) and [UISaveVideoAtPathToSavedPhotosAlbum](https://developer.apple.com/documentation/uikit/uisavevideoatpathtosavedphotosalbum%28_:_:_:_:%29).
+This error may be returned in the [ALAssetsLibraryAccessFailureBlock](alassetslibraryaccessfailureblock.md) for [enumerateGroupsWithTypes:usingBlock:failureBlock:](alassetslibrary/enumerategroupswithtypes_usingblock_failureblock_.md) and [assetForURL:resultBlock:failureBlock:](alassetslibrary/assetforurl_resultblock_failureblock_.md); and in the completion blocks for [writeImageToSavedPhotosAlbum:orientation:completionBlock:](alassetslibrary/writeimagetosavedphotosalbum_orientation_completionblock_.md) and [writeImageToSavedPhotosAlbum:orientation:completionBlock:](alassetslibrary/writeimagetosavedphotosalbum_orientation_completionblock_.md); as well as in the completion selector for [UIImageWriteToSavedPhotosAlbum](https://developer.apple.com/documentation/uikit/uiimagewritetosavedphotosalbum%28_:_:_:_:%29) and [UISaveVideoAtPathToSavedPhotosAlbum](https://developer.apple.com/documentation/uikit/uisavevideoatpathtosavedphotosalbum%28_:_:_:_:%29).
 
 ## See Also
 

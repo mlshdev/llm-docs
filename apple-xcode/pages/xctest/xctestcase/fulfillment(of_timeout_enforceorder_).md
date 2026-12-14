@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xctest/xctestcase/fulfillment(of:timeout:enforceorder:)
 
 # fulfillment(of:timeout:enforceOrder:)
 
 **Framework:** XCTest  
 **Kind:** Instance Method  
-**Availability:** iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · tvOS 13.0+ · watchOS 6.0+
+**Availability:** iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · macOS 10.15+ · tvOS 13.0+ · watchOS 6.0+
 
 Waits on a group of expectations for up to the specified timeout, optionally enforcing their order of fulfillment.
 

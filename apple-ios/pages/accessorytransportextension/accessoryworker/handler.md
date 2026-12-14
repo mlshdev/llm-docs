@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessoryworker/handler
 
 # AccessoryWorker.Handler
 
 **Framework:** Accessory Transport Extension  
 **Kind:** Type Alias  
-**Availability:** iOS 27.3+ beta
+**Availability:** iOS 27.3+
 
 A handler type for the session’s data provider.
 
@@ -25,4 +25,4 @@ Conform your data provider extension’s handler to this type to receive events 
 
 ### Handling data-provider sessions
 
-- [AccessoryWorker.Session](session.md): Beta. A class that represents the data provider within a session.
+- [AccessoryWorker.Session](session.md): A class that represents the data provider within a session.

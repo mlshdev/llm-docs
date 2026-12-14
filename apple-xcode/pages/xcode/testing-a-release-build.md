@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcode/testing-a-release-build
 
 # Testing a release build
@@ -172,7 +172,7 @@ To learn more about testing languages and regions, see [Testing localizations wh
 For issues that continue to surface in only the release build, open an Apple Developer Technical Support (DTS) case by submitting a [Technical Support Incident](https://developer.apple.com/support/technical/). To facilitate review of the issue, provide DTS with:
 
 - Details about the problem and the steps you followed to reproduce or resolve the error
-- For crashes, a log that contains human-readable function references; see [Acquiring crash reports and diagnostic logs](acquiring-crash-reports-and-diagnostic-logs.md)
+- For crashes, a crash report that contains human-readable function references. For more information, see [Adding identifiable symbol names to a crash report](adding-identifiable-symbol-names-to-a-crash-report.md)
 - The build UUID of the app archive you’re testing
 
 To retrieve the archived app’s build UUID, run the Terminal command:
@@ -185,4 +185,4 @@ To retrieve the archived app’s build UUID, run the Terminal command:
 
 ### Testing
 
-- [Testing a beta OS](testing-a-beta-os.md): Manage unintended differences in your app by testing beta operating-system (OS) releases.
+- [Testing your app on beta software](testing-your-app-on-beta-software.md): Run your app on beta software to identify and fix issues before the operating system ships.

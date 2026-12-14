@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cplisttemplatedetailsheader
 
 # CPListTemplateDetailsHeader (Swift)
@@ -14,6 +14,10 @@ A header section that displays rich media content and action buttons above a lis
 ```swift
 @MainActor class CPListTemplateDetailsHeader
 ```
+
+## Mentioned In
+
+- [Creating a list-based interface for your CarPlay app](creating-a-list-based-interface-for-your-carplay-app.md)
 
 <a id="overview"></a>
 
@@ -80,6 +84,10 @@ A header section that displays rich media content and action buttons above a lis
 ```objectivec
 @interface CPListTemplateDetailsHeader : NSObject
 ```
+
+## Mentioned In
+
+- [Creating a list-based interface for your CarPlay app](creating-a-list-based-interface-for-your-carplay-app.md)
 
 <a id="overview"></a>
 

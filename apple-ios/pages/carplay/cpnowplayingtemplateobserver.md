@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cpnowplayingtemplateobserver
 
 # CPNowPlayingTemplateObserver (Swift)
@@ -38,6 +38,7 @@ If you enable the Album Artist or Up Next button in the Now Playing interface, u
 
 ### Now playing
 
+- [Configuring the Now Playing interface for your app](configuring-the-now-playing-interface-for-your-app.md): Configure the Now Playing interface with controls that manage playback or show sporting event information.
 - [CPNowPlayingTemplate](cpnowplayingtemplate.md): A shared system template that shows the currently selected audio content and offers controls to manage playback.
 - [Now Playing supporting types](now-playing-support.md): Add Now Playing buttons to your interface and configure overlays with sports information.
 
@@ -78,5 +79,6 @@ If you enable the Album Artist or Up Next button in the Now Playing interface, u
 
 ### Now playing
 
+- [Configuring the Now Playing interface for your app](configuring-the-now-playing-interface-for-your-app.md): Configure the Now Playing interface with controls that manage playback or show sporting event information.
 - [CPNowPlayingTemplate](cpnowplayingtemplate.md): A shared system template that shows the currently selected audio content and offers controls to manage playback.
 - [Now Playing supporting types](now-playing-support.md): Add Now Playing buttons to your interface and configure overlays with sports information.

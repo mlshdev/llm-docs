@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cpbarbutton
 
 # CPBarButton (Swift)
@@ -14,6 +14,10 @@ A button that appears in a navigation bar.
 ```swift
 class CPBarButton
 ```
+
+## Mentioned In
+
+- [Configuring your app’s navigation bar content](configuring-your-apps-navigation-bar-content.md)
 
 <a id="overview"></a>
 
@@ -76,6 +80,7 @@ A `CPBarButton` object is a button you display in the navigation bar of one of y
 
 ### Navigation bar
 
+- [Configuring your app’s navigation bar content](configuring-your-apps-navigation-bar-content.md): Add custom actions to the system-provided navigation bar, and change the behavior of the back button.
 - [CPBarButtonProviding](cpbarbuttonproviding.md): The interface templates you use to manage buttons in the navigation bar.
 - [CPMessageComposeBarButton](cpmessagecomposebarbutton.md): A button that activates Siri and initiates the process for composing a message.
 
@@ -92,6 +97,10 @@ A button that appears in a navigation bar.
 ```objectivec
 @interface CPBarButton : NSObject
 ```
+
+## Mentioned In
+
+- [Configuring your app’s navigation bar content](configuring-your-apps-navigation-bar-content.md)
 
 <a id="overview"></a>
 
@@ -146,5 +155,6 @@ A `CPBarButton` object is a button you display in the navigation bar of one of y
 
 ### Navigation bar
 
+- [Configuring your app’s navigation bar content](configuring-your-apps-navigation-bar-content.md): Add custom actions to the system-provided navigation bar, and change the behavior of the back button.
 - [CPBarButtonProviding](cpbarbuttonproviding.md): The interface templates you use to manage buttons in the navigation bar.
 - [CPMessageComposeBarButton](cpmessagecomposebarbutton.md): A button that activates Siri and initiates the process for composing a message.

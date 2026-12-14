@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessoryfeatureauthorizationstatus
 
 # AccessoryFeatureAuthorizationStatus
 
 **Framework:** Accessory Transport Extension  
 **Kind:** Enumeration  
-**Availability:** iOS 27.3+ beta
+**Availability:** iOS 27.3+
 
 A status that describes whether the system authorizes a feature for an accessory.
 
@@ -27,9 +27,9 @@ Read the status with [authorizationStatus(for:)](accessoryworker/authorizationst
 
 ### Determining the authorization status
 
-- [AccessoryFeatureAuthorizationStatus.unknown](accessoryfeatureauthorizationstatus/unknown.md): Beta. A value that indicates the system doesn’t have an authorization record for the accessory feature.
-- [AccessoryFeatureAuthorizationStatus.unauthorized](accessoryfeatureauthorizationstatus/unauthorized.md): Beta. A value that indicates your extension hasn’t authorized the feature.
-- [AccessoryFeatureAuthorizationStatus.authorized](accessoryfeatureauthorizationstatus/authorized.md): Beta. A value that indicates your extension authorizes the feature.
+- [AccessoryFeatureAuthorizationStatus.unknown](accessoryfeatureauthorizationstatus/unknown.md): A value that indicates the system doesn’t have an authorization record for the accessory feature.
+- [AccessoryFeatureAuthorizationStatus.unauthorized](accessoryfeatureauthorizationstatus/unauthorized.md): A value that indicates your extension hasn’t authorized the feature.
+- [AccessoryFeatureAuthorizationStatus.authorized](accessoryfeatureauthorizationstatus/authorized.md): A value that indicates your extension authorizes the feature.
 
 ## Relationships
 
@@ -44,5 +44,5 @@ Read the status with [authorizationStatus(for:)](accessoryworker/authorizationst
 
 ### Checking authorization
 
-- [authorizationStatus(for:)](accessorygpuworker/authorizationstatus%28for_%29.md): Beta. Returns the feature’s current authorization status for an accessory.
-- [requestAuthorization(for:)](accessorygpuworker/requestauthorization%28for_%29.md): Beta. Enrolls the feature for an accessory.
+- [authorizationStatus(for:)](accessorygpuworker/authorizationstatus%28for_%29.md): Returns the feature’s current authorization status for an accessory.
+- [requestAuthorization(for:)](accessorygpuworker/requestauthorization%28for_%29.md): Enrolls the feature for an accessory.

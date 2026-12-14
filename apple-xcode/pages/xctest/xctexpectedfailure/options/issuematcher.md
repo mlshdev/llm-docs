@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xctest/xctexpectedfailure/options/issuematcher
 
 # issueMatcher (Swift)
@@ -12,10 +12,6 @@ A block of code that determines whether the test issue fulfills the expected fai
 
 ```swift
 var issueMatcher: (XCTIssue) -> Bool { get set }
-```
-
-```swift
-var issueMatcher: (XCTIssueReference) -> Bool { get set }
 ```
 
 <a id="Discussion"></a>

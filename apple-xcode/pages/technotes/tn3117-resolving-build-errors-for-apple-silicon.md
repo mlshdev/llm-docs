@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/technotes/tn3117-resolving-build-errors-for-apple-silicon
 
 # TN3117: Resolving architecture build errors on Apple silicon
@@ -96,7 +96,7 @@ note: 'Example.xcframework' is missing architecture(s) required by this target
 'ExampleApp')
 ```
 
-If the library named in the error message is from a vendor, see [Update pre-compiled libraries from vendors](tn3117-resolving-build-errors-for-apple-silicon.md#Update-pre-compiled-libraries-from-vendors). If you have source code for the library, rebuild the library as an XCFramework with support for the simulator on Apple silicon. To learn how to build an XCFramework, see [Creating a multiplatform binary framework bundle](../xcode/creating-a-multi-platform-binary-framework-bundle.md).
+If the library named in the error message is from a vendor, see [Update pre-compiled libraries from vendors](tn3117-resolving-build-errors-for-apple-silicon.md#Update-pre-compiled-libraries-from-vendors). If you have source code for the library, rebuild the library as an XCFramework with support for the simulator on Apple silicon. To learn how to build an XCFramework, see [Creating a multiplatform binary framework bundle](../xcode/creating-a-multiplatform-binary-framework-bundle.md).
 
 > **Important**
 

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessorytransportsession
 
 # AccessoryTransportSession
@@ -46,7 +46,7 @@ The [AccessoryTransportAppExtension](accessorytransportappextension.md) protocol
 
 ### Creating feature sessions
 
-- [makeFeatureSession(\_:)](accessorytransportsession/makefeaturesession%28__%29.md): Beta. Creates a feature session for the provided handler.
+- [makeFeatureSession(\_:)](accessorytransportsession/makefeaturesession%28__%29.md): Creates a feature session for the provided handler.
 
 ### Handling errors
 

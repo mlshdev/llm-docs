@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessorygpuworker/authorizationstatus(for:)
 
 # authorizationStatus(for:)
 
 **Framework:** Accessory Transport Extension  
 **Kind:** Type Method  
-**Availability:** iOS 27.3+ beta
+**Availability:** iOS 27.3+
 
 Returns the feature’s current authorization status for an accessory.
 
@@ -29,5 +29,5 @@ This method is asynchronous and can throw a generic error. It returns [Accessory
 
 ### Checking authorization
 
-- [requestAuthorization(for:)](requestauthorization%28for_%29.md): Beta. Enrolls the feature for an accessory.
-- [AccessoryFeatureAuthorizationStatus](../accessoryfeatureauthorizationstatus.md): Beta. A status that describes whether the system authorizes a feature for an accessory.
+- [requestAuthorization(for:)](requestauthorization%28for_%29.md): Enrolls the feature for an accessory.
+- [AccessoryFeatureAuthorizationStatus](../accessoryfeatureauthorizationstatus.md): A status that describes whether the system authorizes a feature for an accessory.

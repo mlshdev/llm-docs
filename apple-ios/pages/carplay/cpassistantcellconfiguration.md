@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cpassistantcellconfiguration
 
 # CPAssistantCellConfiguration (Swift)
@@ -14,6 +14,10 @@ A type that configures a special row in for performing app-related actions using
 ```swift
 class CPAssistantCellConfiguration
 ```
+
+## Mentioned In
+
+- [Creating a list-based interface for your CarPlay app](creating-a-list-based-interface-for-your-carplay-app.md)
 
 <a id="overview"></a>
 
@@ -81,6 +85,10 @@ A type that configures a special row in for performing app-related actions using
 ```objectivec
 @interface CPAssistantCellConfiguration : NSObject
 ```
+
+## Mentioned In
+
+- [Creating a list-based interface for your CarPlay app](creating-a-list-based-interface-for-your-carplay-app.md)
 
 <a id="overview"></a>
 

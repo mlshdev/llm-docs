@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessoryworker/featuresession
 
 # AccessoryWorker.FeatureSession
 
 **Framework:** Accessory Transport Extension  
 **Kind:** Class  
-**Availability:** iOS 27.3+ beta
+**Availability:** iOS 27.3+
 
 A class that represents the session’s transport extension.
 
@@ -29,7 +29,7 @@ When the session starts, the system starts a matching [AccessoryWorker.Session](
 
 ### Creating a handler
 
-- [AccessoryWorker.FeatureSession.Handler](featuresession/handler.md): Beta. A handler type for the session’s transport extension.
+- [AccessoryWorker.FeatureSession.Handler](featuresession/handler.md): A handler type for the session’s transport extension.
 
 ## Relationships
 

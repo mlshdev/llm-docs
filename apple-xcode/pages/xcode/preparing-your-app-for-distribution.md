@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcode/preparing-your-app-for-distribution
 
 # Preparing your app for distribution
@@ -167,4 +167,6 @@ To learn more, see [Complying with Encryption Export Regulations](https://develo
 
 ### Essentials
 
+- [Joining the Apple Developer Program](joining-the-apple-developer-program.md): Enroll in the Apple Developer Program to distribute your app and add capabilities.
 - [Changing the bundle identifier](changing-the-bundle-identifier.md): Modify your app’s bundle identifier and update it anywhere it appears.
+- [Creating an archive of your app](creating-an-archive-of-your-app.md): Build an archive of your app that Xcode can package for distribution.

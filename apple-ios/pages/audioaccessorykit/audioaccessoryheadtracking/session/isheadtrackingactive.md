@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/audioaccessorykit/audioaccessoryheadtracking/session/isheadtrackingactive
 
 # isHeadTrackingActive
@@ -7,7 +7,7 @@
 **Kind:** Instance Property  
 **Availability:** iOS 27.0+
 
-Returns `true` when head tracking is currently enabled for this accessory; `false` otherwise.
+A value that indicates whether head tracking is on for the accessory.
 
 ## Declaration
 
@@ -19,4 +19,10 @@ final var isHeadTrackingActive: Bool { get }
 
 ## Discussion
 
-Use this to bootstrap state at session start. After activation, prefer `headTrackingStateDidChange(isActive:)` for updates.
+Read this property at the start of a session to set up the extension’s initial state. After that, check [headTrackingStateDidChange(isActive:)](../handler/headtrackingstatedidchange%28isactive_%29.md) for head-tracking status updates.
+
+## See Also
+
+### Inspecting the session
+
+- [restorationID](restorationid.md): An identifier that the system uses to wake your extension when sensor data arrives for the accessory.

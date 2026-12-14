@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary/alassetslibrarychangednotification
 
 # ALAssetsLibraryChangedNotification
@@ -26,6 +26,6 @@ In iOS 6.0 and later, the user information dictionary describes what changed:
 
 - If the user information dictionary is `nil`, reload all assets and asset groups.
 - If the user information dictionary an empty dictionary, there is no need to reload assets and asset groups.
-- If the user information dictionary is not empty, reload the effected assets and asset groups. For the keys used, see [Notification Keys](notification-keys.md).
+- If the user information dictionary is not empty, reload the effected assets and asset groups. For the keys used, see [Notification keys](notification-keys.md).
 
 This notification is sent on an arbitrary thread.

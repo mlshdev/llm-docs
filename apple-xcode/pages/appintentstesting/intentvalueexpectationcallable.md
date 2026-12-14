@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/appintentstesting/intentvalueexpectationcallable
 
 # IntentValueExpectationCallable
 
 **Framework:** App Intents Testing  
 **Kind:** Structure  
-**Availability:** iOS 27.3+ beta · iPadOS 27.3+ beta · Mac Catalyst 27.3+ beta · macOS 27.3+ beta · tvOS 27.3+ beta · visionOS 27.3+ beta · watchOS 27.3+ beta
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · tvOS 27.3+ · visionOS 27.3+ · watchOS 27.3+
 
 A value that you call with labeled value expectations to create an expectation on the corresponding parameters or properties.
 
@@ -34,7 +34,7 @@ let expectation = createEventIntentDefinition.expect(
 
 ### Instance Methods
 
-- [dynamicallyCall(withKeywordArguments:)](intentvalueexpectationcallable/dynamicallycall%28withkeywordarguments_%29.md): Beta. Creates an expectation from value expectations that you label with parameter or property names.
+- [dynamicallyCall(withKeywordArguments:)](intentvalueexpectationcallable/dynamicallycall%28withkeywordarguments_%29.md): Creates an expectation from value expectations that you label with parameter or property names.
 
 ## Relationships
 

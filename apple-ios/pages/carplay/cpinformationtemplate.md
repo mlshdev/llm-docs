@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cpinformationtemplate
 
 # CPInformationTemplate (Swift)
@@ -14,6 +14,10 @@ A template that provides information for a point of interest, food order, parkin
 ```swift
 @MainActor class CPInformationTemplate
 ```
+
+## Mentioned In
+
+- [Configuring your app’s navigation bar content](configuring-your-apps-navigation-bar-content.md)
 
 <a id="overview"></a>
 
@@ -106,6 +110,10 @@ A template that provides information for a point of interest, food order, parkin
 ```objectivec
 @interface CPInformationTemplate : CPTemplate
 ```
+
+## Mentioned In
+
+- [Configuring your app’s navigation bar content](configuring-your-apps-navigation-bar-content.md)
 
 <a id="overview"></a>
 

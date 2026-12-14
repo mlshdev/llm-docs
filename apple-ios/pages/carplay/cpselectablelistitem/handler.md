@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cpselectablelistitem/handler
 
 # handler (Swift)
@@ -14,6 +14,10 @@ The closure to run when someone interacts with any part of the item.
 ```swift
 var handler: ((any CPSelectableListItem, @escaping () -> Void) -> Void)? { get set }
 ```
+
+## Mentioned In
+
+- [Creating a list-based interface for your CarPlay app](../creating-a-list-based-interface-for-your-carplay-app.md)
 
 <a id="discussion"></a>
 
@@ -40,6 +44,10 @@ The closure to run when someone interacts with any part of the item.
 ```objectivec
 @property (nonatomic, copy, nullable) void (^handler)(id<CPSelectableListItem>item, dispatch_block_t completionBlock);
 ```
+
+## Mentioned In
+
+- [Creating a list-based interface for your CarPlay app](../creating-a-list-based-interface-for-your-carplay-app.md)
 
 <a id="discussion"></a>
 

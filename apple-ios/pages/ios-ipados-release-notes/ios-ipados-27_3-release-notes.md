@@ -1,7 +1,7 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27_3-release-notes
 
-# iOS & iPadOS 27.3 Beta 3 Release Notes
+# iOS & iPadOS 27.3 RC Release Notes
 
 **Kind:** Article
 
@@ -11,7 +11,7 @@ Update your apps to use new features, and test your apps against API changes.
 
 ## Overview
 
-The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad running iOS & iPadOS 27.3 beta 3. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](https://developer.apple.com/documentation/Xcode-Release-Notes/xcode-27_3-release-notes).
+The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad running iOS & iPadOS 27.3 RC. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](https://developer.apple.com/documentation/Xcode-Release-Notes/xcode-27_3-release-notes).
 
 <a id="App-Intents"></a>
 
@@ -29,9 +29,9 @@ The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad r
 
 - Fixed: If you define `authenticationPolicy` on an `AppEntity` or `AppEntity` property that requires unlock, Siri AI might not request an unlock before it displays these entities. (190573761)
 
-<a id="Apple-Video-Podcasts-in-the-TV-App"></a>
+<a id="Apple-Video-Podcasts-in-the-Apple-TV-app"></a>
 
-### Apple Video Podcasts in the TV App
+### Apple Video Podcasts in the Apple TV app
 
 <a id="New-Features"></a>
 
@@ -39,15 +39,15 @@ The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad r
 
 - Apple Video Podcasts are now available in the Apple TV app. Watch full episodes of your favorite video podcasts, and pick up where you left off from Apple Podcasts. (192370477)
 
-<a id="CoreImage"></a>
+<a id="Core-Image"></a>
 
-### CoreImage
+### Core Image
 
 <a id="New-Features"></a>
 
 #### New Features
 
-- CIRAWFilter now relies on resources that aren’t included with the operating system. To download them, use the `downloadresources` and `downloadallresources` methods of CIRAWFilter. (190766743)
+- `CIRAWFilter` now relies on resources that aren’t included with the operating system. To download them, use the `downloadresources` and `downloadallresources` methods of `CIRAWFilter`. (190766743)
 
 <a id="Live-Caller-ID-Lookup"></a>
 
@@ -92,7 +92,7 @@ The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad r
 #### Known Issues
 
 - Siri AI on HomeView might not be set up properly when paired with an iPhone or iPad running the iOS or iPadOS 27.3 beta. (192952891)
-- Testing the Siri AI Developer Preview requires iOS, iPadOS, macOS, or visionOS 27.3 or later, on a device that supports Apple Intelligence, in a region where Apple Intelligence and Siri AI are available. On a device that meets these requirements, the Developer Preview is available for your app when you do either of the following:
+- The Siri AI Developer Preview is available for testing on devices that support Apple Intelligence running iOS, iPadOS, macOS, or visionOS 27.3 or later, in regions where Apple Intelligence and Siri AI are available. On a qualifying device, the Developer Preview is available for your app when you do either of the following:
 
   - Build your app with Xcode, sign it with a development profile, and run it on the device.
   - Distribute your app to internal testers in TestFlight.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cpnowplayingmodesports
 
 # CPNowPlayingModeSports (Swift)
@@ -14,6 +14,10 @@ A mode that manages the sporting event details to display in the Now Playing int
 ```swift
 @MainActor class CPNowPlayingModeSports
 ```
+
+## Mentioned In
+
+- [Configuring the Now Playing interface for your app](configuring-the-now-playing-interface-for-your-app.md)
 
 <a id="overview"></a>
 
@@ -76,6 +80,10 @@ A mode that manages the sporting event details to display in the Now Playing int
 ```objectivec
 @interface CPNowPlayingModeSports : CPNowPlayingMode
 ```
+
+## Mentioned In
+
+- [Configuring the Now Playing interface for your app](configuring-the-now-playing-interface-for-your-app.md)
 
 <a id="overview"></a>
 

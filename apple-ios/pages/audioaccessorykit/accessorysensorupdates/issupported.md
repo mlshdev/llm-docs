@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/audioaccessorykit/accessorysensorupdates/issupported
 
 # isSupported
@@ -7,7 +7,7 @@
 **Kind:** Type Property  
 **Availability:** iOS 27.0+
 
-Returns `true` when the running OS version supports `AccessorySensorUpdates`.
+A Boolean value that indicates whether the system supports head-tracking sensor data updates.
 
 ## Declaration
 

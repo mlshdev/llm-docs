@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessoryfeatureruntimesession/invalidate()
 
 # invalidate()
 
 **Framework:** Accessory Transport Extension  
 **Kind:** Instance Method  
-**Availability:** iOS 27.3+ beta
+**Availability:** iOS 27.3+
 
 Unregisters the session.
 
@@ -25,10 +25,10 @@ Call this method when your app’s exchange with the data provider extension is 
 
 ### AccessoryFeatureRuntimeSession Implementations
 
-- [invalidate()](invalidate%28%29-6sewy.md): Beta.
+- [invalidate()](invalidate%28%29-6sewy.md)
 
 ## See Also
 
 ### Managing the session life cycle
 
-- [activate()](activate%28%29.md): Beta. Registers the session and requests that the system start it.
+- [activate()](activate%28%29.md): Registers the session and requests that the system start it.

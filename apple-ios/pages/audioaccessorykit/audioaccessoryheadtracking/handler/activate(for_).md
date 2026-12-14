@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/audioaccessorykit/audioaccessoryheadtracking/handler/activate(for:)
 
 # activate(for:)
@@ -7,7 +7,7 @@
 **Kind:** Instance Method  
 **Availability:** iOS 27.0+
 
-Called when a head-tracking session has been established with the host.
+Notifies the handler that a head-tracking session starts.
 
 ## Declaration
 
@@ -17,4 +17,16 @@ func activate(for session: AudioAccessoryHeadTracking.Session)
 
 ## Parameters
 
-- `session`: A session object identifying the active connection.
+- `session`: A reference to the session through which your handler forwards sensor data to the system’s Spatial Audio renderer.
+
+<a id="discussion"></a>
+
+## Discussion
+
+Read the session’s [restorationID](../session/restorationid.md) property in this method if your extension needs to resume accessory sensor delivery after the system wakes from a previous suspension.
+
+## See Also
+
+### Handling the session life cycle
+
+- [invalidate()](invalidate%28%29.md): Notifies the handler when the head-tracking session ends.

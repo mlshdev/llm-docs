@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/all-templates-and-supporting-types
 
 # All templates and supporting types
@@ -30,12 +30,14 @@ Some CarPlay templates offer equivalent features to iOS views and view controlle
 
 ### Navigation bar
 
+- [Configuring your app’s navigation bar content](configuring-your-apps-navigation-bar-content.md): Add custom actions to the system-provided navigation bar, and change the behavior of the back button.
 - [CPBarButtonProviding](cpbarbuttonproviding.md): The interface templates you use to manage buttons in the navigation bar.
 - [CPBarButton](cpbarbutton.md): A button that appears in a navigation bar.
 - [CPMessageComposeBarButton](cpmessagecomposebarbutton.md): A button that activates Siri and initiates the process for composing a message.
 
 ### Lists
 
+- [Creating a list-based interface for your CarPlay app](creating-a-list-based-interface-for-your-carplay-app.md): Display content as a scrollable list of rows, and configure each row with a single item or multiple items.
 - [CPListTemplate](cplisttemplate.md): A template that displays a single-column list of items in one of several visual styles.
 - [CPListSection](cplistsection.md): A container that groups related items in a list interface.
 - [CPListItem](cplistitem.md): A selectable row in a list interface.
@@ -61,6 +63,7 @@ Some CarPlay templates offer equivalent features to iOS views and view controlle
 
 ### Now playing
 
+- [Configuring the Now Playing interface for your app](configuring-the-now-playing-interface-for-your-app.md): Configure the Now Playing interface with controls that manage playback or show sporting event information.
 - [CPNowPlayingTemplate](cpnowplayingtemplate.md): A shared system template that shows the currently selected audio content and offers controls to manage playback.
 - [CPNowPlayingTemplateObserver](cpnowplayingtemplateobserver.md): Methods for responding to interactions with buttons in the Now Playing template.
 - [Now Playing supporting types](now-playing-support.md): Add Now Playing buttons to your interface and configure overlays with sports information.

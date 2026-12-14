@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cplistitem
 
 # CPListItem (Swift)
@@ -14,6 +14,10 @@ A selectable row in a list interface.
 ```swift
 @MainActor class CPListItem
 ```
+
+## Mentioned In
+
+- [Creating a list-based interface for your CarPlay app](creating-a-list-based-interface-for-your-carplay-app.md)
 
 <a id="overview"></a>
 
@@ -95,6 +99,7 @@ Use this type for simple lists in which each row corresponds to a single data it
 
 ### Lists
 
+- [Creating a list-based interface for your CarPlay app](creating-a-list-based-interface-for-your-carplay-app.md): Display content as a scrollable list of rows, and configure each row with a single item or multiple items.
 - [CPListTemplate](cplisttemplate.md): A template that displays a single-column list of items in one of several visual styles.
 - [CPListSection](cplistsection.md): A container that groups related items in a list interface.
 - [CPListImageRowItem](cplistimagerowitem.md): A row type that displays multiple sub-elements horizontally in a variety of styles.
@@ -113,6 +118,10 @@ A selectable row in a list interface.
 ```objectivec
 @interface CPListItem : NSObject
 ```
+
+## Mentioned In
+
+- [Creating a list-based interface for your CarPlay app](creating-a-list-based-interface-for-your-carplay-app.md)
 
 <a id="overview"></a>
 
@@ -184,6 +193,7 @@ Use this type for simple lists in which each row corresponds to a single data it
 
 ### Lists
 
+- [Creating a list-based interface for your CarPlay app](creating-a-list-based-interface-for-your-carplay-app.md): Display content as a scrollable list of rows, and configure each row with a single item or multiple items.
 - [CPListTemplate](cplisttemplate.md): A template that displays a single-column list of items in one of several visual styles.
 - [CPListSection](cplistsection.md): A container that groups related items in a list interface.
 - [CPListImageRowItem](cplistimagerowitem.md): A row type that displays multiple sub-elements horizontally in a variety of styles.

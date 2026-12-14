@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcuiautomation/xcuielementquery
 
 # XCUIElementQuery (Swift)
@@ -29,12 +29,13 @@ For example, this test uses an element query to find the “Add Book” button, 
 
 ```swift
 @MainActor
-func testClickingAddCreatesAnUntitledBook() throws {
+@Test
+func clickingAddCreatesAnUntitledBook() {
     let app = XCUIApplication()
     app.launch()
     let list = app.windows["Reading Journal"]
     list.toolbars.children(matching: .button)["Add Book"].click()
-    XCTAssertEqual(list.outlines["Sidebar"].cells.containing(.button, identifier:"Untitled Book").count, 1)
+    #expect(list.outlines["Sidebar"].cells.containing(.button, identifier:"Untitled Book").count == 1)
 }
 ```
 
@@ -124,12 +125,13 @@ For example, this test uses an element query to find the “Add Book” button, 
 
 ```swift
 @MainActor
-func testClickingAddCreatesAnUntitledBook() throws {
+@Test
+func clickingAddCreatesAnUntitledBook() {
     let app = XCUIApplication()
     app.launch()
     let list = app.windows["Reading Journal"]
     list.toolbars.children(matching: .button)["Add Book"].click()
-    XCTAssertEqual(list.outlines["Sidebar"].cells.containing(.button, identifier:"Untitled Book").count, 1)
+    #expect(list.outlines["Sidebar"].cells.containing(.button, identifier:"Untitled Book").count == 1)
 }
 ```
 

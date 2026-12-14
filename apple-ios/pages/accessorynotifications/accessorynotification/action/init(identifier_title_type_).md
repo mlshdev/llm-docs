@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorynotifications/accessorynotification/action/init(identifier:title:type:)
 
 # init(identifier:title:type:)
@@ -20,3 +20,9 @@ init(identifier: String, title: String? = nil, type: AccessoryNotification.Actio
 - `identifier`: A unique identifier for the action.
 - `title`: The action’s display title.
 - `type`: The action’s type.
+
+## See Also
+
+### Creating an action
+
+- [init(identifier:title:type:isDestructive:)](init%28identifier_title_type_isdestructive_%29.md): Initializes a notification action with an identifier, title, type, and destructive state.

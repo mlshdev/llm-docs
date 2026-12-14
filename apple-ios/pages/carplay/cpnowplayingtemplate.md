@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cpnowplayingtemplate
 
 # CPNowPlayingTemplate (Swift)
@@ -17,6 +17,7 @@ A shared system template that shows the currently selected audio content and off
 
 ## Mentioned In
 
+- [Configuring the Now Playing interface for your app](configuring-the-now-playing-interface-for-your-app.md)
 - [Building your app’s initial CarPlay interface](building-your-apps-initial-carplay-interface.md)
 
 <a id="overview"></a>
@@ -111,6 +112,7 @@ A shared system template that shows the currently selected audio content and off
 
 ## Mentioned In
 
+- [Configuring the Now Playing interface for your app](configuring-the-now-playing-interface-for-your-app.md)
 - [Building your app’s initial CarPlay interface](building-your-apps-initial-carplay-interface.md)
 
 <a id="overview"></a>

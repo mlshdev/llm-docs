@@ -1234431,14 +1234431,14 @@ Published as 6 volumes:
 - apple-webkit/llms-full.005.txt
 - apple-webkit/llms-full.006.txt
 
-# Apple Xcode and developer tools snapshot-6bb1532b03d3
+# Apple Xcode and developer tools snapshot-4800061331f8
 
 Published as 2 volumes:
 
 - apple-xcode/llms-full.001.txt
 - apple-xcode/llms-full.002.txt
 
-# Apple iOS and iPadOS snapshot-439cc9c12e2a
+# Apple iOS and iPadOS snapshot-9082c97cb632
 
 Published as 2 volumes:
 
@@ -1234468,7 +1234468,7 @@ Published as 18 volumes:
 - apple-macos/llms-full.017.txt
 - apple-macos/llms-full.018.txt
 
-# Apple watchOS snapshot-5f92c53b717b
+# Apple watchOS snapshot-af66971da7c0
 
 Complete corpus:
 

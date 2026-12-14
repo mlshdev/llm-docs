@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorynotifications/alertingcontext/kind-swift.enum/incomingcall
 
 # AlertingContext.Kind.incomingCall
@@ -19,7 +19,7 @@ case incomingCall
 
 ## Discussion
 
-Apply special handling for incoming calls on your accessory, such as full-screen alerts or priority ringtones.
+Apply special handling for incoming calls on your accessory, such as full-screen alerts or priority ringtones. The system delivers [AlertingContext.Kind.activeCall](activecall.md) instead if the person answers the call somewhere else, such as on their phone.
 
 ## See Also
 
@@ -28,3 +28,4 @@ Apply special handling for incoming calls on your accessory, such as full-screen
 - [AlertingContext.Kind.notification](notification.md): A standard notification.
 - [AlertingContext.Kind.alarm](alarm.md): A classification for alarm notifications.
 - [AlertingContext.Kind.timer](timer.md): A timer notification.
+- [AlertingContext.Kind.activeCall](activecall.md): An active call notification.

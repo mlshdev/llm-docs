@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cplistimagerowitemrowelement
 
 # CPListImageRowItemRowElement (Swift)
@@ -14,6 +14,10 @@ A row element that displays an image, title, and subtitle.
 ```swift
 @MainActor class CPListImageRowItemRowElement
 ```
+
+## Mentioned In
+
+- [Creating a list-based interface for your CarPlay app](creating-a-list-based-interface-for-your-carplay-app.md)
 
 <a id="overview"></a>
 
@@ -74,6 +78,10 @@ A row element that displays an image, title, and subtitle.
 ```objectivec
 @interface CPListImageRowItemRowElement : CPListImageRowItemElement
 ```
+
+## Mentioned In
+
+- [Creating a list-based interface for your CarPlay app](creating-a-list-based-interface-for-your-carplay-app.md)
 
 <a id="overview"></a>
 

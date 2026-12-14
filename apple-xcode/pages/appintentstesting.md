@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/appintentstesting
 
 # App Intents Testing
@@ -51,18 +51,22 @@ The [App Intents](https://developer.apple.com/documentation/appintents) framewor
 
 ### Protocols
 
-- [AppEntityExpectationProviding](appintentstesting/appentityexpectationproviding.md): Beta. A value expectation that checks an app entity’s type and, optionally, its identifier or property values.
-- [AppIntentExpectationProviding](appintentstesting/appintentexpectationproviding.md): Beta. A type that describes the app intent you expect, including its type and, optionally, its parameter values and result.
-- [IntentValueExpectation](appintentstesting/intentvalueexpectation.md): Beta. A type that describes the value you expect for an intent parameter, an app entity property, or an intent result.
-- [ResolvableAppEntityExpectation](appintentstesting/resolvableappentityexpectation.md): Beta. An entity expectation that checks an app entity as the caller passed it, before any query runs.
-- [ResolvableIntentValueExpectation](appintentstesting/resolvableintentvalueexpectation.md): Beta. A value expectation that checks a value as the caller passed it, before any query runs.
+- [AppEntityExpectationProviding](appintentstesting/appentityexpectationproviding.md): A value expectation that checks an app entity’s type and, optionally, its identifier or property values.
+- [AppIntentExpectationProviding](appintentstesting/appintentexpectationproviding.md): A type that describes the app intent you expect, including its type and, optionally, its parameter values and result.
+- [IntentValueExpectation](appintentstesting/intentvalueexpectation.md): A type that describes the value you expect for an intent parameter, an app entity property, or an intent result.
+- [ResolvableAppEntityExpectation](appintentstesting/resolvableappentityexpectation.md): An entity expectation that checks an app entity as the caller passed it, before any query runs.
+- [ResolvableIntentValueExpectation](appintentstesting/resolvableintentvalueexpectation.md): A value expectation that checks a value as the caller passed it, before any query runs.
+- [TransientAppEntityExpectationProviding](appintentstesting/transientappentityexpectationproviding.md): A value expectation that checks a transient app entity’s type and, optionally, its property values.
 
 ### Structures
 
-- [AppEntityExpectation](appintentstesting/appentityexpectation.md): Beta. An expectation that checks an app entity’s type, its property values, and, optionally, its instance identifier.
-- [AppEntityIdentifierExpectation](appintentstesting/appentityidentifierexpectation.md): Beta. An expectation that checks whether an app entity is a specific instance by comparing its type and identifier.
-- [AppIntentExpectation](appintentstesting/appintentexpectation.md): Beta. An expectation that checks an app intent’s parameters and, optionally, the result the intent returns.
-- [IntentValueExpectationCallable](appintentstesting/intentvalueexpectationcallable.md): Beta. A value that you call with labeled value expectations to create an expectation on the corresponding parameters or properties.
-- [PredicateExpectation](appintentstesting/predicateexpectation.md): Beta. A value expectation that checks a value of any convertible type against a predicate.
-- [PrimitiveExpectation](appintentstesting/primitiveexpectation.md): Beta. A value expectation that checks whether a value is present or whether its string content matches.
-- [SkillDefinition](appintentstesting/skilldefinition.md): Beta. A definition that identifies one of an app’s skills by the app’s bundle identifier and the skill’s name.
+- [AppEntityExpectation](appintentstesting/appentityexpectation.md): An expectation that checks an app entity’s type, its property values, and, optionally, its instance identifier.
+- [AppEntityIdentifierExpectation](appintentstesting/appentityidentifierexpectation.md): An expectation that checks whether an app entity is a specific instance by comparing its type and identifier.
+- [AppIntentExpectation](appintentstesting/appintentexpectation.md): An expectation that checks an app intent’s parameters and, optionally, the result the intent returns.
+- [IntentValueExpectationCallable](appintentstesting/intentvalueexpectationcallable.md): A value that you call with labeled value expectations to create an expectation on the corresponding parameters or properties.
+- [PredicateExpectation](appintentstesting/predicateexpectation.md): A value expectation that checks a value of any convertible type against a predicate.
+- [PrimitiveExpectation](appintentstesting/primitiveexpectation.md): A value expectation that checks whether a value is present or whether its string content matches.
+- [ResolvableTransientAppEntityExpectation](appintentstesting/resolvabletransientappentityexpectation.md): An expectation that checks a transient app entity’s type and property values as the caller passed them.
+- [SkillDefinition](appintentstesting/skilldefinition.md): A definition that identifies one of an app’s skills by the app’s bundle identifier and the skill’s name.
+- [TransientAppEntityExpectation](appintentstesting/transientappentityexpectation.md): An expectation that checks a transient app entity’s type and property values, including properties that hold an entity checked by an [AppEntityExpectation](appintentstesting/appentityexpectation.md).
+- [TransientAppEntityExpectationCallable](appintentstesting/transientappentityexpectationcallable.md): A value that you call with labeled property expectations to create a transient app entity expectation.

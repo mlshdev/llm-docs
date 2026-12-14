@@ -1,26 +1,9 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary/assetslibrary-enumerations
 
-# AssetsLibrary Enumerations (Swift)
+# AssetsLibrary enumerations
 
-**Framework:** Assets Library  
-**Kind:** API Collection
-
-## Topics
-
-### Enumerations
-
-- [Error Codes](error-codes.md): AssetsLibrary-related error codes
-- [Types of Asset](types-of-asset.md): Constants to identify types of asset.
-
-## See Also
-
-### Reference
-
-- [AssetsLibrary Constants](assetslibrary-constants.md)
-- [AssetsLibrary Data Types](assetslibrary-data-types.md)
-
-# AssetsLibrary Enumerations (Objective-C)
+**Interface language:** Objective-C
 
 **Framework:** Assets Library  
 **Kind:** API Collection
@@ -31,12 +14,12 @@
 
 - [ALAssetOrientation](alassetorientation.md): Deprecated. Constants to indicate the orientation of an asset.
 - [ALAuthorizationStatus](alauthorizationstatus.md): Deprecated. Constants to indicate authorization status.
-- [Error Codes](error-codes.md): AssetsLibrary-related error codes
-- [Types of Asset](types-of-asset.md): Constants to identify types of asset.
+- [Error codes](error-codes.md): AssetsLibrary-related error codes
+- [Types of asset](types-of-asset.md): Constants to identify types of asset.
 
 ## See Also
 
 ### Reference
 
-- [AssetsLibrary Constants](assetslibrary-constants.md)
-- [AssetsLibrary Data Types](assetslibrary-data-types.md)
+- [AssetsLibrary constants](assetslibrary-constants.md)
+- [AssetsLibrary data types](assetslibrary-data-types.md)

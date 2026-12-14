@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary/alerrorinvalidproperty
 
 # ALErrorInvalidProperty
@@ -8,7 +8,7 @@
 **Framework:** Assets Library  
 **Kind:** Global Variable
 
-Value returned by `ALAsset/value(forProperty:)` if the property you tried to access is invalid.
+Value returned by [valueForProperty:](alasset/valueforproperty_.md) if the property you tried to access is invalid.
 
 ## Declaration
 

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary/alassetslibraryaccessgloballydeniederror
 
 # ALAssetsLibraryAccessGloballyDeniedError (Swift)
@@ -19,7 +19,7 @@ var ALAssetsLibraryAccessGloballyDeniedError: Int { get }
 
 ## Discussion
 
-This error may be returned in the [ALAssetsLibraryAccessFailureBlock](alassetslibraryaccessfailureblock.md) block for `ALAssetsLibrary/enumerateGroups(withTypes:using:failureBlock:)` and `ALAssetsLibrary/asset(for:resultBlock:failureBlock:)`.
+This error may be returned in the [ALAssetsLibraryAccessFailureBlock](alassetslibraryaccessfailureblock.md) block for [enumerateGroupsWithTypes:usingBlock:failureBlock:](alassetslibrary/enumerategroupswithtypes_usingblock_failureblock_.md) and [assetForURL:resultBlock:failureBlock:](alassetslibrary/assetforurl_resultblock_failureblock_.md).
 
 ## See Also
 
@@ -52,7 +52,7 @@ ALAssetsLibraryAccessGloballyDeniedError
 
 ## Discussion
 
-This error may be returned in the [ALAssetsLibraryAccessFailureBlock](alassetslibraryaccessfailureblock.md) block for `ALAssetsLibrary/enumerateGroups(withTypes:using:failureBlock:)` and `ALAssetsLibrary/asset(for:resultBlock:failureBlock:)`.
+This error may be returned in the [ALAssetsLibraryAccessFailureBlock](alassetslibraryaccessfailureblock.md) block for [enumerateGroupsWithTypes:usingBlock:failureBlock:](alassetslibrary/enumerategroupswithtypes_usingblock_failureblock_.md) and [assetForURL:resultBlock:failureBlock:](alassetslibrary/assetforurl_resultblock_failureblock_.md).
 
 ## See Also
 

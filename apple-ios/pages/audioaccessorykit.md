@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/audioaccessorykit
 
 # AudioAccessoryKit
@@ -39,18 +39,12 @@ Your companion app pairs the accessory using [AccessorySetupKit](accessorysetupk
 - [AccessoryControlDevice.Capabilities](audioaccessorykit/accessorycontroldevice/capabilities.md): A set of capabilities that an audio accessory supports.
 - [AccessoryControlDevice.Configuration](audioaccessorykit/accessorycontroldevice/configuration-swift.struct.md): The configuration for an accessory.
 
+### Spatial Audio
+
+- [AudioAccessoryHeadTracking](audioaccessorykit/audioaccessoryheadtracking.md): A class that forwards head-tracking sensor data from your audio accessory to the system’s Spatial Audio renderer.
+- [AccessorySensorUpdates](audioaccessorykit/accessorysensorupdates.md): An asynchronous sequence of raw head-tracking sensor frames from a connected audio accessory.
+
 ### Errors
 
 - [AccessoryControlDevice.Error](audioaccessorykit/accessorycontroldevice/error.md): An error that occurs during audio accessory configuration operations.
-
-### Classes
-
-- [AudioAccessoryHeadTracking](audioaccessorykit/audioaccessoryheadtracking.md)
-
-### Structures
-
-- [AccessorySensorUpdates](audioaccessorykit/accessorysensorupdates.md): Subscribes to a stream of raw sensor data packets from a connected accessory.
-
-### Enumerations
-
-- [AudioAccessoryError](audioaccessorykit/audioaccessoryerror.md)
+- [AudioAccessoryError](audioaccessorykit/audioaccessoryerror.md): An error that occurs when the system can’t forward a frame of head-tracking sensor data to the Spatial Audio renderer.

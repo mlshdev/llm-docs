@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessoryworker/session/send(message:)
 
 # send(message:)
 
 **Framework:** Accessory Transport Extension  
 **Kind:** Instance Method  
-**Availability:** iOS 27.3+ beta
+**Availability:** iOS 27.3+
 
 Sends a message to the transport extension.
 
@@ -29,4 +29,4 @@ This method conforms to [AccessoryFeatureSession](../../accessoryfeaturesession.
 
 ### Sending data
 
-- [send(data:)](send%28data_%29.md): Beta. Sends data to the transport extension within a session.
+- [send(data:)](send%28data_%29.md): Sends data to the transport extension within a session.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/wifiaware/wapublisherlistener/action/addingconnections(from:)
 
 # addingConnections(from:)
@@ -23,13 +23,13 @@ static func addingConnections(from pairedDevices: WAPublisherListener.Devices) -
 
 ## Return Value
 
-A new `WAPublisherListener.Action` that configures the listener to accept network connections from specified paired devices.
+A new [WAPublisherListener.Action](../action.md) that configures the listener to accept network connections from specified paired devices.
 
 <a id="Discussion"></a>
 
 ## Discussion
 
-Set up your app’s first connection to a device using Wi-Fi Aware service discovery. Apps can do so by defining a single “control” service used for initial discovery and connection, and creating a `NetworkListener` for that service via [connecting(to:from:datapath:)](connecting%28to_from_datapath_%29.md). Subsequent connections may then use a `.addingConnections` `NetworkListener` to quickly connect without going through the service discovery process again.
+Set up your app’s first connection to a device using Wi-Fi Aware service discovery. Apps can do so by defining a single “control” service used for initial discovery and connection, and creating a [NetworkListener](https://developer.apple.com/documentation/network/networklistener) for that service via [connecting(to:from:datapath:)](connecting%28to_from_datapath_%29.md). Subsequent connections may then use a `.addingConnections` [NetworkListener](https://developer.apple.com/documentation/network/networklistener) to quickly connect without going through the service discovery process again.
 
 The framework limits the listener to accepting connections from the paired devices specified.
 

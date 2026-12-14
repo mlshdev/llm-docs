@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcode/building-your-app-to-include-debugging-information
 
 # Building your app to include debugging information
@@ -41,4 +41,4 @@ For more information on archiving your app for distribution, see [Distributing y
 
 ### Reports
 
-- [Diagnosing issues using crash reports and device logs](diagnosing-issues-using-crash-reports-and-device-logs.md): Use crash reports and device logs to debug app issues.
+- [Diagnosing issues using crash reports and device logs](diagnosing-issues-using-crash-reports-and-device-logs.md): Use crash reports and device logs from the App Store, TestFlight, and your devices to debug app issues.

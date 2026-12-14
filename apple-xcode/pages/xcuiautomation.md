@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcuiautomation
 
 # XCUIAutomation (Swift)
@@ -13,7 +13,7 @@ Replicate sequences of interactions and make sure that your app’s user interfa
 
 ## Overview
 
-UI testing lets you verify that when you change parts of your app’s data model, your app’s view controllers, views, and controls respond appropriately. You can also create test cases to manipulate your app’s views and controls, as if a person is interacting with your interface. Use the XCUIAutomation framework to control your app’s user interface and inspect its state. Use [XCTest](xctest.md) to write tests that control your app using XCUIAutomation, and check if your app’s state matches your expectations.
+UI testing lets you verify that when you change parts of your app’s data model, your app’s view controllers, views, and controls respond appropriately. You can also create tests to manipulate your app’s views and controls, as if a person is interacting with your interface. Use the XCUIAutomation framework to control your app’s user interface and inspect its state. Use [Swift Testing](testing.md) to write tests that control your app using XCUIAutomation, and check if your app’s state matches your expectations. You can also use [XCTest](xctest.md) for existing UI tests.
 
 > **Note**
 
@@ -83,7 +83,7 @@ Replicate sequences of interactions and make sure that your app’s user interfa
 
 ## Overview
 
-UI testing lets you verify that when you change parts of your app’s data model, your app’s view controllers, views, and controls respond appropriately. You can also create test cases to manipulate your app’s views and controls, as if a person is interacting with your interface. Use the XCUIAutomation framework to control your app’s user interface and inspect its state. Use [XCTest](xctest.md) to write tests that control your app using XCUIAutomation, and check if your app’s state matches your expectations.
+UI testing lets you verify that when you change parts of your app’s data model, your app’s view controllers, views, and controls respond appropriately. You can also create tests to manipulate your app’s views and controls, as if a person is interacting with your interface. Use the XCUIAutomation framework to control your app’s user interface and inspect its state. Use [Swift Testing](testing.md) to write tests that control your app using XCUIAutomation, and check if your app’s state matches your expectations. You can also use [XCTest](xctest.md) for existing UI tests.
 
 > **Note**
 

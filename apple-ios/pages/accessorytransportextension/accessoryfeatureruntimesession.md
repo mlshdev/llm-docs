@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessoryfeatureruntimesession
 
 # AccessoryFeatureRuntimeSession
 
 **Framework:** Accessory Transport Extension  
 **Kind:** Protocol  
-**Availability:** iOS 27.3+ beta
+**Availability:** iOS 27.3+
 
 A protocol that represents a feature session’s transport extension.
 
@@ -27,12 +27,12 @@ The framework supplies the types that conform to this protocol. Once your transp
 
 ### Managing the session life cycle
 
-- [activate()](accessoryfeatureruntimesession/activate%28%29.md): Beta. Registers the session and requests that the system start it.
-- [invalidate()](accessoryfeatureruntimesession/invalidate%28%29.md): Beta. Unregisters the session.
+- [activate()](accessoryfeatureruntimesession/activate%28%29.md): Registers the session and requests that the system start it.
+- [invalidate()](accessoryfeatureruntimesession/invalidate%28%29.md): Unregisters the session.
 
 ### Sending data
 
-- [send(data:)](accessoryfeatureruntimesession/send%28data_%29.md): Beta. Sends data to the data provider extension.
+- [send(data:)](accessoryfeatureruntimesession/send%28data_%29.md): Sends data to the data provider extension.
 
 ## Relationships
 
@@ -51,5 +51,5 @@ The framework supplies the types that conform to this protocol. Once your transp
 ### Managing feature sessions
 
 - [AccessoryFeatureSession](accessoryfeaturesession.md): A protocol that represents the session’s data provider.
-- [AccessoryFeatureSessionHandler](accessoryfeaturesessionhandler.md): Beta. A protocol that receives events from a data provider extension’s feature session.
-- [AccessoryFeatureRuntimeSessionHandler](accessoryfeatureruntimesessionhandler.md): Beta. A protocol that receives events from a transport extension’s feature session.
+- [AccessoryFeatureSessionHandler](accessoryfeaturesessionhandler.md): A protocol that receives events from a data provider extension’s feature session.
+- [AccessoryFeatureRuntimeSessionHandler](accessoryfeatureruntimesessionhandler.md): A protocol that receives events from a transport extension’s feature session.

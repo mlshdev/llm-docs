@@ -1,7 +1,7 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary/property-keys
 
-# Property Keys (Swift)
+# Property keys (Swift)
 
 **Framework:** Assets Library  
 **Kind:** API Collection
@@ -12,10 +12,10 @@ Constants for the keys for the properties you can get from an asset.
 
 ### Constants
 
-- [Invalid Property Value](invalid-property-value.md): A constant to indicate that a property accessed by `ALAsset/value(forProperty:)` is invalid.
-- [Asset Types](asset-types.md): Constants that specify the type of an asset.
+- [Invalid property value](invalid-property-value.md): A constant to indicate that a property accessed by [valueForProperty:](alasset/valueforproperty_.md) is invalid.
+- [Asset types](asset-types.md): Constants that specify the type of an asset.
 
-# Property Keys (Objective-C)
+# Property keys (Objective-C)
 
 **Framework:** Assets Library  
 **Kind:** API Collection
@@ -39,5 +39,5 @@ Constants for the keys for the properties you can get from an asset.
 
 ### Constants
 
-- [Invalid Property Value](invalid-property-value.md): A constant to indicate that a property accessed by `ALAsset/value(forProperty:)` is invalid.
-- [Asset Types](asset-types.md): Constants that specify the type of an asset.
+- [Invalid property value](invalid-property-value.md): A constant to indicate that a property accessed by [valueForProperty:](alasset/valueforproperty_.md) is invalid.
+- [Asset types](asset-types.md): Constants that specify the type of an asset.

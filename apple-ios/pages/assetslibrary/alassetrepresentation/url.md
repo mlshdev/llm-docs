@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary/alassetrepresentation/url
 
 # url
@@ -8,8 +8,16 @@
 **Framework:** Assets Library  
 **Kind:** Instance Method
 
+Returns a persistent URL uniquely identifying the representation.
+
 ## Declaration
 
 ```objectivec
 - (NSURL *) url;
 ```
+
+<a id="return-value"></a>
+
+## Return Value
+
+A persistent URL uniquely identifying the representation.

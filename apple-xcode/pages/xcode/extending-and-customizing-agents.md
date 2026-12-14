@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcode/extending-and-customizing-agents
 
 # Extending and customizing agents
@@ -33,7 +33,15 @@ Xcode includes built-in expertise that can guide agents to use the best APIs and
 
 For example, when you enter a prompt that includes translating part of your app, Xcode performs localization steps and employs translation subagents. When you enter prompts that include a request to plan, Xcode automatically enters plan mode for exploring ideas without modifying your code.
 
-Alternatively, explicitly invoke a skill using a slash command, such as `/plan` for plan mode. To discover all the skills available in Xcode, type the slash (`/`) character in the message text field and scroll through the list in the pop-up menu. To exit plan mode that’s a workflow skill, type `/exit` and choose `/exit-plan` from the pop-up menu.
+To make sure an agent uses a skill, type the slash (`/`) character in the message text field and choose a skill from the pop-up menu that appears. For example, choose `plan` to start planning and choose `exit-plan` to end planning.
+
+To export skills available in Xcode, enter this command in Terminal:
+
+```shell
+% xcrun agent skills export
+```
+
+To learn more about a skill in Xcode, ask your agent to describe it or give you example prompts that use it.
 
 <a id="Customize-agent-environments"></a>
 
@@ -41,11 +49,10 @@ Alternatively, explicitly invoke a skill using a slash command, such as `/plan` 
 
 Using product-specific configuration files, you can customize agents beyond the options available in Intelligence settings and the coding assistant. For example, you can set a default model, add additional Model Context Protocol (MCP) servers, and create your own skills.
 
-Place the configuration files in agent-specific subfolders in the `~/Library/Developer/Xcode/CodingAssistant` folder that Xcode uses exclusively. For example, place Claude Agent, Codex, and Gemini configuration files in the following folders:
+Place the configuration files in agent-specific subfolders in the `~/Library/Developer/Xcode/CodingAssistant` folder that Xcode uses exclusively. For example, place Claude Agent and Codex configuration files in the following folders:
 
 - `~/Library/Developer/Xcode/CodingAssistant/ClaudeAgentConfig`
 - `~/Library/Developer/Xcode/CodingAssistant/codex`
-- `~/Library/Developer/Xcode/CodingAssistant/gemini`
 
 > **Note**
 

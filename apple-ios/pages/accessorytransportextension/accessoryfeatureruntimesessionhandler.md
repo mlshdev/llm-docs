@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessoryfeatureruntimesessionhandler
 
 # AccessoryFeatureRuntimeSessionHandler
 
 **Framework:** Accessory Transport Extension  
 **Kind:** Protocol  
-**Availability:** iOS 27.3+ beta
+**Availability:** iOS 27.3+
 
 A protocol that receives events from a transport extension’s feature session.
 
@@ -29,16 +29,16 @@ Implement the only required method, [sessionStarted(\_:)](accessoryfeatureruntim
 
 ### Handling the session life cycle
 
-- [sessionStarted(\_:)](accessoryfeatureruntimesessionhandler/sessionstarted%28__%29.md): Beta. Notifies the handler when its feature session starts.
-- [sessionInvalidated(error:)](accessoryfeatureruntimesessionhandler/sessioninvalidated%28error_%29.md): Beta. Notifies the handler when its feature session ends.
+- [sessionStarted(\_:)](accessoryfeatureruntimesessionhandler/sessionstarted%28__%29.md): Notifies the handler when its feature session starts.
+- [sessionInvalidated(error:)](accessoryfeatureruntimesessionhandler/sessioninvalidated%28error_%29.md): Notifies the handler when its feature session ends.
 
 ### Receiving data
 
-- [dataReceived(\_:)](accessoryfeatureruntimesessionhandler/datareceived%28__%29.md): Beta. Handles data that the data provider extension sends.
+- [dataReceived(\_:)](accessoryfeatureruntimesessionhandler/datareceived%28__%29.md): Handles data that the data provider extension sends.
 
 ### Associated Types
 
-- [Session](accessoryfeatureruntimesessionhandler/session.md): Beta. A session type that the handler serves.
+- [Session](accessoryfeatureruntimesessionhandler/session.md): A session type that the handler serves.
 
 ## Relationships
 
@@ -52,5 +52,5 @@ Implement the only required method, [sessionStarted(\_:)](accessoryfeatureruntim
 ### Managing feature sessions
 
 - [AccessoryFeatureSession](accessoryfeaturesession.md): A protocol that represents the session’s data provider.
-- [AccessoryFeatureSessionHandler](accessoryfeaturesessionhandler.md): Beta. A protocol that receives events from a data provider extension’s feature session.
-- [AccessoryFeatureRuntimeSession](accessoryfeatureruntimesession.md): Beta. A protocol that represents a feature session’s transport extension.
+- [AccessoryFeatureSessionHandler](accessoryfeaturesessionhandler.md): A protocol that receives events from a data provider extension’s feature session.
+- [AccessoryFeatureRuntimeSession](accessoryfeatureruntimesession.md): A protocol that represents a feature session’s transport extension.

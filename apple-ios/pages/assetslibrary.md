@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary
 
 # Assets Library (Swift)
@@ -18,14 +18,6 @@ Use the Assets Library framework to access the pictures and videos managed by th
 > **Important**
 
 >  The Assets Library framework is deprecated as of iOS 9.0. Instead, use the [PhotoKit](https://developer.apple.com/documentation/photokit) framework, which in iOS 8.0 and later provides more features and better performance for working with a user’s photo library.
-
-## Topics
-
-### Reference
-
-- [AssetsLibrary Enumerations](assetslibrary/assetslibrary-enumerations.md)
-- [AssetsLibrary Constants](assetslibrary/assetslibrary-constants.md)
-- [AssetsLibrary Data Types](assetslibrary/assetslibrary-data-types.md)
 
 # Assets Library (Objective-C)
 
@@ -57,9 +49,9 @@ Use the Assets Library framework to access the pictures and videos managed by th
 
 ### Reference
 
-- [AssetsLibrary Enumerations](assetslibrary/assetslibrary-enumerations.md)
-- [AssetsLibrary Constants](assetslibrary/assetslibrary-constants.md)
-- [AssetsLibrary Data Types](assetslibrary/assetslibrary-data-types.md)
+- [AssetsLibrary enumerations](assetslibrary/assetslibrary-enumerations.md)
+- [AssetsLibrary constants](assetslibrary/assetslibrary-constants.md)
+- [AssetsLibrary data types](assetslibrary/assetslibrary-data-types.md)
 
 ### Macros
 

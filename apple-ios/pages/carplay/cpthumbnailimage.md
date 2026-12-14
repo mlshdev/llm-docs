@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cpthumbnailimage
 
 # CPThumbnailImage (Swift)
@@ -14,6 +14,10 @@ An image that can display overlays and metadata on top of the image.
 ```swift
 @MainActor class CPThumbnailImage
 ```
+
+## Mentioned In
+
+- [Configuring the Now Playing interface for your app](configuring-the-now-playing-interface-for-your-app.md)
 
 <a id="overview"></a>
 
@@ -80,6 +84,10 @@ An image that can display overlays and metadata on top of the image.
 ```objectivec
 @interface CPThumbnailImage : NSObject
 ```
+
+## Mentioned In
+
+- [Configuring the Now Playing interface for your app](configuring-the-now-playing-interface-for-your-app.md)
 
 <a id="overview"></a>
 

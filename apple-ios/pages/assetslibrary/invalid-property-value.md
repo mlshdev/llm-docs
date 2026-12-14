@@ -1,36 +1,36 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary/invalid-property-value
 
-# Invalid Property Value (Swift)
+# Invalid property value (Swift)
 
 **Framework:** Assets Library  
 **Kind:** API Collection
 
-A constant to indicate that a property accessed by `ALAsset/value(forProperty:)` is invalid.
+A constant to indicate that a property accessed by [valueForProperty:](alasset/valueforproperty_.md) is invalid.
 
 ## See Also
 
 ### Constants
 
-- [Property Keys](property-keys.md): Constants for the keys for the properties you can get from an asset.
-- [Asset Types](asset-types.md): Constants that specify the type of an asset.
+- [Property keys](property-keys.md): Constants for the keys for the properties you can get from an asset.
+- [Asset types](asset-types.md): Constants that specify the type of an asset.
 
-# Invalid Property Value (Objective-C)
+# Invalid property value (Objective-C)
 
 **Framework:** Assets Library  
 **Kind:** API Collection
 
-A constant to indicate that a property accessed by `ALAsset/value(forProperty:)` is invalid.
+A constant to indicate that a property accessed by [valueForProperty:](alasset/valueforproperty_.md) is invalid.
 
 ## Topics
 
 ### Constants
 
-- [ALErrorInvalidProperty](alerrorinvalidproperty.md): Deprecated. Value returned by `ALAsset/value(forProperty:)` if the property you tried to access is invalid.
+- [ALErrorInvalidProperty](alerrorinvalidproperty.md): Deprecated. Value returned by [valueForProperty:](alasset/valueforproperty_.md) if the property you tried to access is invalid.
 
 ## See Also
 
 ### Constants
 
-- [Property Keys](property-keys.md): Constants for the keys for the properties you can get from an asset.
-- [Asset Types](asset-types.md): Constants that specify the type of an asset.
+- [Property keys](property-keys.md): Constants for the keys for the properties you can get from an asset.
+- [Asset types](asset-types.md): Constants that specify the type of an asset.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorynotifications/alertingcontext/kind-swift.enum
 
 # AlertingContext.Kind
@@ -23,10 +23,7 @@ enum Kind
 - [AlertingContext.Kind.incomingCall](kind-swift.enum/incomingcall.md): An incoming call notification.
 - [AlertingContext.Kind.alarm](kind-swift.enum/alarm.md): A classification for alarm notifications.
 - [AlertingContext.Kind.timer](kind-swift.enum/timer.md): A timer notification.
-
-### Enumeration Cases
-
-- [AlertingContext.Kind.activeCall](kind-swift.enum/activecall.md): Beta. An active call notification.
+- [AlertingContext.Kind.activeCall](kind-swift.enum/activecall.md): An active call notification.
 
 ## Relationships
 

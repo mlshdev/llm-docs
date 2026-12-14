@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessoryfeatureruntimesession/send(data:)
 
 # send(data:)
 
 **Framework:** Accessory Transport Extension  
 **Kind:** Instance Method  
-**Availability:** iOS 27.3+ beta
+**Availability:** iOS 27.3+
 
 Sends data to the data provider extension.
 
@@ -29,4 +29,4 @@ Your app defines the data format. Send data only after the system calls [session
 
 ### AccessoryFeatureRuntimeSession Implementations
 
-- [send(data:)](send%28data_%29-ut41.md): Beta.
+- [send(data:)](send%28data_%29-ut41.md)

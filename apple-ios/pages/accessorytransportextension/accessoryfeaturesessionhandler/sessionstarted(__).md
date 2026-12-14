@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessoryfeaturesessionhandler/sessionstarted(_:)
 
 # sessionStarted(\_:)
 
 **Framework:** Accessory Transport Extension  
 **Kind:** Instance Method  
-**Availability:** iOS 27.3+ beta
+**Availability:** iOS 27.3+
 
 Notifies the handler when its feature session starts.
 
@@ -33,4 +33,4 @@ Save this session so your app can send data to the transport extension at a late
 
 ### Handling the session life cycle
 
-- [sessionInvalidated(error:)](sessioninvalidated%28error_%29.md): Beta. Notifies the handler when its feature session ends.
+- [sessionInvalidated(error:)](sessioninvalidated%28error_%29.md): Notifies the handler when its feature session ends.

@@ -1,11 +1,11 @@
-# Apple Xcode and developer tools snapshot-6bb1532b03d3: full documentation
+# Apple Xcode and developer tools snapshot-4800061331f8: full documentation
 
 Source: https://developer.apple.com/documentation/xcode
-Catalog snapshot: 6bb1532b03d3926068d90735187eda38862dcecfa0cfd2ccaae82490796174b1
-Content digest: ee20a4b01464caa985a09dd39085ff55a15f80d183a423cb1eff4c3be184c721
-Captured at: 2026-11-22T23:58:10.597Z
+Catalog snapshot: 4800061331f89f70c4745fad460691846630dd337a9c0767209d0c75422d17c5
+Content digest: 013214b5e455b341e6c735ce7867c983e6d8af85923a7e56b8e0a66c7207fcec
+Captured at: 2026-12-14T08:26:20.450Z
 
 This corpus is published as 2 retrieval-sized volumes. Read the volumes in order for the complete corpus.
 
-- [Volume 1](llms-full.001.txt): 1987 documents, 8383791 bytes, SHA-256 `96fab97e3aaf3475f70b0ab3da82faa2eea16ff683d89dd9beaf57861d7524da`.
-- [Volume 2](llms-full.002.txt): 1351 documents, 5012615 bytes, SHA-256 `d566adfbdf72b941f6591296e1f9a0b062db3e5c1e7b9dd1a747cbdd271dce66`.
+- [Volume 1](llms-full.001.txt): 1992 documents, 8370974 bytes, SHA-256 `0cc34aca0693b505111a009b05b83315e9a3be8256a035fd919348d11431bd11`.
+- [Volume 2](llms-full.002.txt): 1355 documents, 5039312 bytes, SHA-256 `5357dd6121929101af17be3348b74f3130887bcb60f8880ce810be0391d656a8`.

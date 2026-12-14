@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcode/responding-to-low-memory-warnings
 
 # Responding to low-memory warnings
@@ -17,6 +17,10 @@ iOS sends your app a warning when its memory use approaches the limit of availab
 - UIKit calls the [didReceiveMemoryWarning()](https://developer.apple.com/documentation/uikit/uiviewcontroller/didreceivememorywarning%28%29) method of active [UIViewController](https://developer.apple.com/documentation/uikit/uiviewcontroller) objects.
 - iOS posts [didReceiveMemoryWarningNotification](https://developer.apple.com/documentation/uikit/uiapplication/didreceivememorywarningnotification) to the default notification center.
 - Dispatch queues receive an event with source type [DISPATCH_SOURCE_TYPE_MEMORYPRESSURE](https://developer.apple.com/documentation/dispatch/dispatch_source_type_memorypressure).
+
+> **Note**
+
+> To simulate a memory pressure notification in Device Hub, choose Device \> Simulate Memory Warning.
 
 The operating system sends low-memory warnings using a best-effort approach, and your app needs to respond to them as quickly as possible. If memory demand on the system increases faster than the warnings relieve memory pressure, the system may not have time to send the low-memory warnings and wait for apps to respond. When this occurs, the system resorts to jettisoning apps to reclaim their memory and recording the reason in a log file, as described in [Identifying high-memory use with jetsam event reports](identifying-high-memory-use-with-jetsam-event-reports.md).
 

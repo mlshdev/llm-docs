@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcode/bundles-and-frameworks
 
 # Bundles and frameworks
@@ -17,7 +17,7 @@ Organize code and resources in bundles and frameworks.
 ### Frameworks
 
 - [Creating a static framework](creating-a-static-framework.md): Configure your project to build a new static framework.
-- [Creating a multiplatform binary framework bundle](creating-a-multi-platform-binary-framework-bundle.md): Combine variants of a binary framework or library into an XCFramework bundle that supports multiple platforms.
+- [Creating a multiplatform binary framework bundle](creating-a-multiplatform-binary-framework-bundle.md): Combine variants of a binary framework or library into an XCFramework bundle that supports multiple platforms.
 - [Identifying and addressing framework module issues](identifying-and-addressing-framework-module-issues.md): Detect and fix common problems found in framework modules with the module verifier.
 
 ## See Also

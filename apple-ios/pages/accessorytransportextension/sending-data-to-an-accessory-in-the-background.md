@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/sending-data-to-an-accessory-in-the-background
 
 # Sending data to an accessory in the background
@@ -14,7 +14,7 @@ Move data between your accessory and your app when a person’s device is asleep
 
 The Accessory Transport Extension framework lets your app exchange data with your accessory without waiting for the person to open your app or turn on their iPhone’s screen. Use this capability for tasks like status synchronization or silent preparation for firmware updates.
 
-To implement background data transfer, the framework provides *accessory workers*. Use [AccessoryWorker](accessoryworker.md), or [AccessoryGPUWorker](accessorygpuworker.md) if your app’s background tasks need to use the GPU. Unlike notification forwarding, accessory workers send and receive data in a format that you define. As a result, your app needs to take its own steps to protect sensitive data.
+To implement background data transfer, the framework provides *accessory workers*. Use [AccessoryWorker](accessoryworker.md) for general-purpose background tasks, or [AccessoryGPUWorker](accessorygpuworker.md) if your app’s background tasks need to use the GPU. Unlike notification forwarding, accessory workers send and receive data in a format that you define. As a result, your app needs to take its own steps to protect sensitive data.
 
 Data can flow from your app to your accessory or from your accessory to your app, and your accessory starts the exchange. The accessory might report a change to your app, such as when a person turns a dial on a thermostat accessory: your companion app shows the new mode the next time the person opens it. Alternatively, the accessory might ask your app for a piece of data when it connects, such as the current weather, and your background [AccessoryWorker](accessoryworker.md) extension then supplies the weather conditions for display on the accessory.
 
@@ -23,11 +23,15 @@ To exchange data in the background, your app implements two extensions:
 - **[AccessoryDataProvider](accessorydataprovider.md)**: Declares the worker feature, handles data that the transport extension sends, and can save results to the shared app group container for your companion app.
 - **[AccessoryTransportAppExtension](accessorytransportappextension.md)**: Enrolls the worker feature for the accessory, opens a session when your accessory reports a change, and relays data between your accessory and your data provider extension over Bluetooth.
 
+> **Important**
+
+> Don’t use accessory-background processing for tasks unrelated to servicing your app’s connected accessory.
+
 <a id="Declare-the-worker-feature-in-your-data-provider-extension"></a>
 
 ## Declare the worker feature in your data provider extension
 
-Declare the worker feature so the system can route sessions from your transport extension to the correct handler. In your extension’s target properties, add the feature’s `AccessoryWorker/featureID` to the `EXCapabilities` key:
+Declare the worker feature so the system can route sessions from your transport extension to the correct handler. In your extension’s target properties, add the feature’s [featureID](accessoryfeature/featureid.md) to the `EXCapabilities` key:
 
 ```xml
 <plist>
@@ -135,13 +139,19 @@ func invalidationHandler(error: AccessoryTransportSession.Error?) {
 
 The code checks the status first because returning from [activate()](accessoryfeatureruntimesession/activate%28%29.md) doesn’t mean the session started, and the method doesn’t throw when the feature isn’t enrolled. The system can also decline to launch your data provider extension for the feature session when the device is under heavy load or the battery is low.
 
-Keep your worker sessions brief instead of leaving one open for the entire Bluetooth connection, since the system counts your extension’s battery usage against your app’s battery usage.
+Keep your worker sessions brief to conserve the device’s battery, instead of leaving one open for the entire Bluetooth connection.
+
+> **Note**
+
+> When another app shares your accessory, that app enrolls its own worker features, and the system applies its limits separately from yours. For more information, see [Accessory features](accessory-features.md).
 
 <a id="Send-the-mode-change-and-end-the-session"></a>
 
 ## Send the mode change and end the session
 
 When the feature session starts, the system calls [sessionStarted(\_:)](accessoryfeatureruntimesessionhandler/sessionstarted%28__%29.md) on the handler you passed to [makeFeatureSession(\_:)](accessorytransportsession/makefeaturesession%28__%29.md), which conforms to [AccessoryWorker.FeatureSession.Handler](accessoryworker/featuresession/handler.md). Send the data your accessory reports at that time, then wait for your data provider extension’s acknowledgment before invalidating the session.
+
+Stop each task as soon as its work finishes to protect the device’s resources and battery. Do intensive work with [AccessoryGPUWorker](accessorygpuworker.md), for which the system limits the number of tasks in a given period and stops each task after three minutes. For more information, see [AccessoryGPUWorker](accessorygpuworker.md).
 
 The following code sends the thermostat’s new mode as soon as the session starts:
 
@@ -221,5 +231,5 @@ The companion app reads the saved mode from the shared container the next time t
 
 ### Background work
 
-- [AccessoryWorker](accessoryworker.md): Beta. A feature that carries data between your data provider and transport extensions.
-- [AccessoryGPUWorker](accessorygpuworker.md): Beta. A feature for GPU work that carries data between your data provider and transport extensions.
+- [AccessoryWorker](accessoryworker.md): A feature that carries data between your data provider and transport extensions.
+- [AccessoryGPUWorker](accessorygpuworker.md): A feature for GPU work that carries data between your data provider and transport extensions.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/assetslibrary/alassetsfilter
 
 # ALAssetsFilter
@@ -26,15 +26,15 @@
 >
 > In the Photos framework, the [PHFetchOptions](https://developer.apple.com/documentation/photos/phfetchoptions) class provides functionality for filtering requests for assets or collections.
 
-You use filters with the `ALAssetsGroup/setAssetsFilter(_:)` method in [ALAssetsGroup](alassetsgroup.md).
+You use filters with the [setAssetsFilter:](alassetsgroup/setassetsfilter_.md) method in [ALAssetsGroup](alassetsgroup.md).
 
 ## Topics
 
-### Type Methods
+### Creating filters
 
-- [allAssets](alassetsfilter/allassets.md): Deprecated.
-- [allPhotos](alassetsfilter/allphotos.md): Deprecated.
-- [allVideos](alassetsfilter/allvideos.md): Deprecated.
+- [allAssets](alassetsfilter/allassets.md): Deprecated. Returns a filter that gets all assets in the assets group.
+- [allPhotos](alassetsfilter/allphotos.md): Deprecated. Returns a filter that gets all photos in the assets group.
+- [allVideos](alassetsfilter/allvideos.md): Deprecated. Returns a filter that gets all videos in the assets group.
 
 ## Relationships
 

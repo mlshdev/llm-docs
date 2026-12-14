@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cplisttemplate/listheader
 
 # listHeader (Swift)
@@ -14,6 +14,10 @@ An optional header to display between the navigation bar and first section of co
 ```swift
 var listHeader: CPListTemplateDetailsHeader? { get set }
 ```
+
+## Mentioned In
+
+- [Creating a list-based interface for your CarPlay app](../creating-a-list-based-interface-for-your-carplay-app.md)
 
 <a id="discussion"></a>
 
@@ -42,6 +46,10 @@ An optional header to display between the navigation bar and first section of co
 ```objectivec
 @property (nonatomic, strong, nullable) CPListTemplateDetailsHeader * listHeader;
 ```
+
+## Mentioned In
+
+- [Creating a list-based interface for your CarPlay app](../creating-a-list-based-interface-for-your-carplay-app.md)
 
 <a id="discussion"></a>
 

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/carplay/cplistimagerowitem/listimagerowhandler
 
 # listImageRowHandler (Swift)
@@ -14,6 +14,10 @@ The closure to run when someone interacts with one of the elements in the row.
 ```swift
 var listImageRowHandler: ((CPListImageRowItem, Int, @escaping () -> Void) -> Void)? { get set }
 ```
+
+## Mentioned In
+
+- [Creating a list-based interface for your CarPlay app](../creating-a-list-based-interface-for-your-carplay-app.md)
 
 <a id="discussion"></a>
 
@@ -63,6 +67,10 @@ The closure to run when someone interacts with one of the elements in the row.
 ```objectivec
 @property (nonatomic, copy, nullable) void (^listImageRowHandler)(CPListImageRowItem *item, NSInteger index, dispatch_block_t completionBlock);
 ```
+
+## Mentioned In
+
+- [Creating a list-based interface for your CarPlay app](../creating-a-list-based-interface-for-your-carplay-app.md)
 
 <a id="discussion"></a>
 

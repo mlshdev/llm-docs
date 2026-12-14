@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcode/identifying-high-memory-use-with-jetsam-event-reports
 
 # Identifying high-memory use with jetsam event reports
@@ -50,7 +50,7 @@ A jetsam event report contains a `processes` array, with each item in the array 
 
 > **Important**
 
-> If your app crashed, but the jettisoned process isn’t your app, then the crash isn’t due to memory pressure. To diagnose your app’s issue, see [Acquiring crash reports and diagnostic logs](acquiring-crash-reports-and-diagnostic-logs.md) to locate its crash report.
+> If your app crashed, but the jettisoned process isn’t your app, then the crash isn’t due to memory pressure. To diagnose your app’s issue, see [Diagnosing issues using crash reports and device logs](diagnosing-issues-using-crash-reports-and-device-logs.md) to locate its crash report.
 
 This example is one process entry in the `processes` array:
 

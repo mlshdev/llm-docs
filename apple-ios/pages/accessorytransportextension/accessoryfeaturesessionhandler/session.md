@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessoryfeaturesessionhandler/session
 
 # Session
 
 **Framework:** Accessory Transport Extension  
 **Kind:** Associated Type  
-**Availability:** iOS 27.3+ beta
+**Availability:** iOS 27.3+
 
 A session type that the handler serves.
 

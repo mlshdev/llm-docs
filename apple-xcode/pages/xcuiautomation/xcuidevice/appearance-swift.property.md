@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-6bb1532b03d3; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcuiautomation/xcuidevice/appearance-swift.property
 
 # appearance (Swift)
@@ -26,7 +26,7 @@ let previousAppearance = XCUIDevice.shared.appearance
 XCUIDevice.shared.appearance = .dark
 ```
 
-Set the property once in your test fixture’s setup or intialization code to set an appearance for all the test methods in that fixture.
+Set the property in your test suite’s initializer, or in [setUp()](../../xctest/xctest/setup%28%29.md) if you use XCTest, to set an appearance for all the tests in that suite.
 
 ## See Also
 
@@ -60,7 +60,7 @@ let previousAppearance = XCUIDevice.shared.appearance
 XCUIDevice.shared.appearance = .dark
 ```
 
-Set the property once in your test fixture’s setup or intialization code to set an appearance for all the test methods in that fixture.
+Set the property in your test suite’s initializer, or in [setUp](../../xctest/xctest/setup%28%29.md) if you use XCTest, to set an appearance for all the tests in that suite.
 
 ## See Also
 

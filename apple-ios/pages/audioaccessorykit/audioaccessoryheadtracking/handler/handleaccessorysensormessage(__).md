@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/audioaccessorykit/audioaccessoryheadtracking/handler/handleaccessorysensormessage(_:)
 
 # handleAccessorySensorMessage(\_:)
@@ -7,7 +7,7 @@
 **Kind:** Instance Method  
 **Availability:** iOS 27.0+
 
-Called when a `TransportMessage` arrives from the accessory’s transport extension on the inbound channel.
+Notifies the handler when your transport extension sends a message.
 
 ## Declaration
 
@@ -17,10 +17,10 @@ func handleAccessorySensorMessage(_ message: TransportMessage)
 
 ## Parameters
 
-- `message`: The transport-layer message as delivered by `DeviceAccess`.
+- `message`: The message that your transport extension sends.
 
 <a id="discussion"></a>
 
 ## Discussion
 
-Use this to receive control-plane payloads from your `AccessoryTransportExtension` (e.g. configuration acknowledgements, vendor-specific messages). For raw IMU sample delivery, the extension should call `Session.sendDataToAudioExtension(_:)` directly.
+Use this method to handle messages from your transport extension other than sensor data, such as configuration acknowledgements or vendor-specific messages.

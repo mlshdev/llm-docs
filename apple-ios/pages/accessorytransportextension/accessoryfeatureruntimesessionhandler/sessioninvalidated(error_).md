@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-439cc9c12e2a; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/accessorytransportextension/accessoryfeatureruntimesessionhandler/sessioninvalidated(error:)
 
 # sessionInvalidated(error:)
 
 **Framework:** Accessory Transport Extension  
 **Kind:** Instance Method  
-**Availability:** iOS 27.3+ beta
+**Availability:** iOS 27.3+
 
 Notifies the handler when its feature session ends.
 
@@ -23,10 +23,10 @@ func sessionInvalidated(error: (any Error)?)
 
 ## Discussion
 
-The framework throws [AccessoryTransportSession.Error.unavailable](../accessorytransportsession/error/unavailable.md) if the device loses feature eligibility as the session runs. Release any references to the session when the system calls this method.
+The system passes [AccessoryTransportSession.Error.unavailable](../accessorytransportsession/error/unavailable.md) if the device loses feature eligibility while the session runs. For an [AccessoryGPUWorker](../accessorygpuworker.md) session, the system passes the same error when it rejects the session during activation and when the session reaches its three-minute limit. Release any references to the session when the system calls this method.
 
 ## See Also
 
 ### Handling the session life cycle
 
-- [sessionStarted(\_:)](sessionstarted%28__%29.md): Beta. Notifies the handler when its feature session starts.
+- [sessionStarted(\_:)](sessionstarted%28__%29.md): Notifies the handler when its feature session starts.
