@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/sora-2.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/sora-2.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/sora-2.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/sora-2.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/sora-2
 
 # SORA 2 I2V
 
-OpenAI's Sora 2 video and audio generation model. Review model inputs, output formats, and request guidance for Runpod Public Endpoints.
+OpenAI's Sora 2 video and audio generation model. Review model inputs, output formats, and request guidance for Runpod Model APIs.
 
 SORA 2 I2V is OpenAI's video and audio generation model that creates dynamic videos from static images. It excels at generating videos with complex actions, ambient sounds, and character dialogue based on detailed text prompts.
 

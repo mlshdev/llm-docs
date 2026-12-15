@@ -1,11 +1,11 @@
-> Pinned source for Runpod main: [public-endpoints/overview.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/overview.mdx)
+> Pinned source for Runpod main: [public-endpoints/overview.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/overview
 
 # Overview
 
-Test and deploy production-ready AI models using Public Endpoints. Review setup and request guidance for Runpod Public Endpoints.
+Test and deploy production-ready AI models using Model APIs. Review setup and request guidance for Runpod Model APIs.
 
-Runpod offers Public Endpoints for instant API access to pre-deployed AI models for image, video, audio, and text generation. No deployment or infrastructure required—just [create an API key](https://docs.runpod.io/get-started/credentials) and make a request:
+Runpod offers Model APIs for instant API access to pre-deployed AI models for image, video, audio, and text generation. No deployment or infrastructure required—just [create an API key](https://docs.runpod.io/get-started/credentials) and make a request:
 
 ```python Python
 import requests
@@ -63,18 +63,18 @@ curl -X POST "https://api.runpod.ai/v2/black-forest-labs-flux-1-schnell/runsync"
 
 ## How it works
 
-When you call a Public Endpoint, Runpod routes your request to a pre-deployed model running on optimized GPU infrastructure. The model processes your input and returns the result.
+When you call a Model API, Runpod routes your request to a pre-deployed model running on optimized GPU infrastructure. The model processes your input and returns the result.
 
-Public Endpoints support two request modes:
+Model APIs support two request modes:
 
 - **Synchronous (`/runsync`)**: Wait for the result and receive it in the response. Best for quick generations.
 - **Asynchronous (`/run`)**: Receive a job ID immediately and poll for results. Best for longer generations or batch processing.
 
-For JavaScript and TypeScript projects, the [`@runpod/ai-sdk-provider`](https://docs.runpod.io/public-endpoints/ai-sdk) package integrates Public Endpoints with the Vercel AI SDK, providing a streamlined interface for text generation, streaming, and image generation.
+For JavaScript and TypeScript projects, the [`@runpod/ai-sdk-provider`](https://docs.runpod.io/public-endpoints/ai-sdk) package integrates Model APIs with the Vercel AI SDK, providing a streamlined interface for text generation, streaming, and image generation.
 
 ## Available model types
 
-Public Endpoints offer models across four categories:
+Model APIs offer models across four categories:
 
 | Type      | Example models                                                                                                                                                                                                                                                                                         | Use cases                                |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------- |
@@ -87,7 +87,7 @@ For a complete list of models with endpoint URLs and parameters, see the [model 
 
 ## Pricing
 
-Public Endpoints use transparent, usage-based pricing:
+Model APIs use transparent, usage-based pricing:
 
 | Model type       | Example                                                                         | Price                     |
 | ---------------- | ------------------------------------------------------------------------------- | ------------------------- |

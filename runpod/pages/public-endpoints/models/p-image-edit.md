@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/p-image-edit.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/p-image-edit.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/p-image-edit.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/p-image-edit.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/p-image-edit
 
 # P-Image Edit
 
-Premium image editing with complex compositions, style transfers, and targeted edits. See model inputs and outputs on Runpod Public Endpoints.
+Premium image editing with complex compositions, style transfers, and targeted edits. See model inputs and outputs on Runpod Model APIs.
 
 P-Image Edit is Pruna's premium image editing model that supports complex compositions, style transfers, and targeted edits with text instructions. It can process up to 5 images in a single request.
 

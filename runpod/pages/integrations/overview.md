@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [integrations/overview.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/integrations/overview.mdx)
+> Pinned source for Runpod main: [integrations/overview.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/integrations/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/integrations/overview
 
 # Integrate your applications with Runpod
@@ -49,11 +49,11 @@ https://abc123xyz-8000.proxy.runpod.net
 
 For protocols that require persistent connections or fall outside of standard HTTP, use the [Direct TCP Ports](https://docs.runpod.io/pods/configuration/expose-ports#tcp-access-via-public-ip). When you expose a TCP port, Runpod assigns a public IP address and a mapped external port. You can find these details in the `runtime.ports[].ip` and `runtime.ports[].public` fields of the [Get a Pod](https://docs.runpod.io/api-reference-v2/pods/get-a-pod) response, or in the [Pod connection menu](https://docs.runpod.io/pods/connect-to-a-pod) in the Runpod console.
 
-## Integrate with Public Endpoints
+## Integrate with Model APIs
 
-[Public Endpoints](https://docs.runpod.io/public-endpoints/overview) are pre-deployed AI models that you can use for inference without setting up your own Serverless endpoint. They are extremely simple to integrate, requiring zero infrastructure configuration, and you can start using them immediately by pointing your application to the Public Endpoint URL.
+[Model APIs](https://docs.runpod.io/public-endpoints/overview) are pre-deployed AI models that you can use for inference without setting up your own Serverless endpoint. They are extremely simple to integrate, requiring zero infrastructure configuration, and you can start using them immediately by pointing your application to the Model API URL.
 
-The easiest way to get started is to use the [Public Endpoint playground](https://console.runpod.io/hub?tabSelected=public_endpoints) to configure your request parameters, then click the `API` tab to copy the code to your application.
+The easiest way to get started is to use the [Model API playground](https://console.runpod.io/hub?tabSelected=public_endpoints) to configure your request parameters, then click the `API` tab to copy the code to your application.
 
 ## Integrate external tools with OpenAI-compatible endpoints
 
@@ -67,13 +67,13 @@ https://api.runpod.ai/v2/ENDPOINT_ID/openai/v1
 
 You can integrate OpenAI-compatible tools with Runpod using any of the following methods:
 
-### Public Endpoints
+### Model APIs
 
-[Public Endpoints](https://docs.runpod.io/public-endpoints/overview) are pre-deployed AI models that you can use without setting up your own Serverless endpoint. They're vLLM-compatible and return OpenAI-compatible responses, so you can get started quickly without deploying
+[Model APIs](https://docs.runpod.io/public-endpoints/overview) are pre-deployed AI models that you can use without setting up your own Serverless endpoint. They're vLLM-compatible and return OpenAI-compatible responses, so you can get started quickly without deploying
 
-The following Public Endpoint URLs are available for OpenAI-compatible models:
+The following Model API URLs are available for OpenAI-compatible models:
 
-```bash title="Public Endpoint base URLs"
+```bash title="Model API base URLs"
 # Qwen3 32B AWQ base URL
 https://api.runpod.ai/v2/qwen3-32b-awq/openai/v1
 
@@ -83,7 +83,7 @@ https://api.runpod.ai/v2/granite-4-0-h-small/openai/v1
 
 See the [Qwen3 32B](https://docs.runpod.io/public-endpoints/models/qwen3-32b) and [IBM Granite 4.0](https://docs.runpod.io/public-endpoints/models/granite-4) model reference pages for parameters and pricing.
 
-For more information on the parameters and responses for each model, check the [Public Endpoint model reference](https://docs.runpod.io/public-endpoints/reference).
+For more information on the parameters and responses for each model, check the [Model API model reference](https://docs.runpod.io/public-endpoints/reference).
 
 ### vLLM endpoints
 

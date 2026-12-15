@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/flux-schnell.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/flux-schnell.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/flux-schnell.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/flux-schnell.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/flux-schnell
 
 # Flux Schnell
 
-Fast, lightweight image generation optimized for speed and prototyping. Explore this model's inputs and outputs on Runpod Public Endpoints.
+Fast, lightweight image generation optimized for speed and prototyping. Explore this model's inputs and outputs on Runpod Model APIs.
 
 Flux Schnell is Black Forest Labs' fastest and most lightweight FLUX model, ideal for local development, prototyping, and personal use. It generates images quickly with lower step counts while maintaining good quality.
 

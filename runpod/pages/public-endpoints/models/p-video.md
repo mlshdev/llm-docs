@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/p-video.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/p-video.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/p-video.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/p-video.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/p-video
 
 # Pruna Video
 
-Premium AI video generation from text, images, and audio with fast generation times. See model inputs and outputs on Runpod Public Endpoints.
+Premium AI video generation from text, images, and audio with fast generation times. See model inputs and outputs on Runpod Model APIs.
 
 Pruna Video is a premium AI video generation model that creates videos from text prompts, images, or audio in under 10 seconds. It supports multiple resolutions up to 1080p, various aspect ratios, and optional audio conditioning for synchronized video generation.
 

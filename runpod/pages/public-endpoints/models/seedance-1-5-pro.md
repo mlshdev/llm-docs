@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/seedance-1-5-pro.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/seedance-1-5-pro.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/seedance-1-5-pro.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/seedance-1-5-pro.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/seedance-1-5-pro
 
 # Seedance 1.5 Pro I2V
 
-Cinematic image-to-video with expressive motion and stable aesthetics. Explore this model's inputs and outputs on Runpod Public Endpoints.
+Cinematic image-to-video with expressive motion and stable aesthetics. Explore this model's inputs and outputs on Runpod Model APIs.
 
 > **Warning**
 >

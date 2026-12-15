@@ -1,11 +1,11 @@
-> Pinned source for Runpod main: [public-endpoints/ai-coding-tools.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/ai-coding-tools.mdx)
+> Pinned source for Runpod main: [public-endpoints/ai-coding-tools.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/ai-coding-tools.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/ai-coding-tools
 
-# Connect AI coding tools with Public Endpoints
+# Connect AI coding tools with Model APIs
 
-Configure AI coding tools like OpenCode, Cursor, and Cline with Runpod Public Endpoints. Review setup and request guidance for Runpod Public Endpoints.
+Configure AI coding tools like OpenCode, Cursor, and Cline with Runpod Model APIs. Review setup and request guidance for Runpod Model APIs.
 
-Runpod's [Public Endpoints](https://docs.runpod.io/public-endpoints/overview) provide OpenAI-compatible APIs that are compatible with most AI coding assistants. This page shows you how to configure OpenCode, Cursor, and Cline to use Runpod's Public Endpoints as a model provider.
+Runpod's [Model APIs](https://docs.runpod.io/public-endpoints/overview) provide OpenAI-compatible APIs that are compatible with most AI coding assistants. This page shows you how to configure OpenCode, Cursor, and Cline to use Runpod's Model APIs as a model provider.
 
 ## Requirements
 
@@ -19,7 +19,7 @@ Before you start, you'll need:
 
 ## Available endpoints
 
-Runpod provides two Public Endpoints that can be used to power AI coding tools:
+Runpod provides two Model APIs that can be used to power AI coding tools:
 
 | Model                                                                       | Base URL                                           | Model ID              | Context window |
 | --------------------------------------------------------------------------- | -------------------------------------------------- | --------------------- | -------------- |
@@ -115,7 +115,7 @@ OpenCode supports multiple provider configurations, so you can set up both Runpo
 
    Press Ctrl + p to open the command palette and select **Switch model** to select a Runpod endpoint.
 
-   ![](https://raw.githubusercontent.com/runpod/docs/66b793c88dc000ea773192ee64b269cb83e2e16b/images/ai-coding-opencode-command-palette.png)
+   ![](https://raw.githubusercontent.com/runpod/docs/8724599f240610fae001fb2ef851a7174041b84a/images/ai-coding-opencode-command-palette.png)
 
 ## Configure Cursor
 
@@ -128,7 +128,7 @@ Cursor supports a single global OpenAI-compatible endpoint override, so you can 
 1. Launch Cursor and press Shift + Cmd + J (macOS) or Shift + Ctrl + J (Windows/Linux) to open Settings.
 2. Go to **Cursor Settings > Models** and expand the **API Keys** section.
 
-   ![](https://raw.githubusercontent.com/runpod/docs/66b793c88dc000ea773192ee64b269cb83e2e16b/images/ai-coding-cursor-settings.png)
+   ![](https://raw.githubusercontent.com/runpod/docs/8724599f240610fae001fb2ef851a7174041b84a/images/ai-coding-cursor-settings.png)
 3. Find the **OpenAI API Key** field. Enable it, then enter your Runpod API key (`rpa_...`).
 4. Enable **Override OpenAI Base URL** and enter:
 
@@ -158,7 +158,7 @@ Cline is a VS Code extension with its own settings panel. Unlike Cursor, Cline s
    | API Key  | `rpa_YOUR_API_KEY`                                |
    | Model ID | `openai/gpt-oss-120b`                             |
 
-   ![](https://raw.githubusercontent.com/runpod/docs/66b793c88dc000ea773192ee64b269cb83e2e16b/images/ai-coding-cline-settings.png)
+   ![](https://raw.githubusercontent.com/runpod/docs/8724599f240610fae001fb2ef851a7174041b84a/images/ai-coding-cline-settings.png)
 4. Click **Save** to apply your settings.
 
 To use Qwen3 instead, use these values:

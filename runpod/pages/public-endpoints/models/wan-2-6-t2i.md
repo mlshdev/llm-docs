@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/wan-2-6-t2i.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/wan-2-6-t2i.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/wan-2-6-t2i.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/wan-2-6-t2i.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/wan-2-6-t2i
 
 # WAN 2.6 T2I
 
-High-quality text-to-image with strong prompt adherence and clean composition. See model inputs and outputs on Runpod Public Endpoints.
+High-quality text-to-image with strong prompt adherence and clean composition. See model inputs and outputs on Runpod Model APIs.
 
 WAN 2.6 Text-to-Image generates high-quality images from natural-language prompts with strong prompt adherence and clean composition. It produces detailed, coherent images across a variety of styles.
 

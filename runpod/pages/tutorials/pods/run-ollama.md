@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [tutorials/pods/run-ollama.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/tutorials/pods/run-ollama.mdx)
+> Pinned source for Runpod main: [tutorials/pods/run-ollama.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/tutorials/pods/run-ollama.mdx)
 > Canonical documentation: https://docs.runpod.io/tutorials/pods/run-ollama
 
 # Set up Ollama on a Pod

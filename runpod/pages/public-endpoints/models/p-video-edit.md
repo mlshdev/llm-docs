@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/p-video-edit.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/p-video-edit.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/p-video-edit.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/p-video-edit.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/p-video-edit
 
 # Pruna Video Edit
 
-Edit an existing video from a text prompt, optionally guided by reference images, with Pruna P-Video-Edit on Runpod Public Endpoints.
+Edit an existing video from a text prompt, optionally guided by reference images, with Pruna P-Video-Edit on Runpod Model APIs.
 
 Pruna Video Edit (P-Video-Edit) edits an existing video from a text prompt. You can guide the edit with up to four reference images. Input videos can be up to 15 seconds long.
 

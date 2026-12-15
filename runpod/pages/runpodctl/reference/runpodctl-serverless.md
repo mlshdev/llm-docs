@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [runpodctl/reference/runpodctl-serverless.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/runpodctl/reference/runpodctl-serverless.mdx)
+> Pinned source for Runpod main: [runpodctl/reference/runpodctl-serverless.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/runpodctl/reference/runpodctl-serverless.mdx)
 > Canonical documentation: https://docs.runpod.io/runpodctl/reference/runpodctl-serverless
 
 # serverless
@@ -226,11 +226,11 @@ Trigger point for the autoscaler. For `delay`, this is the queue wait time in se
 
 **--model-reference (type: string)**
 
-Model reference to cache on the endpoint. Use multiple `--model-reference` flags to attach multiple models. The references you pass replace the endpoint's existing model references.
+Model reference to cache on the endpoint. Use multiple `--model-reference` flags to attach multiple models. The references you pass replace the endpoint's existing model references, and the output lists the saved references in `modelReferences`. Can't be combined with `--clear-models`.
 
 **--clear-models (type: bool)**
 
-Remove all model references from the endpoint.
+Remove all model references from the endpoint. The output then shows an empty `modelReferences` array. Can't be combined with `--model-reference`.
 
 `--idle-timeout` doesn't apply to queue-based endpoints that scale by request count.
 
@@ -261,7 +261,9 @@ runpodctl serverless run <endpoint-id> --input '{}' --wait 15m
 runpodctl serverless run <endpoint-id> --input '{}' --no-wait
 ```
 
-Pass only your handler's payload. The CLI sends it as `{"input": YOUR_PAYLOAD}`, so wrapping it in `input` yourself nests it twice.
+You must provide one of `--input` or `--input-file`, and they're mutually exclusive. The payload must be a JSON object. `runpodctl` rejects arrays, scalars, `null`, and any payload whose compacted `{"input": ...}` request body exceeds 10 MiB as a usage error, before it sends any request.
+
+Pass only your handler's payload. The CLI sends it as `{"input": YOUR_PAYLOAD}`, so wrapping it in `input` yourself nests it twice. If your payload has its own top-level `input` key, the CLI warns you about the likely double-wrapping but still submits the request.
 
 The command submits the job with `/run` and polls `/status` until the job reaches a final state. If the wait runs out, the job keeps running on the endpoint: the CLI prints the last job payload, reports a `timeout` error that names the `serverless status` command to use, and exits with code 1. Check the job with `serverless status` instead of sending the request again, which would start a second job.
 
@@ -271,11 +273,11 @@ The command exits with code 0 when the job is `COMPLETED`, or when `--no-wait` s
 
 **--input (type: string)**
 
-JSON payload for your handler. Use `-` to read it from stdin.
+JSON payload for your handler. Use `-` to read it from stdin. Mutually exclusive with `--input-file`.
 
 **--input-file (type: string)**
 
-Read the JSON payload from a file. Use `-` to read it from stdin.
+Read the JSON payload from a file. Use `-` to read it from stdin. Mutually exclusive with `--input`.
 
 **--wait (type: duration)**
 
@@ -311,6 +313,10 @@ Get worker counts by state and job counts by outcome:
 ```bash
 runpodctl serverless health <endpoint-id>
 ```
+
+> **Note**
+>
+> Health can still return a response for a recently deleted endpoint because of invoke-side caching, so it isn't a reliable existence check. Use `runpodctl serverless get` for that.
 
 ### Read worker logs
 

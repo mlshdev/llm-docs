@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/wan-2-5.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/wan-2-5.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/wan-2-5.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/wan-2-5.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/wan-2-5
 
 # WAN 2.5
 
-Image-to-video generation model with prompt expansion support. Review inputs and output formats for this model on Runpod Public Endpoints.
+Image-to-video generation model with prompt expansion support. Review inputs and output formats for this model on Runpod Model APIs.
 
 WAN 2.5 is Alibaba's image-to-video generation model that creates videos from static images, with synchronized audio. It features optional prompt expansion to automatically enhance your prompts for better results.
 

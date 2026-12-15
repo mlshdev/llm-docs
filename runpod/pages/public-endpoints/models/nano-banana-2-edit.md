@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/nano-banana-2-edit.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/nano-banana-2-edit.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/nano-banana-2-edit.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/nano-banana-2-edit.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/nano-banana-2-edit
 
 # Nano Banana 2 Edit
 
-Google's latest multi-image editing model with resolution options up to 4K. Explore this model's inputs and outputs on Runpod Public Endpoints.
+Google's latest multi-image editing model with resolution options up to 4K. Explore this model's inputs and outputs on Runpod Model APIs.
 
 Nano Banana 2 Edit is Google's latest image editing model for combining and editing multiple reference images. It supports up to 14 input images and offers resolution options from 1K to 4K output. For best results, use 1-3 reference images.
 

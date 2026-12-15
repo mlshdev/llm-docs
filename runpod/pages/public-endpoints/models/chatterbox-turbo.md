@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/chatterbox-turbo.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/chatterbox-turbo.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/chatterbox-turbo.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/chatterbox-turbo.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/chatterbox-turbo
 
 # Chatterbox Turbo
 
-Fast open-source text-to-speech with expressive voice cloning and paralinguistic tags. See model inputs and outputs on Runpod Public Endpoints.
+Fast open-source text-to-speech with expressive voice cloning and paralinguistic tags. See model inputs and outputs on Runpod Model APIs.
 
 Chatterbox Turbo is Resemble AI's fastest open-source text-to-speech model with paralinguistic tags for non-speech sounds and expressive voice cloning capabilities. It supports multiple preset voices and custom voice cloning via audio URL.
 

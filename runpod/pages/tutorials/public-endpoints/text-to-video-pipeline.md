@@ -1,13 +1,13 @@
-> Pinned source for Runpod main: [tutorials/public-endpoints/text-to-video-pipeline.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/tutorials/public-endpoints/text-to-video-pipeline.mdx)
+> Pinned source for Runpod main: [tutorials/public-endpoints/text-to-video-pipeline.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/tutorials/public-endpoints/text-to-video-pipeline.mdx)
 > Canonical documentation: https://docs.runpod.io/tutorials/public-endpoints/text-to-video-pipeline
 
 # Build a text-to-video pipeline
 
-Chain multiple Public Endpoints to generate videos from text prompts using Python. Follow the implementation steps in this Runpod tutorial.
+Chain multiple Model APIs to generate videos from text prompts using Python. Follow the implementation steps in this Runpod tutorial.
 
-This tutorial shows you how to build a complete text-to-video pipeline by chaining three Runpod [Public Endpoints](https://docs.runpod.io/public-endpoints/overview) together. You'll take a simple idea and transform it into an animated video, all with a single Python script.
+This tutorial shows you how to build a complete text-to-video pipeline by chaining three Runpod [Model APIs](https://docs.runpod.io/public-endpoints/overview) together. You'll take a simple idea and transform it into an animated video, all with a single Python script.
 
-![](https://raw.githubusercontent.com/runpod/docs/66b793c88dc000ea773192ee64b269cb83e2e16b/images/cool-cat-pe-pipeline.jpeg)
+![](https://raw.githubusercontent.com/runpod/docs/8724599f240610fae001fb2ef851a7174041b84a/images/cool-cat-pe-pipeline.jpeg)
 
 ## What you'll build
 
@@ -49,7 +49,7 @@ Before you begin, you'll need:
 
 ## Estimated cost
 
-Public Endpoints pricing is based on actual usage. Here's an estimated cost for running the pipeline based on the models used:
+Model APIs pricing is based on actual usage. Here's an estimated cost for running the pipeline based on the models used:
 
 | Step               | Model        | Cost        |
 | ------------------ | ------------ | ----------- |
@@ -534,7 +534,7 @@ Now that you have a working pipeline, you can extend it in several ways:
 
 ## Related resources
 
-- [Public Endpoints overview](https://docs.runpod.io/public-endpoints/overview)
+- [Model APIs overview](https://docs.runpod.io/public-endpoints/overview)
 - [Qwen3 32B reference](https://docs.runpod.io/public-endpoints/models/qwen3-32b)
 - [Flux Schnell reference](https://docs.runpod.io/public-endpoints/models/flux-schnell)
 - [WAN 2.5 reference](https://docs.runpod.io/public-endpoints/models/wan-2-5)

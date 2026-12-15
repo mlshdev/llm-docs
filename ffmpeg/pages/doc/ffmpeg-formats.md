@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/09108af8f40dcf63a8ce8a0cba87c1a65a7c0931/doc/ffmpeg-formats.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/28c10b376faf66b214fffc8c3d0ca6745db58580/doc/ffmpeg-formats.texi)
 
 # Description
 
@@ -1416,6 +1416,49 @@ multipart/x-mixed-replace stream.
   to prevent regression with numerous existing endpoints not generating a proper MIME
   MJPEG stream. Turning this option on by setting it to 1 will result in a stricter check
   of the boundary value.
+
+## ogg
+
+Ogg demuxer.
+
+Seeking by timestamp lands on a page. The landing is the last page from
+which the first packet of the stream is at or before the target. If that
+packet is before the minimum, the next page is used when its first packet is
+not after the maximum. If neither is inside the bounds, the seek still
+succeeds on the earlier page. If the target precedes the first landing, the
+seek uses that first landing.
+
+The bounds apply to the timestamp of that first packet. Decoded output can
+start later, after the samples the decoder discards. A seek into the last
+packet of an audio stream can succeed and decode no samples.
+
+When the landing is at or before the start time of a stream that starts
+with the file, the demuxer reads from the start of the file. This can return
+priming packets with timestamps before the minimum.
+
+The rule is applied in the time base of the selected stream. A target given
+in microseconds can round to a later tick of that stream.
+
+With `AVSEEK_FLAG_PREROLL`, a Vorbis landing counts from the end of its
+first packet, which the decoder does not output.
+
+On a video stream without `AVSEEK_FLAG_ANY`, a page is judged by the
+first keyframe that starts on it, and a page without one is no landing. If
+no keyframe of the stream has a timestamp, the seek can land on a non-key
+packet.
+
+Timestamp seeking is supported for single-link Ogg files. Seeking across
+chained links is not supported.
+
+When the input does not report its size, the demuxer cannot search the
+file: it reads forward to the target from the last packet it has indexed at
+or before it, or from the start of the file. An input that cannot seek is
+read the same way, and the seek fails when it needs data that is no longer
+buffered.
+
+The landing rule relies on timestamps that grow through the file. Dirac
+stores pictures out of presentation order, so an `AVSEEK_FLAG_ANY` seek
+on it can land on an earlier picture than the last one that qualifies.
 
 ## rawvideo
 

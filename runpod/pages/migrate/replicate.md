@@ -1,11 +1,11 @@
-> Pinned source for Runpod main: [migrate/replicate.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/migrate/replicate.mdx)
+> Pinned source for Runpod main: [migrate/replicate.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/migrate/replicate.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/replicate
 
 # Migrate from Replicate to Runpod
 
-Move Replicate models, Cog predictors, deployments, and client code to Runpod Public Endpoints and Serverless.
+Move Replicate models, Cog predictors, deployments, and client code to Runpod Model APIs and Serverless.
 
-This guide is for teams that call models on [Replicate](https://replicate.com/docs) or host their own [Cog](https://cog.run) models there. Calls to [official models](https://replicate.com/docs/topics/models/official-models) map to Runpod [Public Endpoints](https://docs.runpod.io/public-endpoints/overview) where Runpod hosts the same model. Your own Cog models and [deployments](https://replicate.com/docs/topics/deployments) map to Runpod [Serverless](https://docs.runpod.io/serverless/overview) queue-based endpoints, and [trainings](https://replicate.com/docs/get-started/fine-tune-with-flux) map to Pods or `@app.task` runs in the Runpod SDK. At the end you'll have each workload running on Runpod, your client code calling it, and Replicate scaled down.
+This guide is for teams that call models on [Replicate](https://replicate.com/docs) or host their own [Cog](https://cog.run) models there. Calls to [official models](https://replicate.com/docs/topics/models/official-models) map to Runpod [Model APIs](https://docs.runpod.io/public-endpoints/overview) where Runpod hosts the same model. Your own Cog models and [deployments](https://replicate.com/docs/topics/deployments) map to Runpod [Serverless](https://docs.runpod.io/serverless/overview) queue-based endpoints, and [trainings](https://replicate.com/docs/get-started/fine-tune-with-flux) map to Pods or `@app.task` runs in the Runpod SDK. At the end you'll have each workload running on Runpod, your client code calling it, and Replicate scaled down.
 
 > **Tip**
 >
@@ -15,8 +15,8 @@ This guide is for teams that call models on [Replicate](https://replicate.com/do
 
 | Replicate concept                                                                           | Runpod equivalent                                                                                                                                                        | Notes                                                                                                                                                |
 | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Official model (always on, billed per output)                                               | [Public Endpoint](https://docs.runpod.io/public-endpoints/overview)                                                                                                      | Only for models in the [Public Endpoints model reference](https://docs.runpod.io/public-endpoints/reference). Billed per output.                     |
-| Community or public model (shared hardware, billed for run time)                            | Public Endpoint, a [Hub](https://docs.runpod.io/hub/overview) repo you deploy, or your own Serverless endpoint                                                           | On Runpod you run your own copy of anything that isn't a Public Endpoint.                                                                            |
+| Official model (always on, billed per output)                                               | [Model API](https://docs.runpod.io/public-endpoints/overview)                                                                                                            | Only for models in the [Model APIs model reference](https://docs.runpod.io/public-endpoints/reference). Billed per output.                           |
+| Community or public model (shared hardware, billed for run time)                            | Model API, a [Hub](https://docs.runpod.io/hub/overview) repo you deploy, or your own Serverless endpoint                                                                 | On Runpod you run your own copy of anything that isn't a Model API.                                                                                  |
 | Private model                                                                               | Serverless [queue-based endpoint](https://docs.runpod.io/serverless/endpoints/overview)                                                                                  | Scales to zero by default.                                                                                                                           |
 | Deployment (`min_instances`, `max_instances`, `hardware`)                                   | Serverless endpoint (active workers, max workers, GPU pools)                                                                                                             | See [Endpoint settings](https://docs.runpod.io/serverless/endpoints/endpoint-configurations).                                                        |
 | Model version (64-character ID)                                                             | Container image tag or digest on a Serverless template                                                                                                                   | You version by image. Endpoints built from GitHub keep a build history you can roll back.                                                            |
@@ -24,12 +24,12 @@ This guide is for teams that call models on [Replicate](https://replicate.com/do
 | `r8.im` registry                                                                            | Any registry Runpod can pull from (Docker Hub, GHCR, ECR, and others)                                                                                                    | Private registries use [container registry credentials](https://docs.runpod.io/get-started/credentials#container-registry-auth).                     |
 | Prediction                                                                                  | Job                                                                                                                                                                      | `POST /run` or `/runsync` on `https://api.runpod.ai/v2/ENDPOINT_ID`.                                                                                 |
 | Prediction input (`{"input": {...}}`)                                                       | Job input (`{"input": {...}}`)                                                                                                                                           | Same envelope. Field names inside `input` are whatever your handler reads.                                                                           |
-| Output files on `replicate.delivery`                                                        | A URL you produce (your own S3-compatible bucket) or base64 in the response                                                                                              | Public Endpoints return hosted URLs. Your own endpoints return what your handler returns.                                                            |
+| Output files on `replicate.delivery`                                                        | A URL you produce (your own S3-compatible bucket) or base64 in the response                                                                                              | Model APIs return hosted URLs. Your own endpoints return what your handler returns.                                                                  |
 | Training (`trainings.create`, destination model)                                            | A [Pod](https://docs.runpod.io/pods/overview) or an `@app.task` function that writes weights to a [network volume](https://docs.runpod.io/storage/network-volumes)       | You own the training script and the weights.                                                                                                         |
 | Hardware SKU (`gpu-t4`, `gpu-l40s`, `gpu-a100-large`, `gpu-h100`)                           | GPU pool (`AMPERE_16`, `ADA_48_PRO`, `AMPERE_80`, `ADA_80_PRO`)                                                                                                          | See the [GPU mapping](#gpu-mapping).                                                                                                                 |
 | Cold boot                                                                                   | Cold start, reduced by FlashBoot, [cached models](https://docs.runpod.io/serverless/endpoints/model-caching), and active workers                                         |                                                                                                                                                      |
 | Secret inputs (`cog.Secret`)                                                                | Endpoint environment variables that reference [Runpod secrets](https://docs.runpod.io/pods/templates/secrets)                                                            | Secrets are set on the endpoint, not sent per request.                                                                                               |
-| Billing: run time on shared hardware, or all online time for private models and deployments | Per-second billing while workers run (cold start, execution, idle timeout)                                                                                               | See [Serverless pricing](https://docs.runpod.io/serverless/pricing). Public Endpoints bill per output.                                               |
+| Billing: run time on shared hardware, or all online time for private models and deployments | Per-second billing while workers run (cold start, execution, idle timeout)                                                                                               | See [Serverless pricing](https://docs.runpod.io/serverless/pricing). Model APIs bill per output.                                                     |
 | HTTP API (`https://api.replicate.com/v1`)                                                   | Job API (`https://api.runpod.ai/v2/ENDPOINT_ID`) and [REST API v2](https://docs.runpod.io/api-reference-v2/overview) (`https://api.runpod.io/v2`) for managing resources | Two hosts: one to run jobs, one to manage infrastructure.                                                                                            |
 | Client libraries (`replicate` for Python and Node.js, Go, Swift)                            | `runpod` (Python), `runpod-sdk` (JavaScript), Go SDK, or plain HTTP                                                                                                      | See the [operation reference](https://docs.runpod.io/serverless/endpoints/operation-reference).                                                      |
 | `REPLICATE_API_TOKEN` (`r8_...`)                                                            | `RUNPOD_API_KEY`                                                                                                                                                         | Both are sent as `Authorization: Bearer`.                                                                                                            |
@@ -42,7 +42,7 @@ This guide is for teams that call models on [Replicate](https://replicate.com/do
 
 ### What works differently
 
-**You run your own copy of community models.** On Replicate, any public model can be called by name on shared hardware. On Runpod, a model is either a Public Endpoint that Runpod hosts, or an endpoint in your account that you deploy from a Hub repo, a container image, or a `runpod.App`.
+**You run your own copy of community models.** On Replicate, any public model can be called by name on shared hardware. On Runpod, a model is either a Model API that Runpod hosts, or an endpoint in your account that you deploy from a Hub repo, a container image, or a `runpod.App`.
 
 **Billing follows workers, not predictions.** For Replicate public models you pay for the time a prediction runs. A Runpod Serverless endpoint bills per second while a worker is running, which includes cold start, execution, and the idle timeout after a job. With active workers set to 0, you pay nothing while no worker is running. This is closest to how Replicate bills private models and deployments.
 
@@ -64,15 +64,15 @@ This guide is for teams that call models on [Replicate](https://replicate.com/do
 
 ### What has no direct equivalent
 
-| On Replicate                                                               | On Runpod                                                                                           | Workaround                                                                                                                    |
-| -------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| A public catalog where anyone can call any community model by `owner/name` | Public Endpoints for a set of hosted models, and the Hub for repos you deploy into your own account | Deploy the model yourself (Hub, container, or `runpod.App`).                                                                  |
-| Hosted output files (`replicate.delivery`) for your own models             | Not provided for your own endpoints                                                                 | Use your own bucket with `rp_upload`, or return base64.                                                                       |
-| Signed webhooks (`webhook-id`, `webhook-timestamp`, `webhook-signature`)   | Runpod's webhook docs don't describe a signature                                                    | Put an unguessable token in the webhook URL path, and confirm the job with `GET /status/JOB_ID` before you trust the payload. |
-| `webhook_events_filter` (`start`, `output`, `logs`)                        | Completion webhook only                                                                             | Use `/stream` or progress updates with `/status` for intermediate state.                                                      |
-| Managed fine-tuning into a destination model with one API call             | No managed trainer                                                                                  | Run the training script on a Pod or with `@app.task`, then serve the weights from a volume.                                   |
-| Schema generated from `predict()` annotations, shown on the model page     | No generated schema for handlers                                                                    | Document your inputs, and validate in the handler.                                                                            |
-| Per-request secret inputs that are redacted in logs                        | Secrets are endpoint environment variables                                                          | Move credentials from request inputs to endpoint env vars.                                                                    |
+| On Replicate                                                               | On Runpod                                                                                     | Workaround                                                                                                                    |
+| -------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| A public catalog where anyone can call any community model by `owner/name` | Model APIs for a set of hosted models, and the Hub for repos you deploy into your own account | Deploy the model yourself (Hub, container, or `runpod.App`).                                                                  |
+| Hosted output files (`replicate.delivery`) for your own models             | Not provided for your own endpoints                                                           | Use your own bucket with `rp_upload`, or return base64.                                                                       |
+| Signed webhooks (`webhook-id`, `webhook-timestamp`, `webhook-signature`)   | Runpod's webhook docs don't describe a signature                                              | Put an unguessable token in the webhook URL path, and confirm the job with `GET /status/JOB_ID` before you trust the payload. |
+| `webhook_events_filter` (`start`, `output`, `logs`)                        | Completion webhook only                                                                       | Use `/stream` or progress updates with `/status` for intermediate state.                                                      |
+| Managed fine-tuning into a destination model with one API call             | No managed trainer                                                                            | Run the training script on a Pod or with `@app.task`, then serve the weights from a volume.                                   |
+| Schema generated from `predict()` annotations, shown on the model page     | No generated schema for handlers                                                              | Document your inputs, and validate in the handler.                                                                            |
+| Per-request secret inputs that are redacted in logs                        | Secrets are endpoint environment variables                                                    | Move credentials from request inputs to endpoint env vars.                                                                    |
 
 | On Runpod                                                                                                       | On Replicate                                                               | Notes                                           |
 | --------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ----------------------------------------------- |
@@ -174,23 +174,23 @@ If you use a coding agent, also connect the [Runpod MCP server](https://docs.run
 
 ## Step 3: Choose where each workload lands
 
-| What you run on Replicate                                                                | Where it lands on Runpod                                                                                                              | Why                                                                                   |
-| ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Calls to an official or popular public model that Runpod also hosts                      | [Public Endpoint](https://docs.runpod.io/public-endpoints/overview)                                                                   | Nothing to deploy. You change the URL, the input fields, and how you read the output. |
-| Calls to an open-source model that isn't a Public Endpoint (for example, speech-to-text) | A [Hub](https://docs.runpod.io/hub/overview) repo deployed to your account                                                            | A maintained worker with a handler already written.                                   |
-| An LLM you call for chat or completions                                                  | Public Endpoint with an OpenAI-compatible route, or a [vLLM worker](https://docs.runpod.io/serverless/vllm/overview)                  | Both expose `/openai/v1`.                                                             |
-| Your own Cog model, and you want the fastest move                                        | Serverless queue-based endpoint running your Cog image through [cog-worker](https://docs.runpod.io/tutorials/migrations/cog/overview) | No code changes. Adds an HTTP hop inside the worker.                                  |
-| Your own Cog model, long term                                                            | Serverless queue-based endpoint with a native handler                                                                                 | Removes the Cog server from the request path and gives you full control of the image. |
-| Your own model, and you don't want to write a Dockerfile                                 | `runpod.App` with `@app.queue`                                                                                                        | Python-only, deployed with `rp flash deploy`.                                         |
-| A model that needs custom HTTP routes or WebSockets                                      | [Load balancing endpoint](https://docs.runpod.io/serverless/load-balancing/overview)                                                  | Your own HTTP server instead of the job queue.                                        |
-| Trainings and fine-tunes                                                                 | A [Pod](https://docs.runpod.io/pods/overview), or `@app.task` in the Runpod SDK                                                       | Long-running batch work that writes weights to a volume.                              |
-| Multi-node training                                                                      | [Instant Cluster](https://docs.runpod.io/instant-clusters)                                                                            | For jobs that need more than one machine.                                             |
+| What you run on Replicate                                                          | Where it lands on Runpod                                                                                                              | Why                                                                                   |
+| ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| Calls to an official or popular public model that Runpod also hosts                | [Model API](https://docs.runpod.io/public-endpoints/overview)                                                                         | Nothing to deploy. You change the URL, the input fields, and how you read the output. |
+| Calls to an open-source model that isn't a Model API (for example, speech-to-text) | A [Hub](https://docs.runpod.io/hub/overview) repo deployed to your account                                                            | A maintained worker with a handler already written.                                   |
+| An LLM you call for chat or completions                                            | Model API with an OpenAI-compatible route, or a [vLLM worker](https://docs.runpod.io/serverless/vllm/overview)                        | Both expose `/openai/v1`.                                                             |
+| Your own Cog model, and you want the fastest move                                  | Serverless queue-based endpoint running your Cog image through [cog-worker](https://docs.runpod.io/tutorials/migrations/cog/overview) | No code changes. Adds an HTTP hop inside the worker.                                  |
+| Your own Cog model, long term                                                      | Serverless queue-based endpoint with a native handler                                                                                 | Removes the Cog server from the request path and gives you full control of the image. |
+| Your own model, and you don't want to write a Dockerfile                           | `runpod.App` with `@app.queue`                                                                                                        | Python-only, deployed with `rp flash deploy`.                                         |
+| A model that needs custom HTTP routes or WebSockets                                | [Load balancing endpoint](https://docs.runpod.io/serverless/load-balancing/overview)                                                  | Your own HTTP server instead of the job queue.                                        |
+| Trainings and fine-tunes                                                           | A [Pod](https://docs.runpod.io/pods/overview), or `@app.task` in the Runpod SDK                                                       | Long-running batch work that writes weights to a volume.                              |
+| Multi-node training                                                                | [Instant Cluster](https://docs.runpod.io/instant-clusters)                                                                            | For jobs that need more than one machine.                                             |
 
-### Public Endpoint model map
+### Model API model map
 
-These are the model families Runpod hosts as Public Endpoints, with the endpoint ID you put in the URL. Check the [model reference](https://docs.runpod.io/public-endpoints/reference) for the full list, since models are added and retired.
+These are the model families Runpod hosts as Model APIs, with the endpoint ID you put in the URL. Check the [model reference](https://docs.runpod.io/public-endpoints/reference) for the full list, since models are added and retired.
 
-| Model family                        | Runpod Public Endpoint ID                                                                                   | Output field                                        |
+| Model family                        | Runpod Model API ID                                                                                         | Output field                                        |
 | ----------------------------------- | ----------------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
 | FLUX.1 schnell                      | [`black-forest-labs-flux-1-schnell`](https://docs.runpod.io/public-endpoints/models/flux-schnell)           | `output.image_url`                                  |
 | FLUX.1 dev                          | [`black-forest-labs-flux-1-dev`](https://docs.runpod.io/public-endpoints/models/flux-dev)                   | `output.image_url`                                  |
@@ -246,7 +246,7 @@ Run `GET https://api.replicate.com/v1/hardware` to see the SKUs your account can
 
 Pick the path that matches each workload from Step 3.
 
-### Path 1: Call a Public Endpoint instead of a Replicate model
+### Path 1: Call a Model API instead of a Replicate model
 
 There's no image or code to move. Skip to [Step 7](#step-7-update-the-code-that-calls-replicate) for the client changes.
 
@@ -607,7 +607,7 @@ The S3-compatible API uses a separate S3 API key and is available in the data ce
 
 ## Step 6: Deploy on Runpod
 
-### Public Endpoints
+### Model APIs
 
 There's nothing to deploy. Test the model in the [Hub playground](https://console.runpod.io/hub?tabSelected=public_endpoints), then go to Step 7.
 
@@ -697,7 +697,7 @@ In the console, go to [Serverless](https://www.console.runpod.io/serverless), cl
 | `version`                    | Template image tag                                                                                                                    | Update the template's image to roll out a new version.                                                          |
 | Autoscaling by demand        | Queue delay or request count scaling                                                                                                  | See [auto-scaling type](https://docs.runpod.io/serverless/endpoints/endpoint-configurations#auto-scaling-type). |
 | Setup timeout                | [Initialization timeout](https://docs.runpod.io/serverless/endpoints/endpoint-configurations#initialization-timeout) endpoint setting | Raise it for models that take longer to load.                                                                   |
-| Always-on official models    | Public Endpoints, or active workers on your own endpoint                                                                              |                                                                                                                 |
+| Always-on official models    | Model APIs, or active workers on your own endpoint                                                                                    |                                                                                                                 |
 
 To reduce cold starts without paying for an always-on worker, enable FlashBoot, use cached models or bake weights into the image, keep the image small, and raise the idle timeout so a worker stays warm between bursts. To remove cold starts for latency-sensitive traffic, set active workers to 1 or more.
 
@@ -784,7 +784,7 @@ with open("output.png", "wb") as f:
     f.write(output[0].read())
 ```
 
-After, against a Runpod Public Endpoint:
+After, against a Runpod Model API:
 
 ```python
 import os
@@ -840,7 +840,7 @@ const [output] = await replicate.run("black-forest-labs/flux-schnell", {
 await writeFile("output.png", output);
 ```
 
-After, against a Runpod Public Endpoint:
+After, against a Runpod Model API:
 
 ```javascript
 import { writeFile } from "node:fs/promises";
@@ -904,7 +904,7 @@ What changes in every caller:
 
 - The model is in the URL path (`/v2/ENDPOINT_ID/...`), not in a `version` field or a `/models/OWNER/NAME/` path.
 - The Python `runpod.Endpoint` client returns the job's `output` directly. Over HTTP, the response is a job object and your data is under `output`.
-- There's no `FileOutput` object. You get the URL or base64 string your endpoint returns. Public Endpoint output URLs expire after 7 days, so download what you need to keep.
+- There's no `FileOutput` object. You get the URL or base64 string your endpoint returns. Model API output URLs expire after 7 days, so download what you need to keep.
 - A model error doesn't raise `ModelError`. Check for `status` of `FAILED` and read `error` in the job object.
 
 ### Create a job and poll
@@ -1001,7 +1001,7 @@ for event in replicate.stream(
     print(str(event), end="")
 ```
 
-After, for a Public Endpoint LLM or a vLLM worker, use the OpenAI-compatible route:
+After, for a Model API LLM or a vLLM worker, use the OpenAI-compatible route:
 
 ```python
 import os
@@ -1094,7 +1094,7 @@ Scripts that manage Replicate resources map to runpodctl or REST v2. See the [AP
 | Replicate                                                  | Runpod                                                                                                                   |
 | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
 | `POST /v1/predictions` (with `version`)                    | `POST https://api.runpod.ai/v2/ENDPOINT_ID/run`                                                                          |
-| `POST /v1/models/OWNER/NAME/predictions`                   | `POST https://api.runpod.ai/v2/ENDPOINT_ID/run` (Public Endpoint ID or your own)                                         |
+| `POST /v1/models/OWNER/NAME/predictions`                   | `POST https://api.runpod.ai/v2/ENDPOINT_ID/run` (Model API ID or your own)                                               |
 | `POST /v1/deployments/OWNER/NAME/predictions`              | `POST https://api.runpod.ai/v2/ENDPOINT_ID/run`                                                                          |
 | `Prefer: wait` or `Prefer: wait=N`                         | `POST .../runsync`, optionally with `?wait=MILLISECONDS`                                                                 |
 | `GET /v1/predictions/PREDICTION_ID`                        | `GET .../status/JOB_ID`                                                                                                  |
@@ -1108,7 +1108,7 @@ Scripts that manage Replicate resources map to runpodctl or REST v2. See the [AP
 | `DELETE /v1/deployments/OWNER/NAME`                        | `DELETE https://api.runpod.io/v2/serverless/ENDPOINT_ID`, or `runpodctl serverless delete`                               |
 | `GET /v1/hardware`                                         | `GET https://api.runpod.io/v2/catalog/gpus`, or `runpodctl gpu list`                                                     |
 | `POST /v1/models/OWNER/NAME/versions/VERSION_ID/trainings` | `runpodctl pod create`, or an `@app.task` call                                                                           |
-| `GET /v1/models`, `GET /v1/collections`                    | [Public Endpoints model reference](https://docs.runpod.io/public-endpoints/reference), `runpodctl hub list` and `search` |
+| `GET /v1/models`, `GET /v1/collections`                    | [Model APIs model reference](https://docs.runpod.io/public-endpoints/reference), `runpodctl hub list` and `search`       |
 | `GET /v1/account`                                          | `runpodctl user`                                                                                                         |
 
 ### CLI command map
@@ -1193,7 +1193,7 @@ Use the runpod-cloud-migrate skill to migrate this project from Replicate to Run
    api.replicate.com, REPLICATE_API_TOKEN, replicate.delivery URLs, cog.yaml, predict.py,
    cog push in CI). If REPLICATE_API_TOKEN is set, list my deployments with their hardware,
    min_instances, and max_instances through the Replicate HTTP API.
-2. For each workload, choose a Runpod target: a Public Endpoint if Runpod hosts the model,
+2. For each workload, choose a Runpod target: a Model API if Runpod hosts the model,
    a Hub repo, a Serverless queue-based endpoint with a native handler ported from
    predict.py, or a runpod.App with @app.queue. Map each Replicate hardware SKU to a Runpod
    GPU pool by VRAM.
@@ -1239,7 +1239,7 @@ Use the runpod-cloud-migrate skill to migrate this project from Replicate to Run
 - [Endpoint settings](https://docs.runpod.io/serverless/endpoints/endpoint-configurations)
 
   Tune workers, timeouts, FlashBoot, and GPU priority.
-- [Public Endpoints model reference](https://docs.runpod.io/public-endpoints/reference)
+- [Model APIs model reference](https://docs.runpod.io/public-endpoints/reference)
 
   See every hosted model, its parameters, and its pricing.
 - [Runpod SDK](https://docs.runpod.io/sdk/overview)

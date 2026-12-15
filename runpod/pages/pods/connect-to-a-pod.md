@@ -1,11 +1,11 @@
-> Pinned source for Runpod main: [pods/connect-to-a-pod.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/pods/connect-to-a-pod.mdx)
+> Pinned source for Runpod main: [pods/connect-to-a-pod.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/pods/connect-to-a-pod.mdx)
 > Canonical documentation: https://docs.runpod.io/pods/connect-to-a-pod
 
 # Connection options
 
 Explore Pod connection options, including the web terminal, SSH, JupyterLab, and VSCode/Cursor. See setup and usage details for Runpod Pods.
 
-![](https://raw.githubusercontent.com/runpod/docs/66b793c88dc000ea773192ee64b269cb83e2e16b/images/pod-connection-options.png)
+![](https://raw.githubusercontent.com/runpod/docs/8724599f240610fae001fb2ef851a7174041b84a/images/pod-connection-options.png)
 
 Choose a connection method based on your workflow:
 

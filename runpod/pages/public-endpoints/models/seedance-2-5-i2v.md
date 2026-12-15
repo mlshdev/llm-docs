@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/seedance-2-5-i2v.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/seedance-2-5-i2v.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/seedance-2-5-i2v.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/seedance-2-5-i2v.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/seedance-2-5-i2v
 
 # Seedance 2.5 Image-to-Video
 
-Animate a start image into a 4-30 second video up to 4K with native audio. Explore this model's inputs and outputs on Runpod Public Endpoints.
+Animate a start image into a 4-30 second video up to 4K with native audio. Explore this model's inputs and outputs on Runpod Model APIs.
 
 Seedance 2.5 Image-to-Video is ByteDance's image-to-video model. It animates a start image into a 4-30 second video at up to 4K resolution, guided by a text prompt. Native audio is generated alongside the video. Add an optional last frame to control where the video ends.
 

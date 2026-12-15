@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/seedream-4-edit.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/seedream-4-edit.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/seedream-4-edit.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/seedream-4-edit.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/seedream-4-edit
 
 # Seedream 4.0 Edit
 
-New-generation image editing with unified generation and editing architecture. See model inputs and outputs on Runpod Public Endpoints.
+New-generation image editing with unified generation and editing architecture. See model inputs and outputs on Runpod Model APIs.
 
 Seedream 4.0 Edit provides advanced image editing capabilities using the same unified architecture as Seedream 4.0 T2I. It can edit or combine multiple source images based on text instructions.
 

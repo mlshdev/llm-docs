@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/z-image-turbo.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/z-image-turbo.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/z-image-turbo.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/z-image-turbo.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/z-image-turbo
 
 # Z-Image Turbo
 
-A 6-billion-parameter image generation model with text-to-image and image-to-image support. See model inputs and outputs on Runpod Public Endpoints.
+A 6-billion-parameter image generation model with text-to-image and image-to-image support. See model inputs and outputs on Runpod Model APIs.
 
 Z-Image Turbo is a powerful and highly efficient 6B parameter image generation model that supports both text-to-image and image-to-image generation. It delivers high-quality results with fast inference times.
 

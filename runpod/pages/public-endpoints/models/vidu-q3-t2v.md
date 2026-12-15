@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/vidu-q3-t2v.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/vidu-q3-t2v.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/vidu-q3-t2v.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/vidu-q3-t2v.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/vidu-q3-t2v
 
 # Vidu Q3 T2V
 
-Generate high-quality videos from text descriptions with multiple resolutions and audio support. See model inputs and outputs on Runpod Public Endpoints.
+Generate high-quality videos from text descriptions with multiple resolutions and audio support. See model inputs and outputs on Runpod Model APIs.
 
 Vidu Q3 Text-to-Video generates high-quality videos from text descriptions with support for multiple resolutions up to 1080p, various aspect ratios, and optional audio generation. It includes style options for general or anime aesthetics.
 

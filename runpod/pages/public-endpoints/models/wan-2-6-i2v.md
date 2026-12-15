@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/wan-2-6-i2v.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/wan-2-6-i2v.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/wan-2-6-i2v.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/wan-2-6-i2v.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/wan-2-6-i2v
 
 # WAN 2.6 I2V
 
-Image-to-video generation with audio support and resolutions up to 1080p. Explore this model's inputs and outputs on Runpod Public Endpoints.
+Image-to-video generation with audio support and resolutions up to 1080p. Explore this model's inputs and outputs on Runpod Model APIs.
 
 WAN 2.6 Image-to-Video transforms static images into dynamic videos with support for audio integration, multiple resolutions up to 1080p, and durations up to 15 seconds. It features optional prompt expansion and multi-shot composition modes.
 

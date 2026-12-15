@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/overview.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/migrate/overview.mdx)
+> Pinned source for Runpod main: [migrate/overview.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/migrate/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/overview
 
 # Migrate to Runpod
@@ -87,17 +87,17 @@ If your platform isn't listed, the process below still applies. Match each workl
 
 The other platform's product name matters less than what the workload does. Sort each one by its shape.
 
-| Workload                                                        | Runpod product                                                                                      | Start here                                                                           |
-| --------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Calls a model someone else hosts.                               | [Public Endpoints](https://docs.runpod.io/public-endpoints/overview), when Runpod hosts that model. | [Quickstart](https://docs.runpod.io/public-endpoints/quickstart)                     |
-| Takes a request, returns a response, and sits idle in between.  | [Serverless](https://docs.runpod.io/serverless/overview) queue-based endpoint.                      | [Serverless quickstart](https://docs.runpod.io/serverless/quickstart)                |
-| Runs your own HTTP server with custom routes and low latency.   | Serverless [load-balancing endpoint](https://docs.runpod.io/serverless/load-balancing/overview).    | [Load balancing overview](https://docs.runpod.io/serverless/load-balancing/overview) |
-| Serves an LLM behind an OpenAI-compatible API.                  | Serverless endpoint running the [vLLM worker](https://docs.runpod.io/serverless/vllm/overview).     | [vLLM quickstart](https://docs.runpod.io/serverless/vllm/get-started)                |
-| Python functions you'd rather not containerize yourself.        | The [Runpod SDK](https://docs.runpod.io/sdk/overview).                                              | [SDK quickstart](https://docs.runpod.io/sdk/quickstart)                              |
-| A job that runs to completion, such as training or a batch run. | A [Pod](https://docs.runpod.io/pods/overview), or one Pod per call from the Runpod SDK.             | [Choose a Pod](https://docs.runpod.io/pods/choose-a-pod)                             |
-| An interactive machine for notebooks, SSH, or an IDE.           | A Pod.                                                                                              | [Connect to a Pod](https://docs.runpod.io/pods/connect-to-a-pod)                     |
-| An always-on service with a stable address.                     | A Pod.                                                                                              | [Expose ports](https://docs.runpod.io/pods/configuration/expose-ports)               |
-| Multi-node training or HPC.                                     | [Instant Clusters](https://docs.runpod.io/instant-clusters).                                        | [Slurm clusters](https://docs.runpod.io/instant-clusters/slurm-clusters)             |
+| Workload                                                        | Runpod product                                                                                   | Start here                                                                           |
+| --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
+| Calls a model someone else hosts.                               | [Model APIs](https://docs.runpod.io/public-endpoints/overview), when Runpod hosts that model.    | [Quickstart](https://docs.runpod.io/public-endpoints/quickstart)                     |
+| Takes a request, returns a response, and sits idle in between.  | [Serverless](https://docs.runpod.io/serverless/overview) queue-based endpoint.                   | [Serverless quickstart](https://docs.runpod.io/serverless/quickstart)                |
+| Runs your own HTTP server with custom routes and low latency.   | Serverless [load-balancing endpoint](https://docs.runpod.io/serverless/load-balancing/overview). | [Load balancing overview](https://docs.runpod.io/serverless/load-balancing/overview) |
+| Serves an LLM behind an OpenAI-compatible API.                  | Serverless endpoint running the [vLLM worker](https://docs.runpod.io/serverless/vllm/overview).  | [vLLM quickstart](https://docs.runpod.io/serverless/vllm/get-started)                |
+| Python functions you'd rather not containerize yourself.        | The [Runpod SDK](https://docs.runpod.io/sdk/overview).                                           | [SDK quickstart](https://docs.runpod.io/sdk/quickstart)                              |
+| A job that runs to completion, such as training or a batch run. | A [Pod](https://docs.runpod.io/pods/overview), or one Pod per call from the Runpod SDK.          | [Choose a Pod](https://docs.runpod.io/pods/choose-a-pod)                             |
+| An interactive machine for notebooks, SSH, or an IDE.           | A Pod.                                                                                           | [Connect to a Pod](https://docs.runpod.io/pods/connect-to-a-pod)                     |
+| An always-on service with a stable address.                     | A Pod.                                                                                           | [Expose ports](https://docs.runpod.io/pods/configuration/expose-ports)               |
+| Multi-node training or HPC.                                     | [Instant Clusters](https://docs.runpod.io/instant-clusters).                                     | [Slurm clusters](https://docs.runpod.io/instant-clusters/slurm-clusters)             |
 
 ## How a migration goes
 

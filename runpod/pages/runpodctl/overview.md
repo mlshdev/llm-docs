@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [runpodctl/overview.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/runpodctl/overview.mdx)
+> Pinned source for Runpod main: [runpodctl/overview.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/runpodctl/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/runpodctl/overview
 
 # Overview
@@ -187,20 +187,21 @@ runpodctl v2.0
 
 Runpod CLI organizes commands into groups based on the resource type:
 
-| Command                    | Alias | Description                                     |
-| -------------------------- | ----- | ----------------------------------------------- |
-| `runpodctl pod`            |       | Manage Pods (create, list, start, stop, delete) |
-| `runpodctl serverless`     | `sls` | Manage Serverless endpoints                     |
-| `runpodctl template`       | `tpl` | List, search, and manage templates              |
-| `runpodctl hub`            |       | Browse and deploy from the Runpod Hub           |
-| `runpodctl network-volume` | `nv`  | Manage network volumes                          |
-| `runpodctl global-volume`  | `gv`  | Manage global volumes                           |
-| `runpodctl registry`       | `reg` | Manage container registry authentications       |
-| `runpodctl gpu`            |       | List available GPUs                             |
-| `runpodctl datacenter`     | `dc`  | List datacenters                                |
-| `runpodctl billing`        |       | View billing history                            |
-| `runpodctl user`           | `me`  | View account information                        |
-| `runpodctl ssh`            |       | Manage SSH keys and get connection info         |
+| Command                    | Alias | Description                                               |
+| -------------------------- | ----- | --------------------------------------------------------- |
+| `runpodctl pod`            |       | Manage Pods (create, list, start, stop, delete)           |
+| `runpodctl serverless`     | `sls` | Manage Serverless endpoints                               |
+| `runpodctl template`       | `tpl` | List, search, and manage templates                        |
+| `runpodctl model`          |       | Manage models in the model repository (add, list, remove) |
+| `runpodctl hub`            |       | Browse and deploy from the Runpod Hub                     |
+| `runpodctl network-volume` | `nv`  | Manage network volumes                                    |
+| `runpodctl global-volume`  | `gv`  | Manage global volumes                                     |
+| `runpodctl registry`       | `reg` | Manage container registry authentications                 |
+| `runpodctl gpu`            |       | List available GPUs                                       |
+| `runpodctl datacenter`     | `dc`  | List datacenters                                          |
+| `runpodctl billing`        |       | View billing history                                      |
+| `runpodctl user`           | `me`  | View account information                                  |
+| `runpodctl ssh`            |       | Manage SSH keys and get connection info                   |
 
 ## Help and reference
 

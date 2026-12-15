@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [get-started/connect-to-runpod.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/get-started/connect-to-runpod.mdx)
+> Pinned source for Runpod main: [get-started/connect-to-runpod.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/get-started/connect-to-runpod.mdx)
 > Canonical documentation: https://docs.runpod.io/get-started/connect-to-runpod
 
 # Choose a workflow
@@ -7,7 +7,7 @@ Review available methods for accessing and managing Runpod resources. Review set
 
 Runpod offers multiple ways to access and manage your compute resources. Choose the method that best fits your workflow:
 
-If you are deciding between Pods, Serverless, Public Endpoints, and Clusters, start with the [Runpod product overview](https://docs.runpod.io/get-started/products).
+If you are deciding between Pods, Serverless, Model APIs, and Clusters, start with the [Runpod product overview](https://docs.runpod.io/get-started/products).
 
 ## Runpod console
 

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [accounts-billing/manage-accounts.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/accounts-billing/manage-accounts.mdx)
+> Pinned source for Runpod main: [accounts-billing/manage-accounts.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/accounts-billing/manage-accounts.mdx)
 > Canonical documentation: https://docs.runpod.io/accounts-billing/manage-accounts
 
 # Manage accounts

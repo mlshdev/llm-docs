@@ -1,11 +1,11 @@
-> Pinned source for Runpod main: [public-endpoints/reference.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/reference.mdx)
+> Pinned source for Runpod main: [public-endpoints/reference.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/reference.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/reference
 
 # Available models
 
-Browse all available models for Runpod Public Endpoints. Review setup, model selection, request options, and usage guidance for Runpod Public Endpoints.
+Browse all available models for Runpod Model APIs. Review setup, model selection, request options, and usage guidance for Runpod Model APIs.
 
-This page lists all available models for Runpod Public Endpoints. Select a model below to view its parameters, pricing, and usage examples. You can also browse and test models in the [Runpod Hub playground](https://console.runpod.io/hub?tabSelected=public_endpoints).
+This page lists all available models for Runpod Model APIs. Select a model below to view its parameters, pricing, and usage examples. You can also browse and test models in the [Runpod Hub playground](https://console.runpod.io/hub?tabSelected=public_endpoints).
 
 ## Image models
 

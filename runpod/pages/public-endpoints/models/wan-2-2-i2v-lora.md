@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/wan-2-2-i2v-lora.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/wan-2-2-i2v-lora.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/wan-2-2-i2v-lora.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/wan-2-2-i2v-lora.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/wan-2-2-i2v-lora
 
 # WAN 2.2 I2V 720p LoRA
 
-Open-source video generation with LoRA support for customized camera movements. See model inputs and outputs on Runpod Public Endpoints.
+Open-source video generation with LoRA support for customized camera movements. See model inputs and outputs on Runpod Model APIs.
 
 WAN 2.2 I2V 720p LoRA is an open-source video generation model with LoRA support for customized camera movements and effects. It uses separate high-noise and low-noise LoRA configurations to achieve precise control over motion and style.
 

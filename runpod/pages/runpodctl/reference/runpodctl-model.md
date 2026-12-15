@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [runpodctl/reference/runpodctl-model.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/runpodctl/reference/runpodctl-model.mdx)
+> Pinned source for Runpod main: [runpodctl/reference/runpodctl-model.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/runpodctl/reference/runpodctl-model.mdx)
 > Canonical documentation: https://docs.runpod.io/runpodctl/reference/runpodctl-model
 
 # model
@@ -82,6 +82,8 @@ runpodctl model add --name my-model --model-path ./my-model-dir \
 >
 > `--delete-my-model-files-after-upload` deletes the files in `--model-path` from your machine. It requires `--wait-for-hash`, so files are deleted only after the model version is confirmed deployable.
 
+If your account has a model repository storage quota, a local upload checks the total size of the files against your remaining quota before it creates anything. An upload that would exceed the quota fails right away, and the error shows how much space is available. Free up space or contact support to request a higher quota. Mirroring with `--huggingface-model` doesn't run this check.
+
 #### Add flags
 
 **--name (type: string; required)**
@@ -114,7 +116,7 @@ Maximum time to wait with `--wait-for-hash` (default `30m`). `0` disables the ti
 
 **--delete-my-model-files-after-upload (type: bool)**
 
-Delete the uploaded `--model-path` files once the model version is confirmed deployable. Requires `--wait-for-hash`.
+Delete the uploaded `--model-path` files once the model version is confirmed deployable. Requires `--wait-for-hash`. Only the files this run uploaded are deleted. If a file can't be deleted, the command exits with an error that names it.
 
 **--verbose, -v (type: bool)**
 
@@ -166,7 +168,15 @@ runpodctl model remove --owner <owner> --name my-model
 
 You can use `rm` or `delete` as a shorthand for `remove`.
 
-A model that a Serverless endpoint still references can't be removed. The command fails and lists the endpoints that use it. Detach the model from each endpoint first, then remove it:
+To remove a single version instead of the whole model, pass `--version` or `--hash`:
+
+```bash
+runpodctl model remove --owner <owner> --name my-model --version <version-uuid>
+```
+
+A model or version that a Serverless endpoint still references can't be removed, and there is no flag to force it. Removing the whole model fails if an endpoint references any of its versions. Removing one version fails only if an endpoint references that version. The command lists the endpoints that block the removal and deletes nothing. If `runpodctl` can't complete this check, for example because the API is unreachable, it also refuses the removal.
+
+Detach the model from each endpoint first, or point the endpoint at a different model with `--model-reference`, then remove it:
 
 ```bash
 runpodctl serverless update <endpoint-id> --clear-models
@@ -185,11 +195,11 @@ Owner of the model.
 
 **--version (type: string)**
 
-UUID of a specific model version to remove.
+UUID of a specific model version to remove. Can't be combined with `--hash`.
 
 **--hash (type: string)**
 
-Hash of a specific model version to remove.
+Hash of a specific model version to remove. Can't be combined with `--version`.
 
 ## Related commands
 

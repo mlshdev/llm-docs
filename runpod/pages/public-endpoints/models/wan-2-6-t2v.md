@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/wan-2-6-t2v.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/wan-2-6-t2v.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/wan-2-6-t2v.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/wan-2-6-t2v.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/wan-2-6-t2v
 
 # WAN 2.6 T2V
 
-Text-to-video with cinematic quality, stable motion, and strong instruction-following. See model inputs and outputs on Runpod Public Endpoints.
+Text-to-video with cinematic quality, stable motion, and strong instruction-following. See model inputs and outputs on Runpod Model APIs.
 
 WAN 2.6 Text-to-Video turns plain prompts into coherent, cinematic clips with crisp detail, stable motion, and strong instruction-following. It supports multiple resolutions and durations up to 15 seconds.
 

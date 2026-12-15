@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/qwen-image-lora.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/qwen-image-lora.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/qwen-image-lora.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/qwen-image-lora.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/qwen-image-lora
 
 # Qwen Image LoRA
 
-Image generation with LoRA support and advanced text rendering. Review inputs and output formats for this model on Runpod Public Endpoints.
+Image generation with LoRA support and advanced text rendering. Review inputs and output formats for this model on Runpod Model APIs.
 
 Qwen Image LoRA extends the base Qwen Image model with LoRA support, allowing you to customize generation with fine-tuned LoRA models. It retains the advanced text rendering capabilities of Qwen Image while enabling style customization.
 

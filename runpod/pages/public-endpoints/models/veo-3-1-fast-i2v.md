@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/veo-3-1-fast-i2v.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/veo-3-1-fast-i2v.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/veo-3-1-fast-i2v.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/veo-3-1-fast-i2v.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/veo-3-1-fast-i2v
 
 # Veo 3.1 Fast I2V
 
-Animate a reference image into video at up to 4K with optional audio, using Google Veo 3.1 Fast on Runpod Public Endpoints.
+Animate a reference image into video at up to 4K with optional audio, using Google Veo 3.1 Fast on Runpod Model APIs.
 
 Veo 3.1 Fast is Google's image-to-video model. It animates a reference image, guided by a text prompt, into a 4, 6, or 8 second video at up to 4K resolution, with optional synchronized audio.
 

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [integrations/skypilot.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/integrations/skypilot.mdx)
+> Pinned source for Runpod main: [integrations/skypilot.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/integrations/skypilot.mdx)
 > Canonical documentation: https://docs.runpod.io/integrations/skypilot
 
 # Running Runpod on SkyPilot
@@ -12,12 +12,18 @@ This integration uses the Runpod CLI infrastructure to spin up on-demand Pods an
 ## Get started
 
 1. Get your API key from the [Runpod Settings](https://www.console.runpod.io/user/settings) page.
-2. Install the latest version of Runpod:
+2. Install version 2.0 or later of the `runpod` package, which includes the `rp` CLI:
 
    ```sh
-   pip install "runpod>=1.6"
+   pip install --upgrade "runpod>=2.0"
    ```
-3. Run `runpod config` and paste your API key when prompted.
+3. Save your API key with the `rp` CLI:
+
+   ```sh
+   rp login --api-key YOUR_API_KEY
+   ```
+
+   Replace `YOUR_API_KEY` with the key from the first step. The CLI saves it to `~/.runpod/config.toml`, where SkyPilot reads your Runpod credentials.
 4. Install the [SkyPilot Runpod cloud](https://skypilot.readthedocs.io/en/latest/getting-started/installation.html#runpod):
 
    ```sh

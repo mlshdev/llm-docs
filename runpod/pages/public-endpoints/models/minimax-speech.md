@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/minimax-speech.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/minimax-speech.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/minimax-speech.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/minimax-speech.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/minimax-speech
 
 # Minimax Speech 02 HD
 
-High-definition text-to-speech with emotional control and voice customization. See model inputs and outputs on Runpod Public Endpoints.
+High-definition text-to-speech with emotional control and voice customization. See model inputs and outputs on Runpod Model APIs.
 
 Minimax Speech 02 HD is a high-definition text-to-speech model with emotional control and voice customization. It produces natural-sounding speech with adjustable speed, pitch, volume, and emotional tone.
 

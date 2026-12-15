@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/p-image-t2i.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/p-image-t2i.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/p-image-t2i.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/p-image-t2i.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/p-image-t2i
 
 # P-Image T2I
 
-Ultra-fast text-to-image with automatic prompt enhancement and 2-stage refinement. See model inputs and outputs on Runpod Public Endpoints.
+Ultra-fast text-to-image with automatic prompt enhancement and 2-stage refinement. See model inputs and outputs on Runpod Model APIs.
 
 P-Image is Pruna's ultra-fast text-to-image model with automatic prompt enhancement and 2-stage refinement. It generates high-quality images quickly with minimal configuration.
 

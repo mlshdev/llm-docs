@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/kling-video-o1-r2v.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/kling-video-o1-r2v.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/kling-video-o1-r2v.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/kling-video-o1-r2v.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/kling-video-o1-r2v
 
 # Kling Video O1 R2V
 
-Creative video generation using character, prop, or scene references from multiple viewpoints. See model inputs and outputs on Runpod Public Endpoints.
+Creative video generation using character, prop, or scene references from multiple viewpoints. See model inputs and outputs on Runpod Model APIs.
 
 Kling Video O1 R2V generates creative videos using character, prop, or scene references from multiple viewpoints. It can combine multiple reference images to create coherent video content.
 

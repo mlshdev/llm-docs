@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/qwen-image-edit-2511-lora.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/qwen-image-edit-2511-lora.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/qwen-image-edit-2511-lora.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/qwen-image-edit-2511-lora.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/qwen-image-edit-2511-lora
 
 # Qwen Image Edit 2511 LoRA
 
-Advanced image editing with complex text rendering and LoRA support. Review inputs and output formats for this model on Runpod Public Endpoints.
+Advanced image editing with complex text rendering and LoRA support. Review inputs and output formats for this model on Runpod Model APIs.
 
 Qwen Image Edit 2511 LoRA achieves significant advances in complex text rendering and precise image editing with LoRA support. It enables style customization through LoRA models while maintaining editing precision.
 

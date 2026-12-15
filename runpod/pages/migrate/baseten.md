@@ -1,11 +1,11 @@
-> Pinned source for Runpod main: [migrate/baseten.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/migrate/baseten.mdx)
+> Pinned source for Runpod main: [migrate/baseten.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/migrate/baseten.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/baseten
 
 # Migrate from Baseten to Runpod
 
-Move Truss models, custom servers, Model APIs calls, Chains, and training jobs from Baseten to Runpod Serverless, Public Endpoints, and Pods.
+Move Truss models, custom servers, Baseten Model APIs calls, Chains, and training jobs from Baseten to Runpod Serverless, Model APIs, and Pods.
 
-This guide is for teams that run production inference on [Baseten](https://docs.baseten.co/overview) and want to run it on Runpod. A [Truss](https://docs.baseten.co/development/model/overview) model with a `Model` class becomes a [Serverless](https://docs.runpod.io/serverless/overview) queue endpoint with a handler, a [custom Docker server](https://docs.baseten.co/development/model/custom-server) becomes a load balancing endpoint or the Runpod vLLM worker, [Model APIs](https://docs.baseten.co/inference/model-apis/overview) calls move to [Public Endpoints](https://docs.runpod.io/public-endpoints/overview) or your own vLLM endpoint, [Chains](https://docs.baseten.co/development/chain/overview) become several endpoints behind an orchestrator, and [Training Jobs](https://docs.baseten.co/training/overview) move to [Pods](https://docs.runpod.io/pods/overview). At the end you'll have each workload deployed on Runpod, your clients pointed at the new URLs, and your Baseten deployments deactivated.
+This guide is for teams that run production inference on [Baseten](https://docs.baseten.co/overview) and want to run it on Runpod. A [Truss](https://docs.baseten.co/development/model/overview) model with a `Model` class becomes a [Serverless](https://docs.runpod.io/serverless/overview) queue endpoint with a handler, a [custom Docker server](https://docs.baseten.co/development/model/custom-server) becomes a load balancing endpoint or the Runpod vLLM worker, [Model APIs](https://docs.baseten.co/inference/model-apis/overview) calls move to [Model APIs](https://docs.runpod.io/public-endpoints/overview) or your own vLLM endpoint, [Chains](https://docs.baseten.co/development/chain/overview) become several endpoints behind an orchestrator, and [Training Jobs](https://docs.baseten.co/training/overview) move to [Pods](https://docs.runpod.io/pods/overview). At the end you'll have each workload deployed on Runpod, your clients pointed at the new URLs, and your Baseten deployments deactivated.
 
 > **Tip**
 >
@@ -18,7 +18,7 @@ This guide is for teams that run production inference on [Baseten](https://docs.
 | Truss model (`config.yaml` + `model/model.py`)                     | Serverless queue endpoint with a [handler function](https://docs.runpod.io/serverless/workers/handler-functions) | You build the image yourself (Dockerfile), or skip the Dockerfile with the [Runpod SDK](https://docs.runpod.io/sdk/overview) and `@app.queue`.     |
 | Custom server (`docker_server`)                                    | Serverless [load balancing endpoint](https://docs.runpod.io/serverless/load-balancing/overview)                  | Your HTTP server is exposed at its own paths. No `/predict` remapping.                                                                             |
 | vLLM custom server or engine                                       | [vLLM worker](https://docs.runpod.io/serverless/vllm/overview) on a queue endpoint                               | Includes an OpenAI-compatible route.                                                                                                               |
-| Model APIs (`https://inference.baseten.co/v1`)                     | [Public Endpoints](https://docs.runpod.io/public-endpoints/overview)                                             | Only for models listed in the [model reference](https://docs.runpod.io/public-endpoints/reference). Otherwise deploy the model on a vLLM endpoint. |
+| Baseten Model APIs (`https://inference.baseten.co/v1`)             | [Model APIs](https://docs.runpod.io/public-endpoints/overview)                                                   | Only for models listed in the [model reference](https://docs.runpod.io/public-endpoints/reference). Otherwise deploy the model on a vLLM endpoint. |
 | Chains (`truss_chains`)                                            | Several endpoints called from a CPU orchestrator endpoint                                                        | Runpod has no pipeline product. You write the calls between steps.                                                                                 |
 | Training Jobs (`baseten train push`)                               | A [Pod](https://docs.runpod.io/pods/overview), or `@app.task` in the Runpod SDK                                  | `@app.task` runs one Pod per call and terminates it when the function returns.                                                                     |
 | Multi-node (`resources.node_count`)                                | [Instant Clusters](https://docs.runpod.io/instant-clusters)                                                      | Stock varies by data center.                                                                                                                       |
@@ -138,7 +138,7 @@ grep -rnE "api\.baseten\.co|inference\.baseten\.co|BASETEN_API_KEY|Api-Key|truss
   --include="*.yaml" --include="*.yml" --include="*.tf" --include="*.sh" --include="*.env*" .
 ```
 
-The second command catches inference URLs, Model APIs base URLs, the legacy `Api-Key` header, Chains code, CI jobs that push models, and Terraform.
+The second command catches inference URLs, Baseten Model APIs base URLs, the legacy `Api-Key` header, Chains code, CI jobs that push models, and Terraform.
 
 ## Step 2: Set up Runpod
 
@@ -167,8 +167,8 @@ If you manage infrastructure as code, add the [Terraform provider](https://docs.
 | Truss that implements `chat_completions` or other `/v1` methods              | Load balancing endpoint, or the vLLM worker                           | Clients keep using OpenAI SDKs with a new base URL.                                  |
 | `docker_server` running vLLM                                                 | vLLM worker on a queue endpoint                                       | Prebuilt, with cached model support and an OpenAI-compatible route.                  |
 | `docker_server` running SGLang, TGI, Triton, NIM, Ollama, or your own server | Load balancing endpoint                                               | Runs your image and routes HTTP straight to it.                                      |
-| Model APIs calls for a model Runpod hosts                                    | Public Endpoint                                                       | No deployment.                                                                       |
-| Model APIs calls for any other model                                         | vLLM worker on a queue endpoint                                       | You choose the GPU and the model.                                                    |
+| Baseten Model APIs calls for a model Runpod hosts                            | Runpod Model API                                                      | No deployment.                                                                       |
+| Baseten Model APIs calls for any other model                                 | vLLM worker on a queue endpoint                                       | You choose the GPU and the model.                                                    |
 | Chain                                                                        | One endpoint per Chainlet plus a CPU orchestrator endpoint            |                                                                                      |
 | Training job, single node                                                    | Pod, or `@app.task`                                                   |                                                                                      |
 | Training job or deployment with `node_count` above 1                         | Instant Cluster                                                       |                                                                                      |
@@ -968,7 +968,7 @@ This replaces a `requests.post(..., stream=True)` loop over a Baseten `/predict`
 
 ### OpenAI-compatible clients
 
-For Model APIs, and for deployments you called through `/environments/production/sync/v1`, only the base URL, API key, and model name change.
+For Baseten Model APIs, and for deployments you called through `/environments/production/sync/v1`, only the base URL, API key, and model name change.
 
 ```python Baseten Model APIs
 import os
@@ -986,7 +986,7 @@ response = client.chat.completions.create(
 print(response.choices[0].message.content)
 ```
 
-```python Runpod Public Endpoint
+```python Runpod Model API
 import os
 
 from openai import OpenAI
@@ -1018,7 +1018,7 @@ response = client.chat.completions.create(
 print(response.choices[0].message.content)
 ```
 
-Each Public Endpoint has its own base URL that contains the model's endpoint ID, unlike Baseten's single base URL with a model slug per request. The example uses [Qwen3 32B AWQ](https://docs.runpod.io/public-endpoints/models/qwen3-32b) (`qwen3-32b-awq`, model `Qwen/Qwen3-32B-AWQ`), which documents an OpenAI-compatible route. The [model reference](https://docs.runpod.io/public-endpoints/reference) lists the text models Runpod hosts, and the catalog is smaller than Baseten's Model APIs, so check it for the model you call. For any other Model APIs slug, deploy that model on a vLLM endpoint. The vLLM worker serves `/chat/completions`, `/completions`, and `/models`. If you use Baseten's Responses or Anthropic Messages protocols, move those calls to chat completions or serve the protocol from your own server on a load balancing endpoint. For a load balancing endpoint that runs an OpenAI-compatible server, the base URL is `https://ENDPOINT_ID.api.runpod.ai/v1`.
+Each Model API has its own base URL that contains the model's endpoint ID, unlike Baseten's single base URL with a model slug per request. The example uses [Qwen3 32B AWQ](https://docs.runpod.io/public-endpoints/models/qwen3-32b) (`qwen3-32b-awq`, model `Qwen/Qwen3-32B-AWQ`), which documents an OpenAI-compatible route. The [model reference](https://docs.runpod.io/public-endpoints/reference) lists the text models Runpod hosts, and the catalog is smaller than Baseten's Model APIs, so check it for the model you call. For any other Model APIs slug, deploy that model on a vLLM endpoint. The vLLM worker serves `/chat/completions`, `/completions`, and `/models`. If you use Baseten's Responses or Anthropic Messages protocols, move those calls to chat completions or serve the protocol from your own server on a load balancing endpoint. For a load balancing endpoint that runs an OpenAI-compatible server, the base URL is `https://ENDPOINT_ID.api.runpod.ai/v1`.
 
 ### Control-plane automation
 
@@ -1292,7 +1292,7 @@ Migrate this project from Baseten to Runpod using the runpod-cloud-migrate skill
    deployments, environments, autoscaling settings, and secret names. Don't change
    anything yet.
 2. Show me a plan: for each workload, the Runpod target (queue endpoint with a handler,
-   load balancing endpoint, vLLM worker, Public Endpoint, Pod, or @app.task), the GPU
+   load balancing endpoint, vLLM worker, Model API, Pod, or @app.task), the GPU
    pool, the worker and idle timeout settings mapped from my Baseten autoscaling, how
    weights and secrets move, and an estimated cost from current Runpod pricing. List
    anything with no direct equivalent (engine builder, Chains, Loops, environments,

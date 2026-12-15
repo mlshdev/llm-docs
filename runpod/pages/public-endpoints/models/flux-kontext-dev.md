@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/flux-kontext-dev.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/flux-kontext-dev.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/flux-kontext-dev.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/flux-kontext-dev.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/flux-kontext-dev
 
 # Flux Kontext Dev
 
-12 billion parameter model for editing images based on text instructions. Explore this model's inputs and outputs on Runpod Public Endpoints.
+12 billion parameter model for editing images based on text instructions. Explore this model's inputs and outputs on Runpod Model APIs.
 
 Flux Kontext Dev is a 12 billion parameter rectified flow transformer capable of editing images based on text instructions. It excels at making targeted edits to existing images while preserving the overall context and style.
 

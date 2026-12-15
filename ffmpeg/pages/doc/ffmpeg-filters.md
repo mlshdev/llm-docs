@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/09108af8f40dcf63a8ce8a0cba87c1a65a7c0931/doc/ffmpeg-filters.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/28c10b376faf66b214fffc8c3d0ca6745db58580/doc/ffmpeg-filters.texi)
 
 # Description
 
@@ -10859,6 +10859,8 @@ Cover a rectangular object by the supplied image of a given video using `ffmpeg`
 ffmpeg -i file.ts -vf find_rect=newref.pgm,cover_rect=cover.jpg:mode=cover new.mkv
 ```
 
+<a id="crop"></a>
+
 ## crop
 
 Crop the input video to given dimensions.
@@ -20333,6 +20335,179 @@ corner of the output padded area:
 
 ```text
 pad="2*iw:2*ih:ow-iw:oh-ih"
+```
+
+## pad\_d3d12
+
+Add paddings to the input image using D3D12 hardware-accelerated video
+processing, and place the original input at the provided *x*, *y*
+coordinates. It requires the input to be in `d3d12` hardware pixel
+format.
+
+This filter supports the `nv12`, `p010`, `p012`,
+`bgra`, `rgba`, `x2bgr10` and `rgbaf16` pixel formats,
+subject to the capabilities of the GPU and driver. The padding color is
+converted using the input's color matrix and range. When a YUV input does
+not specify a matrix, it is inferred from BT.2020 or BT.601 primaries, and
+BT.709 is used otherwise. Padding linear-light RGB or BT.2020
+constant-luminance YUV input is not supported.
+
+This filter resolves *width*, *height*, *x* and *y* once,
+from the input link's dimensions at filter graph configuration. Unlike
+pad, it has no `eval=frame` mode; an input frame of a different
+size is rejected.
+
+Because chroma-subsampled pixel formats need the padded luma origin and
+size aligned to a whole number of chroma samples, a resolved
+*width* or *height* that actually differs from the input is
+silently rounded down to the next multiple of the chroma subsampling
+factor (2 for `nv12`, `p010` and `p012`; no rounding for
+the RGB formats) before being used, and *x*/*y* are always
+rounded down this way. For interlaced `nv12`, `p010` and
+`p012` input, the resulting *y* must also be a multiple of 4 so
+that the chroma field order is preserved.
+
+When padding changes the canvas size, a frame cropped via the
+`crop_top`/`crop_bottom`/`crop_left`/`crop_right`
+AVFrame properties (e.g. by crop, or a decoder's own cropping) is
+scaled back to its uncropped size and placed in the padded area,
+discarding the cropped-out border. This scaling requires progressive
+input. A same-size request instead forwards the crop metadata unchanged,
+as described next.
+
+If no padding is needed, the frame is passed through unchanged, including
+any `crop_*` properties; a consumer that ignores those properties
+sees the full, uncropped picture.
+
+It accepts the following options:
+
+- width, w
+- height, h
+  Specify an expression for the size of the output image with the
+  paddings added. If the value for *width* or *height* is 0, the
+  corresponding input size is used for the output.
+
+The *width* expression can reference the value set by the
+*height* expression, and vice versa.
+
+The default value of *width* and *height* is the input size
+(*iw* and *ih*).
+
+- x
+- y
+  Specify the offsets to place the input image at within the padded area,
+  with respect to the top/left border of the output image.
+
+The *x* expression can reference the value set by the *y*
+expression, and vice versa.
+
+The default value of *x* and *y* is 0.
+
+If *x* or *y* evaluate to a negative number, they'll be changed
+so the input image is centered on the padded area.
+
+- color
+  Specify the color of the padded area. For the syntax of this option,
+  check the color syntax.
+
+The default value of *color* is "black".
+
+- aspect
+  Pad to an aspect instead of a resolution.
+
+The value for the *width*, *height*, *x*, and *y*
+options are expressions containing the following constants:
+
+- in\_w
+
+- in\_h
+  The input video width and height.
+
+- iw
+
+- ih
+  These are the same as *in\_w* and *in\_h*.
+
+- out\_w
+
+- out\_h
+  The output width and height (the size of the padded area), as
+  specified by the *width* and *height* expressions.
+
+- ow
+
+- oh
+  These are the same as *out\_w* and *out\_h*.
+
+- x
+
+- y
+  The x and y offsets as specified by the *x* and *y*
+  expressions, or NAN if not yet specified.
+
+- a
+  same as *iw* / *ih*
+
+- sar
+  input sample aspect ratio
+
+- dar
+  input display aspect ratio, it is the same as (*iw* / *ih*) \* *sar*
+
+- hsub
+
+- vsub
+  The horizontal and vertical chroma subsample values. For example for
+  `nv12` *hsub* and *vsub* are both 2.
+
+### Examples
+
+-
+
+Pad a decoded frame to 1920x1080 using software decoding and hardware
+padding:
+
+```text
+ffmpeg -init_hw_device d3d12va=d3d12 -filter_hw_device d3d12 -i input.mp4 \
+       -vf "format=nv12,hwupload,pad_d3d12=1920:1080:(ow-iw)/2:(oh-ih)/2,hwdownload,format=nv12" \
+       -c:v libx264 output.mp4
+```
+
+-
+
+Pad using hardware decoding and encoding (full d3d12 pipeline):
+
+```text
+ffmpeg -hwaccel d3d12va -hwaccel_output_format d3d12 -i input.mp4 \
+       -vf "pad_d3d12=1920:1080:-1:-1:color=white" \
+       -c:v h264_d3d12va output.mp4
+```
+
+-
+
+Pad to a 16:9 aspect ratio, growing whichever dimension is needed and
+centering the input:
+
+```text
+ffmpeg -hwaccel d3d12va -hwaccel_output_format d3d12 -i input.mp4 \
+       -vf "pad_d3d12=aspect=16/9:x=-1:y=-1" \
+       -c:v h264_d3d12va output.mp4
+```
+
+-
+
+Crop 20 pixels off each edge of a 1920x1080 hardware frame, then pad the
+result to a larger 2000x1160 canvas, centered. `crop` only updates
+metadata on a `d3d12` frame; since the pad size here differs from
+the input size, `pad_d3d12` uses the D3D12 video processor to scale
+the cropped region back up before padding. (Padding to the original
+1920x1080 size instead would make `pad_d3d12` pass the frame
+through unchanged, without invoking the video processor.)
+
+```text
+ffmpeg -hwaccel d3d12va -hwaccel_output_format d3d12 -i input.mp4 \
+       -vf "crop=iw-40:ih-40,pad_d3d12=2000:1160:x=-1:y=-1" \
+       -c:v h264_d3d12va output.mp4
 ```
 
 <a id="palettegen"></a>

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [tutorials/introduction/overview.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/tutorials/introduction/overview.mdx)
+> Pinned source for Runpod main: [tutorials/introduction/overview.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/tutorials/introduction/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/tutorials/introduction/overview
 
 # Overview
@@ -57,11 +57,11 @@ For CPU-based inference, follow the [Ollama Serverless tutorial](https://docs.ru
 
   Deploy ComfyUI on a GPU Pod and use the web interface.
 
-## Public Endpoints
+## Model APIs
 
 - [Build a text-to-video pipeline](https://docs.runpod.io/tutorials/public-endpoints/text-to-video-pipeline)
 
-  Chain multiple Public Endpoints to generate videos from text.
+  Chain multiple Model APIs to generate videos from text.
 
 ## More resources
 

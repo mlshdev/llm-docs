@@ -1,11 +1,11 @@
-> Pinned source for Runpod main: [public-endpoints/quickstart.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/quickstart.mdx)
+> Pinned source for Runpod main: [public-endpoints/quickstart.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/quickstart.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/quickstart
 
 # Quickstart
 
-Generate your first image with Public Endpoints in under 5 minutes. Review setup and request guidance for Runpod Public Endpoints.
+Generate your first image with Model APIs in under 5 minutes. Review setup and request guidance for Runpod Model APIs.
 
-This quickstart walks you through generating an image using Runpod Public Endpoints. You'll use the [Flux Schnell](https://docs.runpod.io/public-endpoints/models/flux-schnell) model, which is optimized for fast generation.
+This quickstart walks you through generating an image using Runpod Model APIs. You'll use the [Flux Schnell](https://docs.runpod.io/public-endpoints/models/flux-schnell) model, which is optimized for fast generation.
 
 ## Requirements
 
@@ -14,7 +14,7 @@ This quickstart walks you through generating an image using Runpod Public Endpoi
 
 ## Step 1: Generate an image in the playground
 
-The fastest way to test Public Endpoints is through the browser-based playground.
+The fastest way to test Model APIs is through the browser-based playground.
 
 1. Go to the [Flux Schnell endpoint](https://console.runpod.io/hub/playground/image/black-forest-labs-flux-1-schnell) in the Runpod console.
 2. Under **Input**, enter a prompt: `A golden retriever playing fetch on a sunny beach` (or any other prompt you like).
@@ -23,7 +23,7 @@ The fastest way to test Public Endpoints is through the browser-based playground
 
 You've just generated your first image. The playground shows the estimated cost (\~$0.0025 for a 1024x1024 image).
 
-![](https://raw.githubusercontent.com/runpod/docs/66b793c88dc000ea773192ee64b269cb83e2e16b/images/public-endpoints-quickstart-playground.png)
+![](https://raw.githubusercontent.com/runpod/docs/8724599f240610fae001fb2ef851a7174041b84a/images/public-endpoints-quickstart-playground.png)
 
 ## Step 2: Generate an image with the API
 
@@ -105,5 +105,5 @@ Open the `image_url` in your browser to view the generated image.
 
 - [Make API requests](https://docs.runpod.io/public-endpoints/requests): Learn about async requests, SDKs, and best practices.
 - [Model reference](https://docs.runpod.io/public-endpoints/reference): Explore all available models and their parameters.
-- [Connect AI coding tools](https://docs.runpod.io/public-endpoints/ai-coding-tools): Use Public Endpoints with Cursor, Cline, and OpenCode.
+- [Connect AI coding tools](https://docs.runpod.io/public-endpoints/ai-coding-tools): Use Model APIs with Cursor, Cline, and OpenCode.
 - [Build a text-to-video pipeline](https://docs.runpod.io/tutorials/public-endpoints/text-to-video-pipeline): Chain multiple endpoints to generate videos from text prompts.

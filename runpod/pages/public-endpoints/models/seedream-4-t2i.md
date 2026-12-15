@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/seedream-4-t2i.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/seedream-4-t2i.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/seedream-4-t2i.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/seedream-4-t2i.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/seedream-4-t2i
 
 # Seedream 4.0 T2I
 
-New-generation image creation with unified generation and editing architecture. See model inputs and outputs on Runpod Public Endpoints.
+New-generation image creation with unified generation and editing architecture. See model inputs and outputs on Runpod Model APIs.
 
 Seedream 4.0 T2I is ByteDance's new-generation image creation model that integrates both generation and editing capabilities within a unified architecture. It produces high-quality images with excellent prompt adherence.
 

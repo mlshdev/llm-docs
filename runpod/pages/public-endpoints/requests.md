@@ -1,11 +1,11 @@
-> Pinned source for Runpod main: [public-endpoints/requests.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/requests.mdx)
+> Pinned source for Runpod main: [public-endpoints/requests.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/requests.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/requests
 
 # Make API requests
 
-Use the playground, REST API, and SDKs to interact with Public Endpoints. Review setup and request guidance for Runpod Public Endpoints.
+Use the playground, REST API, and SDKs to interact with Model APIs. Review setup and request guidance for Runpod Model APIs.
 
-This guide covers all the ways to interact with Public Endpoints, from testing in the browser to integrating with your applications.
+This guide covers all the ways to interact with Model APIs, from testing in the browser to integrating with your applications.
 
 ## Requirements
 
@@ -14,9 +14,9 @@ This guide covers all the ways to interact with Public Endpoints, from testing i
 
 ## Use the playground
 
-The Public Endpoint playground lets you test models directly in your browser before writing any code.
+The Model API playground lets you test models directly in your browser before writing any code.
 
-![](https://raw.githubusercontent.com/runpod/docs/66b793c88dc000ea773192ee64b269cb83e2e16b/images/public-endpoint-playground.png)
+![](https://raw.githubusercontent.com/runpod/docs/8724599f240610fae001fb2ef851a7174041b84a/images/public-endpoint-playground.png)
 
 The playground offers:
 
@@ -28,7 +28,7 @@ The playground offers:
 ### Access the playground
 
 1. Navigate to the [Runpod Hub](https://console.runpod.io/hub) in the console.
-2. Select the **Public Endpoints** section.
+2. Select the **Model APIs** section.
 3. Browse the available models and select one that fits your needs.
 
 ### Test a model
@@ -43,7 +43,7 @@ Under **Result**, you can use the dropdown menu to show either a preview of the 
 
 ### Generate code from the playground
 
-![](https://raw.githubusercontent.com/runpod/docs/66b793c88dc000ea773192ee64b269cb83e2e16b/images/public-endpoint-api-playground.png)
+![](https://raw.githubusercontent.com/runpod/docs/8724599f240610fae001fb2ef851a7174041b84a/images/public-endpoint-api-playground.png)
 
 After testing a model in the playground, you can automatically generate an API request to use in your application.
 
@@ -53,7 +53,7 @@ After testing a model in the playground, you can automatically generate an API r
 
 ## Make API requests
 
-You can make API requests to Public Endpoints using any HTTP client. All requests require authentication using your Runpod API key, passed in the `Authorization` header.
+You can make API requests to Model APIs using any HTTP client. All requests require authentication using your Runpod API key, passed in the `Authorization` header.
 
 ### Synchronous requests
 
@@ -290,7 +290,7 @@ All endpoints return a consistent JSON response format:
 
 ## Vercel AI SDK
 
-For JavaScript and TypeScript projects, you can use the `@runpod/ai-sdk-provider` package to integrate Public Endpoints with the [Vercel AI SDK](https://ai-sdk.dev/docs/introduction). This provides a streamlined, type-safe interface for text generation, streaming, and image generation.
+For JavaScript and TypeScript projects, you can use the `@runpod/ai-sdk-provider` package to integrate Model APIs with the [Vercel AI SDK](https://ai-sdk.dev/docs/introduction). This provides a streamlined, type-safe interface for text generation, streaming, and image generation.
 
 See the [Vercel AI SDK guide](https://docs.runpod.io/public-endpoints/ai-sdk) for installation, configuration, and usage examples.
 
@@ -312,6 +312,6 @@ A good prompt example: "A professional portrait of a woman in business attire, s
 ## Next steps
 
 - [Model reference](https://docs.runpod.io/public-endpoints/reference): View all available models and their parameters.
-- [Connect AI coding tools](https://docs.runpod.io/public-endpoints/ai-coding-tools): Configure Cursor, Cline, and OpenCode with Public Endpoints.
+- [Connect AI coding tools](https://docs.runpod.io/public-endpoints/ai-coding-tools): Configure Cursor, Cline, and OpenCode with Model APIs.
 - [Build a text-to-video pipeline](https://docs.runpod.io/tutorials/public-endpoints/text-to-video-pipeline): Chain multiple endpoints to generate videos from text prompts.
 - [Build custom endpoints](https://docs.runpod.io/serverless/overview): Deploy your own models with Runpod Serverless.

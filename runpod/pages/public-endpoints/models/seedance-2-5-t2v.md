@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/seedance-2-5-t2v.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/seedance-2-5-t2v.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/seedance-2-5-t2v.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/seedance-2-5-t2v.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/seedance-2-5-t2v
 
 # Seedance 2.5 Text-to-Video
 
-Generate 4-30 second videos up to 4K with native audio from a text prompt. Explore this model's inputs and outputs on Runpod Public Endpoints.
+Generate 4-30 second videos up to 4K with native audio from a text prompt. Explore this model's inputs and outputs on Runpod Model APIs.
 
 Seedance 2.5 Text-to-Video is ByteDance's text-to-video model. It generates 4-30 second videos at up to 4K resolution from a text prompt. Native audio is generated alongside the video. Add optional reference images, videos, and audio to guide the subject, motion, and soundtrack.
 

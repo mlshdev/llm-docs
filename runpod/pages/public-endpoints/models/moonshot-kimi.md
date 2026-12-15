@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/moonshot-kimi.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/moonshot-kimi.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/moonshot-kimi.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/moonshot-kimi.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/moonshot-kimi
 
 # Moonshot Kimi
 
-Use Moonshot Kimi models for reasoning, chat, and coding through Runpod Public Endpoints, with supported inputs, outputs, and request examples.
+Use Moonshot Kimi models for reasoning, chat, and coding through Runpod Model APIs, with supported inputs, outputs, and request examples.
 
 Moonshot's Kimi family of models handles advanced reasoning and chat. It supports extended thinking with a visible reasoning trace before the final answer. A single endpoint serves five variants, each selected by setting the `model` field in the request body.
 

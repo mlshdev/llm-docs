@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/vidu-q3-i2v.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/vidu-q3-i2v.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/vidu-q3-i2v.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/vidu-q3-i2v.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/vidu-q3-i2v
 
 # Vidu Q3 I2V
 
-Animate reference images into videos with text-driven motion and optional audio generation. See model inputs and outputs on Runpod Public Endpoints.
+Animate reference images into videos with text-driven motion and optional audio generation. See model inputs and outputs on Runpod Model APIs.
 
 Vidu Q3 Image-to-Video animates a reference image into a video with motion driven by a text prompt. It supports multiple resolutions up to 1080p, adjustable duration up to 16 seconds, and optional synchronized audio generation with background music.
 

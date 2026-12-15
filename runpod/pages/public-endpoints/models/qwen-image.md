@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/qwen-image.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/qwen-image.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/qwen-image.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/qwen-image.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/qwen-image
 
 # Qwen Image
 
-Image generation foundation model with advanced text rendering capabilities. Explore this model's inputs and outputs on Runpod Public Endpoints.
+Image generation foundation model with advanced text rendering capabilities. Explore this model's inputs and outputs on Runpod Model APIs.
 
 Qwen Image is an image generation foundation model with advanced text rendering capabilities. It excels at generating images that include readable, well-formed text within the image.
 

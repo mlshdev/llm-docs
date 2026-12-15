@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/workers/concurrent-handler.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/serverless/workers/concurrent-handler.mdx)
+> Pinned source for Runpod main: [serverless/workers/concurrent-handler.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/serverless/workers/concurrent-handler.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/workers/concurrent-handler
 
 # Build a concurrent handler

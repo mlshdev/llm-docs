@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/qwen3-32b.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/qwen3-32b.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/qwen3-32b.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/qwen3-32b.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/qwen3-32b
 
 # Qwen3 32B AWQ
 
-Latest generation LLM with advanced reasoning, instruction-following, and multilingual support. See model inputs and outputs on Runpod Public Endpoints.
+Latest generation LLM with advanced reasoning, instruction-following, and multilingual support. See model inputs and outputs on Runpod Model APIs.
 
 Qwen3 32B AWQ is the latest large language model in the Qwen series, offering advancements in reasoning, instruction-following, agent capabilities, and multilingual support. It uses AWQ quantization for efficient inference while maintaining high quality.
 

@@ -8,20 +8,20 @@
   "repository": "FFmpeg/FFmpeg",
   "tag": "master",
   "branch": "master",
-  "sourceCommittedAt": "2026-11-18T03:59:15Z",
-  "documentationDigest": "1fd77d26a692504a5b130efc31b46424455f20cbfe0658760fe89dfa2d369946",
-  "sourceCommit": "09108af8f40dcf63a8ce8a0cba87c1a65a7c0931",
+  "sourceCommittedAt": "2026-12-04T21:13:21Z",
+  "documentationDigest": "3226522c206b1ba764b393784255de624c05da54a1dbb74cfa4dfabc19e46620",
+  "sourceCommit": "28c10b376faf66b214fffc8c3d0ca6745db58580",
   "documentCount": 33,
   "indexComplete": true,
   "corpusVolumes": [
     {
       "name": "llms-full.txt",
-      "byteLength": 2060022,
+      "byteLength": 2067237,
       "documentCount": 33,
-      "sha256": "2f6d1b70ecac4d9f2621756d03cdd0fa77645563186dd49680899e113e0d55dc"
+      "sha256": "675b40065449defa0573eb1cb475c94f56dcebea0375366cf20dbf8ea7ba6251"
     }
   ],
-  "outputDigest": "b181755aaa13efd41917c6164720a8d9c3b9397093c4fc46179f137a86384f22",
+  "outputDigest": "d818fffce83f87a80f691accd278a40463291649815fe04ace720ab16c9d7954",
   "notes": [
     "FFmpeg tracks master because its GitHub mirror does not publish GitHub releases.",
     "Primary Texinfo manuals and their checked-in includes are converted without executing Make, Texinfo, or FFmpeg binaries.",

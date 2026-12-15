@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/qwen-image-edit.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/qwen-image-edit.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/qwen-image-edit.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/qwen-image-edit.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/qwen-image-edit
 
 # Qwen Image Edit
 
-Image editing with unique text rendering capabilities. Review model inputs, output formats, and request guidance for Runpod Public Endpoints.
+Image editing with unique text rendering capabilities. Review model inputs, output formats, and request guidance for Runpod Model APIs.
 
 Qwen Image Edit extends Qwen's advanced text rendering capabilities to image editing tasks. It excels at making precise edits to existing images while preserving quality and adding or modifying text within images.
 

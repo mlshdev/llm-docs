@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/infinitetalk.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/infinitetalk.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/infinitetalk.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/infinitetalk.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/infinitetalk
 
 # InfiniteTalk
 
-Audio-driven video generation that creates talking or singing videos from a single image. See model inputs and outputs on Runpod Public Endpoints.
+Audio-driven video generation that creates talking or singing videos from a single image. See model inputs and outputs on Runpod Model APIs.
 
 InfiniteTalk is an audio-driven video generation model that creates talking or singing videos from a single image and audio input. It animates faces and bodies to match the audio, making it ideal for creating talking head videos, virtual presenters, or lip-synced content.
 

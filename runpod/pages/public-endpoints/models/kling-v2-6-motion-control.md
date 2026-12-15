@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/kling-v2-6-motion-control.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/kling-v2-6-motion-control.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/kling-v2-6-motion-control.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/kling-v2-6-motion-control.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/kling-v2-6-motion-control
 
 # Kling v2.6 Motion Control
 
-Transfer motion from reference videos to animate still images. Review inputs and output formats for this model on Runpod Public Endpoints.
+Transfer motion from reference videos to animate still images. Review inputs and output formats for this model on Runpod Model APIs.
 
 Kling v2.6 Standard Motion Control transfers motion from reference videos to animate still images. Upload a character image and a motion clip, and the model extracts the movement to generate smooth video output.
 

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdk/configuration/parameters.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/sdk/configuration/parameters.mdx)
+> Pinned source for Runpod main: [sdk/configuration/parameters.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/sdk/configuration/parameters.mdx)
 > Canonical documentation: https://docs.runpod.io/sdk/configuration/parameters
 
 # Resource parameters

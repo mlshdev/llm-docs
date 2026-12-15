@@ -1,6 +1,6 @@
 # Runpod main
 
-> Documentation generated from the latest `main` branch commit of [runpod/docs](https://github.com/runpod/docs) and pinned to immutable source commit `66b793c88dc000ea773192ee64b269cb83e2e16b`.
+> Documentation generated from the latest `main` branch commit of [runpod/docs](https://github.com/runpod/docs) and pinned to immutable source commit `8724599f240610fae001fb2ef851a7174041b84a`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for Runpod main.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -12,10 +12,10 @@
 
 ## Get started
 
-- [Welcome to Runpod](pages/overview.md): Explore our guides and examples to deploy your AI/ML application on Runpod. Review setup and usage guidance in the Runpod documentation. (4478 bytes)
+- [Welcome to Runpod](pages/overview.md): Explore our guides and examples to deploy your AI/ML application on Runpod. Review setup and usage guidance in the Runpod documentation. (4472 bytes)
 - [Deploy your first Pod](pages/get-started.md): Run code on a remote GPU in minutes. Review setup steps, core concepts, and recommended next actions for building on Runpod. (14034 bytes)
-- [Choose a workflow](pages/get-started/connect-to-runpod.md): Review available methods for accessing and managing Runpod resources. Review setup steps and core concepts for building on Runpod. (2209 bytes)
-- [Concepts](pages/get-started/concepts.md): Key concepts and terminology for understanding Runpod's platform and products. Review setup steps and core concepts for building on Runpod. (3461 bytes)
+- [Choose a workflow](pages/get-started/connect-to-runpod.md): Review available methods for accessing and managing Runpod resources. Review setup steps and core concepts for building on Runpod. (2203 bytes)
+- [Concepts](pages/get-started/concepts.md): Key concepts and terminology for understanding Runpod's platform and products. Review setup steps and core concepts for building on Runpod. (3455 bytes)
 - [Manage credentials](pages/get-started/credentials.md): Create and manage your API keys, SSH keys, S3 API keys, container registry credentials, and secrets from the Credentials page. (7235 bytes)
 - [Early access features](pages/get-started/early-access.md): Opt in to experimental Runpod console features before they're generally available. Review setup steps and core concepts for building on Runpod. (1730 bytes)
 
@@ -190,15 +190,15 @@
 - [Global volumes for Serverless](pages/storage/globalvolume/globalvolume-serverless.md): Attach a global volume to a Serverless endpoint so workers share access to model weights and other read-heavy data across all data centers. (4219 bytes)
 - [External volumes](pages/storage/external-volumes.md): Mount your own S3-compatible bucket on Runpod Pods and Serverless endpoints as an external volume, without copying data or paying Runpod storage fees. (14339 bytes)
 
-## Public Endpoints
+## Model APIs
 
-- [Overview](pages/public-endpoints/overview.md): Test and deploy production-ready AI models using Public Endpoints. Review setup and request guidance for Runpod Public Endpoints. (6682 bytes)
-- [Quickstart](pages/public-endpoints/quickstart.md): Generate your first image with Public Endpoints in under 5 minutes. Review setup and request guidance for Runpod Public Endpoints. (3772 bytes)
-- [Available models](pages/public-endpoints/reference.md): Browse all available models for Runpod Public Endpoints. Review setup, model selection, request options, and usage guidance for Runpod Public Endpoints. (14390 bytes)
-- [Make API requests](pages/public-endpoints/requests.md): Use the playground, REST API, and SDKs to interact with Public Endpoints. Review setup and request guidance for Runpod Public Endpoints. (10086 bytes)
-- [Vercel AI SDK](pages/public-endpoints/ai-sdk.md): Use the @runpod/ai-sdk-provider package to integrate Public Endpoints with the Vercel AI SDK. Review setup and request guidance for Runpod Public Endpoints. (17901 bytes)
-- [Connect AI coding tools with Public Endpoints](pages/public-endpoints/ai-coding-tools.md): Configure AI coding tools like OpenCode, Cursor, and Cline with Runpod Public Endpoints. Review setup and request guidance for Runpod Public Endpoints. (7416 bytes)
-- [Build a text-to-video pipeline](pages/tutorials/public-endpoints/text-to-video-pipeline.md): Chain multiple Public Endpoints to generate videos from text prompts using Python. Follow the implementation steps in this Runpod tutorial. (17438 bytes)
+- [Overview](pages/public-endpoints/overview.md): Test and deploy production-ready AI models using Model APIs. Review setup and request guidance for Runpod Model APIs. (6634 bytes)
+- [Quickstart](pages/public-endpoints/quickstart.md): Generate your first image with Model APIs in under 5 minutes. Review setup and request guidance for Runpod Model APIs. (3742 bytes)
+- [Available models](pages/public-endpoints/reference.md): Browse all available models for Runpod Model APIs. Review setup, model selection, request options, and usage guidance for Runpod Model APIs. (14372 bytes)
+- [Make API requests](pages/public-endpoints/requests.md): Use the playground, REST API, and SDKs to interact with Model APIs. Review setup and request guidance for Runpod Model APIs. (10038 bytes)
+- [Vercel AI SDK](pages/public-endpoints/ai-sdk.md): Use the @runpod/ai-sdk-provider package to integrate Model APIs with the Vercel AI SDK. Review setup and request guidance for Runpod Model APIs. (17877 bytes)
+- [Connect AI coding tools with Model APIs](pages/public-endpoints/ai-coding-tools.md): Configure AI coding tools like OpenCode, Cursor, and Cline with Runpod Model APIs. Review setup and request guidance for Runpod Model APIs. (7380 bytes)
+- [Build a text-to-video pipeline](pages/tutorials/public-endpoints/text-to-video-pipeline.md): Chain multiple Model APIs to generate videos from text prompts using Python. Follow the implementation steps in this Runpod tutorial. (17414 bytes)
 
 ## Instant Clusters
 
@@ -251,36 +251,36 @@
 
 ## Integrations
 
-- [Integrate your applications with Runpod](pages/integrations/overview.md): Integrate Runpod compute resources with your applications, external tools, and agentic frameworks. See related Runpod setup and usage details. (7830 bytes)
+- [Integrate your applications with Runpod](pages/integrations/overview.md): Integrate Runpod compute resources with your applications, external tools, and agentic frameworks. See related Runpod setup and usage details. (7776 bytes)
 - [Manage Pods with dstack on Runpod](pages/integrations/dstack.md): Use dstack to automate Pod orchestration for AI and ML workloads on Runpod. Review configuration and usage guidance for this Runpod integration. (9576 bytes)
 - [Running Runpod on Mods](pages/integrations/mods.md): Use Mods to interact with language models hosted on Runpod from the command line. Review configuration and usage guidance for this Runpod integration. (2023 bytes)
-- [Running Runpod on SkyPilot](pages/integrations/skypilot.md): Use SkyPilot to run LLMs, AI, and batch jobs on Runpod Pods and Serverless endpoints. Review configuration and usage guidance for this Runpod integration. (1911 bytes)
+- [Running Runpod on SkyPilot](pages/integrations/skypilot.md): Use SkyPilot to run LLMs, AI, and batch jobs on Runpod Pods and Serverless endpoints. Review configuration and usage guidance for this Runpod integration. (2149 bytes)
 - [Manage Runpod infrastructure with Terraform](pages/integrations/terraform/overview.md): Install the Runpod Terraform provider 2.0.0, authenticate with your API key, and deploy your first Pod as code with a minimal working configuration. (8505 bytes)
-- [Migrate Terraform provider to 2.0.0](pages/integrations/terraform/migration.md): Map every 1.x attribute of the Runpod Terraform provider to its 2.0.0 equivalent, with the configuration edit and state action each resource needs. (57610 bytes)
+- [Migrate Terraform provider to 2.0.0](pages/integrations/terraform/migration.md): Map every 1.x attribute of the Runpod Terraform provider to its 2.0.0 equivalent, with the configuration edit and state action each resource needs. (57604 bytes)
 
 ## Hub
 
-- [Overview](pages/hub/overview.md): Discover, deploy, and share preconfigured AI repos using the Runpod Hub. Review publishing and management guidance for the Runpod Hub. (3287 bytes)
+- [Overview](pages/hub/overview.md): Discover, deploy, and share preconfigured AI repos using the Runpod Hub. Review publishing and management guidance for the Runpod Hub. (3275 bytes)
 - [Runpod Hub publishing guide](pages/hub/publishing-guide.md): Publish your repositories to the Runpod Hub. Review setup, publishing, and management guidance for resources in the Runpod Hub. (15960 bytes)
 - [Revenue sharing](pages/hub/revenue-sharing.md): Earn Runpod credits from your repositories published to the Runpod Hub. Review publishing and management guidance for the Runpod Hub. (2338 bytes)
 
 ## Migrate to Runpod
 
-- [Migrate to Runpod](pages/migrate/overview.md): Move GPU workloads to Runpod from another cloud or AI platform, with a step-by-step guide for each one and a coding agent skill that does the work. (10260 bytes)
-- [Migrate from Vast.ai to Runpod](pages/migrate/vast-ai.md): Move Vast.ai instances, templates, volumes, Serverless endpoints, and automation code to Runpod Pods, Serverless, and REST API v2. (109554 bytes)
-- [Migrate from Lambda to Runpod](pages/migrate/lambda.md): Move Lambda On-Demand Cloud instances, filesystems, firewall rules, and 1-Click Clusters to Runpod Pods, network volumes, and Instant Clusters. (74462 bytes)
+- [Migrate to Runpod](pages/migrate/overview.md): Move GPU workloads to Runpod from another cloud or AI platform, with a step-by-step guide for each one and a coding agent skill that does the work. (10227 bytes)
+- [Migrate from Vast.ai to Runpod](pages/migrate/vast-ai.md): Move Vast.ai instances, templates, volumes, Serverless endpoints, and automation code to Runpod Pods, Serverless, and REST API v2. (109548 bytes)
+- [Migrate from Lambda to Runpod](pages/migrate/lambda.md): Move Lambda On-Demand Cloud instances, filesystems, firewall rules, and 1-Click Clusters to Runpod Pods, network volumes, and Instant Clusters. (74450 bytes)
 - [Migrate from CoreWeave to Runpod](pages/migrate/coreweave.md): Move Kubernetes GPU workloads, Slurm clusters, and object storage from CoreWeave to Runpod Pods, Serverless, and Instant Clusters. (95085 bytes)
-- [Migrate from Paperspace and DigitalOcean GPU to Runpod](pages/migrate/paperspace.md): Move Paperspace Machines, Notebooks, Deployments, and Workflows, and DigitalOcean GPU Droplets and Inference, to Runpod. (98183 bytes)
+- [Migrate from Paperspace and DigitalOcean GPU to Runpod](pages/migrate/paperspace.md): Move Paperspace Machines, Notebooks, Deployments, and Workflows, and DigitalOcean GPU Droplets and Inference, to Runpod. (98141 bytes)
 - [Migrate from Modal to Runpod](pages/migrate/modal.md): Move Modal Functions, Clses, web endpoints, Volumes, and Secrets to the Runpod SDK and Serverless, with before and after code. (100567 bytes)
-- [Migrate from Replicate to Runpod](pages/migrate/replicate.md): Move Replicate models, Cog predictors, deployments, and client code to Runpod Public Endpoints and Serverless. (91162 bytes)
-- [Migrate from Baseten to Runpod](pages/migrate/baseten.md): Move Truss models, custom servers, Model APIs calls, Chains, and training jobs from Baseten to Runpod Serverless, Public Endpoints, and Pods. (97123 bytes)
-- [Migrate from fal to Runpod](pages/migrate/fal.md): Move fal Model API calls, fal Serverless apps, and fal Compute instances to Runpod Public Endpoints, Serverless, Pods, and Instant Clusters. (104710 bytes)
-- [Migrate from Together AI to Runpod](pages/migrate/together-ai.md): Move Together AI serverless models, dedicated endpoints, fine-tunes, batch jobs, and GPU clusters to Runpod. (106592 bytes)
-- [Migrate from Fireworks AI to Runpod](pages/migrate/fireworks-ai.md): Move Fireworks AI serverless inference, on-demand deployments, custom models, and fine-tuning to Runpod Serverless, Public Endpoints, and Pods. (87742 bytes)
-- [Migrate from Hugging Face Inference Endpoints to Runpod](pages/migrate/hugging-face.md): Move Hugging Face Inference Endpoints, Inference Providers calls, GPU Spaces, and Jobs to Runpod while your models stay on the Hugging Face Hub. (87044 bytes)
-- [Migrate from AWS to Runpod](pages/migrate/aws.md): Move GPU training, inference, and batch workloads from EC2, SageMaker AI, and Bedrock to Runpod while keeping data and auth on AWS. (100359 bytes)
-- [Migrate from Google Cloud to Runpod](pages/migrate/google-cloud.md): Move GPU training, inference, and batch workloads from Compute Engine, Vertex AI, Cloud Run, and GKE to Runpod, and keep the rest on Google Cloud. (104279 bytes)
-- [Migrate from Azure to Runpod](pages/migrate/azure.md): Move GPU VMs, Azure Machine Learning endpoints, Container Apps GPU apps, and open-model inference from Azure to Runpod, with Terraform and code examples. (100571 bytes)
+- [Migrate from Replicate to Runpod](pages/migrate/replicate.md): Move Replicate models, Cog predictors, deployments, and client code to Runpod Model APIs and Serverless. (90964 bytes)
+- [Migrate from Baseten to Runpod](pages/migrate/baseten.md): Move Truss models, custom servers, Baseten Model APIs calls, Chains, and training jobs from Baseten to Runpod Serverless, Model APIs, and Pods. (97117 bytes)
+- [Migrate from fal to Runpod](pages/migrate/fal.md): Move fal Model API calls, fal Serverless apps, and fal Compute instances to Runpod Model APIs, Serverless, Pods, and Instant Clusters. (104644 bytes)
+- [Migrate from Together AI to Runpod](pages/migrate/together-ai.md): Move Together AI serverless models, dedicated endpoints, fine-tunes, batch jobs, and GPU clusters to Runpod. (106175 bytes)
+- [Migrate from Fireworks AI to Runpod](pages/migrate/fireworks-ai.md): Move Fireworks AI serverless inference, on-demand deployments, custom models, and fine-tuning to Runpod Serverless, Model APIs, and Pods. (87508 bytes)
+- [Migrate from Hugging Face Inference Endpoints to Runpod](pages/migrate/hugging-face.md): Move Hugging Face Inference Endpoints, Inference Providers calls, GPU Spaces, and Jobs to Runpod while your models stay on the Hugging Face Hub. (86930 bytes)
+- [Migrate from AWS to Runpod](pages/migrate/aws.md): Move GPU training, inference, and batch workloads from EC2, SageMaker AI, and Bedrock to Runpod while keeping data and auth on AWS. (100251 bytes)
+- [Migrate from Google Cloud to Runpod](pages/migrate/google-cloud.md): Move GPU training, inference, and batch workloads from Compute Engine, Vertex AI, Cloud Run, and GKE to Runpod, and keep the rest on Google Cloud. (104171 bytes)
+- [Migrate from Azure to Runpod](pages/migrate/azure.md): Move GPU VMs, Azure Machine Learning endpoints, Container Apps GPU apps, and open-model inference from Azure to Runpod, with Terraform and code examples. (100535 bytes)
 - [Cog](pages/tutorials/migrations/cog/overview.md): Migrate your Cog model to Runpod. Follow implementation steps, configuration guidance, and examples in this Runpod tutorial. (5178 bytes)
 - [OpenAI](pages/tutorials/migrations/openai/overview.md): Migrate your OpenAI model to Runpod. Follow implementation steps, configuration guidance, and examples in this Runpod tutorial. (2364 bytes)
 
@@ -301,7 +301,7 @@
 
 ## Introduction
 
-- [Overview](pages/tutorials/introduction/overview.md): Step-by-step guides for building and deploying AI/ML applications on Runpod. Follow the setup and implementation steps in this Runpod tutorial. (3164 bytes)
+- [Overview](pages/tutorials/introduction/overview.md): Step-by-step guides for building and deploying AI/ML applications on Runpod. Follow the setup and implementation steps in this Runpod tutorial. (3152 bytes)
 
 ## Community solutions
 
@@ -333,13 +333,13 @@
 
 ## Runpod CLI
 
-- [Overview](pages/runpodctl/overview.md): Use Runpod CLI to manage Pods, Serverless endpoints, templates, and more from your local machine. Review commands and usage guidance for the Runpod CLI. (22175 bytes)
+- [Overview](pages/runpodctl/overview.md): Use Runpod CLI to manage Pods, Serverless endpoints, templates, and more from your local machine. Review commands and usage guidance for the Runpod CLI. (22414 bytes)
 - [doctor](pages/runpodctl/reference/runpodctl-doctor.md): Run runpodctl doctor to configure API and SSH credentials, verify the CLI setup, and diagnose common connection or configuration problems. (1580 bytes)
 - [pod](pages/runpodctl/reference/runpodctl-pod.md): Use runpodctl to create, list, start, stop, inspect, and delete Pods from the command line with status and resource filters. (16416 bytes)
-- [serverless](pages/runpodctl/reference/runpodctl-serverless.md): Use runpodctl to create, list, inspect, update, and delete Serverless endpoints, including Hub-based deployments and templates. (16258 bytes)
+- [serverless](pages/runpodctl/reference/runpodctl-serverless.md): Use runpodctl to create, list, inspect, update, and delete Serverless endpoints, including Hub-based deployments and templates. (17157 bytes)
 - [template](pages/runpodctl/reference/runpodctl-template.md): Use runpodctl to list, search, inspect, create, update, and delete reusable templates for Pods and Serverless endpoints. (6119 bytes)
 - [hub](pages/runpodctl/reference/runpodctl-hub.md): Browse and search Runpod Hub repos with runpodctl, inspect repository details, and use Hub IDs to deploy Serverless endpoints. (3350 bytes)
-- [model](pages/runpodctl/reference/runpodctl-model.md): Use runpodctl to add, list, and remove models in the Runpod model repository, including uploads from a local directory or Hugging Face. (5647 bytes)
+- [model](pages/runpodctl/reference/runpodctl-model.md): Use runpodctl to add, list, and remove models in the Runpod model repository, including uploads from a local directory or Hugging Face. (6805 bytes)
 - [network-volume](pages/runpodctl/reference/runpodctl-network-volume.md): Use runpodctl to create, inspect, list, update, and remove persistent network volumes shared by Pods and Serverless endpoints. (4333 bytes)
 - [global-volume](pages/runpodctl/reference/runpodctl-global-volume.md): Use runpodctl to create, list, inspect, rename, and delete global volumes, the region-independent storage that Pods and Serverless endpoints mount. (2682 bytes)
 - [registry](pages/runpodctl/reference/runpodctl-registry.md): Use runpodctl to list, inspect, create, update, and remove credentials for private container registries used by Runpod workloads. (3121 bytes)
@@ -358,7 +358,7 @@
 
 - [API v2](pages/api-reference-v2/overview.md): Manage Runpod Pods, Serverless endpoints, Clusters, storage, templates, billing, and account resources programmatically with the REST API v2. (2905 bytes)
 - [Rate limits](pages/api-reference-v2/rate-limits.md): Learn how the Runpod REST API v2 limits request rates, read your remaining quota from response headers, and build a client that handles 429 responses. (7816 bytes)
-- [Migrate from API v1](pages/api-reference-v2/migrate-from-v1.md): Move your integrations from the Runpod REST API v1 to the v2 base URL, endpoints, and request and response shapes. (26050 bytes)
+- [Migrate from API v1](pages/api-reference-v2/migrate-from-v1.md): Move your integrations from the Runpod REST API v1 to the v2 base URL, endpoints, and request and response shapes. (26044 bytes)
 
 ## Organization
 
@@ -515,58 +515,58 @@
 
 ## Image models
 
-- [Flux Dev](pages/public-endpoints/models/flux-dev.md): High-quality image generation with exceptional prompt adherence and rich detail. See model inputs and outputs on Runpod Public Endpoints. (5771 bytes)
-- [Flux Schnell](pages/public-endpoints/models/flux-schnell.md): Fast, lightweight image generation optimized for speed and prototyping. Explore this model's inputs and outputs on Runpod Public Endpoints. (5377 bytes)
-- [Flux Kontext Dev](pages/public-endpoints/models/flux-kontext-dev.md): 12 billion parameter model for editing images based on text instructions. Explore this model's inputs and outputs on Runpod Public Endpoints. (5299 bytes)
-- [P-Image T2I](pages/public-endpoints/models/p-image-t2i.md): Ultra-fast text-to-image with automatic prompt enhancement and 2-stage refinement. See model inputs and outputs on Runpod Public Endpoints. (3291 bytes)
-- [P-Image Edit](pages/public-endpoints/models/p-image-edit.md): Premium image editing with complex compositions, style transfers, and targeted edits. See model inputs and outputs on Runpod Public Endpoints. (3678 bytes)
-- [Qwen Image](pages/public-endpoints/models/qwen-image.md): Image generation foundation model with advanced text rendering capabilities. Explore this model's inputs and outputs on Runpod Public Endpoints. (4203 bytes)
-- [Qwen Image LoRA](pages/public-endpoints/models/qwen-image-lora.md): Image generation with LoRA support and advanced text rendering. Review inputs and output formats for this model on Runpod Public Endpoints. (4921 bytes)
-- [Qwen Image Edit](pages/public-endpoints/models/qwen-image-edit.md): Image editing with unique text rendering capabilities. Review model inputs, output formats, and request guidance for Runpod Public Endpoints. (4451 bytes)
-- [Qwen Image Edit 2511](pages/public-endpoints/models/qwen-image-edit-2511.md): Advanced image editing with strong consistency and multi-person identity preservation. See model inputs and outputs on Runpod Public Endpoints. (3845 bytes)
-- [Qwen Image Edit 2511 LoRA](pages/public-endpoints/models/qwen-image-edit-2511-lora.md): Advanced image editing with complex text rendering and LoRA support. Review inputs and output formats for this model on Runpod Public Endpoints. (4592 bytes)
-- [Seedream 4.0 T2I](pages/public-endpoints/models/seedream-4-t2i.md): New-generation image creation with unified generation and editing architecture. See model inputs and outputs on Runpod Public Endpoints. (4231 bytes)
-- [Seedream 4.0 Edit](pages/public-endpoints/models/seedream-4-edit.md): New-generation image editing with unified generation and editing architecture. See model inputs and outputs on Runpod Public Endpoints. (4320 bytes)
-- [WAN 2.6 T2I](pages/public-endpoints/models/wan-2-6-t2i.md): High-quality text-to-image with strong prompt adherence and clean composition. See model inputs and outputs on Runpod Public Endpoints. (3543 bytes)
-- [Z-Image Turbo](pages/public-endpoints/models/z-image-turbo.md): A 6-billion-parameter image generation model with text-to-image and image-to-image support. See model inputs and outputs on Runpod Public Endpoints. (4146 bytes)
+- [Flux Dev](pages/public-endpoints/models/flux-dev.md): High-quality image generation with exceptional prompt adherence and rich detail. See model inputs and outputs on Runpod Model APIs. (5765 bytes)
+- [Flux Schnell](pages/public-endpoints/models/flux-schnell.md): Fast, lightweight image generation optimized for speed and prototyping. Explore this model's inputs and outputs on Runpod Model APIs. (5371 bytes)
+- [Flux Kontext Dev](pages/public-endpoints/models/flux-kontext-dev.md): 12 billion parameter model for editing images based on text instructions. Explore this model's inputs and outputs on Runpod Model APIs. (5293 bytes)
+- [P-Image T2I](pages/public-endpoints/models/p-image-t2i.md): Ultra-fast text-to-image with automatic prompt enhancement and 2-stage refinement. See model inputs and outputs on Runpod Model APIs. (3285 bytes)
+- [P-Image Edit](pages/public-endpoints/models/p-image-edit.md): Premium image editing with complex compositions, style transfers, and targeted edits. See model inputs and outputs on Runpod Model APIs. (3672 bytes)
+- [Qwen Image](pages/public-endpoints/models/qwen-image.md): Image generation foundation model with advanced text rendering capabilities. Explore this model's inputs and outputs on Runpod Model APIs. (4197 bytes)
+- [Qwen Image LoRA](pages/public-endpoints/models/qwen-image-lora.md): Image generation with LoRA support and advanced text rendering. Review inputs and output formats for this model on Runpod Model APIs. (4915 bytes)
+- [Qwen Image Edit](pages/public-endpoints/models/qwen-image-edit.md): Image editing with unique text rendering capabilities. Review model inputs, output formats, and request guidance for Runpod Model APIs. (4445 bytes)
+- [Qwen Image Edit 2511](pages/public-endpoints/models/qwen-image-edit-2511.md): Advanced image editing with strong consistency and multi-person identity preservation. See model inputs and outputs on Runpod Model APIs. (3839 bytes)
+- [Qwen Image Edit 2511 LoRA](pages/public-endpoints/models/qwen-image-edit-2511-lora.md): Advanced image editing with complex text rendering and LoRA support. Review inputs and output formats for this model on Runpod Model APIs. (4586 bytes)
+- [Seedream 4.0 T2I](pages/public-endpoints/models/seedream-4-t2i.md): New-generation image creation with unified generation and editing architecture. See model inputs and outputs on Runpod Model APIs. (4225 bytes)
+- [Seedream 4.0 Edit](pages/public-endpoints/models/seedream-4-edit.md): New-generation image editing with unified generation and editing architecture. See model inputs and outputs on Runpod Model APIs. (4314 bytes)
+- [WAN 2.6 T2I](pages/public-endpoints/models/wan-2-6-t2i.md): High-quality text-to-image with strong prompt adherence and clean composition. See model inputs and outputs on Runpod Model APIs. (3537 bytes)
+- [Z-Image Turbo](pages/public-endpoints/models/z-image-turbo.md): A 6-billion-parameter image generation model with text-to-image and image-to-image support. See model inputs and outputs on Runpod Model APIs. (4140 bytes)
 - [Nano Banana Pro Edit](pages/public-endpoints/models/nano-banana-pro-edit.md): Google's advanced image editing model with support for up to 14 reference images and multiple resolutions. (4550 bytes)
-- [Nano Banana 2 Edit](pages/public-endpoints/models/nano-banana-2-edit.md): Google's latest multi-image editing model with resolution options up to 4K. Explore this model's inputs and outputs on Runpod Public Endpoints. (4944 bytes)
+- [Nano Banana 2 Edit](pages/public-endpoints/models/nano-banana-2-edit.md): Google's latest multi-image editing model with resolution options up to 4K. Explore this model's inputs and outputs on Runpod Model APIs. (4938 bytes)
 
 ## Video models
 
-- [InfiniteTalk](pages/public-endpoints/models/infinitetalk.md): Audio-driven video generation that creates talking or singing videos from a single image. See model inputs and outputs on Runpod Public Endpoints. (4349 bytes)
-- [Kling v2.6 Motion Control](pages/public-endpoints/models/kling-v2-6-motion-control.md): Transfer motion from reference videos to animate still images. Review inputs and output formats for this model on Runpod Public Endpoints. (4286 bytes)
-- [Kling Video O1 R2V](pages/public-endpoints/models/kling-video-o1-r2v.md): Creative video generation using character, prop, or scene references from multiple viewpoints. See model inputs and outputs on Runpod Public Endpoints. (4351 bytes)
-- [Seedance 2.5 Image-to-Video](pages/public-endpoints/models/seedance-2-5-i2v.md): Animate a start image into a 4-30 second video up to 4K with native audio. Explore this model's inputs and outputs on Runpod Public Endpoints. (4577 bytes)
-- [Seedance 2.5 Text-to-Video](pages/public-endpoints/models/seedance-2-5-t2v.md): Generate 4-30 second videos up to 4K with native audio from a text prompt. Explore this model's inputs and outputs on Runpod Public Endpoints. (4619 bytes)
-- [Seedance 1.5 Pro I2V](pages/public-endpoints/models/seedance-1-5-pro.md): Cinematic image-to-video with expressive motion and stable aesthetics. Explore this model's inputs and outputs on Runpod Public Endpoints. (4651 bytes)
-- [SORA 2 I2V](pages/public-endpoints/models/sora-2.md): OpenAI's Sora 2 video and audio generation model. Review model inputs, output formats, and request guidance for Runpod Public Endpoints. (4728 bytes)
-- [SORA 2 Pro I2V](pages/public-endpoints/models/sora-2-pro.md): OpenAI's Sora 2 Pro professional-grade video and audio generation model. Explore this model's inputs and outputs on Runpod Public Endpoints. (4947 bytes)
-- [WAN 2.6 T2V](pages/public-endpoints/models/wan-2-6-t2v.md): Text-to-video with cinematic quality, stable motion, and strong instruction-following. See model inputs and outputs on Runpod Public Endpoints. (4181 bytes)
-- [WAN 2.5](pages/public-endpoints/models/wan-2-5.md): Image-to-video generation model with prompt expansion support. Review inputs and output formats for this model on Runpod Public Endpoints. (4990 bytes)
-- [WAN 2.2 I2V 720p LoRA](pages/public-endpoints/models/wan-2-2-i2v-lora.md): Open-source video generation with LoRA support for customized camera movements. See model inputs and outputs on Runpod Public Endpoints. (6198 bytes)
-- [WAN 2.2 I2V 720p](pages/public-endpoints/models/wan-2-2-i2v.md): Open-source image-to-video generation using diffusion transformer architecture. See model inputs and outputs on Runpod Public Endpoints. (5626 bytes)
-- [WAN 2.1 I2V 720p](pages/public-endpoints/models/wan-2-1-i2v.md): Open-source image-to-video generation that converts static images into 720p videos. See model inputs and outputs on Runpod Public Endpoints. (5613 bytes)
-- [WAN 2.6 I2V](pages/public-endpoints/models/wan-2-6-i2v.md): Image-to-video generation with audio support and resolutions up to 1080p. Explore this model's inputs and outputs on Runpod Public Endpoints. (5086 bytes)
-- [Hailuo 02 Standard](pages/public-endpoints/models/hailuo-02.md): Generate 6 or 10 second videos from text prompts or reference images with MiniMax Hailuo 02 Standard on Runpod Public Endpoints. (4661 bytes)
-- [Hailuo 2.3 Fast](pages/public-endpoints/models/hailuo-2-3-fast.md): Animate a reference image into a 6 or 10 second video with MiniMax Hailuo 2.3 Fast on Runpod Public Endpoints. (4603 bytes)
-- [Veo 3.1 Fast I2V](pages/public-endpoints/models/veo-3-1-fast-i2v.md): Animate a reference image into video at up to 4K with optional audio, using Google Veo 3.1 Fast on Runpod Public Endpoints. (5358 bytes)
-- [Pruna Video](pages/public-endpoints/models/p-video.md): Premium AI video generation from text, images, and audio with fast generation times. See model inputs and outputs on Runpod Public Endpoints. (5095 bytes)
-- [Pruna Video Edit](pages/public-endpoints/models/p-video-edit.md): Edit an existing video from a text prompt, optionally guided by reference images, with Pruna P-Video-Edit on Runpod Public Endpoints. (5162 bytes)
-- [Vidu Q3 I2V](pages/public-endpoints/models/vidu-q3-i2v.md): Animate reference images into videos with text-driven motion and optional audio generation. See model inputs and outputs on Runpod Public Endpoints. (4688 bytes)
-- [Vidu Q3 T2V](pages/public-endpoints/models/vidu-q3-t2v.md): Generate high-quality videos from text descriptions with multiple resolutions and audio support. See model inputs and outputs on Runpod Public Endpoints. (4834 bytes)
+- [InfiniteTalk](pages/public-endpoints/models/infinitetalk.md): Audio-driven video generation that creates talking or singing videos from a single image. See model inputs and outputs on Runpod Model APIs. (4343 bytes)
+- [Kling v2.6 Motion Control](pages/public-endpoints/models/kling-v2-6-motion-control.md): Transfer motion from reference videos to animate still images. Review inputs and output formats for this model on Runpod Model APIs. (4280 bytes)
+- [Kling Video O1 R2V](pages/public-endpoints/models/kling-video-o1-r2v.md): Creative video generation using character, prop, or scene references from multiple viewpoints. See model inputs and outputs on Runpod Model APIs. (4345 bytes)
+- [Seedance 2.5 Image-to-Video](pages/public-endpoints/models/seedance-2-5-i2v.md): Animate a start image into a 4-30 second video up to 4K with native audio. Explore this model's inputs and outputs on Runpod Model APIs. (4571 bytes)
+- [Seedance 2.5 Text-to-Video](pages/public-endpoints/models/seedance-2-5-t2v.md): Generate 4-30 second videos up to 4K with native audio from a text prompt. Explore this model's inputs and outputs on Runpod Model APIs. (4613 bytes)
+- [Seedance 1.5 Pro I2V](pages/public-endpoints/models/seedance-1-5-pro.md): Cinematic image-to-video with expressive motion and stable aesthetics. Explore this model's inputs and outputs on Runpod Model APIs. (4645 bytes)
+- [SORA 2 I2V](pages/public-endpoints/models/sora-2.md): OpenAI's Sora 2 video and audio generation model. Review model inputs, output formats, and request guidance for Runpod Model APIs. (4722 bytes)
+- [SORA 2 Pro I2V](pages/public-endpoints/models/sora-2-pro.md): OpenAI's Sora 2 Pro professional-grade video and audio generation model. Explore this model's inputs and outputs on Runpod Model APIs. (4941 bytes)
+- [WAN 2.6 T2V](pages/public-endpoints/models/wan-2-6-t2v.md): Text-to-video with cinematic quality, stable motion, and strong instruction-following. See model inputs and outputs on Runpod Model APIs. (4175 bytes)
+- [WAN 2.5](pages/public-endpoints/models/wan-2-5.md): Image-to-video generation model with prompt expansion support. Review inputs and output formats for this model on Runpod Model APIs. (4984 bytes)
+- [WAN 2.2 I2V 720p LoRA](pages/public-endpoints/models/wan-2-2-i2v-lora.md): Open-source video generation with LoRA support for customized camera movements. See model inputs and outputs on Runpod Model APIs. (6192 bytes)
+- [WAN 2.2 I2V 720p](pages/public-endpoints/models/wan-2-2-i2v.md): Open-source image-to-video generation using diffusion transformer architecture. See model inputs and outputs on Runpod Model APIs. (5620 bytes)
+- [WAN 2.1 I2V 720p](pages/public-endpoints/models/wan-2-1-i2v.md): Open-source image-to-video generation that converts static images into 720p videos. See model inputs and outputs on Runpod Model APIs. (5607 bytes)
+- [WAN 2.6 I2V](pages/public-endpoints/models/wan-2-6-i2v.md): Image-to-video generation with audio support and resolutions up to 1080p. Explore this model's inputs and outputs on Runpod Model APIs. (5080 bytes)
+- [Hailuo 02 Standard](pages/public-endpoints/models/hailuo-02.md): Generate 6 or 10 second videos from text prompts or reference images with MiniMax Hailuo 02 Standard on Runpod Model APIs. (4655 bytes)
+- [Hailuo 2.3 Fast](pages/public-endpoints/models/hailuo-2-3-fast.md): Animate a reference image into a 6 or 10 second video with MiniMax Hailuo 2.3 Fast on Runpod Model APIs. (4597 bytes)
+- [Veo 3.1 Fast I2V](pages/public-endpoints/models/veo-3-1-fast-i2v.md): Animate a reference image into video at up to 4K with optional audio, using Google Veo 3.1 Fast on Runpod Model APIs. (5352 bytes)
+- [Pruna Video](pages/public-endpoints/models/p-video.md): Premium AI video generation from text, images, and audio with fast generation times. See model inputs and outputs on Runpod Model APIs. (5089 bytes)
+- [Pruna Video Edit](pages/public-endpoints/models/p-video-edit.md): Edit an existing video from a text prompt, optionally guided by reference images, with Pruna P-Video-Edit on Runpod Model APIs. (5156 bytes)
+- [Vidu Q3 I2V](pages/public-endpoints/models/vidu-q3-i2v.md): Animate reference images into videos with text-driven motion and optional audio generation. See model inputs and outputs on Runpod Model APIs. (4682 bytes)
+- [Vidu Q3 T2V](pages/public-endpoints/models/vidu-q3-t2v.md): Generate high-quality videos from text descriptions with multiple resolutions and audio support. See model inputs and outputs on Runpod Model APIs. (4828 bytes)
 
 ## Text models
 
-- [GLM-5.3](pages/public-endpoints/models/glm-5-3.md): Use Z.ai's GLM-5.3 for reasoning, coding, and tool use through Runpod Public Endpoints, with supported inputs and request examples. (6078 bytes)
-- [IBM Granite 4.0](pages/public-endpoints/models/granite-4.md): A 32-billion-parameter long-context instruction model for text generation. See model inputs and outputs on Runpod Public Endpoints. (5547 bytes)
-- [Moonshot Kimi](pages/public-endpoints/models/moonshot-kimi.md): Use Moonshot Kimi models for reasoning, chat, and coding through Runpod Public Endpoints, with supported inputs, outputs, and request examples. (10137 bytes)
-- [Qwen3 32B AWQ](pages/public-endpoints/models/qwen3-32b.md): Latest generation LLM with advanced reasoning, instruction-following, and multilingual support. See model inputs and outputs on Runpod Public Endpoints. (6118 bytes)
+- [GLM-5.3](pages/public-endpoints/models/glm-5-3.md): Use Z.ai's GLM-5.3 for reasoning, coding, and tool use through Runpod Model APIs, with supported inputs and request examples. (6072 bytes)
+- [IBM Granite 4.0](pages/public-endpoints/models/granite-4.md): A 32-billion-parameter long-context instruction model for text generation. See model inputs and outputs on Runpod Model APIs. (5541 bytes)
+- [Moonshot Kimi](pages/public-endpoints/models/moonshot-kimi.md): Use Moonshot Kimi models for reasoning, chat, and coding through Runpod Model APIs, with supported inputs, outputs, and request examples. (10131 bytes)
+- [Qwen3 32B AWQ](pages/public-endpoints/models/qwen3-32b.md): Latest generation LLM with advanced reasoning, instruction-following, and multilingual support. See model inputs and outputs on Runpod Model APIs. (6112 bytes)
 
 ## Audio models
 
-- [Chatterbox Turbo](pages/public-endpoints/models/chatterbox-turbo.md): Fast open-source text-to-speech with expressive voice cloning and paralinguistic tags. See model inputs and outputs on Runpod Public Endpoints. (3949 bytes)
-- [Minimax Speech 02 HD](pages/public-endpoints/models/minimax-speech.md): High-definition text-to-speech with emotional control and voice customization. See model inputs and outputs on Runpod Public Endpoints. (4869 bytes)
+- [Chatterbox Turbo](pages/public-endpoints/models/chatterbox-turbo.md): Fast open-source text-to-speech with expressive voice cloning and paralinguistic tags. See model inputs and outputs on Runpod Model APIs. (3943 bytes)
+- [Minimax Speech 02 HD](pages/public-endpoints/models/minimax-speech.md): High-definition text-to-speech with emotional control and voice customization. See model inputs and outputs on Runpod Model APIs. (4863 bytes)
 
 ## Release notes
 

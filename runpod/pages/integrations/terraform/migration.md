@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [integrations/terraform/migration.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/integrations/terraform/migration.mdx)
+> Pinned source for Runpod main: [integrations/terraform/migration.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/integrations/terraform/migration.mdx)
 > Canonical documentation: https://docs.runpod.io/integrations/terraform/migration
 
 # Migrate Terraform provider to 2.0.0
@@ -588,7 +588,7 @@ The three 1.x billing data sources still exist in 2.0.0. They're deprecated and 
 
 > **Warning**
 >
-> Watch the name on the endpoint billing move. 1.x `runpod_billing_endpoint` reported spend on your Serverless endpoints, and its 2.0.0 replacement is `runpod_serverless_billing`. The similarly named `runpod_endpoint_billing` in 2.0.0 is a different data source that reports spend on Runpod's own Public Endpoints. Do not map to it by name.
+> Watch the name on the endpoint billing move. 1.x `runpod_billing_endpoint` reported spend on your Serverless endpoints, and its 2.0.0 replacement is `runpod_serverless_billing`. The similarly named `runpod_endpoint_billing` in 2.0.0 is a different data source that reports spend on Runpod's own Model APIs. Do not map to it by name.
 
 ### Removed data sources
 

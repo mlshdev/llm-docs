@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/flux-dev.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/flux-dev.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/flux-dev.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/flux-dev.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/flux-dev
 
 # Flux Dev
 
-High-quality image generation with exceptional prompt adherence and rich detail. See model inputs and outputs on Runpod Public Endpoints.
+High-quality image generation with exceptional prompt adherence and rich detail. See model inputs and outputs on Runpod Model APIs.
 
 Flux Dev is Black Forest Labs' flagship image generation model, optimized for high visual fidelity and detailed outputs. It offers exceptional prompt adherence and produces images with rich detail, making it ideal for production use cases.
 

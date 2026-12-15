@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/hailuo-2-3-fast.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/hailuo-2-3-fast.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/hailuo-2-3-fast.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/hailuo-2-3-fast.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/hailuo-2-3-fast
 
 # Hailuo 2.3 Fast
 
-Animate a reference image into a 6 or 10 second video with MiniMax Hailuo 2.3 Fast on Runpod Public Endpoints.
+Animate a reference image into a 6 or 10 second video with MiniMax Hailuo 2.3 Fast on Runpod Model APIs.
 
 Hailuo 2.3 Fast is MiniMax's image-to-video model. It animates a reference image, guided by a text prompt, into a 6 or 10 second video, and can optimize your prompt automatically.
 

@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/wan-2-2-i2v.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/wan-2-2-i2v.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/wan-2-2-i2v.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/wan-2-2-i2v.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/wan-2-2-i2v
 
 # WAN 2.2 I2V 720p
 
-Open-source image-to-video generation using diffusion transformer architecture. See model inputs and outputs on Runpod Public Endpoints.
+Open-source image-to-video generation using diffusion transformer architecture. See model inputs and outputs on Runpod Model APIs.
 
 WAN 2.2 I2V 720p is an open-source AI video generation model that uses a diffusion transformer architecture for image-to-video generation. It creates smooth, high-quality 720p video content from static images.
 

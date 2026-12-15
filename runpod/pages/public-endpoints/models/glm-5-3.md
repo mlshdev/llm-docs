@@ -1,9 +1,9 @@
-> Pinned source for Runpod main: [public-endpoints/models/glm-5-3.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/public-endpoints/models/glm-5-3.mdx)
+> Pinned source for Runpod main: [public-endpoints/models/glm-5-3.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/public-endpoints/models/glm-5-3.mdx)
 > Canonical documentation: https://docs.runpod.io/public-endpoints/models/glm-5-3
 
 # GLM-5.3
 
-Use Z.ai's GLM-5.3 for reasoning, coding, and tool use through Runpod Public Endpoints, with supported inputs and request examples.
+Use Z.ai's GLM-5.3 for reasoning, coding, and tool use through Runpod Model APIs, with supported inputs and request examples.
 
 GLM-5.3 is Z.ai's model for reasoning, coding, and tool use, with a 262K context window. It thinks before it answers and shows that reasoning ahead of the final answer. It supports function calling and JSON output, and works with the OpenAI SDK.
 

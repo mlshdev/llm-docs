@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [overview.mdx](https://github.com/runpod/docs/blob/66b793c88dc000ea773192ee64b269cb83e2e16b/overview.mdx)
+> Pinned source for Runpod main: [overview.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/overview
 
 # Welcome to Runpod
@@ -30,7 +30,7 @@ Runpod is a cloud computing platform built for AI, machine learning, and general
 
 ## Use our model endpoints
 
-Runpod offers [Public Endpoints](https://docs.runpod.io/public-endpoints/overview) for instant API access to pre-deployed AI models for image, video, audio, and text generation. No deployment or infrastructure required—just [create an API key](https://docs.runpod.io/get-started/credentials#api-keys) and make a request:
+Runpod offers [Model APIs](https://docs.runpod.io/public-endpoints/overview) for instant API access to pre-deployed AI models for image, video, audio, and text generation. No deployment or infrastructure required—just [create an API key](https://docs.runpod.io/get-started/credentials#api-keys) and make a request:
 
 ```python Python
 import requests
