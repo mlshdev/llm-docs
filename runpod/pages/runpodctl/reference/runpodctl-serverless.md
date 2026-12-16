@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [runpodctl/reference/runpodctl-serverless.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/runpodctl/reference/runpodctl-serverless.mdx)
+> Pinned source for Runpod main: [runpodctl/reference/runpodctl-serverless.mdx](https://github.com/runpod/docs/blob/44e94b8bf428c6b79819f1e78611b5de72aac25e/runpodctl/reference/runpodctl-serverless.mdx)
 > Canonical documentation: https://docs.runpod.io/runpodctl/reference/runpodctl-serverless
 
 # serverless
@@ -84,7 +84,6 @@ runpodctl serverless create --hub-id cm8h09d9n000008jvh2rqdsmb --gpu-id "NVIDIA 
 
 # Create from a Hub repo with custom environment variables
 runpodctl serverless create --hub-id cm8h09d9n000008jvh2rqdsmb --name "my-vllm" \
-  --env MODEL_NAME=meta-llama/Llama-3.1-8B-Instruct \
   --env MAX_TOKENS=4096
 ```
 

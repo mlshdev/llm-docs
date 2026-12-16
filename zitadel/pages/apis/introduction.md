@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.22.0: [apps/docs/content/apis/introduction.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/apis/introduction.mdx)
+> Pinned source for ZITADEL v4.22.1: [apps/docs/content/apis/introduction.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/apis/introduction.mdx)
 > Canonical documentation: https://zitadel.com/docs/apis/introduction
 
 ZITADEL exposes all features via different gRPC and REST APIs and provides SDKs for popular languages and frameworks.
@@ -260,7 +260,7 @@ For easy copying to your reverse proxy configuration, here is the list of URL pa
 /ui/login/    # Login UI v1 (legacy, built into the ZITADEL binary)
 ```
 
-## Postman Collection (Beta)
+## Postman Collection
 
 We published an official Postman collection to help you explore and test the ZITADEL APIs.
 
@@ -277,5 +277,3 @@ The collection is organized by services and includes a script to automatically a
 | `project_id`            | A project ID within your Zitadel instance.                                      |
 
 [Fork the Postman Collection](https://app.getpostman.com/run-collection/44392838-6417c238-b9b9-4334-bef0-233ae38cbc51?action=collection%2Ffork\&source=rip_markdown\&collection-url=entityId%3D44392838-6417c238-b9b9-4334-bef0-233ae38cbc51%26entityType%3Dcollection%26workspaceId%3D54ef8cdd-5ea3-4f31-89f6-20720b45528c)
-
-This release is currently in **beta**, and we welcome your feedback to improve it.

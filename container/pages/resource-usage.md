@@ -1,4 +1,4 @@
-> Pinned source for Apple container 1.7.1: [docs/resource-usage.md](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/resource-usage.md)
+> Pinned source for Apple container 1.8.0: [docs/resource-usage.md](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/resource-usage.md)
 
 # Resource usage
 
@@ -13,7 +13,7 @@ Since the containers created by `container` are lightweight virtual machines, co
 container run --rm --cpus 8 --memory 32g big
 ```
 
-See [Resource limits (ulimits)](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/ulimits.md) for per-process resource limits like open-file and process-count limits.
+See [Resource limits (ulimits)](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/ulimits.md) for per-process resource limits like open-file and process-count limits.
 
 ## Configure memory and CPUs for large builds
 
@@ -139,6 +139,13 @@ Containers      4       2        890MB     210MB (24%)
 Local Volumes   6       3        4.5GB     2.1GB (47%)
 ```
 
+A named volume's disk image can grow to 512 GiB by default. To set a smaller limit,
+give a size when you create the volume:
+
+```bash
+container volume create -s 10g myvolume
+```
+
 ### Reclaim disk space
 
 Remove stopped containers:
@@ -147,8 +154,8 @@ Remove stopped containers:
 container prune
 ```
 
-Remove images not referenced by any container (add `--all` to remove all untagged and
-unused images, not just dangling ones):
+Remove dangling images, the ones with no tag. Add `--all` to remove every image that no
+container references, tagged or not:
 
 ```bash
 container image prune
@@ -175,5 +182,5 @@ container builder stop
 container builder delete
 ```
 
-See [Mounts and volumes](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/volumes.md) for bind mounts, named volumes, and tmpfs
+See [Mounts and volumes](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/volumes.md) for bind mounts, named volumes, and tmpfs
 mounts.

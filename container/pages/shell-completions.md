@@ -1,4 +1,4 @@
-> Pinned source for Apple container 1.7.1: [docs/shell-completions.md](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/shell-completions.md)
+> Pinned source for Apple container 1.8.0: [docs/shell-completions.md](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/shell-completions.md)
 
 # Shell completions
 

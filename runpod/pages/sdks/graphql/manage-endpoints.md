@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdks/graphql/manage-endpoints.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/sdks/graphql/manage-endpoints.mdx)
+> Pinned source for Runpod main: [sdks/graphql/manage-endpoints.mdx](https://github.com/runpod/docs/blob/44e94b8bf428c6b79819f1e78611b5de72aac25e/sdks/graphql/manage-endpoints.mdx)
 > Canonical documentation: https://docs.runpod.io/sdks/graphql/manage-endpoints
 
 # Manage endpoints
@@ -92,18 +92,80 @@ mutation {
 }
 ```
 
+### Create a vLLM endpoint with a cached model
+
+To cache a Hugging Face model for a vLLM endpoint, set `modelReferences` to a list with one model. Setting `MODEL_NAME` in the template environment does not enable caching. For details, see [Cached models](https://docs.runpod.io/serverless/endpoints/model-caching).
+
+```bash
+curl --request POST \
+  --header 'content-type: application/json' \
+  --url "https://api.runpod.io/graphql?api_key=${YOUR_API_KEY}" \
+  --data '{"query": "mutation { saveEndpoint(input: { gpuIds: \"AMPERE_16\", idleTimeout: 5, locations: \"US\", name: \"My vLLM Endpoint\", scalerType: \"QUEUE_DELAY\", scalerValue: 4, templateId: \"YOUR_VLLM_TEMPLATE_ID\", modelReferences: [\"openchat/openchat-3.5-0106\"], workersMax: 3, workersMin: 0 }) { id name gpuIds idleTimeout locations scalerType scalerValue templateId modelReferences workersMax workersMin } }"}'
+```
+
+```graphql
+mutation {
+  saveEndpoint(input: {
+    gpuIds: "AMPERE_16",
+    idleTimeout: 5,
+    locations: "US",
+    name: "My vLLM Endpoint",
+    scalerType: "QUEUE_DELAY",
+    scalerValue: 4,
+    templateId: "YOUR_VLLM_TEMPLATE_ID",
+    # Hugging Face model to cache. One model per endpoint.
+    modelReferences: ["openchat/openchat-3.5-0106"],
+    workersMax: 3,
+    workersMin: 0
+  }) {
+    id
+    name
+    gpuIds
+    idleTimeout
+    locations
+    scalerType
+    scalerValue
+    templateId
+    modelReferences
+    workersMax
+    workersMin
+  }
+}
+```
+
+```json
+{
+  "data": {
+    "saveEndpoint": {
+      "id": "i02xupws21hp6i",
+      "name": "My vLLM Endpoint",
+      "gpuIds": "AMPERE_16",
+      "idleTimeout": 5,
+      "locations": "US",
+      "scalerType": "QUEUE_DELAY",
+      "scalerValue": 4,
+      "templateId": "YOUR_VLLM_TEMPLATE_ID",
+      "modelReferences": ["https://huggingface.co/openchat/openchat-3.5-0106:ff058fda49726ecf4ea53dc1635f917cdb8ba36b"],
+      "workersMax": 3,
+      "workersMin": 0
+    }
+  }
+}
+```
+
 ### Configuration options
 
-| Field             | Description                                                                                         |
-| ----------------- | --------------------------------------------------------------------------------------------------- |
-| `idleTimeout`     | Seconds before idle workers shut down.                                                              |
-| `locations`       | Restrict to specific regions. Leave empty for any region.                                           |
-| `flashBootType`   | Enum value for boot optimization. Set to `FLASHBOOT` for faster cold starts (no quotes in GraphQL). |
-| `scalerType`      | Autoscaling strategy. Options: `QUEUE_DELAY`, `REQUEST_COUNT`.                                      |
-| `scalerValue`     | Target value for the scaler (e.g., queue delay in seconds).                                         |
-| `workersMin`      | Minimum active workers. Set to `0` for scale-to-zero.                                               |
-| `workersMax`      | Maximum concurrent workers.                                                                         |
-| `networkVolumeId` | Optional network volume to mount.                                                                   |
+| Field             | Description                                                                                                                                                                           |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `idleTimeout`     | Seconds before idle workers shut down.                                                                                                                                                |
+| `locations`       | Restrict to specific regions. Leave empty for any region.                                                                                                                             |
+| `flashBootType`   | Enum value for boot optimization. Set to `FLASHBOOT` for faster cold starts (no quotes in GraphQL).                                                                                   |
+| `scalerType`      | Autoscaling strategy. Options: `QUEUE_DELAY`, `REQUEST_COUNT`.                                                                                                                        |
+| `scalerValue`     | Target value for the scaler (e.g., queue delay in seconds).                                                                                                                           |
+| `workersMin`      | Minimum active workers. Set to `0` for scale-to-zero.                                                                                                                                 |
+| `workersMax`      | Maximum concurrent workers.                                                                                                                                                           |
+| `networkVolumeId` | Optional network volume to mount.                                                                                                                                                     |
+| `modelReferences` | `[String]`. Hugging Face model to cache for the endpoint, as `owner/name`. One model per endpoint. The response returns the reference as a Hugging Face URL with the pinned revision. |
 
 ## Modify an endpoint
 

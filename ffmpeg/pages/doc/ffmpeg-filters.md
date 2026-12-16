@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/28c10b376faf66b214fffc8c3d0ca6745db58580/doc/ffmpeg-filters.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/2a475454f8a995d0ce2aee733c09ddc711376c5c/doc/ffmpeg-filters.texi)
 
 # Description
 
@@ -7686,7 +7686,7 @@ raising it by +5 dB causes clipping for 6 samples, etc.
 
 It runs automatic speech recognition using the OpenAI's Whisper model.
 
-It requires the whisper.cpp library (<https://github.com/ggml-org/whisper.cpp>)
+It requires the whisper.cpp library 1.7.6 or later (<https://github.com/ggml-org/whisper.cpp>)
 as a prerequisite. After installing the library it can be enabled using:
 `./configure --enable-whisper`.
 

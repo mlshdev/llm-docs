@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdks/graphql/configurations.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/sdks/graphql/configurations.mdx)
+> Pinned source for Runpod main: [sdks/graphql/configurations.mdx](https://github.com/runpod/docs/blob/44e94b8bf428c6b79819f1e78611b5de72aac25e/sdks/graphql/configurations.mdx)
 > Canonical documentation: https://docs.runpod.io/sdks/graphql/configurations
 
 # Overview

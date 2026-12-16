@@ -6,21 +6,21 @@
   "title": "Apple container",
   "homepage": "https://github.com/apple/container",
   "repository": "apple/container",
-  "tag": "1.7.1",
-  "releaseId": 437182989,
-  "releasePublishedAt": "2026-11-06T23:56:02Z",
-  "sourceCommit": "a15b46097aa4c2325da13c1fb5192b9274aab083",
+  "tag": "1.8.0",
+  "releaseId": 484028132,
+  "releasePublishedAt": "2026-12-15T23:47:36Z",
+  "sourceCommit": "762220b3d13518565d5388996175ecc41b05d2f7",
   "documentCount": 21,
   "indexComplete": true,
   "corpusVolumes": [
     {
       "name": "llms-full.txt",
-      "byteLength": 216519,
+      "byteLength": 221847,
       "documentCount": 21,
-      "sha256": "b5ef2727594f6137fd747e336e424fed713846cdf2e8523de1ba2f989a1da8a9"
+      "sha256": "bd7934524801288eb68298bb2a877492f7fade6839be888d7bc12f984b9780a3"
     }
   ],
-  "outputDigest": "64235e10432d43967c62da61245279a6f03d33f114c33936540f807ea1dca271",
+  "outputDigest": "595adca88e829bb4cdaf53578557da9bd81bc62f7ff98ecb13e0b08b7573dbc4",
   "notes": [
     "Release-authored Markdown includes the repository guide, build instructions, user guides, tutorials, and checked-in CLI command reference.",
     "Relative links, source references, and assets resolve against the immutable release commit."

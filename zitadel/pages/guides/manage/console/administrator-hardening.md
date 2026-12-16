@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.22.0: [apps/docs/content/guides/manage/console/administrator-hardening.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/guides/manage/console/administrator-hardening.mdx)
+> Pinned source for ZITADEL v4.22.1: [apps/docs/content/guides/manage/console/administrator-hardening.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/guides/manage/console/administrator-hardening.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/manage/console/administrator-hardening
 
 > **Terminology update**
@@ -51,6 +51,17 @@ Instance
 - Do not assign `ORG_USER_MANAGER`, `ORG_OWNER`, or similar organization roles to instance administrators or service accounts in the dedicated organization unless they truly manage that organization only.
 - Do not add customer end users to the dedicated organization: users in customer organizations inherit that organization's login and lockout settings, and Organization Administrators can grant organization roles that blur instance-administrator and customer boundaries.
 - Grant instance roles only on the **instance** administrator list, not as a substitute for organization roles on application resources. For instance service accounts (login client, break-glass), follow [Login client (`IAM_LOGIN_CLIENT`)](#login-client-iamloginclient) and review critical permissions in the [administrator permission matrix](https://zitadel.com/docs/guides/manage/console/administrators#administrator-permission-matrix)—for example `iam.member.write`, `org.member.write`, `user.write`, `user.credential.write`, and `user.passkey.write`. Session permissions (`session.write`, `session.link`) are also granted by default and are required for the login UI—do not remove them without testing the full authentication flow. In self-hosted deployments, defaults can be customized via [`InternalAuthZ.RolePermissionMappings`](https://zitadel.com/docs/guides/manage/console/administrators#configure-roles).
+
+## Instance roles with instance-wide user management
+
+A dedicated organization keeps Organization Administrators of other organizations away from instance-administrator accounts. It does not restrict instance roles, because they apply to every organization, including the dedicated one.
+
+`IAM_ORG_MANAGER` and `IAM_USER_MANAGER` can manage users and their credentials in every organization. This includes creating a personal access token or key for a service account that holds `IAM_OWNER`, and setting the password of a User (Human) who holds `IAM_OWNER`. Neither role has `iam.member.write`, but both can reach the same access through the credentials of an existing instance owner. See [Roles that manage users](https://zitadel.com/docs/guides/manage/console/administrators#roles-that-manage-users).
+
+- Treat `IAM_ORG_MANAGER` and `IAM_USER_MANAGER` as equivalent to `IAM_OWNER` when you decide who gets them.
+- Keep the number of holders small, and store their PATs and keys like those of an instance owner.
+- If a team only manages the users of some organizations, grant `ORG_USER_MANAGER` or `ORG_OWNER` on those organizations instead of an instance role.
+- On [ZITADEL Cloud](https://zitadel.com/docs/guides/manage/cloud/overview) the permissions of these roles are fixed. In self-hosted deployments you can change them, see [Self-hosted custom role mappings](#self-hosted-custom-role-mappings).
 
 ## Login settings for the dedicated organization
 
@@ -109,6 +120,7 @@ If you override [`InternalAuthZ.RolePermissionMappings`](https://zitadel.com/doc
 
 - Diff your mappings against the shipped defaults in `cmd/defaults.yaml`.
 - Remove permissions that your automation does not need.
+- If `IAM_ORG_MANAGER` or `IAM_USER_MANAGER` should not be able to manage user credentials in your deployment, remove `user.write`, `user.credential.write` and `user.passkey.write` from that role, or define a narrower role for the task. For `IAM_ORG_MANAGER`, also remove `org.member.write`: with it, the role can grant itself `ORG_OWNER` on any organization, and `ORG_OWNER` includes these permissions.
 - If you use ZITADEL-as-IdP **instance role sync**, the login client still needs permission to manage instance administrators for users logging in through that IdP; do not remove those capabilities without testing the support or federation flow you rely on.
 
 ## Periodic review
@@ -141,6 +153,7 @@ The response includes each user's `organizationId` and granted `roles`, which he
 
 - Does every `IAM_*` holder belong to the dedicated organization for instance administrators (or a documented exception)?
 - Does the login client service account hold **only** `IAM_LOGIN_CLIENT`?
+- Is every holder of `IAM_ORG_MANAGER` or `IAM_USER_MANAGER` someone you would also trust with `IAM_OWNER`?
 - Are there human `IAM_OWNER` accounts in application organizations?
 - Did any instance administrator change since the last review? Use the [Event API](https://zitadel.com/docs/guides/integrate/zitadel-apis/event-api) or [stream audit logs to external systems](https://zitadel.com/docs/guides/integrate/external-audit-log) for change history.
 
@@ -223,7 +236,7 @@ Example decoded `event_payload` for a grant:
 
 Combine real-time events with the [periodic `ListAdministrators` review](#periodic-review) above:
 
-- Any `IAM_OWNER` or `IAM_USER_MANAGER` grant outside your dedicated organization for instance administrators (compare `userId` to your allow-list or resolve organization via API).
+- Any `IAM_OWNER`, `IAM_ORG_MANAGER` or `IAM_USER_MANAGER` grant outside your dedicated organization for instance administrators (compare `userId` to your allow-list or resolve organization via API).
 - Login client service account holding roles other than `IAM_LOGIN_CLIENT`.
 - `instance.member.changed` where `roles` includes high-privilege `IAM_*` roles you did not expect.
 - Grants performed by users or service accounts that are not on your approved administrator list (`userID` in the outer payload).
@@ -357,6 +370,7 @@ Parse each event payload for `userId` and `roles`, then apply the same allow-lis
 - [ ] Login Behavior and Security for the dedicated organization enforces your instance-administrator authentication baseline (MFA, IdPs, lockout).
 - [ ] Login client service account lives in the dedicated organization with a dedicated PAT.
 - [ ] Break-glass `IAM_OWNER` PAT is stored offline and tested periodically.
+- [ ] `IAM_ORG_MANAGER` and `IAM_USER_MANAGER` are granted only to users and service accounts you would trust with `IAM_OWNER`.
 - [ ] Custom `RolePermissionMappings` (if any) are reviewed against least privilege.
 - [ ] Organization Administrators (`ORG_*`) on the dedicated organization are reviewed and monitored (`org.member.*` events or Event API).
 - [ ] Instance administrators are reviewed regularly and **Actions v2** monitors `instance.member.*` events (or changes are pulled via the **Event API** / SIEM).

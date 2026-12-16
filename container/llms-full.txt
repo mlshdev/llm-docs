@@ -1,14 +1,14 @@
-# Apple container 1.7.1: full documentation
+# Apple container 1.8.0: full documentation
 
 Source repository: https://github.com/apple/container
-Release tag: 1.7.1
-Source commit: a15b46097aa4c2325da13c1fb5192b9274aab083
+Release tag: 1.8.0
+Source commit: 762220b3d13518565d5388996175ecc41b05d2f7
 
 # Document: Building the project
 
 Source path: BUILDING.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/BUILDING.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/BUILDING.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/BUILDING.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/BUILDING.md
 Description: To build the container project, you need:
 
 # Building the project
@@ -16,12 +16,12 @@ Description: To build the container project, you need:
 To build the `container` project, you need:
 
 - Mac with Apple silicon
-- macOS 15 minimum, macOS 26 recommended
-- Xcode 26, set as the [active developer directory](https://developer.apple.com/library/archive/technotes/tn2339/_index.html#//apple_ref/doc/uid/DTS40014588-CH1-HOW_DO_I_SELECT_THE_DEFAULT_VERSION_OF_XCODE_TO_USE_FOR_MY_COMMAND_LINE_TOOLS_)
-- A running `container` installation, to build the `cluster-shim` Linux binary in a container. Builds leave `cluster-shim` out with a warning when `container` is not running, and clusters from those builds cannot use `--shared-image-store`. To use a prebuilt binary instead, set `CLUSTER_SHIM_BINARY` to its path.
+- macOS 26 or later
+- Xcode 26.4 or later, set as the [active developer directory](https://developer.apple.com/library/archive/technotes/tn2339/_index.html#//apple_ref/doc/uid/DTS40014588-CH1-HOW_DO_I_SELECT_THE_DEFAULT_VERSION_OF_XCODE_TO_USE_FOR_MY_COMMAND_LINE_TOOLS_)
+- Network access the first time you build, to download a kernel and the images that build the `cluster-shim` Linux binary. Later builds reuse them.
 
 > \[!IMPORTANT]
-> There is a bug in the `vmnet` framework on macOS 26 that causes network creation to fail if the `container` helper applications are located under your `Documents` or `Desktop` directories. If you use `make install`, you can simply run the `container` binary in `/usr/local`. If you prefer to use the binaries that `make all` creates in your project `bin` and `libexec` directories, locate your project elsewhere, such as `~/projects/container`, until this issue is resolved.
+> In macOS 26 or later, network creation may fail if the `container` helper applications are located under your `Documents` or `Desktop` directories. If you use `make install`, you can simply run the `container` binary in `/usr/local`. If you prefer to use the binaries that `make all` creates in your project `bin` and `libexec` directories, locate your project elsewhere, such as `~/projects/container`.
 
 ## Compile and test
 
@@ -38,17 +38,27 @@ This is the quickest way to verify your toolchain after cloning. `make verify` r
 
 ### Build and test targets
 
-| Target                  | What it does                                                                                                                  |
-| ----------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| `make verify`           | Runs `all`, `test`, and `integration`.                                                                                        |
-| `make all`              | Compiles, then installs the binaries into `bin/` and `libexec/` in your project directory.                                    |
-| `make test`             | Runs the unit tests.                                                                                                          |
-| `make integration`      | Runs the CLI and integration test suites. These start the `container` services, create containers, and boot virtual machines. |
-| `make install`          | Builds an installer package and installs it to `/usr/local`.                                                                  |
-| `make clean`            | Runs `cleanclustershim`, `cleantest`, then `cleanbuild`.                                                                      |
-| `make cleanclustershim` | Removes the cluster-shim binary, build image, and build volume.                                                               |
-| `make cleanbuild`       | Removes `bin/`, `libexec/`, generated docs, and coverage output.                                                              |
-| `make cleantest`        | Stops the `container` services and removes the `APP_ROOT` and `SCRATCH_ROOT` directories.                                     |
+| Target                      | What it does                                                                                                                  |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| `make verify`               | Runs `all`, `test`, and `integration`.                                                                                        |
+| `make all`                  | Compiles, then installs the binaries into `bin/` and `libexec/` in your project directory.                                    |
+| `make test`                 | Runs the unit tests.                                                                                                          |
+| `make integration`          | Runs the CLI and integration test suites. These start the `container` services, create containers, and boot virtual machines. |
+| `make install`              | Builds an installer package and installs it to `/usr/local`.                                                                  |
+| `make clean`                | Runs `cleanclustershim`, `cleantest`, then `cleanbuild`.                                                                      |
+| `make cluster-shim`         | Builds only the cluster-shim binary, using the `container` that `make all` installed.                                         |
+| `make cleanclustershim`     | Removes the cluster-shim binary and its build output. The build image and volume stay in `.shim-data`.                        |
+| `make cleanclustershimdata` | Stops the `container` services and removes `.shim-data`, including the build image, the build volume and the kernel.          |
+| `make cleanbuild`           | Removes `bin/`, `libexec/`, generated docs, and coverage output.                                                              |
+| `make cleantest`            | Stops the `container` services and removes the `APP_ROOT` and `SCRATCH_ROOT` directories.                                     |
+
+### Building cluster-shim
+
+`make all` builds the `cluster-shim` Linux binary in a container, using the `container` that it has just installed under the project directory, and then installs `cluster-shim` with the rest of the binaries. To do that, it stops any `container` services that are running, starts the ones that it installed with their data in `.shim-data`, and stops them again when the build is done. `.shim-data` persists between builds, so the Swift build image, its volume and the kernel are created once. It takes a lot of disk space, about 18 GB after the first builds on one machine. The build is skipped when the `cluster-shim` sources have not changed.
+
+- `CONTAINER_INSTALL_ROOT` selects another installation to build with, for example `/usr/local`.
+- `CLUSTER_SHIM_APP_ROOT` moves `.shim-data`.
+- `CLUSTER_SHIM_BINARY` skips the build and packages a prebuilt binary, as CI does.
 
 ### Isolating test data with `APP_ROOT`
 
@@ -287,8 +297,8 @@ Run `make pre-commit` to install a pre-commit hook that ensures that your change
 # Document: container
 
 Source path: README.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/README.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/README.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/README.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/README.md
 Description: container is a tool that you can use to create and run Linux containers as lightweight virtual machines on your Mac. It's written in Swift, and optimized for Apple silicon.
 
 # container
@@ -299,15 +309,15 @@ The tool consumes and produces [OCI-compatible container images](https://github.
 
 `container` uses the [Containerization](https://github.com/apple/containerization) Swift package for low-level container, image, and process management.
 
-![introductory movie showing some basic commands](https://raw.githubusercontent.com/apple/container/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/assets/landing-movie.gif)
+![Introductory movie: running a web server in a container, then opening an Ubuntu container machine that shares your home directory](https://raw.githubusercontent.com/apple/container/762220b3d13518565d5388996175ecc41b05d2f7/docs/assets/landing-movie.gif)
 
 ## Get started
 
 ### Requirements
 
-You need a Mac with Apple silicon to run `container`. To build it, see the [BUILDING](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/BUILDING.md) document.
+You need a Mac with Apple silicon to run `container`. To build it, see the [BUILDING](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/BUILDING.md) document.
 
-`container` is supported on macOS 26, since it takes advantage of new features and enhancements to virtualization and networking in this release. We do not support older versions of macOS and the `container` maintainers typically will not address issues that cannot be reproduced on macOS 26.
+`container` is designed to run on macOS 26 or later, since it takes advantage of new features and enhancements to virtualization and networking in this release. We do not support older versions of macOS and the `container` maintainers typically will not address issues that cannot be reproduced on macOS 26 or later.
 
 ### Initial install
 
@@ -328,7 +338,7 @@ container run --rm alpine echo hello
 ```
 
 This pulls the `alpine` image, runs it in a lightweight Linux VM, prints `hello`, and
-removes the container when it exits. See the [tutorial](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/tutorials/start-here.md)
+removes the container when it exits. See the [tutorial](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/tutorials/start-here.md)
 for a fuller walkthrough that builds and publishes an image of your own.
 
 ### Upgrade or downgrade
@@ -376,12 +386,12 @@ To retain your user data so that it is available should you reinstall later, run
 
 ## Next steps
 
-- Take [a guided tour of `container`](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/tutorials/start-here.md) by building, running, and publishing a simple web server image.
-- Learn how to [use various `container` features](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/how-to.md).
+- Take [a guided tour of `container`](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/tutorials/start-here.md) by building, running, and publishing a simple web server image.
+- Learn how to [use various `container` features](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/how-to.md).
 - Explore the [container-examples repo](https://github.com/apple/container-examples/) that contains examples that show you how to work with `container`, such as [developing Linux apps in a container machine with Visual Studio Code](https://github.com/apple/container-examples/tree/main/container-machine-vscode) and [running a three-tier app on a container cluster behind a gateway](https://github.com/apple/container-examples/tree/main/container-cluster-gateway).
-- Read a brief description and [technical overview](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/technical-overview.md) of `container`.
-- Browse the [full command reference](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/command-reference.md).
-- [Build and run](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/BUILDING.md) `container` on your own development system.
+- Read a brief description and [technical overview](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/technical-overview.md) of `container`.
+- Browse the [full command reference](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/command-reference.md).
+- [Build and run](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/BUILDING.md) `container` on your own development system.
 - View the project [API documentation](https://apple.github.io/container/documentation/).
 
 ## Contributing
@@ -403,8 +413,8 @@ The `container` application data provides forward compatibility only, guaranteed
 # Document: DNS architecture
 
 Source path: docs/architecture/dns.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/architecture/dns.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/architecture/dns.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/architecture/dns.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/architecture/dns.md
 Description: This document describes the DNS architecture of container. It covers:
 
 # DNS architecture
@@ -417,7 +427,7 @@ This document describes the DNS architecture of `container`. It covers:
 - The invariants that the implementation relies on
 - The security properties of the design
 
-For user-level instructions, see [Networking](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md).
+For user-level instructions, see [Networking](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md).
 
 ## Components
 
@@ -509,8 +519,8 @@ When a container starts, the API server validates its stored names again with th
 # Document: Container cluster
 
 Source path: docs/cluster.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/cluster.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/cluster.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/cluster.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/cluster.md
 Description: Kubernetes is an open-source orchestration platform for automating deployment, scaling, and management of containerized workloads across clusters of machines. With container, you can run local Kubernetes clusters for de…
 
 # Container cluster
@@ -785,15 +795,15 @@ container cluster create --name feature-payments
 
 ## See also
 
-- [Command reference](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/command-reference.md#container-cluster-management) — full details of all `container cluster` subcommands
-- [Container machines](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-machine.md) — persistent Linux environments for general-purpose development
+- [Command reference](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/command-reference.md#container-cluster-management) — full details of all `container cluster` subcommands
+- [Container machines](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-machine.md) — persistent Linux environments for general-purpose development
 
 
 # Document: Container CLI Command Reference
 
 Source path: docs/command-reference.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/command-reference.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/command-reference.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/command-reference.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/command-reference.md
 Description: Command availability may vary depending on your macOS version.
 
 # Container CLI Command Reference
@@ -859,7 +869,7 @@ container run [<options>] <image> [<arguments> ...]
 - `--masked-path <path>`: **Experimental.** Hide a path inside the container, in addition to the runtime defaults (or `NONE` to clear prior values and the defaults)
 - `--mount <mount>`: Add a mount to the container (format: type=<>,source=<>,target=<>,readonly)
 - `--name <name>`: Use the specified name as the container ID
-- `--network <network>`: Attach the container to a network (format: `<name>[,mac=XX:XX:XX:XX:XX:XX][,mtu=VALUE][,alias=NAME]...`). Use `alias` to give the container additional DNS names; see [Give a container additional DNS names](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md#give-a-container-additional-dns-names)
+- `--network <network>`: Attach the container to a network (format: `<name>[,mac=XX:XX:XX:XX:XX:XX][,mtu=VALUE][,alias=NAME]...`). Use `alias` to give the container additional DNS names; see [Give a container additional DNS names](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md#give-a-container-additional-dns-names)
 - `--no-dns`: Do not configure DNS in the container
 - `--os <os>`: Set OS if image can target multiple operating systems (default: from image, else linux)
 - `-p, --publish <spec>`: Publish a port from container to host (format: \[host-ip:]host-port:container-port\[/protocol])
@@ -1027,7 +1037,7 @@ container create [<options>] <image> [<arguments> ...]
 - `--masked-path <path>`: **Experimental.** Hide a path inside the container, in addition to the runtime defaults (or `NONE` to clear prior values and the defaults)
 - `--mount <mount>`: Add a mount to the container (format: type=<>,source=<>,target=<>,readonly)
 - `--name <name>`: Use the specified name as the container ID
-- `--network <network>`: Attach the container to a network (format: `<name>[,mac=XX:XX:XX:XX:XX:XX][,mtu=VALUE][,alias=NAME]...`). Use `alias` to give the container additional DNS names; see [Give a container additional DNS names](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md#give-a-container-additional-dns-names)
+- `--network <network>`: Attach the container to a network (format: `<name>[,mac=XX:XX:XX:XX:XX:XX][,mtu=VALUE][,alias=NAME]...`). Use `alias` to give the container additional DNS names; see [Give a container additional DNS names](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md#give-a-container-additional-dns-names)
 - `--no-dns`: Do not configure DNS in the container
 - `--os <os>`: Set OS if image can target multiple operating systems (default: from image, else linux)
 - `-p, --publish <spec>`: Publish a port from container to host (format: \[host-ip:]host-port:container-port\[/protocol])
@@ -1136,14 +1146,25 @@ Lists containers. By default only running containers are shown. Output can be fo
 **Usage**
 
 ```bash
-container list [--all] [--format <format>] [--quiet] [--debug]
+container list [--all] [--label <label> ...] [--format <format>] [--quiet] [--debug]
 ```
 
 **Options**
 
 - `-a, --all`: Include containers that are not running
+- `-l, --label <label>`: Filter output based on labels provided (format: `key` or `key=value`)
 - `--format <format>`: Format of the output (values: json, table, yaml, toml; default: table)
 - `-q, --quiet`: Only output the container ID
+
+**Examples**
+
+```bash
+# list running containers with a specific label value
+container ls --label environment=production
+
+# list all containers with a specific label present
+container ls -a -l sandbox
+```
 
 ### `container exec`
 
@@ -1203,7 +1224,7 @@ container commit mycontainer myimage:latest
 
 ### `container export`
 
-Exports a container's filesystem as a tar archive. For running containers, export automatically takes a runtime snapshot to preserve consistency. If no output file is specified, the tar stream is written to stdout.
+Exports a container's filesystem as a tar archive. For running containers, export automatically takes a runtime snapshot to preserve consistency. If no output file is specified, the tar stream is written to stdout. An existing file is replaced, and an existing directory fails with an error.
 
 **Usage**
 
@@ -1565,6 +1586,7 @@ container builder start [--cpus <cpus>] [--memory <memory>] [--dns <ip> ...] [--
 - `--dns-domain <domain>`: Default DNS domain
 - `--dns-option <option>`: DNS options
 - `--dns-search <domain>`: DNS search domains
+- `--debug`: Enable debug output, and run the builder with debug logging and with debug and profiling endpoints (pprof on port 10000, BuildKit on port 10001) that are reachable at the builder's address without authentication. A builder that is running with a different debug setting is recreated, which stops any build in progress. The `[build] debug` setting enables it too.
 
 ### `container builder status`
 
@@ -1730,18 +1752,21 @@ container volume create [--label <label> ...] [--opt <opt> ...] [-s <s>] [--debu
 Driver options are passed with `--opt key=value`. The following options are supported for the default `local` driver:
 
 - `size=<value>`: Volume size with optional unit suffix (K, M, G, T, P). Minimum 1 MiB. Equivalent to `-s`; if `-s` is also specified, `-s` takes precedence.
-- `journal=<mode>[:<size>]`: Configure ext4 journaling on the volume. `<mode>` must be one of:
+- `journal=<mode>[:<size>]`: Set the ext4 journal mode for the volume. Volumes are journaled with `ordered` mode by default. `<mode>` must be one of:
 
-  - `ordered` — journals metadata only; data is written to disk before its metadata is committed (default kernel behavior, good balance of safety and performance)
+  - `ordered` — journals metadata only; data is written to disk before its metadata is committed (the default, and the default kernel behavior; a good balance of safety and performance)
   - `writeback` — journals metadata only; data ordering relative to metadata commits is not guaranteed (fastest, least safe)
   - `journal` — journals both metadata and data (safest, highest write amplification)
+  - `none` — no journaling at all; the volume's contents aren't protected against an unclean host shutdown
 
-  An optional `:<size>` suffix sets the journal size (same unit suffixes as `size`). If omitted, the kernel selects a default journal size.
+  An optional `:<size>` suffix sets the journal size (same unit suffixes as `size`). If omitted, the kernel selects a default journal size. The `none` mode doesn't accept a size.
+
+  The journal mode is fixed when the volume is created: changing this option later has no effect on an existing volume, and volumes created by earlier releases have no journal.
 
 **Examples**
 
 ```bash
-# create a volume with ordered journaling
+# create a volume with ordered journaling (the default)
 container volume create --opt journal=ordered myvolume
 
 # create a volume with writeback journaling and a 64 MiB journal
@@ -1749,13 +1774,16 @@ container volume create --opt journal=writeback:64m myvolume
 
 # create a volume with full data journaling and an explicit volume size
 container volume create --opt journal=journal --opt size=10g myvolume
+
+# create a volume without journaling
+container volume create --opt journal=none myvolume
 ```
 
 **Anonymous Volumes**
 
 Using `-v /path` or `--mount type=volume,dst=/path` without a source auto-creates a
 named volume for you, tagged with the `com.apple.container.resource.anonymous` label.
-See [Mounts and volumes](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/volumes.md#anonymous-volumes) for how to find and clean
+See [Mounts and volumes](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/volumes.md#anonymous-volumes) for how to find and clean
 these up.
 
 ### `container volume delete (rm)`
@@ -2445,7 +2473,7 @@ container cluster create [--name <name>] [--node-image <image>] [--cni <path>] [
 - `--cni <path>`: Optional path to a CNI manifest to apply, or `NONE` (case-insensitive) to skip installing a CNI. If not provided, the bundled kindnet CNI is used. With `NONE`, the command returns without waiting for nodes to become `Ready`, since that requires a CNI; apply your own afterward with `kubectl apply`.
 - `--workers <n>`: Number of worker nodes to create (default: `0`, meaning the control-plane node also acts as a worker)
 - `--workers count=<n>,cpus=<n>,memory=<size>`: A group of `count` identical workers (default `1`) with the given CPUs and memory. Repeat the option to create groups of differently sized workers. Any value left out gets the single-node default (1/4 of host CPUs and memory, minimum 2 CPUs and 2g). Workers are numbered across groups as `<name>-worker-<n>`.
-- `--shared-image-store`: Let nodes pull images from the local image store (default: off). See [Container cluster](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/cluster.md).
+- `--shared-image-store`: Let nodes pull images from the local image store (default: off). See [Container cluster](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/cluster.md).
 - `--rm`: Remove the cluster container after it stops
 
 **Resource Options**
@@ -2575,8 +2603,8 @@ container cluster write-config --name my-cluster --kubeconfig ~/.kube/my-cluster
 # Document: Inspecting containers and images
 
 Source path: docs/container-inspection.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-inspection.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-inspection.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-inspection.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-inspection.md
 Description: Get detailed, machine-readable information about your containers and images.
 
 # Inspecting containers and images
@@ -2649,15 +2677,15 @@ Use the `list` command with the `--format` option to display information for all
 ]
 </pre>
 
-See [Networking](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md) for how to publish ports, reach the host from a
+See [Networking](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md) for how to publish ports, reach the host from a
 container, set a custom MAC address, and create isolated networks.
 
 
 # Document: Container machine
 
 Source path: docs/container-machine.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-machine.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-machine.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-machine.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-machine.md
 Description: Container machine provides a highly integrated Linux environment that works seamlessly on your Mac. Container machines are fast, lightweight and persistent. They're based on standard OCI images you can build and share.…
 
 # Container machine
@@ -2836,8 +2864,8 @@ container machine create --user devuser --uid 1500 --gid 1600 --home /srv/devhom
 # Document: config.toml reference
 
 Source path: docs/container-system-config.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-system-config.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-system-config.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-system-config.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-system-config.md
 Description: For a guided walk-through on setting default values, see Container system config tutorial.
 
 # `config.toml` reference
@@ -2847,9 +2875,9 @@ Description: For a guided walk-through on setting default values, see Container 
 >
 > Example: [release 0.4.1 tag](https://github.com/apple/container/tree/0.4.1)
 
-For a guided walk-through on setting default values, see [Container system config tutorial](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/tutorials/container-system-config-tutorial.md).
+For a guided walk-through on setting default values, see [Container system config tutorial](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/tutorials/container-system-config-tutorial.md).
 
-Source of truth: [`Sources/ContainerPersistence/ContainerSystemConfig.swift`](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/Sources/ContainerPersistence/ContainerSystemConfig.swift).
+Source of truth: [`Sources/ContainerPersistence/ContainerSystemConfig.swift`](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/Sources/ContainerPersistence/ContainerSystemConfig.swift).
 
 ## Viewing your configuration
 
@@ -2907,12 +2935,13 @@ All top-level sections are optional. Omitted sections fall back to their default
 
 Resources and image used for the builder VM that runs `container build`.
 
-| Key       | Type                             | Default                                              | Description                                                                                                            |
-| --------- | -------------------------------- | ---------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| `rosetta` | `Bool`                           | `true`                                               | Whether the builder VM uses Rosetta translation for non-native architectures.                                          |
-| `cpus`    | `Int`                            | `2`                                                  | CPU count for the builder VM.                                                                                          |
-| `memory`  | [MemorySize](#memorysize-format) | `"2048mb"`                                           | RAM allocation for the builder VM.                                                                                     |
-| `image`   | `String`                         | `ghcr.io/apple/container-builder-shim/builder:<tag>` | Reference for the builder image. The tag segment is taken from the project's bundled `container-builder-shim` version. |
+| Key       | Type                             | Default                                              | Description                                                                                                                                                                                                                                                                                                                                                                      |
+| --------- | -------------------------------- | ---------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `rosetta` | `Bool`                           | `true`                                               | Whether the builder VM uses Rosetta translation for non-native architectures.                                                                                                                                                                                                                                                                                                    |
+| `cpus`    | `Int`                            | `2`                                                  | CPU count for the builder VM.                                                                                                                                                                                                                                                                                                                                                    |
+| `memory`  | [MemorySize](#memorysize-format) | `"2048mb"`                                           | RAM allocation for the builder VM.                                                                                                                                                                                                                                                                                                                                               |
+| `image`   | `String`                         | `ghcr.io/apple/container-builder-shim/builder:<tag>` | Reference for the builder image. The tag segment is taken from the project's bundled `container-builder-shim` version.                                                                                                                                                                                                                                                           |
+| `debug`   | `Bool`                           | `false`                                              | Run the builder with debug logging, and with debug and profiling endpoints (pprof on port 10000, BuildKit on port 10001) that are reachable at the builder's address without authentication. `container builder start --debug` and `container build --debug` turn it on too. A builder that is running with a different setting is recreated, which stops any build in progress. |
 
 To prevent the use of Rosetta translation during container builds on a Mac with Apple
 silicon, set `rosetta = false`:
@@ -2944,17 +2973,17 @@ Default DNS settings applied when `container run` / `container build` / `contain
 | `searchDomains` | `[String]?` | unset   | DNS search domains configured in the container's resolver.             |
 | `options`       | `[String]?` | unset   | DNS options (e.g. `"ndots:2"`) configured in the container's resolver. |
 
-See [Networking: Set default DNS settings for containers](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md#set-default-dns-settings-for-containers) for the walkthrough.
+See [Networking: Set default DNS settings for containers](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md#set-default-dns-settings-for-containers) for the walkthrough.
 
 ## `[dns]`
 
 | Key      | Type      | Default | Description                                                                                                                                                                                                                                                                                                                                                                      |
 | -------- | --------- | ------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `domain` | `String?` | unset   | Local DNS domain appended to container hostnames (e.g. `"test"` makes `my-web-server` resolvable as `my-web-server.test`). When unset, no domain is appended. See [Networking: Set up DNS-based container names](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md#set-up-dns-based-container-names) for the full walkthrough. |
+| `domain` | `String?` | unset   | Local DNS domain appended to container hostnames (e.g. `"test"` makes `my-web-server` resolvable as `my-web-server.test`). When unset, no domain is appended. See [Networking: Set up DNS-based container names](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md#set-up-dns-based-container-names) for the full walkthrough. |
 
 ## `[kernel]`
 
-Guest kernel used when launching container VMs. Defaults change per release as kernels are bumped — check the [source](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/Sources/ContainerPersistence/ContainerSystemConfig.swift) for current values.
+Guest kernel used when launching container VMs. Defaults change per release as kernels are bumped — check the [source](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/Sources/ContainerPersistence/ContainerSystemConfig.swift) for current values.
 
 | Key          | Type     | Default                                                                                                        | Description                                                                                            |
 | ------------ | -------- | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
@@ -3010,7 +3039,7 @@ All units are **binary** (powers of 1024), even when written with `kb`/`mb`/`gb`
 
 A bare integer (e.g. `"2048"`) parses as bytes.
 
-Source: [`Sources/ContainerPersistence/Measurement+Parse.swift`](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/Sources/ContainerPersistence/Measurement%2BParse.swift).
+Source: [`Sources/ContainerPersistence/Measurement+Parse.swift`](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/Sources/ContainerPersistence/Measurement%2BParse.swift).
 
 ### `CIDRv4` / `CIDRv6`
 
@@ -3020,8 +3049,8 @@ Quoted string. IPv4 example: `"192.168.100.0/24"`. IPv6 example: `"fd00:abcd::/6
 # Document: Host integration
 
 Source path: docs/host-integration.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/host-integration.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/host-integration.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/host-integration.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/host-integration.md
 Description: Bridge your container and your Mac: forward your SSH agent in, or reach a host service from inside a container.
 
 # Host integration
@@ -3111,15 +3140,15 @@ hello
 ```
 
 This uses the same underlying DNS mechanism described in [Networking: Set up DNS-based
-container names](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md#set-up-dns-based-container-names), just with
+container names](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md#set-up-dns-based-container-names), just with
 `--localhost` pointing the domain at a host address instead of a container.
 
 
 # Document: How-to
 
 Source path: docs/how-to.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/how-to.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/how-to.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/how-to.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/how-to.md
 Description: container has a lot of surface area beyond the basic tutorial. Each topic below has its own guide — pick the one that matches what you're trying to do.
 
 # How-to
@@ -3129,30 +3158,30 @@ Description: container has a lot of surface area beyond the basic tutorial. Each
 >
 > Example: [release 0.4.1 tag](https://github.com/apple/container/tree/0.4.1)
 
-`container` has a lot of surface area beyond the [basic tutorial](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/tutorials/start-here.md). Each topic below has its own guide — pick the one that matches what you're trying to do.
+`container` has a lot of surface area beyond the [basic tutorial](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/tutorials/start-here.md). Each topic below has its own guide — pick the one that matches what you're trying to do.
 
 ## Topics
 
-- [Resource usage](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/resource-usage.md) — CPU and memory limits for containers and builds, overcommitting resources, monitoring usage with `container stats`, and reclaiming disk space.
-- [Mounts and volumes](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/volumes.md) — bind-mount host directories, create named volumes, and mount temporary tmpfs storage.
-- [Networking](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md) — DNS-based container names, container-to-container connectivity, port forwarding, custom MAC addresses, and isolated networks.
-- [Host integration](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/host-integration.md) — forward your SSH agent into a container, and reach a service running on your Mac from inside a container.
-- [Resource limits (ulimits)](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/ulimits.md) — per-process limits like open-file and process-count limits.
-- [Runtime configuration](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/runtime-configuration.md) — Linux capabilities, masked and read-only paths, nested virtualization, and customizing the container's init process.
-- [Multiplatform images](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/multiplatform-images.md) — build, run, and publish images that support both Apple silicon and x86-64.
-- [Inspecting containers and images](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-inspection.md) — machine-readable `inspect` and `list` output for scripting.
-- [Logs](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/logs.md) — container output, VM boot logs, and the `container` system's own logs.
-- [`config.toml` reference](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-system-config.md) — every configuration key, its default, and how to view your merged configuration.
-- [Container machines](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-machine.md) — persistent Linux environments built from OCI images, with your home directory mounted in and the filesystem surviving stop/start.
-- [Container cluster](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/cluster.md) — run local Kubernetes clusters, single-node or multi-node, for development and testing, load your own images, and test deployments before production.
-- [Shell completions](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/shell-completions.md) — generate and install completion scripts for `zsh`, `bash`, and `fish`.
+- [Resource usage](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/resource-usage.md) — CPU and memory limits for containers and builds, overcommitting resources, monitoring usage with `container stats`, and reclaiming disk space.
+- [Mounts and volumes](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/volumes.md) — bind-mount host directories, create named volumes, and mount temporary tmpfs storage.
+- [Networking](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md) — DNS-based container names, container-to-container connectivity, port forwarding, custom MAC addresses, and isolated networks.
+- [Host integration](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/host-integration.md) — forward your SSH agent into a container, and reach a service running on your Mac from inside a container.
+- [Resource limits (ulimits)](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/ulimits.md) — per-process limits like open-file and process-count limits.
+- [Runtime configuration](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/runtime-configuration.md) — Linux capabilities, masked and read-only paths, nested virtualization, and customizing the container's init process.
+- [Multiplatform images](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/multiplatform-images.md) — build, run, and publish images that support both Apple silicon and x86-64.
+- [Inspecting containers and images](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-inspection.md) — machine-readable `inspect` and `list` output for scripting.
+- [Logs](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/logs.md) — container output, VM boot logs, and the `container` system's own logs.
+- [`config.toml` reference](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-system-config.md) — every configuration key, its default, and how to view your merged configuration.
+- [Container machines](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-machine.md) — persistent Linux environments built from OCI images, with your home directory mounted in and the filesystem surviving stop/start.
+- [Container cluster](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/cluster.md) — run local Kubernetes clusters, single-node or multi-node, for development and testing, load your own images, and test deployments before production.
+- [Shell completions](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/shell-completions.md) — generate and install completion scripts for `zsh`, `bash`, and `fish`.
 
 
 # Document: Logs
 
 Source path: docs/logs.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/logs.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/logs.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/logs.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/logs.md
 Description: View output from your containerized applications, VM boot logs, and the container system's own logs.
 
 # Logs
@@ -3229,8 +3258,8 @@ issue.
 # Document: Multiplatform images
 
 Source path: docs/multiplatform-images.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/multiplatform-images.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/multiplatform-images.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/multiplatform-images.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/multiplatform-images.md
 Description: Build, run, and publish container images that support both Apple silicon and x86-64.
 
 # Multiplatform images
@@ -3239,7 +3268,7 @@ Build, run, and publish container images that support both Apple silicon and x86
 
 ## Build and run a multiplatform image
 
-Using the [project from the tutorial example](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/tutorials/start-here.md#set-up-a-simple-project), you can create an image to use both on Apple silicon Macs and on x86-64 servers.
+Using the [project from the tutorial example](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/tutorials/start-here.md#set-up-a-simple-project), you can create an image to use both on Apple silicon Macs and on x86-64 servers.
 
 When building the image, just add `--arch` options that direct the builder to create an image supporting both the `arm64` and `amd64` architectures:
 
@@ -3273,8 +3302,8 @@ container image push registry.example.com/fido/web-test:latest
 # Document: Networking
 
 Source path: docs/networking.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md
 Description: Learn how container networks containers with one another, with the host, and with external systems.
 
 # Networking
@@ -3325,7 +3354,7 @@ Enter your administrator password when prompted. This writes a resolver file to
 `/etc/resolver/` that tells macOS: for any `*.test` query, ask `127.0.0.1` instead of
 your normal DNS server.
 
-Both steps are needed. See [`[dns]` reference](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-system-config.md#dns) for the
+Both steps are needed. See [`[dns]` reference](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-system-config.md#dns) for the
 config-key-level detail.
 
 With both steps done, confirm it end-to-end from your Mac:
@@ -3335,7 +3364,7 @@ With both steps done, confirm it end-to-end from your Mac:
 % curl http://my-web-server.test:8000
 ```
 
-See [Host integration](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/host-integration.md) for the reverse direction — reaching a
+See [Host integration](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/host-integration.md) for the reverse direction — reaching a
 service running on your Mac from inside a container.
 
 ## Set default DNS settings for containers
@@ -3353,7 +3382,7 @@ options = ["ndots:2", "timeout:1"]
 ```
 
 CLI flags override these defaults when provided. Use `container run --no-dns` to skip DNS
-configuration entirely. The top-level [`[dns]`](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-system-config.md#dns) section
+configuration entirely. The top-level [`[dns]`](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-system-config.md#dns) section
 configures the internal DNS domain used by the host and API server. Restart the daemon
 (`container system stop && container system start`) for changes to take effect.
 
@@ -3567,8 +3596,8 @@ These settings apply to networks created without explicit `--subnet` or `--subne
 # Document: Resource usage
 
 Source path: docs/resource-usage.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/resource-usage.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/resource-usage.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/resource-usage.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/resource-usage.md
 Description: Configure CPU, memory, and disk resources for your containers and builds, monitor usage while they run, and reclaim disk space afterward.
 
 # Resource usage
@@ -3584,7 +3613,7 @@ Since the containers created by `container` are lightweight virtual machines, co
 container run --rm --cpus 8 --memory 32g big
 ```
 
-See [Resource limits (ulimits)](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/ulimits.md) for per-process resource limits like open-file and process-count limits.
+See [Resource limits (ulimits)](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/ulimits.md) for per-process resource limits like open-file and process-count limits.
 
 ## Configure memory and CPUs for large builds
 
@@ -3710,6 +3739,13 @@ Containers      4       2        890MB     210MB (24%)
 Local Volumes   6       3        4.5GB     2.1GB (47%)
 ```
 
+A named volume's disk image can grow to 512 GiB by default. To set a smaller limit,
+give a size when you create the volume:
+
+```bash
+container volume create -s 10g myvolume
+```
+
 ### Reclaim disk space
 
 Remove stopped containers:
@@ -3718,8 +3754,8 @@ Remove stopped containers:
 container prune
 ```
 
-Remove images not referenced by any container (add `--all` to remove all untagged and
-unused images, not just dangling ones):
+Remove dangling images, the ones with no tag. Add `--all` to remove every image that no
+container references, tagged or not:
 
 ```bash
 container image prune
@@ -3746,15 +3782,15 @@ container builder stop
 container builder delete
 ```
 
-See [Mounts and volumes](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/volumes.md) for bind mounts, named volumes, and tmpfs
+See [Mounts and volumes](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/volumes.md) for bind mounts, named volumes, and tmpfs
 mounts.
 
 
 # Document: Runtime configuration
 
 Source path: docs/runtime-configuration.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/runtime-configuration.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/runtime-configuration.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/runtime-configuration.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/runtime-configuration.md
 Description: Configure what runs inside and around your container's init process: Linux capabilities, path masking, nested virtualization, and the init process itself.
 
 # Runtime configuration
@@ -3934,7 +3970,7 @@ CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -o wrapper wrapper.go
 
 Use the `vminit` image tag corresponding to the `scVersion` value in the project `Package.swift` file.
 
-Or, use `vminit:latest` if you have a local `containerization` project in [edit mode](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/BUILDING.md#develop-using-a-local-copy-of-containerization).
+Or, use `vminit:latest` if you have a local `containerization` project in [edit mode](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/BUILDING.md#develop-using-a-local-copy-of-containerization).
 
 ```dockerfile
 FROM ghcr.io/apple/containerization/vminit:0.34.0 AS base
@@ -3965,14 +4001,14 @@ Check the VM boot logs to confirm your custom init code executed:
 [    0.129230] custom-init: === CUSTOM INIT IMAGE RUNNING ===
 ```
 
-See [Logs](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/logs.md) for more on viewing container and VM boot logs.
+See [Logs](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/logs.md) for more on viewing container and VM boot logs.
 
 
 # Document: Shell completions
 
 Source path: docs/shell-completions.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/shell-completions.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/shell-completions.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/shell-completions.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/shell-completions.md
 Description: Generate and install completion scripts for zsh, bash, and fish.
 
 # Shell completions
@@ -4053,8 +4089,8 @@ container --generate-completion-script fish > ~/.config/fish/completions/contain
 # Document: Technical Overview
 
 Source path: docs/technical-overview.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/technical-overview.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/technical-overview.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/technical-overview.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/technical-overview.md
 Description: A brief description and technical overview of container.
 
 # Technical Overview
@@ -4109,7 +4145,7 @@ When `container-apiserver` starts, it launches an XPC helper `container-core-ima
 
 ## What limitations does `container` have today?
 
-With the initial release of `container`, you get basic facilities for building and running containers, but many common containerization features remain to be implemented. Consider [contributing](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/CONTRIBUTING.md) new features and bug fixes to `container` and the Containerization projects!
+With the initial release of `container`, you get basic facilities for building and running containers, but many common containerization features remain to be implemented. Consider [contributing](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/CONTRIBUTING.md) new features and bug fixes to `container` and the Containerization projects!
 
 ### Releasing container memory to macOS
 
@@ -4117,9 +4153,15 @@ The macOS Virtualization framework implements only partial support for memory ba
 
 Currently, memory pages freed to the Linux operating system by processes running in the container's VM are not relinquished to the host. If you run many memory-intensive containers, you may need to occasionally restart them to reduce memory utilization.
 
+### App Sandbox
+
+`container` does not currently support App Sandbox clients. The `container` services run outside the App Sandbox and don't apply a client's sandbox restrictions to its requests. If you're building a sandboxed app, consider using [Containerization](https://github.com/apple/containerization) directly.
+
 ### macOS 15 limitations
 
-`container` relies on the new features and enhancements present in macOS 26. You can run `container` on macOS 15, but you will need to be aware of some user experience and functional limitations. There is no plan to address issues found with macOS 15 that cannot be reproduced on macOS 26.
+`container` takes advantage of new operating system features that are available in macOS 26 and later. You can run `container` on macOS 15, but we don't recommend that configuration, and you may run into some limitations in functionality and user experiences. Our development efforts focus on the latest release of macOS, and we have no plans to fix issues found with macOS 15 that cannot be reproduced on macOS 26 or later.
+
+Running `container` on macOS 15 has these known limitations:
 
 #### Network isolation
 
@@ -4139,8 +4181,8 @@ Normally, vmnet creates the container network using the CIDR address 192.168.64.
 # Document: Customize container default configuration values
 
 Source path: docs/tutorials/container-system-config-tutorial.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/tutorials/container-system-config-tutorial.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/tutorials/container-system-config-tutorial.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/tutorials/container-system-config-tutorial.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/tutorials/container-system-config-tutorial.md
 Description: Take a guided tour of setting configurations for container CLI commands and services.
 
 # Customize `container` default configuration values
@@ -4159,7 +4201,7 @@ The `container` service loads values from these TOML files at startup, with firs
 1. Your user file at `~/.config/container/config.toml`.
 2. An optional file shipped with the `container` package install at `<installRoot>/etc/container/config.toml`.
 
-Any key absent from both files falls back to a hardcoded default. For the full schema and defaults, see the [`config.toml` reference](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-system-config.md).
+Any key absent from both files falls back to a hardcoded default. For the full schema and defaults, see the [`config.toml` reference](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-system-config.md).
 
 ## Create a custom user TOML configuration file
 
@@ -4189,7 +4231,7 @@ memory = "4g"
 domain = "test"
 ```
 
-Each top-level table maps directly to a section of [ContainerSystemConfig](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-system-config.md).
+Each top-level table maps directly to a section of [ContainerSystemConfig](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-system-config.md).
 
 ### Restart the `container` service
 
@@ -4210,7 +4252,7 @@ sudo container system dns create test
 ```
 
 Enter your administrator password when prompted. See [Networking: Set up DNS-based
-container names](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md#set-up-dns-based-container-names) for what this step
+container names](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md#set-up-dns-based-container-names) for what this step
 does.
 
 ### Verify the values are loaded
@@ -4224,6 +4266,7 @@ cpus = 2
 memory = "2048mb"
 rosetta = true
 image = "ghcr.io/apple/container-builder-shim/builder:0.11.0"
+debug = false
 
 [container]
 cpus = 8
@@ -4256,8 +4299,8 @@ container system property list --format json
 # Document: Tutorial
 
 Source path: docs/tutorials/start-here.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/tutorials/start-here.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/tutorials/start-here.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/tutorials/start-here.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/tutorials/start-here.md
 Description: Take a guided tour of container by building, running, and publishing a simple web server image.
 
 # Tutorial
@@ -4367,7 +4410,7 @@ Use the `--help` flag to see which abbreviations exist.
 
 ### Set up a local DNS domain (optional)
 
-`container` includes an embedded DNS service that simplifies access to your containerized applications. For what each step does, see [Networking: Set up DNS-based container names](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md#set-up-dns-based-container-names); the short version, to set up a domain named `test`:
+`container` includes an embedded DNS service that simplifies access to your containerized applications. For what each step does, see [Networking: Set up DNS-based container names](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md#set-up-dns-based-container-names); the short version, to set up a domain named `test`:
 
 Set `domain = "test"` under `[dns]` in `~/.config/container/config.toml`, then restart the service:
 
@@ -4384,7 +4427,7 @@ sudo container system dns create test
 
 Enter your administrator password when prompted. The first command requires administrator privileges to create a file containing the domain configuration under the `/etc/resolver` directory, and to tell the macOS DNS resolver to reload its configuration files.
 
-See [Customize `container` default configuration values](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/tutorials/container-system-config-tutorial.md) for instructions on how to set the default domain name that the `container` service uses for container name resolution on the host. With the default domain set to `test`, if you use `--name my-web-server` to start a container, queries to `my-web-server.test` will respond with that container's IP address.
+See [Customize `container` default configuration values](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/tutorials/container-system-config-tutorial.md) for instructions on how to set the default domain name that the `container` service uses for container name resolution on the host. With the default domain set to `test`, if you use `--name my-web-server` to start a container, queries to `my-web-server.test` will respond with that container's IP address.
 
 ## Build an image
 
@@ -4495,7 +4538,7 @@ my-web-server   0.23%   12.45 MiB / 1.00 GiB  856.00 KiB / 1.2 KiB 2.10 MiB / 51
 > \[!NOTE]
 > Without the `--no-stream` flag, `container stats` continuously updates the display in real-time, similar to the `top` command. Press Ctrl+C to exit the live view.
 
-See [Resource usage](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/resource-usage.md) for what each metric means, setting
+See [Resource usage](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/resource-usage.md) for what each metric means, setting
 CPU/memory limits, and reclaiming disk space.
 
 ### Run other commands in the container
@@ -4529,9 +4572,9 @@ You will often see these two options abbreviated and specified together as `-ti`
 Your web server is accessible from other containers as well as from your host. Launch a second container using your `web-test` image, and this time, specify a `curl` command to retrieve the `index.html` content from the first container.
 
 > \[!NOTE]
-> Container relies on the new features and enhancements present in macOS 26.
+> Container relies on new features and enhancements present in macOS 26 and later.
 > As a result, the functionality of accessing the web server from another container will not work on macOS 15.
-> See [https://github.com/apple/container/blob/main/docs/technical-overview.md#macos-15-limitations](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/technical-overview.md#macos-15-limitations) for more details.
+> See [https://github.com/apple/container/blob/main/docs/technical-overview.md#macos-15-limitations](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/technical-overview.md#macos-15-limitations) for more details.
 
 ```bash
 container run -it --rm web-test curl http://192.168.64.3
@@ -4631,8 +4674,8 @@ container system stop
 # Document: Resource limits (ulimits)
 
 Source path: docs/ulimits.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/ulimits.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/ulimits.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/ulimits.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/ulimits.md
 Description: Set per-process resource limits for your containers.
 
 # Resource limits (ulimits)
@@ -4719,8 +4762,8 @@ cpu time                   (seconds, -t) 60
 # Document: Mounts and volumes
 
 Source path: docs/volumes.md
-Pinned source: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/volumes.md
-Canonical documentation: https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/volumes.md
+Pinned source: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/volumes.md
+Canonical documentation: https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/volumes.md
 Description: Share data from your host with containers, create named volumes with better performance and lifecycle guarantees than bind mounts, and mount temporary, memory-backed storage with tmpfs.
 
 # Mounts and volumes
@@ -4755,6 +4798,11 @@ total 4
 -rw-r--r-- 1 root root 2410 May 14 01:36 link.svg
 %
 </pre>
+
+> \[!WARNING]
+> A read-write bind mount lets the container modify the host files you share. Mount
+> host data read-only (`ro` or `readonly`) for images you don't trust, and review your
+> bind mounts each time you start a container.
 
 ## Named volumes
 
@@ -4895,7 +4943,7 @@ tmpfs on /sys/firmware type tmpfs (ro,nosuid,nodev,noexec,relatime)
 ```
 
 The last two entries are runtime defaults, present in every container. See
-[Runtime configuration](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/runtime-configuration.md#mask-and-protect-paths-inside-a-container)
+[Runtime configuration](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/runtime-configuration.md#mask-and-protect-paths-inside-a-container)
 for what mounts `/sys/firmware` read-only.
 
 Mount a `tmpfs` filesystem with a 512 MiB size limit using `--mount`:

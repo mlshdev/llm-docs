@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.22.0: [apps/docs/content/self-hosting/manage/productionchecklist.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/self-hosting/manage/productionchecklist.mdx)
+> Pinned source for ZITADEL v4.22.1: [apps/docs/content/self-hosting/manage/productionchecklist.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/self-hosting/manage/productionchecklist.mdx)
 > Canonical documentation: https://zitadel.com/docs/self-hosting/manage/productionchecklist
 
 To apply best practices to your production setup we created a step by step checklist you may wish to follow.
@@ -31,7 +31,7 @@ To apply best practices to your production setup we created a step by step check
 
 - [ ] Use a Layer 7 Web Application Firewall to secure ZITADEL that supports **[HTTP/2](https://zitadel.com/docs/self-hosting/manage/http2)**
   - [ ] Limit the access by IP addresses if needed
-  - [ ] Implement rate limiting for specific endpoints (e.g. API vs frontend) to protect against brute-force and denial-of-service attacks. See the [ZITADEL Cloud rate limits](https://zitadel.com/docs/legal/policies/rate-limit-policy) for reference.
+  - [ ] Implement rate limiting for specific endpoints (e.g. API vs frontend) to protect against brute-force and denial-of-service attacks. See the [ZITADEL Cloud rate limits](https://zitadel.com/legal/rate-limit-policy) for reference.
   - [ ] Implement bot detection to reduce automated abuse
   - [ ] Check that your firewall also filters IPv6 traffic
 

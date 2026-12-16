@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.22.0: [apps/docs/content/guides/integrate/external-audit-log.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/guides/integrate/external-audit-log.mdx)
+> Pinned source for ZITADEL v4.22.1: [apps/docs/content/guides/integrate/external-audit-log.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/guides/integrate/external-audit-log.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/external-audit-log
 
 This document details integrating ZITADEL with external systems for streaming events and audit logs.

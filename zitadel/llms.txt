@@ -1,8 +1,8 @@
-# ZITADEL v4.22.0
+# ZITADEL v4.22.1
 
-> Documentation generated from the latest stable release of [zitadel/zitadel](https://github.com/zitadel/zitadel) and pinned to immutable source commit `f880ef0fb5d9036863b7ff8215fbf01ee90db53f`.
+> Documentation generated from the latest stable release of [zitadel/zitadel](https://github.com/zitadel/zitadel) and pinned to immutable source commit `1b27e35f3973b17da0ce04e6bbef114264401837`.
 
-- [Full documentation](llms-full.txt): Complete normalized corpus for ZITADEL v4.22.0.
+- [Full documentation](llms-full.txt): Complete normalized corpus for ZITADEL v4.22.1.
 - [Provenance manifest](manifest.json): Release, commit, document count, and generation notes.
 - Pages come from the Fumadocs content tree in apps/docs/content; underscore-prefixed partials are inlined into the pages that import them.
 - Interactive elements the site renders from JavaScript - framework pickers, benchmark charts, permission and PII tables, and React partials such as the quick start console walkthroughs - are omitted because they carry no static prose.
@@ -47,7 +47,7 @@
 - [otp session benchmark of zitadel v4.17.1](pages/apis/benchmarks/v4.17.1/otp_session.md): Benchmark results of the v4.17.1 release of Zitadel. (26953 bytes)
 - [password session benchmark of zitadel v4.17.1](pages/apis/benchmarks/v4.17.1/password_session.md): Benchmark results of the v4.17.1 release of Zitadel. (26918 bytes)
 - [user info benchmark of zitadel v4.17.1](pages/apis/benchmarks/v4.17.1/user_info.md): Benchmark results of the v4.17.1 release of Zitadel. (26557 bytes)
-- [ZITADEL API Reference Overview](pages/apis/introduction.md): ZITADEL exposes all features via different gRPC and REST APIs and provides SDKs for popular languages and frameworks. (13034 bytes)
+- [ZITADEL API Reference Overview](pages/apis/introduction.md): ZITADEL exposes all features via different gRPC and REST APIs and provides SDKs for popular languages and frameworks. (12943 bytes)
 - [Migrate from v1 APIs to v2 APIs](pages/apis/migration_v1_to_v2.md): This guide helps you migrate from our v1 APIs to v2 APIs. Use v2 where the required resource is available, and keep using v1 for capabilities that are not yet migrated. The sections below explain the architectural chang… (8621 bytes)
 - [ZITADEL Ready and Health Endpoints](pages/apis/observability/health.md): ZITADEL exposes a Ready- and Healthy endpoint to allow external systems like load balancers, orchestration systems, uptime probes and others to check the status. (1016 bytes)
 - [ZITADEL Metrics](pages/apis/observability/metrics.md): ZITADEL provides a metrics endpoint with the help of the opentelemetry-go package. (1000 bytes)
@@ -58,7 +58,7 @@
 - [Grant Types in ZITADEL](pages/apis/openidoauth/grant-types.md): For a list of supported or unsupported Grant Types please have a look at the table below. (6080 bytes)
 - [Scopes in ZITADEL](pages/apis/openidoauth/scopes.md): ZITADEL supports the usage of scopes as way of requesting information from the instance and also instruct ZITADEL to do certain operations. (9390 bytes)
 - [SAML Endpoints in ZITADEL](pages/apis/saml/endpoints.md): The SAML Metadata is located within the issuer domain. This would give us ${CUSTOMDOMAIN}/saml/v2/metadata. (4909 bytes)
-- [SCIM v2.0 (Preview)](pages/apis/scim2.md): The Zitadel SCIM v2 service provider interface enables integration of identity and access management (instance) systems with Zitadel, following the System for Cross-domain Identity Management (SCIM) v2.0 specification.… (23089 bytes)
+- [SCIM v2.0](pages/apis/scim2.md): The Zitadel SCIM v2 service provider interface enables integration of identity and access management (instance) systems with Zitadel, following the System for Cross-domain Identity Management (SCIM) v2.0 specification.… (23089 bytes)
 - [GRPC Status Codes in ZITADEL](pages/apis/statuscodes.md): For stable v2 APIs, services import zitadel/error/v2/error.proto so reflection-aware clients can resolve zitadel.error.v2.ErrorDetail. (5169 bytes)
 - [APIs V2 (Generally Available)](pages/apis/v2.md): The v2 APIs are the recommended way to interact with ZITADEL resources. They are resource-based, automatically scope results to the caller's permissions, and replace the context-specific v1 APIs over time. (663 bytes)
 
@@ -176,10 +176,10 @@
 - [Onboard Users](pages/guides/integrate/onboarding/end-users.md): End Users have three different possibilities on how to login with ZITADEL. (11359 bytes)
 - [Onboard Customers and Users](pages/guides/integrate/onboarding.md): Normalized source from apps/docs/content/guides/integrate/onboarding/index.mdx. (144 bytes)
 - [Retrieve User Roles in ZITADEL](pages/guides/integrate/retrieve-user-roles.md): This guide explains all the possible ways of retrieving user roles across different organizations and projects using ZITADEL's APIs. (20165 bytes)
-- [SCIM Provisioning from Okta](pages/guides/integrate/scim-okta-guide.md): This guide provides step-by-step instructions to configure SCIM provisioning from Okta into ZITADEL. (4667 bytes)
+- [SCIM Provisioning from Okta](pages/guides/integrate/scim-okta-guide.md): This guide provides step-by-step instructions to configure SCIM provisioning from Okta into ZITADEL. (4657 bytes)
 - [Authenticate service accounts and client applications](pages/guides/integrate/service-accounts/authenticate-service-accounts.md): This guide explains ZITADEL service accounts and their role in facilitating secure machine-to-machine communication within your applications. (9261 bytes)
 - [OAuth Client Credentials for Service Accounts](pages/guides/integrate/service-accounts/client-credentials.md): This guide demonstrates how developers can leverage Client Credential authentication to secure communication between service accounts and client applications within ZITADEL. (5950 bytes)
-- [Personal Access Token Auth for Service Accounts](pages/guides/integrate/service-accounts/personal-access-token.md): A Personal Access Token (PAT) is a ready-to-use token that can be used as an Authorization header. (3729 bytes)
+- [Personal Access Token Auth for Service Accounts](pages/guides/integrate/service-accounts/personal-access-token.md): A Personal Access Token (PAT) is a ready-to-use token that can be used as an Authorization header. (4874 bytes)
 - [Private Key JWT Auth for Service Accounts](pages/guides/integrate/service-accounts/private-key-jwt.md): This guide explains how developers can use private key JWT authentication to secure communication between service accounts and client applications in ZITADEL. (10601 bytes)
 - [Log in with ZITADEL on Atlassian through SAML 2.0](pages/guides/integrate/services/atlassian-saml.md): This guide shows how to enable login with ZITADEL on Atlassian. (5077 bytes)
 - [Log in with ZITADEL on Auth0 through OIDC](pages/guides/integrate/services/auth0-oidc.md): This guide shows how to enable login with ZITADEL on Auth0. (2844 bytes)
@@ -192,7 +192,7 @@
 - [Google Workspace SSO with ZITADEL](pages/guides/integrate/services/google-workspace.md): This guide shows how to enable login with ZITADEL on Google Workspace. (10842 bytes)
 - [Integrate ZITADEL with your Favorite Services](pages/guides/integrate/services.md): Normalized source from apps/docs/content/guides/integrate/services/index.mdx. (1495 bytes)
 - [Log in with ZITADEL on Ping Identity through SAML 2.0](pages/guides/integrate/services/pingidentity-saml.md): This guide shows how to enable login with ZITADEL on Ping Identity. (4869 bytes)
-- [OAuth 2.0 Token Exchange (RFC 8693): Impersonation & Delegation](pages/guides/integrate/token-exchange.md): The Token Exchange grant implements RFC 8693, OAuth 2.0 Token Exchange and can be used to exchange tokens to a different scope, audience or subject. Changing the subject of an authenticated token is called impersonation… (59556 bytes)
+- [OAuth 2.0 Token Exchange (RFC 8693): Impersonation & Delegation](pages/guides/integrate/token-exchange.md): The Token Exchange grant implements RFC 8693, OAuth 2.0 Token Exchange and can be used to exchange tokens to a different scope, audience or subject. Changing the subject of an authenticated token is called impersonation… (59278 bytes)
 - [Basic Authentication in ZITADEL](pages/guides/integrate/token-introspection/basic-auth.md): This is a guide on how to secure your API using Basic Authentication. (5101 bytes)
 - [Token introspection](pages/guides/integrate/token-introspection.md): Token introspection is the process of checking whether an access token is valid and can be used to access protected resources. (2257 bytes)
 - [Private Key JWT](pages/guides/integrate/token-introspection/private-key-jwt.md): This guide explains how to use ZITADEL's Private Key JWT authentication method to authenticate your application and call the token introspection endpoint. This is not about securing an API, but about allowing your backe… (9227 bytes)
@@ -205,8 +205,8 @@
 - [ZITADEL Cloud Egress IP Addresses](pages/guides/manage/cloud/egress.md): When configuring your firewall or network security groups, you may need to allow traffic from ZITADEL Cloud to your internal infrastructure. (2410 bytes)
 - [Overview](pages/guides/manage/cloud/overview.md): Normalized source from apps/docs/content/guides/manage/cloud/overview/index.mdx. (327 bytes)
 - [Actions](pages/guides/manage/console/actions-overview.md): An Identity and Access Management system is a highly interactive environment. ZITADEL includes a powerful feature called Actions, which allows you to programmatically react to specific events within the system. (4943 bytes)
-- [Hardening instance administrators](pages/guides/manage/console/administrator-hardening.md): Instance administrators (IAM roles) can manage resources across every organization on an instance. Organization administrators (ORG roles) manage users, projects, and policies within a single organization. When both kin… (24203 bytes)
-- [ZITADEL Administrators](pages/guides/manage/console/administrators.md): Administrators are users or service accounts who have permission to manage resources within ZITADEL. (9312 bytes)
+- [Hardening instance administrators](pages/guides/manage/console/administrator-hardening.md): Instance administrators (IAM roles) can manage resources across every organization on an instance. Organization administrators (ORG roles) manage users, projects, and policies within a single organization. When both kin… (26265 bytes)
+- [ZITADEL Administrators](pages/guides/manage/console/administrators.md): Administrators are users or service accounts who have permission to manage resources within ZITADEL. (11215 bytes)
 - [Applications](pages/guides/manage/console/applications-overview.md): Applications are the entry point to your Project Overview . Users either login into one of your applications (Frontend) and interact with them directly, or use one of your APIs (Backend). (10921 bytes)
 - [Management Console](pages/guides/manage/console/console-overview.md): The ZITADEL Management Console is the web-based Dashboard UI designed to facilitate the management and administration of ZITADEL resources and settings. It serves as a central hub where Administrators can perform tasks… (4252 bytes)
 - [ZITADEL Default Settings](pages/guides/manage/console/default-settings.md): Default settings work as default or fallback settings for your organizational settings. Most of the time you only have to set default settings for the cases where you don't need specific behavior in the organizations th… (28533 bytes)
@@ -232,7 +232,7 @@
 - [Migrate from ZITADEL](pages/guides/migrate/sources/zitadel.md): This guide explains how to migrate from ZITADEL, this includes (9894 bytes)
 - [Migrate Users](pages/guides/migrate/users.md): Migrating users from an existing system, while minimizing impact on said users, can be a challenging task. (8690 bytes)
 - [B2B Multi-Tenant Authentication with ZITADEL](pages/guides/solution-scenarios/b2b.md): B2B describes the situation where an organization interacts with other organizations. This multi-tenancy architecture usually adds some form of complexity to an Identity and Access Management System. In ZITADEL an organ… (6916 bytes)
-- [ZITADEL for B2C Scenarios](pages/guides/solution-scenarios/b2c.md): Users in general come with different needs. You may have end users, employees, or even customers from other parties (B2B). This groups of users usually don't share the same intentions and use applications differently. W… (7128 bytes)
+- [ZITADEL for B2C Scenarios](pages/guides/solution-scenarios/b2c.md): Users in general come with different needs. You may have end users, employees, or even customers from other parties (B2B). This groups of users usually don't share the same intentions and use applications differently. W… (7114 bytes)
 - [Set up ZITADEL for your Scenario](pages/guides/solution-scenarios/configurations.md): Each customer does have different needs and use-cases. In ZITADEL you are able to adjust settings depending on your needs. In this section we show you the different use-cases we have already experienced, that could inte… (8160 bytes)
 - [Domain Discovery in ZITADEL](pages/guides/solution-scenarios/domain-discovery.md): This guide should explain how domain discovery works and how to configure it in ZITADEL. (6482 bytes)
 - [Frontend and Back-end API Communication in ZITADEL](pages/guides/solution-scenarios/frontend-calling-backend-API.md): This guide contains a use case and ZITADEL integration. (7616 bytes)
@@ -245,28 +245,7 @@
 
 ## Overview
 
-- [ZITADEL Documentation](pages/index.md): ZITADEL is the Identity Infrastructure for Developers. (2340 bytes)
-
-## Legal
-
-- [Annex for ZITADEL Enterprise and Support Services](pages/legal/annex-support-services.md): Last updated on November 15, 2023 (4739 bytes)
-- [Data Processing Agreement](pages/legal/data-processing-agreement.md): Last updated on May 8, 2025 (34166 bytes)
-- [Legal Agreements](pages/legal.md): Normalized source from apps/docs/content/legal/index.mdx. (434 bytes)
-- [Acceptable Use Policy](pages/legal/policies/acceptable-use-policy.md): Last updated on November 15, 2023 (2767 bytes)
-- [ZITADEL Account Lockout Policy](pages/legal/policies/account-lockout-policy.md): Last updated on June 25, 2025 (3312 bytes)
-- [Use of brands and trademarks](pages/legal/policies/brand-trademark-policy.md): Last updated on November 15, 2023 (2125 bytes)
-- [Feature Development Policy](pages/legal/policies/feature-development-policy.md): Last updated on September 25, 2023 (3032 bytes)
-- [Policies](pages/legal/policies.md): Normalized source from apps/docs/content/legal/policies/index.mdx. (54 bytes)
-- [Privacy Policy](pages/legal/policies/privacy-policy.md): Last updated on October 23, 2025. (32218 bytes)
-- [Rate Limit Policy](pages/legal/policies/rate-limit-policy.md): Last updated on February 24, 2025 (2764 bytes)
-- [ZITADEL Refund Policy](pages/legal/policies/refund-policy.md): Last updated on August 11, 2026 (3542 bytes)
-- [Vulnerability Disclosure Policy](pages/legal/policies/vulnerability-disclosure-policy.md): Last updated on March 16, 2023 (4763 bytes)
-- [ZITADEL Cloud & Enterprise Service Description](pages/legal/service-description/cloud-service-description.md): Last updated on April 5, 2024 (5626 bytes)
-- [Service description](pages/legal/service-description.md): Normalized source from apps/docs/content/legal/service-description/index.mdx. (154 bytes)
-- [Service level description for ZITADEL Cloud](pages/legal/service-description/service-level-description.md): Last updated on November 15, 2023 (4774 bytes)
-- [Support service description for ZITADEL](pages/legal/service-description/support-services.md): Last updated on November 15, 2023 (18013 bytes)
-- [Third party sub-processors for ZITADEL](pages/legal/subprocessors.md): Last updated on December 5, 2025. (947 bytes)
-- [Terms of Service Agreement](pages/legal/terms-of-service.md): Last updated on November 15, 2023 (13431 bytes)
+- [ZITADEL Documentation](pages/index.md): ZITADEL is the Identity Infrastructure for Developers. (2298 bytes)
 
 ## Product
 
@@ -333,7 +312,7 @@
 - [Metrics](pages/self-hosting/manage/metrics/overview.md): ZITADEL exposes operational and performance metrics to support monitoring, alerting, and capacity planning. (3415 bytes)
 - [Prometheus](pages/self-hosting/manage/metrics/prometheus.md): This page shows platform-agnostic ways to scrape ZITADEL metrics using: (14371 bytes)
 - [ZITADEL Production Setup](pages/self-hosting/manage/production.md): As soon as you successfully deployed ZITADEL as a proof of concept using one of our deployment guides, you are ready to configure ZITADEL for production usage. (14006 bytes)
-- [ZITADEL Production Checklist](pages/self-hosting/manage/productionchecklist.md): To apply best practices to your production setup we created a step by step checklist you may wish to follow. (4139 bytes)
+- [ZITADEL Production Checklist](pages/self-hosting/manage/productionchecklist.md): To apply best practices to your production setup we created a step by step checklist you may wish to follow. (4125 bytes)
 - [ZITADEL Requirements](pages/self-hosting/manage/requirements.md): This page lists the infrastructure versions that ZITADEL is tested against and officially supports. (1331 bytes)
 - [Configure Zitadel with Caddy](pages/self-hosting/manage/reverseproxy/caddy.md): With these examples, you create and run a minimal configuration for Zitadel with Docker Compose. Whereas the guide focuses on the configuration for Caddy, you can inspect the settings for the Zitadel API, the Zitadel lo… (8870 bytes)
 - [Configure Zitadel with Cloudflare](pages/self-hosting/manage/reverseproxy/cloudflare.md): If something is not working please check the Cloudflare WAF rules for potential violations. These two rules are known to be triggered: (1009 bytes)

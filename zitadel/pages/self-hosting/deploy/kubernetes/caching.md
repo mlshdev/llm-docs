@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.22.0: [apps/docs/content/self-hosting/deploy/kubernetes/caching.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/self-hosting/deploy/kubernetes/caching.mdx)
+> Pinned source for ZITADEL v4.22.1: [apps/docs/content/self-hosting/deploy/kubernetes/caching.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/self-hosting/deploy/kubernetes/caching.mdx)
 > Canonical documentation: https://zitadel.com/docs/self-hosting/deploy/kubernetes/caching
 
 This guide explains how to connect Zitadel caches to Redis or Valkey on Kubernetes.

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [tutorials/migrations/cog/overview.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/tutorials/migrations/cog/overview.mdx)
+> Pinned source for Runpod main: [tutorials/migrations/cog/overview.mdx](https://github.com/runpod/docs/blob/44e94b8bf428c6b79819f1e78611b5de72aac25e/tutorials/migrations/cog/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/tutorials/migrations/cog/overview
 
 # Cog

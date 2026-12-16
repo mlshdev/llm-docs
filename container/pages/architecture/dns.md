@@ -1,4 +1,4 @@
-> Pinned source for Apple container 1.7.1: [docs/architecture/dns.md](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/architecture/dns.md)
+> Pinned source for Apple container 1.8.0: [docs/architecture/dns.md](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/architecture/dns.md)
 
 # DNS architecture
 
@@ -10,7 +10,7 @@ This document describes the DNS architecture of `container`. It covers:
 - The invariants that the implementation relies on
 - The security properties of the design
 
-For user-level instructions, see [Networking](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md).
+For user-level instructions, see [Networking](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md).
 
 ## Components
 

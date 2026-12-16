@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/endpoints/model-caching.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/serverless/endpoints/model-caching.mdx)
+> Pinned source for Runpod main: [serverless/endpoints/model-caching.mdx](https://github.com/runpod/docs/blob/44e94b8bf428c6b79819f1e78611b5de72aac25e/serverless/endpoints/model-caching.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/endpoints/model-caching
 
 # Cached models
@@ -87,7 +87,7 @@ Follow these steps to select and add a cached model to your endpoint:
 
    The console displays the model size and estimated GPU requirements to help you choose the right GPU configuration.
 
-   ![](https://raw.githubusercontent.com/runpod/docs/8724599f240610fae001fb2ef851a7174041b84a/images/model-cache-setting.png)
+   ![](https://raw.githubusercontent.com/runpod/docs/44e94b8bf428c6b79819f1e78611b5de72aac25e/images/model-cache-setting.png)
 3. If you're using a gated model, you'll need to enter a [Hugging Face access token](https://huggingface.co/docs/hub/en/security-tokens).
 4. Complete your endpoint configuration and click **Deploy Endpoint** .
 
@@ -97,7 +97,9 @@ Once it's deployed, your workers will all have access to the cached model for in
 
 ## Using cached models in your workers
 
-When using [vLLM workers](https://docs.runpod.io/serverless/vllm/overview) or other official Runpod worker images, you can usually just set the **Model** field as shown above (or use the `MODEL_NAME` environment variable), and your workers will automatically use the cached model for inference.
+When using [vLLM workers](https://docs.runpod.io/serverless/vllm/overview) or other official Runpod worker images, you can usually just set the **Model** field as shown above, and your workers will automatically use the cached model for inference. Setting the `MODEL_NAME` environment variable alone does not enable caching. If you created a vLLM endpoint with only `MODEL_NAME`, set the **Model** field under **Manage → Edit Endpoint** to switch it to the cached model.
+
+The cached model is pinned to the Hugging Face revision that is current when you set the **Model** field. When you add a model to an endpoint, the first workers can wait while the model is prepared in each data center.
 
 To use cached models with [custom workers](https://docs.runpod.io/serverless/quickstart), you'll need to manually locate the cached model path and integrate it into your worker code.
 

@@ -1,4 +1,4 @@
-> Pinned source for Apple container 1.7.1: [docs/container-inspection.md](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-inspection.md)
+> Pinned source for Apple container 1.8.0: [docs/container-inspection.md](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-inspection.md)
 
 # Inspecting containers and images
 
@@ -70,5 +70,5 @@ Use the `list` command with the `--format` option to display information for all
 ]
 </pre>
 
-See [Networking](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md) for how to publish ports, reach the host from a
+See [Networking](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md) for how to publish ports, reach the host from a
 container, set a custom MAC address, and create isolated networks.

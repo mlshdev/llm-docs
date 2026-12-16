@@ -1,4 +1,4 @@
-> Pinned source for Apple container 1.7.1: [docs/volumes.md](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/volumes.md)
+> Pinned source for Apple container 1.8.0: [docs/volumes.md](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/volumes.md)
 
 # Mounts and volumes
 
@@ -32,6 +32,11 @@ total 4
 -rw-r--r-- 1 root root 2410 May 14 01:36 link.svg
 %
 </pre>
+
+> \[!WARNING]
+> A read-write bind mount lets the container modify the host files you share. Mount
+> host data read-only (`ro` or `readonly`) for images you don't trust, and review your
+> bind mounts each time you start a container.
 
 ## Named volumes
 
@@ -172,7 +177,7 @@ tmpfs on /sys/firmware type tmpfs (ro,nosuid,nodev,noexec,relatime)
 ```
 
 The last two entries are runtime defaults, present in every container. See
-[Runtime configuration](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/runtime-configuration.md#mask-and-protect-paths-inside-a-container)
+[Runtime configuration](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/runtime-configuration.md#mask-and-protect-paths-inside-a-container)
 for what mounts `/sys/firmware` read-only.
 
 Mount a `tmpfs` filesystem with a 512 MiB size limit using `--mount`:

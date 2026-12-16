@@ -1,4 +1,4 @@
-> Pinned source for Apple container 1.7.1: [docs/command-reference.md](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/command-reference.md)
+> Pinned source for Apple container 1.8.0: [docs/command-reference.md](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/command-reference.md)
 
 # Container CLI Command Reference
 
@@ -63,7 +63,7 @@ container run [<options>] <image> [<arguments> ...]
 - `--masked-path <path>`: **Experimental.** Hide a path inside the container, in addition to the runtime defaults (or `NONE` to clear prior values and the defaults)
 - `--mount <mount>`: Add a mount to the container (format: type=<>,source=<>,target=<>,readonly)
 - `--name <name>`: Use the specified name as the container ID
-- `--network <network>`: Attach the container to a network (format: `<name>[,mac=XX:XX:XX:XX:XX:XX][,mtu=VALUE][,alias=NAME]...`). Use `alias` to give the container additional DNS names; see [Give a container additional DNS names](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md#give-a-container-additional-dns-names)
+- `--network <network>`: Attach the container to a network (format: `<name>[,mac=XX:XX:XX:XX:XX:XX][,mtu=VALUE][,alias=NAME]...`). Use `alias` to give the container additional DNS names; see [Give a container additional DNS names](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md#give-a-container-additional-dns-names)
 - `--no-dns`: Do not configure DNS in the container
 - `--os <os>`: Set OS if image can target multiple operating systems (default: from image, else linux)
 - `-p, --publish <spec>`: Publish a port from container to host (format: \[host-ip:]host-port:container-port\[/protocol])
@@ -231,7 +231,7 @@ container create [<options>] <image> [<arguments> ...]
 - `--masked-path <path>`: **Experimental.** Hide a path inside the container, in addition to the runtime defaults (or `NONE` to clear prior values and the defaults)
 - `--mount <mount>`: Add a mount to the container (format: type=<>,source=<>,target=<>,readonly)
 - `--name <name>`: Use the specified name as the container ID
-- `--network <network>`: Attach the container to a network (format: `<name>[,mac=XX:XX:XX:XX:XX:XX][,mtu=VALUE][,alias=NAME]...`). Use `alias` to give the container additional DNS names; see [Give a container additional DNS names](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md#give-a-container-additional-dns-names)
+- `--network <network>`: Attach the container to a network (format: `<name>[,mac=XX:XX:XX:XX:XX:XX][,mtu=VALUE][,alias=NAME]...`). Use `alias` to give the container additional DNS names; see [Give a container additional DNS names](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md#give-a-container-additional-dns-names)
 - `--no-dns`: Do not configure DNS in the container
 - `--os <os>`: Set OS if image can target multiple operating systems (default: from image, else linux)
 - `-p, --publish <spec>`: Publish a port from container to host (format: \[host-ip:]host-port:container-port\[/protocol])
@@ -340,14 +340,25 @@ Lists containers. By default only running containers are shown. Output can be fo
 **Usage**
 
 ```bash
-container list [--all] [--format <format>] [--quiet] [--debug]
+container list [--all] [--label <label> ...] [--format <format>] [--quiet] [--debug]
 ```
 
 **Options**
 
 - `-a, --all`: Include containers that are not running
+- `-l, --label <label>`: Filter output based on labels provided (format: `key` or `key=value`)
 - `--format <format>`: Format of the output (values: json, table, yaml, toml; default: table)
 - `-q, --quiet`: Only output the container ID
+
+**Examples**
+
+```bash
+# list running containers with a specific label value
+container ls --label environment=production
+
+# list all containers with a specific label present
+container ls -a -l sandbox
+```
 
 ### `container exec`
 
@@ -407,7 +418,7 @@ container commit mycontainer myimage:latest
 
 ### `container export`
 
-Exports a container's filesystem as a tar archive. For running containers, export automatically takes a runtime snapshot to preserve consistency. If no output file is specified, the tar stream is written to stdout.
+Exports a container's filesystem as a tar archive. For running containers, export automatically takes a runtime snapshot to preserve consistency. If no output file is specified, the tar stream is written to stdout. An existing file is replaced, and an existing directory fails with an error.
 
 **Usage**
 
@@ -769,6 +780,7 @@ container builder start [--cpus <cpus>] [--memory <memory>] [--dns <ip> ...] [--
 - `--dns-domain <domain>`: Default DNS domain
 - `--dns-option <option>`: DNS options
 - `--dns-search <domain>`: DNS search domains
+- `--debug`: Enable debug output, and run the builder with debug logging and with debug and profiling endpoints (pprof on port 10000, BuildKit on port 10001) that are reachable at the builder's address without authentication. A builder that is running with a different debug setting is recreated, which stops any build in progress. The `[build] debug` setting enables it too.
 
 ### `container builder status`
 
@@ -934,18 +946,21 @@ container volume create [--label <label> ...] [--opt <opt> ...] [-s <s>] [--debu
 Driver options are passed with `--opt key=value`. The following options are supported for the default `local` driver:
 
 - `size=<value>`: Volume size with optional unit suffix (K, M, G, T, P). Minimum 1 MiB. Equivalent to `-s`; if `-s` is also specified, `-s` takes precedence.
-- `journal=<mode>[:<size>]`: Configure ext4 journaling on the volume. `<mode>` must be one of:
+- `journal=<mode>[:<size>]`: Set the ext4 journal mode for the volume. Volumes are journaled with `ordered` mode by default. `<mode>` must be one of:
 
-  - `ordered` — journals metadata only; data is written to disk before its metadata is committed (default kernel behavior, good balance of safety and performance)
+  - `ordered` — journals metadata only; data is written to disk before its metadata is committed (the default, and the default kernel behavior; a good balance of safety and performance)
   - `writeback` — journals metadata only; data ordering relative to metadata commits is not guaranteed (fastest, least safe)
   - `journal` — journals both metadata and data (safest, highest write amplification)
+  - `none` — no journaling at all; the volume's contents aren't protected against an unclean host shutdown
 
-  An optional `:<size>` suffix sets the journal size (same unit suffixes as `size`). If omitted, the kernel selects a default journal size.
+  An optional `:<size>` suffix sets the journal size (same unit suffixes as `size`). If omitted, the kernel selects a default journal size. The `none` mode doesn't accept a size.
+
+  The journal mode is fixed when the volume is created: changing this option later has no effect on an existing volume, and volumes created by earlier releases have no journal.
 
 **Examples**
 
 ```bash
-# create a volume with ordered journaling
+# create a volume with ordered journaling (the default)
 container volume create --opt journal=ordered myvolume
 
 # create a volume with writeback journaling and a 64 MiB journal
@@ -953,13 +968,16 @@ container volume create --opt journal=writeback:64m myvolume
 
 # create a volume with full data journaling and an explicit volume size
 container volume create --opt journal=journal --opt size=10g myvolume
+
+# create a volume without journaling
+container volume create --opt journal=none myvolume
 ```
 
 **Anonymous Volumes**
 
 Using `-v /path` or `--mount type=volume,dst=/path` without a source auto-creates a
 named volume for you, tagged with the `com.apple.container.resource.anonymous` label.
-See [Mounts and volumes](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/volumes.md#anonymous-volumes) for how to find and clean
+See [Mounts and volumes](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/volumes.md#anonymous-volumes) for how to find and clean
 these up.
 
 ### `container volume delete (rm)`
@@ -1649,7 +1667,7 @@ container cluster create [--name <name>] [--node-image <image>] [--cni <path>] [
 - `--cni <path>`: Optional path to a CNI manifest to apply, or `NONE` (case-insensitive) to skip installing a CNI. If not provided, the bundled kindnet CNI is used. With `NONE`, the command returns without waiting for nodes to become `Ready`, since that requires a CNI; apply your own afterward with `kubectl apply`.
 - `--workers <n>`: Number of worker nodes to create (default: `0`, meaning the control-plane node also acts as a worker)
 - `--workers count=<n>,cpus=<n>,memory=<size>`: A group of `count` identical workers (default `1`) with the given CPUs and memory. Repeat the option to create groups of differently sized workers. Any value left out gets the single-node default (1/4 of host CPUs and memory, minimum 2 CPUs and 2g). Workers are numbered across groups as `<name>-worker-<n>`.
-- `--shared-image-store`: Let nodes pull images from the local image store (default: off). See [Container cluster](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/cluster.md).
+- `--shared-image-store`: Let nodes pull images from the local image store (default: off). See [Container cluster](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/cluster.md).
 - `--rm`: Remove the cluster container after it stops
 
 **Resource Options**

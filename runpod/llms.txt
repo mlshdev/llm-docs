@@ -1,6 +1,6 @@
 # Runpod main
 
-> Documentation generated from the latest `main` branch commit of [runpod/docs](https://github.com/runpod/docs) and pinned to immutable source commit `8724599f240610fae001fb2ef851a7174041b84a`.
+> Documentation generated from the latest `main` branch commit of [runpod/docs](https://github.com/runpod/docs) and pinned to immutable source commit `44e94b8bf428c6b79819f1e78611b5de72aac25e`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for Runpod main.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -96,7 +96,7 @@
 - [Operation reference](pages/serverless/endpoints/operation-reference.md): Detailed API reference for all queue-based endpoint operations. Review configuration and operations guidance for Runpod Serverless. (18711 bytes)
 - [Endpoint settings](pages/serverless/endpoints/endpoint-configurations.md): Reference guide for all Serverless endpoint settings and parameters. Review configuration and operations guidance for Runpod Serverless. (11724 bytes)
 - [Rolling releases](pages/serverless/endpoints/rolling-releases.md): Understand how Runpod rolls out Serverless endpoint updates without downtime, including worker replacement, version tracking, and rollback behavior. (2784 bytes)
-- [Cached models](pages/serverless/endpoints/model-caching.md): Accelerate worker cold starts and reduce costs by using cached models. Review configuration and operations guidance for Runpod Serverless. (8537 bytes)
+- [Cached models](pages/serverless/endpoints/model-caching.md): Accelerate worker cold starts and reduce costs by using cached models. Review configuration and operations guidance for Runpod Serverless. (8935 bytes)
 - [Optimize your endpoints](pages/serverless/development/optimization.md): Implement strategies to reduce latency and cost for your Serverless endpoints. Review configuration and operations guidance for Runpod Serverless. (5560 bytes)
 - [Overdrive](pages/serverless/overdrive.md): Overdrive is on by default for supported models on Runpod Serverless, with up to 3.5x faster LLM token streaming. (5198 bytes)
 - [Monitor logs](pages/serverless/development/logs.md): View and access logs for Serverless endpoints and workers. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (4477 bytes)
@@ -109,7 +109,7 @@
 - [Build a load balancing vLLM endpoint](pages/serverless/load-balancing/vllm-worker.md): Learn how to deploy a custom vLLM server to a load balancing Serverless endpoint. Review configuration and operations guidance for Runpod Serverless. (22276 bytes)
 - [Worker affinity](pages/serverless/load-balancing/worker-affinity.md): Pin follow-up requests to a specific worker using the X-Runpod-Worker-Id header. Review configuration and operations guidance for Runpod Serverless. (4171 bytes)
 - [Overview](pages/serverless/vllm/overview.md): Deploy scalable LLM inference endpoints using vLLM workers. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (2688 bytes)
-- [Deploy vLLM on Runpod Serverless](pages/serverless/vllm/get-started.md): Create a Serverless endpoint to serve LLM inference via API request. Review configuration and operations guidance for Runpod Serverless. (6648 bytes)
+- [Deploy vLLM on Runpod Serverless](pages/serverless/vllm/get-started.md): Create a Serverless endpoint to serve LLM inference via API request. Review configuration and operations guidance for Runpod Serverless. (6840 bytes)
 - [Configure vLLM to work with your model](pages/serverless/vllm/configuration.md): Learn how to set up vLLM endpoints to work with your chosen model. Review configuration and operations guidance for Runpod Serverless. (5942 bytes)
 - [Send requests to vLLM workers](pages/serverless/vllm/vllm-requests.md): Use Runpod's native API to send requests to vLLM workers. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (8248 bytes)
 - [OpenAI API compatibility](pages/serverless/vllm/openai-compatibility.md): Use OpenAI client libraries with your vLLM workers. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (7397 bytes)
@@ -296,7 +296,7 @@
 - [Overview](pages/sdks/graphql/configurations.md): Use the GraphQL API to manage Pods, templates, and Serverless endpoints programmatically. Review operations and request patterns for this Runpod SDK. (3899 bytes)
 - [Manage Pods](pages/sdks/graphql/manage-pods.md): Create, start, stop, and query Pods using the GraphQL API. Review authentication, operations, request patterns, and examples for this Runpod SDK. (11617 bytes)
 - [Manage templates](pages/sdks/graphql/manage-pod-templates.md): Create and manage templates for Pods and Serverless endpoints using the GraphQL API. Review operations and request patterns for this Runpod SDK. (7598 bytes)
-- [Manage endpoints](pages/sdks/graphql/manage-endpoints.md): Create, modify, and delete Serverless endpoints using the GraphQL API. Review operations and request patterns for this Runpod SDK. (7657 bytes)
+- [Manage endpoints](pages/sdks/graphql/manage-endpoints.md): Create, modify, and delete Serverless endpoints using the GraphQL API. Review operations and request patterns for this Runpod SDK. (10597 bytes)
 - [GraphQL Spec](pages/references/graphql-spec.md): Explore the Runpod GraphQL schema reference for available queries, mutations, fields, arguments, inputs, and response types. (377 bytes)
 
 ## Introduction
@@ -336,7 +336,7 @@
 - [Overview](pages/runpodctl/overview.md): Use Runpod CLI to manage Pods, Serverless endpoints, templates, and more from your local machine. Review commands and usage guidance for the Runpod CLI. (22414 bytes)
 - [doctor](pages/runpodctl/reference/runpodctl-doctor.md): Run runpodctl doctor to configure API and SSH credentials, verify the CLI setup, and diagnose common connection or configuration problems. (1580 bytes)
 - [pod](pages/runpodctl/reference/runpodctl-pod.md): Use runpodctl to create, list, start, stop, inspect, and delete Pods from the command line with status and resource filters. (16416 bytes)
-- [serverless](pages/runpodctl/reference/runpodctl-serverless.md): Use runpodctl to create, list, inspect, update, and delete Serverless endpoints, including Hub-based deployments and templates. (17157 bytes)
+- [serverless](pages/runpodctl/reference/runpodctl-serverless.md): Use runpodctl to create, list, inspect, update, and delete Serverless endpoints, including Hub-based deployments and templates. (17103 bytes)
 - [template](pages/runpodctl/reference/runpodctl-template.md): Use runpodctl to list, search, inspect, create, update, and delete reusable templates for Pods and Serverless endpoints. (6119 bytes)
 - [hub](pages/runpodctl/reference/runpodctl-hub.md): Browse and search Runpod Hub repos with runpodctl, inspect repository details, and use Hub IDs to deploy Serverless endpoints. (3350 bytes)
 - [model](pages/runpodctl/reference/runpodctl-model.md): Use runpodctl to add, list, and remove models in the Runpod model repository, including uploads from a local directory or Hugging Face. (6805 bytes)

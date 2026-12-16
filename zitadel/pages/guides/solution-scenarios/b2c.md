@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.22.0: [apps/docs/content/guides/solution-scenarios/b2c.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/guides/solution-scenarios/b2c.mdx)
+> Pinned source for ZITADEL v4.22.1: [apps/docs/content/guides/solution-scenarios/b2c.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/guides/solution-scenarios/b2c.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/solution-scenarios/b2c
 
 ## Business to Consumer
@@ -30,7 +30,7 @@ Read our [Management API definitions](https://zitadel.com/docs/reference/api/man
 
 > **Note**
 >
-> Requests to the management API are rate limited. Read our [Rate limit Policy](https://zitadel.com/docs/legal/policies/rate-limit-policy) for more info.
+> Requests to the management API are rate limited. Read our [Rate limit Policy](https://zitadel.com/legal/rate-limit-policy) for more info.
 
 ### User Authentication
 
@@ -72,7 +72,7 @@ We'd appreciate if you could contribute to our repo with translations of your la
 
 > Note that your management console design changes to your design too
 
-![branding in management console](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/guides/branding.jpeg)
+![branding in management console](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/branding.jpeg)
 
 ### Projects and applications
 

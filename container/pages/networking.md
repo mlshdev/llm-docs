@@ -1,4 +1,4 @@
-> Pinned source for Apple container 1.7.1: [docs/networking.md](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md)
+> Pinned source for Apple container 1.8.0: [docs/networking.md](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md)
 
 # Networking
 
@@ -48,7 +48,7 @@ Enter your administrator password when prompted. This writes a resolver file to
 `/etc/resolver/` that tells macOS: for any `*.test` query, ask `127.0.0.1` instead of
 your normal DNS server.
 
-Both steps are needed. See [`[dns]` reference](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-system-config.md#dns) for the
+Both steps are needed. See [`[dns]` reference](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-system-config.md#dns) for the
 config-key-level detail.
 
 With both steps done, confirm it end-to-end from your Mac:
@@ -58,7 +58,7 @@ With both steps done, confirm it end-to-end from your Mac:
 % curl http://my-web-server.test:8000
 ```
 
-See [Host integration](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/host-integration.md) for the reverse direction — reaching a
+See [Host integration](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/host-integration.md) for the reverse direction — reaching a
 service running on your Mac from inside a container.
 
 ## Set default DNS settings for containers
@@ -76,7 +76,7 @@ options = ["ndots:2", "timeout:1"]
 ```
 
 CLI flags override these defaults when provided. Use `container run --no-dns` to skip DNS
-configuration entirely. The top-level [`[dns]`](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-system-config.md#dns) section
+configuration entirely. The top-level [`[dns]`](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-system-config.md#dns) section
 configures the internal DNS domain used by the host and API server. Restart the daemon
 (`container system stop && container system start`) for changes to take effect.
 

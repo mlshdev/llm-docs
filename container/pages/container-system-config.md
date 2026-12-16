@@ -1,4 +1,4 @@
-> Pinned source for Apple container 1.7.1: [docs/container-system-config.md](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-system-config.md)
+> Pinned source for Apple container 1.8.0: [docs/container-system-config.md](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-system-config.md)
 
 # `config.toml` reference
 
@@ -7,9 +7,9 @@
 >
 > Example: [release 0.4.1 tag](https://github.com/apple/container/tree/0.4.1)
 
-For a guided walk-through on setting default values, see [Container system config tutorial](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/tutorials/container-system-config-tutorial.md).
+For a guided walk-through on setting default values, see [Container system config tutorial](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/tutorials/container-system-config-tutorial.md).
 
-Source of truth: [`Sources/ContainerPersistence/ContainerSystemConfig.swift`](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/Sources/ContainerPersistence/ContainerSystemConfig.swift).
+Source of truth: [`Sources/ContainerPersistence/ContainerSystemConfig.swift`](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/Sources/ContainerPersistence/ContainerSystemConfig.swift).
 
 ## Viewing your configuration
 
@@ -67,12 +67,13 @@ All top-level sections are optional. Omitted sections fall back to their default
 
 Resources and image used for the builder VM that runs `container build`.
 
-| Key       | Type                             | Default                                              | Description                                                                                                            |
-| --------- | -------------------------------- | ---------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| `rosetta` | `Bool`                           | `true`                                               | Whether the builder VM uses Rosetta translation for non-native architectures.                                          |
-| `cpus`    | `Int`                            | `2`                                                  | CPU count for the builder VM.                                                                                          |
-| `memory`  | [MemorySize](#memorysize-format) | `"2048mb"`                                           | RAM allocation for the builder VM.                                                                                     |
-| `image`   | `String`                         | `ghcr.io/apple/container-builder-shim/builder:<tag>` | Reference for the builder image. The tag segment is taken from the project's bundled `container-builder-shim` version. |
+| Key       | Type                             | Default                                              | Description                                                                                                                                                                                                                                                                                                                                                                      |
+| --------- | -------------------------------- | ---------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `rosetta` | `Bool`                           | `true`                                               | Whether the builder VM uses Rosetta translation for non-native architectures.                                                                                                                                                                                                                                                                                                    |
+| `cpus`    | `Int`                            | `2`                                                  | CPU count for the builder VM.                                                                                                                                                                                                                                                                                                                                                    |
+| `memory`  | [MemorySize](#memorysize-format) | `"2048mb"`                                           | RAM allocation for the builder VM.                                                                                                                                                                                                                                                                                                                                               |
+| `image`   | `String`                         | `ghcr.io/apple/container-builder-shim/builder:<tag>` | Reference for the builder image. The tag segment is taken from the project's bundled `container-builder-shim` version.                                                                                                                                                                                                                                                           |
+| `debug`   | `Bool`                           | `false`                                              | Run the builder with debug logging, and with debug and profiling endpoints (pprof on port 10000, BuildKit on port 10001) that are reachable at the builder's address without authentication. `container builder start --debug` and `container build --debug` turn it on too. A builder that is running with a different setting is recreated, which stops any build in progress. |
 
 To prevent the use of Rosetta translation during container builds on a Mac with Apple
 silicon, set `rosetta = false`:
@@ -104,17 +105,17 @@ Default DNS settings applied when `container run` / `container build` / `contain
 | `searchDomains` | `[String]?` | unset   | DNS search domains configured in the container's resolver.             |
 | `options`       | `[String]?` | unset   | DNS options (e.g. `"ndots:2"`) configured in the container's resolver. |
 
-See [Networking: Set default DNS settings for containers](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md#set-default-dns-settings-for-containers) for the walkthrough.
+See [Networking: Set default DNS settings for containers](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md#set-default-dns-settings-for-containers) for the walkthrough.
 
 ## `[dns]`
 
 | Key      | Type      | Default | Description                                                                                                                                                                                                                                                                                                                                                                      |
 | -------- | --------- | ------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `domain` | `String?` | unset   | Local DNS domain appended to container hostnames (e.g. `"test"` makes `my-web-server` resolvable as `my-web-server.test`). When unset, no domain is appended. See [Networking: Set up DNS-based container names](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md#set-up-dns-based-container-names) for the full walkthrough. |
+| `domain` | `String?` | unset   | Local DNS domain appended to container hostnames (e.g. `"test"` makes `my-web-server` resolvable as `my-web-server.test`). When unset, no domain is appended. See [Networking: Set up DNS-based container names](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md#set-up-dns-based-container-names) for the full walkthrough. |
 
 ## `[kernel]`
 
-Guest kernel used when launching container VMs. Defaults change per release as kernels are bumped — check the [source](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/Sources/ContainerPersistence/ContainerSystemConfig.swift) for current values.
+Guest kernel used when launching container VMs. Defaults change per release as kernels are bumped — check the [source](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/Sources/ContainerPersistence/ContainerSystemConfig.swift) for current values.
 
 | Key          | Type     | Default                                                                                                        | Description                                                                                            |
 | ------------ | -------- | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
@@ -170,7 +171,7 @@ All units are **binary** (powers of 1024), even when written with `kb`/`mb`/`gb`
 
 A bare integer (e.g. `"2048"`) parses as bytes.
 
-Source: [`Sources/ContainerPersistence/Measurement+Parse.swift`](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/Sources/ContainerPersistence/Measurement%2BParse.swift).
+Source: [`Sources/ContainerPersistence/Measurement+Parse.swift`](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/Sources/ContainerPersistence/Measurement%2BParse.swift).
 
 ### `CIDRv4` / `CIDRv6`
 

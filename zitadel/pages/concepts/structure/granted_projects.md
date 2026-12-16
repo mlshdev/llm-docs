@@ -1,9 +1,9 @@
-> Pinned source for ZITADEL v4.22.0: [apps/docs/content/concepts/structure/granted_projects.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/concepts/structure/granted_projects.mdx)
+> Pinned source for ZITADEL v4.22.1: [apps/docs/content/concepts/structure/granted_projects.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/concepts/structure/granted_projects.mdx)
 > Canonical documentation: https://zitadel.com/docs/concepts/structure/granted_projects
 
 ## Granted Project
 
-![Project Grant](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/concepts/objects/project_grants.png)
+![Project Grant](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/concepts/objects/project_grants.png)
 
 With ZITADEL you can grant selected roles within your project to an organization. The receiving organization can then create role assignments for their users on their own (self-service).
 

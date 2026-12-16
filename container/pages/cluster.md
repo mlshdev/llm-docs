@@ -1,4 +1,4 @@
-> Pinned source for Apple container 1.7.1: [docs/cluster.md](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/cluster.md)
+> Pinned source for Apple container 1.8.0: [docs/cluster.md](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/cluster.md)
 
 # Container cluster
 
@@ -272,5 +272,5 @@ container cluster create --name feature-payments
 
 ## See also
 
-- [Command reference](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/command-reference.md#container-cluster-management) — full details of all `container cluster` subcommands
-- [Container machines](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/container-machine.md) — persistent Linux environments for general-purpose development
+- [Command reference](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/command-reference.md#container-cluster-management) — full details of all `container cluster` subcommands
+- [Container machines](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/container-machine.md) — persistent Linux environments for general-purpose development

@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.22.0: [apps/docs/content/apis/benchmarks/v4.17.1/machine_client_credentials_login/index.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/apis/benchmarks/v4.17.1/machine_client_credentials_login/index.mdx)
+> Pinned source for ZITADEL v4.22.1: [apps/docs/content/apis/benchmarks/v4.17.1/machine_client_credentials_login/index.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/apis/benchmarks/v4.17.1/machine_client_credentials_login/index.mdx)
 > Canonical documentation: https://zitadel.com/docs/apis/benchmarks/v4.17.1/machine_client_credentials_login
 
 Benchmark results of the v4.17.1 release of Zitadel.

@@ -1,4 +1,4 @@
-> Pinned source for Apple container 1.7.1: [docs/host-integration.md](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/host-integration.md)
+> Pinned source for Apple container 1.8.0: [docs/host-integration.md](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/host-integration.md)
 
 # Host integration
 
@@ -87,5 +87,5 @@ hello
 ```
 
 This uses the same underlying DNS mechanism described in [Networking: Set up DNS-based
-container names](https://github.com/apple/container/blob/a15b46097aa4c2325da13c1fb5192b9274aab083/docs/networking.md#set-up-dns-based-container-names), just with
+container names](https://github.com/apple/container/blob/762220b3d13518565d5388996175ecc41b05d2f7/docs/networking.md#set-up-dns-based-container-names), just with
 `--localhost` pointing the domain at a host address instead of a container.

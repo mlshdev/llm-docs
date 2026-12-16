@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.22.0: [apps/docs/content/guides/integrate/service-accounts/personal-access-token.mdx](https://github.com/zitadel/zitadel/blob/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/content/guides/integrate/service-accounts/personal-access-token.mdx)
+> Pinned source for ZITADEL v4.22.1: [apps/docs/content/guides/integrate/service-accounts/personal-access-token.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/guides/integrate/service-accounts/personal-access-token.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/service-accounts/personal-access-token
 
 A Personal Access Token (PAT) is a ready-to-use token that can be used as an *Authorization* header.
@@ -19,7 +19,20 @@ It is an alternative to the [private key JWT](https://zitadel.com/docs/guides/in
 6. You can either set an expiration date or leave it empty if you don't want it to expire
 7. Copy the token from the dialog (You will not see this again)
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/guides/console-service-user-pat.gif)
+![](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console-service-user-pat.gif)
+
+## Who can create a PAT
+
+A PAT carries all permissions of its Service Account. Any Administrator who can manage the Service Account can create a PAT for it:
+
+- `ORG_OWNER` and `ORG_USER_MANAGER` for Service Accounts in their Organization.
+- `IAM_OWNER`, `IAM_ORG_MANAGER`, `IAM_USER_MANAGER` and `IAM_LOGIN_CLIENT` for Service Accounts in every Organization.
+
+ZITADEL does not compare the roles of the Administrator with the roles of the Service Account. An Administrator who can create a PAT for a Service Account can therefore use every role granted to it, including `IAM_OWNER`.
+Give a Service Account only the roles it needs, and read [Roles that manage users](https://zitadel.com/docs/guides/manage/console/administrators#roles-that-manage-users) before you grant a role that manages users.
+
+A Service Account can also create PATs, keys and client secrets for itself, without any role. Anyone who holds one PAT of a Service Account can therefore create more credentials for it.
+If a PAT leaks, remove it and check whether PATs, keys or client secrets were added to the Service Account since the leak. Remove those that you did not create.
 
 ## Grant role for ZITADEL
 
@@ -30,7 +43,7 @@ To be able to access the ZITADEL APIs, your service account needs permissions to
 3. Search for your service account
 4. Give the user the role you need — for example, we choose Org Owner (More about [ZITADEL Permissions](https://zitadel.com/docs/guides/manage/console/administrators))
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/f880ef0fb5d9036863b7ff8215fbf01ee90db53f/apps/docs/public/img/guides/console-service-user-org-owner.gif)
+![](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console-service-user-org-owner.gif)
 
 ## Accessing ZITADEL APIs
 

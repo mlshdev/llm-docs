@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/vllm/get-started.mdx](https://github.com/runpod/docs/blob/8724599f240610fae001fb2ef851a7174041b84a/serverless/vllm/get-started.mdx)
+> Pinned source for Runpod main: [serverless/vllm/get-started.mdx](https://github.com/runpod/docs/blob/44e94b8bf428c6b79819f1e78611b5de72aac25e/serverless/vllm/get-started.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/vllm/get-started
 
 # Deploy vLLM on Runpod Serverless
@@ -39,13 +39,15 @@ The easiest way to deploy a vLLM worker is through Runpod's ready-to-deploy repo
 
 1. Find the [vLLM repo](https://console.runpod.io/hub/listing/runpod-workers/worker-vllm) in the Runpod Hub.
 2. Click **Deploy**, using the latest vLLM worker version.
-3. In the **Model** field, end the model name: `openchat/openchat-3.5-0106`.
+3. In the **Model** field, enter the model name: `openchat/openchat-3.5-0106`.
 4. Click **Advanced** to expand the vLLM settings.
 5. Set **Max Model Length** to `8192` (or an appropriate context length for your model).
 6. Leave other settings at their defaults unless you have specific requirements, then click **Next**.
 7. Click **Create Endpoint**
 
 Your endpoint will now begin initializing. This may take several minutes while Runpod provisions resources and downloads the selected model.
+
+The **Model** field caches the model for your endpoint, so later cold starts skip the download. For details, see [Cached models](https://docs.runpod.io/serverless/endpoints/model-caching).
 
 > **Tip**
 >
@@ -55,13 +57,13 @@ Your endpoint will now begin initializing. This may take several minutes while R
 
 Once deployment is complete, make a note of your **Endpoint ID**, as you'll need this to make API requests.
 
-![](https://raw.githubusercontent.com/runpod/docs/8724599f240610fae001fb2ef851a7174041b84a/images/4a0706af-serverless-endpoint-id.png)
+![](https://raw.githubusercontent.com/runpod/docs/44e94b8bf428c6b79819f1e78611b5de72aac25e/images/4a0706af-serverless-endpoint-id.png)
 
 ## Step 4: Send a test request using the UI
 
 To test your worker, click the **Requests** tab in the endpoint detail page:
 
-![Runpod serverless endpoint details page](https://raw.githubusercontent.com/runpod/docs/8724599f240610fae001fb2ef851a7174041b84a/images/8f34ba77-serverless-get-started-endpoint-details.png)
+![Runpod serverless endpoint details page](https://raw.githubusercontent.com/runpod/docs/44e94b8bf428c6b79819f1e78611b5de72aac25e/images/8f34ba77-serverless-get-started-endpoint-details.png)
 
 On the left you should see the default test request:
 
