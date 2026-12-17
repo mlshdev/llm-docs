@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [hub/publishing-guide.mdx](https://github.com/runpod/docs/blob/44e94b8bf428c6b79819f1e78611b5de72aac25e/hub/publishing-guide.mdx)
+> Pinned source for Runpod main: [hub/publishing-guide.mdx](https://github.com/runpod/docs/blob/ff519f3b0881a4a61c7434e07e36c583ea988d70/hub/publishing-guide.mdx)
 > Canonical documentation: https://docs.runpod.io/hub/publishing-guide
 
 # Runpod Hub publishing guide
@@ -9,7 +9,7 @@ Learn how to publish your repositories to the [Runpod Hub](https://console.runpo
 
 After you publish your repository to the Hub, you can start [earning revenue](https://docs.runpod.io/hub/revenue-sharing) from your users' compute usage.
 
-![](https://raw.githubusercontent.com/runpod/docs/44e94b8bf428c6b79819f1e78611b5de72aac25e/images/hub-publish-page.png)
+![](https://raw.githubusercontent.com/runpod/docs/ff519f3b0881a4a61c7434e07e36c583ea988d70/images/hub-publish-page.png)
 
 ## How to publish your repo
 

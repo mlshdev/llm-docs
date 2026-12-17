@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/catalog/get-a-data-center.mdx](https://github.com/runpod/docs/blob/44e94b8bf428c6b79819f1e78611b5de72aac25e/api-reference-v2/catalog/get-a-data-center.mdx)
+> Pinned source for Runpod main: [api-reference-v2/catalog/get-a-data-center.mdx](https://github.com/runpod/docs/blob/ff519f3b0881a4a61c7434e07e36c583ea988d70/api-reference-v2/catalog/get-a-data-center.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/catalog/get-a-data-center
 
 # Get A Data Center

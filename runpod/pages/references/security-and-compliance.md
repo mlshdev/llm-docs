@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [references/security-and-compliance.mdx](https://github.com/runpod/docs/blob/44e94b8bf428c6b79819f1e78611b5de72aac25e/references/security-and-compliance.mdx)
+> Pinned source for Runpod main: [references/security-and-compliance.mdx](https://github.com/runpod/docs/blob/ff519f3b0881a4a61c7434e07e36c583ea988d70/references/security-and-compliance.mdx)
 > Canonical documentation: https://docs.runpod.io/references/security-and-compliance
 
 # Data security and legal compliance

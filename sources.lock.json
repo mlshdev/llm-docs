@@ -87,10 +87,10 @@
     "ffmpeg": {
       "tag": "master",
       "branch": "master",
-      "sourceCommit": "2a475454f8a995d0ce2aee733c09ddc711376c5c",
-      "sourceCommittedAt": "2026-12-15T15:32:48Z",
-      "observedCommit": "2a475454f8a995d0ce2aee733c09ddc711376c5c",
-      "documentationDigest": "6feb7932365673175c127976ca51488a7602433524465bcdb65a9a6b43c08e5e"
+      "sourceCommit": "a969c0ca8ab42e99afa652baf1b724a241893a39",
+      "sourceCommittedAt": "2026-11-22T16:41:37Z",
+      "observedCommit": "a969c0ca8ab42e99afa652baf1b724a241893a39",
+      "documentationDigest": "a8c3603677c9c79017ca2668cdedcb596347dd676b051a39b7bfbd8b24fa5610"
     },
     "yt-dlp": {
       "tag": "2026.12.12",
@@ -103,7 +103,7 @@
       "branch": "master",
       "sourceCommit": "de722ab1bc957fd2e648bc2404b9155db69c617f",
       "sourceCommittedAt": "2026-11-10T19:05:53Z",
-      "observedCommit": "24d2ed53d4df3d2693700beae5c2db3a610e67e3",
+      "observedCommit": "8394d4f5bd83c6ef9487d03c2eace3f5b71047f7",
       "documentationDigest": "fadf4da8a949da4ad04cc1aadb2569b220025b22b61331ea2784ba649c737f20"
     },
     "bun": {
@@ -140,10 +140,10 @@
     "runpod": {
       "tag": "main",
       "branch": "main",
-      "sourceCommit": "44e94b8bf428c6b79819f1e78611b5de72aac25e",
-      "sourceCommittedAt": "2026-12-15T21:35:15Z",
-      "observedCommit": "44e94b8bf428c6b79819f1e78611b5de72aac25e",
-      "documentationDigest": "82466776a1872b39d07127973b86388e801dd8327d0b54dac5b4ace57a8e7b10"
+      "sourceCommit": "ff519f3b0881a4a61c7434e07e36c583ea988d70",
+      "sourceCommittedAt": "2026-12-16T17:09:16Z",
+      "observedCommit": "ff519f3b0881a4a61c7434e07e36c583ea988d70",
+      "documentationDigest": "8e699fb2ab25e4bad5b34e29b6f6f13fa762660a9c0548e2fd6066326caf105c"
     },
     "discord-py-self": {
       "tag": "v2.1.0",

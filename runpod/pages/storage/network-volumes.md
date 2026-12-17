@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [storage/network-volumes.mdx](https://github.com/runpod/docs/blob/44e94b8bf428c6b79819f1e78611b5de72aac25e/storage/network-volumes.mdx)
+> Pinned source for Runpod main: [storage/network-volumes.mdx](https://github.com/runpod/docs/blob/ff519f3b0881a4a61c7434e07e36c583ea988d70/storage/network-volumes.mdx)
 > Canonical documentation: https://docs.runpod.io/storage/network-volumes
 
 # Network volumes
@@ -22,8 +22,7 @@ Select the storage tier when creating a network volume. For details on choosing 
 
 **Standard storage:**
 
-- **First 1 TB**: $0.07/GB/month
-- **Beyond 1 TB**: $0.05/GB/month
+- $0.09/GB/month
 
 **High-performance storage** is priced at a premium. See the [High-performance storage](https://docs.runpod.io/storage/high-performance-storage#pricing) page for details.
 

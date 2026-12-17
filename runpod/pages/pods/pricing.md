@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [pods/pricing.mdx](https://github.com/runpod/docs/blob/44e94b8bf428c6b79819f1e78611b5de72aac25e/pods/pricing.mdx)
+> Pinned source for Runpod main: [pods/pricing.mdx](https://github.com/runpod/docs/blob/ff519f3b0881a4a61c7434e07e36c583ea988d70/pods/pricing.mdx)
 > Canonical documentation: https://docs.runpod.io/pods/pricing
 
 # Pricing
@@ -27,12 +27,11 @@ Savings plans are deprecated and can no longer be purchased. If you bought a sav
 
 ## Storage pricing
 
-| Storage type       | Running Pod            | Stopped Pod    | Notes                                  |
-| ------------------ | ---------------------- | -------------- | -------------------------------------- |
-| **Container disk** | $0.10/GB/month         | Not charged    | Temporary; erased when Pod stops       |
-| **Volume disk**    | $0.10/GB/month         | $0.20/GB/month | Persistent; retained until Pod deleted |
-| **Network volume** | $0.07/GB/month (< 1TB) | $0.07/GB/month | Permanent; portable between Pods       |
-|                    | $0.05/GB/month (> 1TB) | $0.05/GB/month |                                        |
+| Storage type       | Running Pod    | Stopped Pod    | Notes                                  |
+| ------------------ | -------------- | -------------- | -------------------------------------- |
+| **Container disk** | $0.10/GB/month | Not charged    | Temporary; erased when Pod stops       |
+| **Volume disk**    | $0.10/GB/month | $0.20/GB/month | Persistent; retained until Pod deleted |
+| **Network volume** | $0.09/GB/month | $0.09/GB/month | Permanent; portable between Pods       |
 
 Storage is billed per-second for container and volume disks, and hourly for network volumes. You are not charged if the host machine is unavailable.
 

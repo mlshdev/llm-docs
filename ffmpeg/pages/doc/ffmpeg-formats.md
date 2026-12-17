@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/2a475454f8a995d0ce2aee733c09ddc711376c5c/doc/ffmpeg-formats.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/a969c0ca8ab42e99afa652baf1b724a241893a39/doc/ffmpeg-formats.texi)
 
 # Description
 
@@ -1299,12 +1299,15 @@ Default is disabled.
   only parsed when input is seekable. Default is false.
 
 - use\_mfra\_for
-  For seekable fragmented input, set fragment's starting timestamp from media fragment random access box, if present.
+  For seekable fragmented input, in the `pts` and `dts` modes, read the media fragment random access box,
+  if present and consistent with the fragments, and use it as the index of the fragments, so that they do not all have
+  to be read when the file is opened. Its timestamps set the starting timestamp of the listed fragments that have no
+  `tfdt` box, and of all the listed fragments if `use_tfdt` is disabled.
 
 Following options are available:
 
 - auto
-  Auto-detect whether to set mfra timestamps as PTS or DTS *(default)*
+  Use the `pts` mode for files written by Anevia muxers, and do not use the mfra box otherwise *(default)*
 
 - dts
   Set mfra timestamps as DTS
@@ -1313,13 +1316,13 @@ Following options are available:
   Set mfra timestamps as PTS
 
 - 0
-  Don't use mfra box to set timestamps
+  Don't use the mfra box
 
 - use\_tfdt
   For fragmented input, set fragment's starting timestamp to `baseMediaDecodeTime` from the `tfdt` box.
   Default is enabled, which will prefer to use the `tfdt` box to set DTS. Disable to use the `earliest_presentation_time` from the `sidx` box.
-  In either case, the timestamp from the `mfra` box will be used if it's available and `use_mfra_for` is
-  set to pts or dts.
+  If it is disabled, or for the fragments that have no `tfdt` box, the timestamp from the `mfra` box will
+  be used if it's available and `use_mfra_for` is set to pts or dts.
 
 - export\_all
   Export unrecognized boxes within the *udta* box as metadata entries. The first four
@@ -1523,7 +1526,8 @@ ffmpeg -i CC.rcwt.bin CC.ass
 ```
 
 Note that if your output appears to be empty, you may have to manually
-set the decoder's `data_field` option to pick the desired CC substream.
+set the decoder's `data_field` and `data_channel` options to pick
+the desired CC substream.
 
 -
 

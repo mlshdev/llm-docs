@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/2a475454f8a995d0ce2aee733c09ddc711376c5c/doc/ffmpeg-codecs.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/a969c0ca8ab42e99afa652baf1b724a241893a39/doc/ffmpeg-codecs.texi)
 
 # Description
 
@@ -1766,6 +1766,59 @@ Embed ARIB subtitle in transcoded video:
 
 ```text
 ffmpeg -sub_type bitmap -i src.m2t -filter_complex "[0:v][0:s]overlay" -vcodec h264 dest.mp4
+```
+
+## cc\_dec
+
+CEA-608 closed caption decoder (`cc_dec`). It decodes the line 21 captions
+carried in ATSC A/53 `cc_data` (for example the `+subcc` stream of
+the `movie` source, or the output of the SCC demuxer) into ASS events: one
+event for each caption row, placed with `\pos`. Flashing, background and
+foreground attributes are mapped to ASS override tags.
+
+Each of the two fields carries two data channels. A caption is decoded when it
+is addressed to the selected field and data channel (CC1 and CC3 are channel 1
+of the first and second field, CC2 and CC4 channel 2).
+
+When 45 consecutive pairs of the selected field carry no valid data (a parity
+error, or the field's `cc_valid` cleared), the display is erased and stays
+off until 15 consecutive valid pairs have been received (CTA-608-E C.21). A
+packet is read as one `cc_data` structure, so where several were joined
+into one, a loss of data signalled in a later one is not detected.
+
+In the default mode a roll-up row is one event, from its first character to the
+next change. Use `real_time` to follow the text as it is typed.
+
+### Options
+
+- real\_time
+  Emit the captions as they are decoded instead of when they are complete, for
+  display with a minimum delay. Default is `false`.
+
+- real\_time\_latency\_msec
+  Minimum time between two periodic real-time updates, in milliseconds, while
+  text is being typed or rolled. A command that changes the whole display (end of
+  caption, erase display) is shown at once, and so is the update still waiting at
+  the end of the stream. The range is 0 to 500. Default is `200`.
+
+- data\_field
+  Select the field to decode: `first`, `second`, or `auto` (the
+  default) to pick the field of the first `cc_data` triplet that appears. A
+  stream that sends the two fields alternately may start with the second one:
+  select the field explicitly in that case.
+
+- data\_channel
+  Select the data channel of the field to decode, 1 (CC1 or CC3, the default) or
+  2 (CC2 or CC4). Data addressed to the other channel is ignored, so a stream
+  that only carries CC2 or CC4 needs this option.
+
+The `subtitles` filter opens its own decoder with the default options, so
+it cannot burn in such a stream directly. Decode it to a subtitle file first and
+burn that in:
+
+```text
+ffmpeg -data_channel 2 -i in.scc out.ass
+ffmpeg -i video.mp4 -vf subtitles=out.ass out.mp4
 ```
 
 ## dvbsub
