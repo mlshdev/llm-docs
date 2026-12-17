@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [instant-clusters/ray-litellm.mdx](https://github.com/runpod/docs/blob/ff519f3b0881a4a61c7434e07e36c583ea988d70/instant-clusters/ray-litellm.mdx)
+> Pinned source for Runpod main: [instant-clusters/ray-litellm.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/instant-clusters/ray-litellm.mdx)
 > Canonical documentation: https://docs.runpod.io/instant-clusters/ray-litellm
 
 # Serve a model across a Ray Cluster with vLLM and LiteLLM

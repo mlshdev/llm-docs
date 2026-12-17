@@ -1,8 +1,8 @@
-# Traefik Proxy v3.8.2
+# Traefik Proxy v3.8.3
 
-> Documentation generated from the latest stable release of [traefik/traefik](https://github.com/traefik/traefik) and pinned to immutable source commit `70218401efdb4f8fc81c9a4b8da0a436acd0ce19`.
+> Documentation generated from the latest stable release of [traefik/traefik](https://github.com/traefik/traefik) and pinned to immutable source commit `c2f95b0c01003af5c1807f2fe7d1ab75948b8de0`.
 
-- [Full documentation](llms-full.txt): Complete normalized corpus for Traefik Proxy v3.8.2.
+- [Full documentation](llms-full.txt): Complete normalized corpus for Traefik Proxy v3.8.3.
 - [Provenance manifest](manifest.json): Release, commit, document count, and generation notes.
 - Pages follow docs/mkdocs.yml navigation order from the immutable release tag.
 - MkDocs include fragments are expanded; repeated commercial callouts and non-text assets are omitted.
@@ -54,7 +54,7 @@
 ## Migrate
 
 - [Migrate from Ingress NGINX Controller to Traefik](pages/migrate/nginx-to-traefik.md): How to migrate from Ingress NGINX Controller to Traefik with zero downtime. (52021 bytes)
-- [Traefik Migration Documentation](pages/migrate/v3.md): This guide provides detailed migration steps for upgrading between different Traefik v3 versions. Each section covers breaking changes, deprecations, and configuration updates required for a smooth transition. (100858 bytes)
+- [Traefik Migration Documentation](pages/migrate/v3.md): This guide provides detailed migration steps for upgrading between different Traefik v3 versions. Each section covers breaking changes, deprecations, and configuration updates required for a smooth transition. (108974 bytes)
 - [Traefik V3 Migration Documentation](pages/migrate/v2-to-v3.md): How to Migrate from Traefik v2 to Traefik v3. (6859 bytes)
 - [Traefik V3 Migration Details](pages/migrate/v2-to-v3-details.md): In v3, the provider Docker has been split into 2 providers: (22524 bytes)
 - [Traefik V2 Migration Documentation](pages/migrate/v2.md): The multiple minor versions of Traefik v2 introduced a number of changes, which may require one to update their configuration when they migrate. (363 bytes)
@@ -90,7 +90,7 @@
 - [Traefik OCSP Documentation](pages/reference/install-configuration/tls/ocsp.md): Check certificate status and perform OCSP stapling. (1691 bytes)
 - [Traefik Metrics Overview](pages/reference/install-configuration/observability/metrics.md): Traefik provides metrics in the OpenTelemetry format as well as the following vendor specific backends: (58204 bytes)
 - [Traefik Tracing Overview](pages/reference/install-configuration/observability/tracing.md): Visualize the Requests Flow (14220 bytes)
-- [Traefik Logs Documentation](pages/reference/install-configuration/observability/logs-and-accesslogs.md): Logs concern everything that happens to Traefik itself (startup, configuration, events, shutdown, and so on). (62117 bytes)
+- [Traefik Logs Documentation](pages/reference/install-configuration/observability/logs-and-accesslogs.md): Logs concern everything that happens to Traefik itself (startup, configuration, events, shutdown, and so on). (62829 bytes)
 - [Traefik Health Check Documentation](pages/reference/install-configuration/observability/healthcheck.md): Checking the Health of your Traefik Instances (3221 bytes)
 - [Traefik FastProxy Experimental Configuration](pages/reference/install-configuration/experimental/fastproxy.md): This guide provides instructions on how to configure and use the new experimental fastProxy install configuration option in Traefik. The fastProxy option introduces a high-performance reverse proxy designed to enhance t… (1742 bytes)
 - [Traefik Plugins Experimental Configuration](pages/reference/install-configuration/experimental/plugins.md): This guide provides instructions on how to configure and use the new experimental plugins install configuration option in Traefik. The plugins option introduces a system to extend Traefik capabilities with custom middle… (11780 bytes)
@@ -152,7 +152,7 @@
 - [Traefik UDP Routers Documentation](pages/reference/routing-configuration/udp/routing/router.md): A UDP router is in charge of connecting incoming UDP packets to the services that can handle them. Unlike HTTP and TCP routers, UDP routers operate at the transport layer and have unique characteristics due to the conne… (3685 bytes)
 - [Traefik UDP Routers Rules & Priority Documentation](pages/reference/routing-configuration/udp/routing/rules-priority.md): A router is in charge of connecting incoming requests to the services that can handle them. (3170 bytes)
 - [Traefik UDP Services Documentation](pages/reference/routing-configuration/udp/service.md): Each of the fields of the service section represents a kind of service. Which means, that for each specified service, one of the fields, and only one, has to be enabled to define what kind of service is created. Current… (3733 bytes)
-- [Traefik Kubernetes Gateway](pages/reference/routing-configuration/kubernetes/gateway-api.md): When using the Kubernetes Gateway API provider, Traefik leverages the Gateway API Custom Resource Definitions (CRDs) to obtain its routing configuration. For detailed information on the Gateway API concepts and resource… (38912 bytes)
+- [Traefik Kubernetes Gateway](pages/reference/routing-configuration/kubernetes/gateway-api.md): When using the Kubernetes Gateway API provider, Traefik leverages the Gateway API Custom Resource Definitions (CRDs) to obtain its routing configuration. For detailed information on the Gateway API concepts and resource… (44437 bytes)
 - [Kubernetes IngressRoute](pages/reference/routing-configuration/kubernetes/crd/http/ingressroute.md): IngressRoute is the CRD implementation of a Traefik HTTP router. (28582 bytes)
 - [Kubernetes Service](pages/reference/routing-configuration/kubernetes/crd/http/service.md): Service is the implementation of a Traefik HTTP service. (35195 bytes)
 - [Traefik Kubernetes Services Documentation](pages/reference/routing-configuration/kubernetes/crd/http/traefikservice.md): A TraefikService is a custom resource that sits on top of the Kubernetes Services. It enables advanced load-balancing features such as a Weighted Round Robin load balancing, a Highest Random Weight load balancing, a Mir… (61133 bytes)
@@ -165,7 +165,7 @@
 - [Kubernetes MiddlewareTCP](pages/reference/routing-configuration/kubernetes/crd/tcp/middlewaretcp.md): MiddlewareTCP is the CRD implementation of a Traefik TCP middleware. (1921 bytes)
 - [IngressRouteUDP](pages/reference/routing-configuration/kubernetes/crd/udp/ingressrouteudp.md): IngressRouteUDP is the CRD implementation of a Traefik UDP router. (8474 bytes)
 - [Kubernetes Ingress Routing Configuration](pages/reference/routing-configuration/kubernetes/ingress.md): The Kubernetes Ingress provider watches for incoming ingresses events, such as the example below, and derives the corresponding dynamic configuration from it, which in turn will create the resulting routers, services, h… (40592 bytes)
-- [Traefik Kubernetes Ingress NGINX Routing Configuration](pages/reference/routing-configuration/kubernetes/ingress-nginx.md): Enable seamless migration from NGINX Ingress Controller to Traefik with NGINX annotation compatibility. (80124 bytes)
+- [Traefik Kubernetes Ingress NGINX Routing Configuration](pages/reference/routing-configuration/kubernetes/ingress-nginx.md): Enable seamless migration from NGINX Ingress Controller to Traefik with NGINX annotation compatibility. (81264 bytes)
 - [Traefik Knative Documentation](pages/reference/routing-configuration/kubernetes/knative.md): When using the Knative provider, Traefik leverages Knative's Custom Resource Definitions (CRDs) to obtain its routing configuration. For detailed information on Knative concepts and resources, refer to the official docu… (3108 bytes)
 - [Traefik Docker Routing Documentation](pages/reference/routing-configuration/other-providers/docker.md): One of the best feature of Traefik is to delegate the routing configuration to the application level. With Docker, Traefik can leverage labels attached to a container to generate routing rules. (44596 bytes)
 - [Traefik Docker Swarm Routing Documentation](pages/reference/routing-configuration/other-providers/swarm.md): One of the best feature of Traefik is to delegate the routing configuration to the application level. With Docker Swarm, Traefik can leverage labels attached to a service to generate routing rules. (43252 bytes)
@@ -179,7 +179,7 @@
 - [HTTP/2 Header Memory](pages/security/http2-header-memory.md): Traefik serves HTTP/2 through the Go standard library. With HTTP/2, a single connection can multiplex many concurrent requests, each carrying its own header block. (2523 bytes)
 - [Headers with Aliasing Names](pages/security/header-aliases.md): Preventing Header Spoofing Through Aliasing Header Names (4036 bytes)
 - [Multi-Tenancy in Kubernetes](pages/security/multi-tenant-kubernetes.md): In a multi-tenant Kubernetes cluster, several teams or tenants share the same cluster. How well Traefik Proxy isolates tenants from each other depends on how you deploy it: (11869 bytes)
-- [TLS Algorithms and Post-Quantum Key Exchange](pages/security/tls-algorithms.md): What the Defaults Protect, and What to Check in Your TLS Options (10505 bytes)
+- [TLS Algorithms and Post-Quantum Key Exchange](pages/security/tls-algorithms.md): What the Defaults Protect, and What to Check in Your TLS Options (10717 bytes)
 - [Releases](pages/deprecation/releases.md): Below is a non-exhaustive list of versions and their maintenance status: (2554 bytes)
 - [Feature Deprecation Notices](pages/deprecation/features.md): This page is maintained and updated periodically to reflect our roadmap and any decisions around feature deprecation. (1908 bytes)
 

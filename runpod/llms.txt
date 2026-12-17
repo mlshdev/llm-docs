@@ -1,6 +1,6 @@
 # Runpod main
 
-> Documentation generated from the latest `main` branch commit of [runpod/docs](https://github.com/runpod/docs) and pinned to immutable source commit `ff519f3b0881a4a61c7434e07e36c583ea988d70`.
+> Documentation generated from the latest `main` branch commit of [runpod/docs](https://github.com/runpod/docs) and pinned to immutable source commit `33deff469b5982a125c30521fce3cf040128ffcf`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for Runpod main.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -98,7 +98,7 @@
 - [Rolling releases](pages/serverless/endpoints/rolling-releases.md): Understand how Runpod rolls out Serverless endpoint updates without downtime, including worker replacement, version tracking, and rollback behavior. (2784 bytes)
 - [Cached models](pages/serverless/endpoints/model-caching.md): Accelerate worker cold starts and reduce costs by using cached models. Review configuration and operations guidance for Runpod Serverless. (8935 bytes)
 - [Optimize your endpoints](pages/serverless/development/optimization.md): Implement strategies to reduce latency and cost for your Serverless endpoints. Review configuration and operations guidance for Runpod Serverless. (5560 bytes)
-- [Overdrive](pages/serverless/overdrive.md): Overdrive is on by default for supported models on Runpod Serverless, with up to 3.5x faster LLM token streaming. (5198 bytes)
+- [Overdrive](pages/serverless/overdrive.md): Overdrive is on by default for supported models on Runpod Serverless, with up to 3.5x faster LLM token streaming. (5218 bytes)
 - [Monitor logs](pages/serverless/development/logs.md): View and access logs for Serverless endpoints and workers. Review setup, configuration, deployment, and operations guidance for Runpod Serverless. (4477 bytes)
 - [Job states and metrics](pages/serverless/endpoints/job-states.md): Monitor your endpoints effectively by understanding job states and key metrics. Review configuration and operations guidance for Runpod Serverless. (2971 bytes)
 - [Benchmark workers and requests](pages/serverless/development/benchmarking.md): Measure the performance of your Serverless workers and identify bottlenecks. Review configuration and operations guidance for Runpod Serverless. (3391 bytes)
@@ -192,13 +192,13 @@
 
 ## Model APIs
 
-- [Overview](pages/public-endpoints/overview.md): Test and deploy production-ready AI models using Model APIs. Review setup and request guidance for Runpod Model APIs. (6634 bytes)
-- [Quickstart](pages/public-endpoints/quickstart.md): Generate your first image with Model APIs in under 5 minutes. Review setup and request guidance for Runpod Model APIs. (3742 bytes)
-- [Available models](pages/public-endpoints/reference.md): Browse all available models for Runpod Model APIs. Review setup, model selection, request options, and usage guidance for Runpod Model APIs. (14372 bytes)
-- [Make API requests](pages/public-endpoints/requests.md): Use the playground, REST API, and SDKs to interact with Model APIs. Review setup and request guidance for Runpod Model APIs. (10038 bytes)
-- [Vercel AI SDK](pages/public-endpoints/ai-sdk.md): Use the @runpod/ai-sdk-provider package to integrate Model APIs with the Vercel AI SDK. Review setup and request guidance for Runpod Model APIs. (17877 bytes)
-- [Connect AI coding tools with Model APIs](pages/public-endpoints/ai-coding-tools.md): Configure AI coding tools like OpenCode, Cursor, and Cline with Runpod Model APIs. Review setup and request guidance for Runpod Model APIs. (7380 bytes)
-- [Build a text-to-video pipeline](pages/tutorials/public-endpoints/text-to-video-pipeline.md): Chain multiple Model APIs to generate videos from text prompts using Python. Follow the implementation steps in this Runpod tutorial. (17414 bytes)
+- [Overview](pages/model-apis/overview.md): Test and deploy production-ready AI models using Model APIs. Review setup and request guidance for Runpod Model APIs. (6634 bytes)
+- [Quickstart](pages/model-apis/quickstart.md): Generate your first image with Model APIs in under 5 minutes. Review setup and request guidance for Runpod Model APIs. (3742 bytes)
+- [Available models](pages/model-apis/reference.md): Browse all available models for Runpod Model APIs. Review setup, model selection, request options, and usage guidance for Runpod Model APIs. (14372 bytes)
+- [Make API requests](pages/model-apis/requests.md): Use the playground, REST API, and SDKs to interact with Model APIs. Review setup and request guidance for Runpod Model APIs. (10038 bytes)
+- [Vercel AI SDK](pages/model-apis/ai-sdk.md): Use the @runpod/ai-sdk-provider package to integrate Model APIs with the Vercel AI SDK. Review setup and request guidance for Runpod Model APIs. (17877 bytes)
+- [Connect AI coding tools with Model APIs](pages/model-apis/ai-coding-tools.md): Configure AI coding tools like OpenCode, Cursor, and Cline with Runpod Model APIs. Review setup and request guidance for Runpod Model APIs. (7380 bytes)
+- [Build a text-to-video pipeline](pages/tutorials/model-apis/text-to-video-pipeline.md): Chain multiple Model APIs to generate videos from text prompts using Python. Follow the implementation steps in this Runpod tutorial. (17414 bytes)
 
 ## Instant Clusters
 
@@ -336,7 +336,7 @@
 - [Overview](pages/runpodctl/overview.md): Use Runpod CLI to manage Pods, Serverless endpoints, templates, and more from your local machine. Review commands and usage guidance for the Runpod CLI. (22414 bytes)
 - [doctor](pages/runpodctl/reference/runpodctl-doctor.md): Run runpodctl doctor to configure API and SSH credentials, verify the CLI setup, and diagnose common connection or configuration problems. (1580 bytes)
 - [pod](pages/runpodctl/reference/runpodctl-pod.md): Use runpodctl to create, list, start, stop, inspect, and delete Pods from the command line with status and resource filters. (16416 bytes)
-- [serverless](pages/runpodctl/reference/runpodctl-serverless.md): Use runpodctl to create, list, inspect, update, and delete Serverless endpoints, including Hub-based deployments and templates. (17103 bytes)
+- [serverless](pages/runpodctl/reference/runpodctl-serverless.md): Use runpodctl to create, list, inspect, update, and delete Serverless endpoints, including Hub-based deployments and templates. (17246 bytes)
 - [template](pages/runpodctl/reference/runpodctl-template.md): Use runpodctl to list, search, inspect, create, update, and delete reusable templates for Pods and Serverless endpoints. (6119 bytes)
 - [hub](pages/runpodctl/reference/runpodctl-hub.md): Browse and search Runpod Hub repos with runpodctl, inspect repository details, and use Hub IDs to deploy Serverless endpoints. (3350 bytes)
 - [model](pages/runpodctl/reference/runpodctl-model.md): Use runpodctl to add, list, and remove models in the Runpod model repository, including uploads from a local directory or Hugging Face. (6805 bytes)
@@ -515,58 +515,58 @@
 
 ## Image models
 
-- [Flux Dev](pages/public-endpoints/models/flux-dev.md): High-quality image generation with exceptional prompt adherence and rich detail. See model inputs and outputs on Runpod Model APIs. (5765 bytes)
-- [Flux Schnell](pages/public-endpoints/models/flux-schnell.md): Fast, lightweight image generation optimized for speed and prototyping. Explore this model's inputs and outputs on Runpod Model APIs. (5371 bytes)
-- [Flux Kontext Dev](pages/public-endpoints/models/flux-kontext-dev.md): 12 billion parameter model for editing images based on text instructions. Explore this model's inputs and outputs on Runpod Model APIs. (5293 bytes)
-- [P-Image T2I](pages/public-endpoints/models/p-image-t2i.md): Ultra-fast text-to-image with automatic prompt enhancement and 2-stage refinement. See model inputs and outputs on Runpod Model APIs. (3285 bytes)
-- [P-Image Edit](pages/public-endpoints/models/p-image-edit.md): Premium image editing with complex compositions, style transfers, and targeted edits. See model inputs and outputs on Runpod Model APIs. (3672 bytes)
-- [Qwen Image](pages/public-endpoints/models/qwen-image.md): Image generation foundation model with advanced text rendering capabilities. Explore this model's inputs and outputs on Runpod Model APIs. (4197 bytes)
-- [Qwen Image LoRA](pages/public-endpoints/models/qwen-image-lora.md): Image generation with LoRA support and advanced text rendering. Review inputs and output formats for this model on Runpod Model APIs. (4915 bytes)
-- [Qwen Image Edit](pages/public-endpoints/models/qwen-image-edit.md): Image editing with unique text rendering capabilities. Review model inputs, output formats, and request guidance for Runpod Model APIs. (4445 bytes)
-- [Qwen Image Edit 2511](pages/public-endpoints/models/qwen-image-edit-2511.md): Advanced image editing with strong consistency and multi-person identity preservation. See model inputs and outputs on Runpod Model APIs. (3839 bytes)
-- [Qwen Image Edit 2511 LoRA](pages/public-endpoints/models/qwen-image-edit-2511-lora.md): Advanced image editing with complex text rendering and LoRA support. Review inputs and output formats for this model on Runpod Model APIs. (4586 bytes)
-- [Seedream 4.0 T2I](pages/public-endpoints/models/seedream-4-t2i.md): New-generation image creation with unified generation and editing architecture. See model inputs and outputs on Runpod Model APIs. (4225 bytes)
-- [Seedream 4.0 Edit](pages/public-endpoints/models/seedream-4-edit.md): New-generation image editing with unified generation and editing architecture. See model inputs and outputs on Runpod Model APIs. (4314 bytes)
-- [WAN 2.6 T2I](pages/public-endpoints/models/wan-2-6-t2i.md): High-quality text-to-image with strong prompt adherence and clean composition. See model inputs and outputs on Runpod Model APIs. (3537 bytes)
-- [Z-Image Turbo](pages/public-endpoints/models/z-image-turbo.md): A 6-billion-parameter image generation model with text-to-image and image-to-image support. See model inputs and outputs on Runpod Model APIs. (4140 bytes)
-- [Nano Banana Pro Edit](pages/public-endpoints/models/nano-banana-pro-edit.md): Google's advanced image editing model with support for up to 14 reference images and multiple resolutions. (4550 bytes)
-- [Nano Banana 2 Edit](pages/public-endpoints/models/nano-banana-2-edit.md): Google's latest multi-image editing model with resolution options up to 4K. Explore this model's inputs and outputs on Runpod Model APIs. (4938 bytes)
+- [Flux Dev](pages/model-apis/models/flux-dev.md): High-quality image generation with exceptional prompt adherence and rich detail. See model inputs and outputs on Runpod Model APIs. (5765 bytes)
+- [Flux Schnell](pages/model-apis/models/flux-schnell.md): Fast, lightweight image generation optimized for speed and prototyping. Explore this model's inputs and outputs on Runpod Model APIs. (5371 bytes)
+- [Flux Kontext Dev](pages/model-apis/models/flux-kontext-dev.md): 12 billion parameter model for editing images based on text instructions. Explore this model's inputs and outputs on Runpod Model APIs. (5293 bytes)
+- [P-Image T2I](pages/model-apis/models/p-image-t2i.md): Ultra-fast text-to-image with automatic prompt enhancement and 2-stage refinement. See model inputs and outputs on Runpod Model APIs. (3285 bytes)
+- [P-Image Edit](pages/model-apis/models/p-image-edit.md): Premium image editing with complex compositions, style transfers, and targeted edits. See model inputs and outputs on Runpod Model APIs. (3672 bytes)
+- [Qwen Image](pages/model-apis/models/qwen-image.md): Image generation foundation model with advanced text rendering capabilities. Explore this model's inputs and outputs on Runpod Model APIs. (4197 bytes)
+- [Qwen Image LoRA](pages/model-apis/models/qwen-image-lora.md): Image generation with LoRA support and advanced text rendering. Review inputs and output formats for this model on Runpod Model APIs. (4915 bytes)
+- [Qwen Image Edit](pages/model-apis/models/qwen-image-edit.md): Image editing with unique text rendering capabilities. Review model inputs, output formats, and request guidance for Runpod Model APIs. (4445 bytes)
+- [Qwen Image Edit 2511](pages/model-apis/models/qwen-image-edit-2511.md): Advanced image editing with strong consistency and multi-person identity preservation. See model inputs and outputs on Runpod Model APIs. (3839 bytes)
+- [Qwen Image Edit 2511 LoRA](pages/model-apis/models/qwen-image-edit-2511-lora.md): Advanced image editing with complex text rendering and LoRA support. Review inputs and output formats for this model on Runpod Model APIs. (4586 bytes)
+- [Seedream 4.0 T2I](pages/model-apis/models/seedream-4-t2i.md): New-generation image creation with unified generation and editing architecture. See model inputs and outputs on Runpod Model APIs. (4225 bytes)
+- [Seedream 4.0 Edit](pages/model-apis/models/seedream-4-edit.md): New-generation image editing with unified generation and editing architecture. See model inputs and outputs on Runpod Model APIs. (4314 bytes)
+- [WAN 2.6 T2I](pages/model-apis/models/wan-2-6-t2i.md): High-quality text-to-image with strong prompt adherence and clean composition. See model inputs and outputs on Runpod Model APIs. (3537 bytes)
+- [Z-Image Turbo](pages/model-apis/models/z-image-turbo.md): A 6-billion-parameter image generation model with text-to-image and image-to-image support. See model inputs and outputs on Runpod Model APIs. (4140 bytes)
+- [Nano Banana Pro Edit](pages/model-apis/models/nano-banana-pro-edit.md): Google's advanced image editing model with support for up to 14 reference images and multiple resolutions. (4550 bytes)
+- [Nano Banana 2 Edit](pages/model-apis/models/nano-banana-2-edit.md): Google's latest multi-image editing model with resolution options up to 4K. Explore this model's inputs and outputs on Runpod Model APIs. (4938 bytes)
 
 ## Video models
 
-- [InfiniteTalk](pages/public-endpoints/models/infinitetalk.md): Audio-driven video generation that creates talking or singing videos from a single image. See model inputs and outputs on Runpod Model APIs. (4343 bytes)
-- [Kling v2.6 Motion Control](pages/public-endpoints/models/kling-v2-6-motion-control.md): Transfer motion from reference videos to animate still images. Review inputs and output formats for this model on Runpod Model APIs. (4280 bytes)
-- [Kling Video O1 R2V](pages/public-endpoints/models/kling-video-o1-r2v.md): Creative video generation using character, prop, or scene references from multiple viewpoints. See model inputs and outputs on Runpod Model APIs. (4345 bytes)
-- [Seedance 2.5 Image-to-Video](pages/public-endpoints/models/seedance-2-5-i2v.md): Animate a start image into a 4-30 second video up to 4K with native audio. Explore this model's inputs and outputs on Runpod Model APIs. (4571 bytes)
-- [Seedance 2.5 Text-to-Video](pages/public-endpoints/models/seedance-2-5-t2v.md): Generate 4-30 second videos up to 4K with native audio from a text prompt. Explore this model's inputs and outputs on Runpod Model APIs. (4613 bytes)
-- [Seedance 1.5 Pro I2V](pages/public-endpoints/models/seedance-1-5-pro.md): Cinematic image-to-video with expressive motion and stable aesthetics. Explore this model's inputs and outputs on Runpod Model APIs. (4645 bytes)
-- [SORA 2 I2V](pages/public-endpoints/models/sora-2.md): OpenAI's Sora 2 video and audio generation model. Review model inputs, output formats, and request guidance for Runpod Model APIs. (4722 bytes)
-- [SORA 2 Pro I2V](pages/public-endpoints/models/sora-2-pro.md): OpenAI's Sora 2 Pro professional-grade video and audio generation model. Explore this model's inputs and outputs on Runpod Model APIs. (4941 bytes)
-- [WAN 2.6 T2V](pages/public-endpoints/models/wan-2-6-t2v.md): Text-to-video with cinematic quality, stable motion, and strong instruction-following. See model inputs and outputs on Runpod Model APIs. (4175 bytes)
-- [WAN 2.5](pages/public-endpoints/models/wan-2-5.md): Image-to-video generation model with prompt expansion support. Review inputs and output formats for this model on Runpod Model APIs. (4984 bytes)
-- [WAN 2.2 I2V 720p LoRA](pages/public-endpoints/models/wan-2-2-i2v-lora.md): Open-source video generation with LoRA support for customized camera movements. See model inputs and outputs on Runpod Model APIs. (6192 bytes)
-- [WAN 2.2 I2V 720p](pages/public-endpoints/models/wan-2-2-i2v.md): Open-source image-to-video generation using diffusion transformer architecture. See model inputs and outputs on Runpod Model APIs. (5620 bytes)
-- [WAN 2.1 I2V 720p](pages/public-endpoints/models/wan-2-1-i2v.md): Open-source image-to-video generation that converts static images into 720p videos. See model inputs and outputs on Runpod Model APIs. (5607 bytes)
-- [WAN 2.6 I2V](pages/public-endpoints/models/wan-2-6-i2v.md): Image-to-video generation with audio support and resolutions up to 1080p. Explore this model's inputs and outputs on Runpod Model APIs. (5080 bytes)
-- [Hailuo 02 Standard](pages/public-endpoints/models/hailuo-02.md): Generate 6 or 10 second videos from text prompts or reference images with MiniMax Hailuo 02 Standard on Runpod Model APIs. (4655 bytes)
-- [Hailuo 2.3 Fast](pages/public-endpoints/models/hailuo-2-3-fast.md): Animate a reference image into a 6 or 10 second video with MiniMax Hailuo 2.3 Fast on Runpod Model APIs. (4597 bytes)
-- [Veo 3.1 Fast I2V](pages/public-endpoints/models/veo-3-1-fast-i2v.md): Animate a reference image into video at up to 4K with optional audio, using Google Veo 3.1 Fast on Runpod Model APIs. (5352 bytes)
-- [Pruna Video](pages/public-endpoints/models/p-video.md): Premium AI video generation from text, images, and audio with fast generation times. See model inputs and outputs on Runpod Model APIs. (5089 bytes)
-- [Pruna Video Edit](pages/public-endpoints/models/p-video-edit.md): Edit an existing video from a text prompt, optionally guided by reference images, with Pruna P-Video-Edit on Runpod Model APIs. (5156 bytes)
-- [Vidu Q3 I2V](pages/public-endpoints/models/vidu-q3-i2v.md): Animate reference images into videos with text-driven motion and optional audio generation. See model inputs and outputs on Runpod Model APIs. (4682 bytes)
-- [Vidu Q3 T2V](pages/public-endpoints/models/vidu-q3-t2v.md): Generate high-quality videos from text descriptions with multiple resolutions and audio support. See model inputs and outputs on Runpod Model APIs. (4828 bytes)
+- [InfiniteTalk](pages/model-apis/models/infinitetalk.md): Audio-driven video generation that creates talking or singing videos from a single image. See model inputs and outputs on Runpod Model APIs. (4343 bytes)
+- [Kling v2.6 Motion Control](pages/model-apis/models/kling-v2-6-motion-control.md): Transfer motion from reference videos to animate still images. Review inputs and output formats for this model on Runpod Model APIs. (4280 bytes)
+- [Kling Video O1 R2V](pages/model-apis/models/kling-video-o1-r2v.md): Creative video generation using character, prop, or scene references from multiple viewpoints. See model inputs and outputs on Runpod Model APIs. (4345 bytes)
+- [Seedance 2.5 Image-to-Video](pages/model-apis/models/seedance-2-5-i2v.md): Animate a start image into a 4-30 second video up to 4K with native audio. Explore this model's inputs and outputs on Runpod Model APIs. (4571 bytes)
+- [Seedance 2.5 Text-to-Video](pages/model-apis/models/seedance-2-5-t2v.md): Generate 4-30 second videos up to 4K with native audio from a text prompt. Explore this model's inputs and outputs on Runpod Model APIs. (4613 bytes)
+- [Seedance 1.5 Pro I2V](pages/model-apis/models/seedance-1-5-pro.md): Cinematic image-to-video with expressive motion and stable aesthetics. Explore this model's inputs and outputs on Runpod Model APIs. (4645 bytes)
+- [SORA 2 I2V](pages/model-apis/models/sora-2.md): OpenAI's Sora 2 video and audio generation model. Review model inputs, output formats, and request guidance for Runpod Model APIs. (4722 bytes)
+- [SORA 2 Pro I2V](pages/model-apis/models/sora-2-pro.md): OpenAI's Sora 2 Pro professional-grade video and audio generation model. Explore this model's inputs and outputs on Runpod Model APIs. (4941 bytes)
+- [WAN 2.6 T2V](pages/model-apis/models/wan-2-6-t2v.md): Text-to-video with cinematic quality, stable motion, and strong instruction-following. See model inputs and outputs on Runpod Model APIs. (4175 bytes)
+- [WAN 2.5](pages/model-apis/models/wan-2-5.md): Image-to-video generation model with prompt expansion support. Review inputs and output formats for this model on Runpod Model APIs. (4984 bytes)
+- [WAN 2.2 I2V 720p LoRA](pages/model-apis/models/wan-2-2-i2v-lora.md): Open-source video generation with LoRA support for customized camera movements. See model inputs and outputs on Runpod Model APIs. (6192 bytes)
+- [WAN 2.2 I2V 720p](pages/model-apis/models/wan-2-2-i2v.md): Open-source image-to-video generation using diffusion transformer architecture. See model inputs and outputs on Runpod Model APIs. (5620 bytes)
+- [WAN 2.1 I2V 720p](pages/model-apis/models/wan-2-1-i2v.md): Open-source image-to-video generation that converts static images into 720p videos. See model inputs and outputs on Runpod Model APIs. (5607 bytes)
+- [WAN 2.6 I2V](pages/model-apis/models/wan-2-6-i2v.md): Image-to-video generation with audio support and resolutions up to 1080p. Explore this model's inputs and outputs on Runpod Model APIs. (5080 bytes)
+- [Hailuo 02 Standard](pages/model-apis/models/hailuo-02.md): Generate 6 or 10 second videos from text prompts or reference images with MiniMax Hailuo 02 Standard on Runpod Model APIs. (4655 bytes)
+- [Hailuo 2.3 Fast](pages/model-apis/models/hailuo-2-3-fast.md): Animate a reference image into a 6 or 10 second video with MiniMax Hailuo 2.3 Fast on Runpod Model APIs. (4597 bytes)
+- [Veo 3.1 Fast I2V](pages/model-apis/models/veo-3-1-fast-i2v.md): Animate a reference image into video at up to 4K with optional audio, using Google Veo 3.1 Fast on Runpod Model APIs. (5352 bytes)
+- [Pruna Video](pages/model-apis/models/p-video.md): Premium AI video generation from text, images, and audio with fast generation times. See model inputs and outputs on Runpod Model APIs. (5089 bytes)
+- [Pruna Video Edit](pages/model-apis/models/p-video-edit.md): Edit an existing video from a text prompt, optionally guided by reference images, with Pruna P-Video-Edit on Runpod Model APIs. (5156 bytes)
+- [Vidu Q3 I2V](pages/model-apis/models/vidu-q3-i2v.md): Animate reference images into videos with text-driven motion and optional audio generation. See model inputs and outputs on Runpod Model APIs. (4682 bytes)
+- [Vidu Q3 T2V](pages/model-apis/models/vidu-q3-t2v.md): Generate high-quality videos from text descriptions with multiple resolutions and audio support. See model inputs and outputs on Runpod Model APIs. (4828 bytes)
 
 ## Text models
 
-- [GLM-5.3](pages/public-endpoints/models/glm-5-3.md): Use Z.ai's GLM-5.3 for reasoning, coding, and tool use through Runpod Model APIs, with supported inputs and request examples. (6072 bytes)
-- [IBM Granite 4.0](pages/public-endpoints/models/granite-4.md): A 32-billion-parameter long-context instruction model for text generation. See model inputs and outputs on Runpod Model APIs. (5541 bytes)
-- [Moonshot Kimi](pages/public-endpoints/models/moonshot-kimi.md): Use Moonshot Kimi models for reasoning, chat, and coding through Runpod Model APIs, with supported inputs, outputs, and request examples. (10131 bytes)
-- [Qwen3 32B AWQ](pages/public-endpoints/models/qwen3-32b.md): Latest generation LLM with advanced reasoning, instruction-following, and multilingual support. See model inputs and outputs on Runpod Model APIs. (6112 bytes)
+- [GLM-5.3](pages/model-apis/models/glm-5-3.md): Use Z.ai's GLM-5.3 for reasoning, coding, and tool use through Runpod Model APIs, with supported inputs and request examples. (6072 bytes)
+- [IBM Granite 4.0](pages/model-apis/models/granite-4.md): A 32-billion-parameter long-context instruction model for text generation. See model inputs and outputs on Runpod Model APIs. (5541 bytes)
+- [Moonshot Kimi](pages/model-apis/models/moonshot-kimi.md): Use Moonshot Kimi models for reasoning, chat, and coding through Runpod Model APIs, with supported inputs, outputs, and request examples. (10131 bytes)
+- [Qwen3 32B AWQ](pages/model-apis/models/qwen3-32b.md): Latest generation LLM with advanced reasoning, instruction-following, and multilingual support. See model inputs and outputs on Runpod Model APIs. (6112 bytes)
 
 ## Audio models
 
-- [Chatterbox Turbo](pages/public-endpoints/models/chatterbox-turbo.md): Fast open-source text-to-speech with expressive voice cloning and paralinguistic tags. See model inputs and outputs on Runpod Model APIs. (3943 bytes)
-- [Minimax Speech 02 HD](pages/public-endpoints/models/minimax-speech.md): High-definition text-to-speech with emotional control and voice customization. See model inputs and outputs on Runpod Model APIs. (4863 bytes)
+- [Chatterbox Turbo](pages/model-apis/models/chatterbox-turbo.md): Fast open-source text-to-speech with expressive voice cloning and paralinguistic tags. See model inputs and outputs on Runpod Model APIs. (3943 bytes)
+- [Minimax Speech 02 HD](pages/model-apis/models/minimax-speech.md): High-definition text-to-speech with emotional control and voice customization. See model inputs and outputs on Runpod Model APIs. (4863 bytes)
 
 ## Release notes
 

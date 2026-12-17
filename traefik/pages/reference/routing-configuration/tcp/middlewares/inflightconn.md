@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.2: [docs/content/reference/routing-configuration/tcp/middlewares/inflightconn.md](https://github.com/traefik/traefik/blob/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/reference/routing-configuration/tcp/middlewares/inflightconn.md)
+> Pinned source for Traefik Proxy v3.8.3: [docs/content/reference/routing-configuration/tcp/middlewares/inflightconn.md](https://github.com/traefik/traefik/blob/c2f95b0c01003af5c1807f2fe7d1ab75948b8de0/docs/content/reference/routing-configuration/tcp/middlewares/inflightconn.md)
 
 To proactively prevent Services from being overwhelmed with high load, the number of allowed simultaneous connections by IP can be limited with the `inFlightConn` TCP middleware.
 

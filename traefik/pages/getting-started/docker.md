@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.2: [docs/content/getting-started/docker.md](https://github.com/traefik/traefik/blob/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/getting-started/docker.md)
+> Pinned source for Traefik Proxy v3.8.3: [docs/content/getting-started/docker.md](https://github.com/traefik/traefik/blob/c2f95b0c01003af5c1807f2fe7d1ab75948b8de0/docs/content/getting-started/docker.md)
 
 # Getting Started with Docker and Traefik
 
@@ -93,7 +93,7 @@ You can access the dashboard at:
 
 <http://localhost:8080/dashboard/>
 
-![Traefik Dashboard Screenshot](https://raw.githubusercontent.com/traefik/traefik/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/assets/img/getting-started/traefik-dashboard.png)
+![Traefik Dashboard Screenshot](https://raw.githubusercontent.com/traefik/traefik/c2f95b0c01003af5c1807f2fe7d1ab75948b8de0/docs/content/assets/img/getting-started/traefik-dashboard.png)
 
 ## Deploy a Sample Application
 
@@ -141,11 +141,11 @@ X-Real-Ip: 192.168.147.1
 
 You can also open <http://whoami.localhost> in a browser to test the application:
 
-![whoami application Screenshot](https://raw.githubusercontent.com/traefik/traefik/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/assets/img/getting-started/whoami-localhost.png)
+![whoami application Screenshot](https://raw.githubusercontent.com/traefik/traefik/c2f95b0c01003af5c1807f2fe7d1ab75948b8de0/docs/content/assets/img/getting-started/whoami-localhost.png)
 
 If you navigate to the **HTTP Routers** section of the Traefik dashboard, you can see that the `whoami.localhost` route is managed by the Traefik Docker provider:
 
-![Traefik Dashboard HTTP Routers Section Screenshot](https://raw.githubusercontent.com/traefik/traefik/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/assets/img/getting-started/docker-router.png)
+![Traefik Dashboard HTTP Routers Section Screenshot](https://raw.githubusercontent.com/traefik/traefik/c2f95b0c01003af5c1807f2fe7d1ab75948b8de0/docs/content/assets/img/getting-started/docker-router.png)
 
 That's it! You've successfully deployed Traefik and configured routing in Docker.
 

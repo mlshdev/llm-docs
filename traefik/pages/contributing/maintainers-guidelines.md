@@ -1,8 +1,8 @@
-> Pinned source for Traefik Proxy v3.8.2: [docs/content/contributing/maintainers-guidelines.md](https://github.com/traefik/traefik/blob/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/contributing/maintainers-guidelines.md)
+> Pinned source for Traefik Proxy v3.8.3: [docs/content/contributing/maintainers-guidelines.md](https://github.com/traefik/traefik/blob/c2f95b0c01003af5c1807f2fe7d1ab75948b8de0/docs/content/contributing/maintainers-guidelines.md)
 
 # Maintainer's Guidelines
 
-![Maintainer's Guidelines](https://raw.githubusercontent.com/traefik/traefik/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/assets/img/maintainers-guidelines.png)
+![Maintainer's Guidelines](https://raw.githubusercontent.com/traefik/traefik/c2f95b0c01003af5c1807f2fe7d1ab75948b8de0/docs/content/assets/img/maintainers-guidelines.png)
 
 Welcome to the Traefik Community.
 

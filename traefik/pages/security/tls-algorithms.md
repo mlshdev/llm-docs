@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.2: [docs/content/security/tls-algorithms.md](https://github.com/traefik/traefik/blob/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/security/tls-algorithms.md)
+> Pinned source for Traefik Proxy v3.8.3: [docs/content/security/tls-algorithms.md](https://github.com/traefik/traefik/blob/c2f95b0c01003af5c1807f2fe7d1ab75948b8de0/docs/content/security/tls-algorithms.md)
 
 # TLS Algorithms and Post-Quantum Key Exchange
 
@@ -159,6 +159,7 @@ so RSA and ECDSA certificates are not exposed to "harvest now, decrypt later".
 Traefik also serves post-quantum ML-DSA certificates, with the private key in the PKCS #8 seed format.
 The clients that do not support ML-DSA, including all the TLS 1.2 clients, cannot connect.
 As public certificate authorities do not issue ML-DSA certificates yet, they require a private certificate authority.
+ML-DSA client certificates and certificate authorities also work with [client authentication](https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/tls/tls-options#client-authentication-mtls).
 
 ## Connections to the Backends
 

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/overdrive.mdx](https://github.com/runpod/docs/blob/ff519f3b0881a4a61c7434e07e36c583ea988d70/serverless/overdrive.mdx)
+> Pinned source for Runpod main: [serverless/overdrive.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/serverless/overdrive.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/overdrive
 
 # Overdrive
@@ -7,7 +7,7 @@ Overdrive is on by default for supported models on Runpod Serverless, with up to
 
 Overdrive is Runpod's inference optimization engine for open-weight LLMs. It tunes how a model is served, so the same GPUs generate tokens faster. When you create a Serverless endpoint from a supported model, Overdrive applies the tuned settings for you, with nothing to configure and no code changes.
 
-Overdrive has no extra charge. Your endpoint is billed at normal [Serverless pricing](https://docs.runpod.io/serverless/pricing).
+For a limited time, Overdrive has no extra charge. Your endpoint is billed at normal [Serverless pricing](https://docs.runpod.io/serverless/pricing).
 
 ## Supported models
 

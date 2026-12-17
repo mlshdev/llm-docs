@@ -8,20 +8,20 @@
   "repository": "runpod/docs",
   "tag": "main",
   "branch": "main",
-  "sourceCommittedAt": "2026-12-16T17:09:16Z",
-  "documentationDigest": "8e699fb2ab25e4bad5b34e29b6f6f13fa762660a9c0548e2fd6066326caf105c",
-  "sourceCommit": "ff519f3b0881a4a61c7434e07e36c583ea988d70",
+  "sourceCommittedAt": "2026-12-17T21:43:46Z",
+  "documentationDigest": "75572eedbcab4f03e7297a741723af14ec27ce66530038dc8ff878a712d4d1d2",
+  "sourceCommit": "33deff469b5982a125c30521fce3cf040128ffcf",
   "documentCount": 433,
   "indexComplete": true,
   "corpusVolumes": [
     {
       "name": "llms-full.txt",
-      "byteLength": 5156921,
+      "byteLength": 5156184,
       "documentCount": 433,
-      "sha256": "8009f1c53460c0a6bb90234cd3eead032d89b4f7bb7659b10820755bdaafaf39"
+      "sha256": "0e72075d71fcb9ea390d78dda7dcd2cd58b50d15bb2130b969dcc666a6ce0226"
     }
   ],
-  "outputDigest": "b5abc59fe051647bd0c6f76a5b39ae783022ce57b724403d04168633dda4afdf",
+  "outputDigest": "7e4b8694916bd6f3b29ffaffbdb4e71181d3362c3da7ce7cf95224c2b2a557a8",
   "quarantined": [
     {
       "sourcePath": "agent-setup.mdx",

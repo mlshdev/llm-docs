@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/coreweave.mdx](https://github.com/runpod/docs/blob/ff519f3b0881a4a61c7434e07e36c583ea988d70/migrate/coreweave.mdx)
+> Pinned source for Runpod main: [migrate/coreweave.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/migrate/coreweave.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/coreweave
 
 # Migrate from CoreWeave to Runpod

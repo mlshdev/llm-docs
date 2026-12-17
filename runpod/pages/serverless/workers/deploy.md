@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/workers/deploy.mdx](https://github.com/runpod/docs/blob/ff519f3b0881a4a61c7434e07e36c583ea988d70/serverless/workers/deploy.mdx)
+> Pinned source for Runpod main: [serverless/workers/deploy.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/serverless/workers/deploy.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/workers/deploy
 
 # Deploy workers from Docker Hub

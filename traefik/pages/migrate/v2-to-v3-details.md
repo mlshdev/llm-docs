@@ -1,4 +1,4 @@
-> Pinned source for Traefik Proxy v3.8.2: [docs/content/migrate/v2-to-v3-details.md](https://github.com/traefik/traefik/blob/70218401efdb4f8fc81c9a4b8da0a436acd0ce19/docs/content/migrate/v2-to-v3-details.md)
+> Pinned source for Traefik Proxy v3.8.3: [docs/content/migrate/v2-to-v3-details.md](https://github.com/traefik/traefik/blob/c2f95b0c01003af5c1807f2fe7d1ab75948b8de0/docs/content/migrate/v2-to-v3-details.md)
 
 # Configuration Details for Migrating from Traefik v2 to v3
 

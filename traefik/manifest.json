@@ -6,21 +6,21 @@
   "title": "Traefik Proxy",
   "homepage": "https://doc.traefik.io/traefik/",
   "repository": "traefik/traefik",
-  "tag": "v3.8.2",
-  "releaseId": 477073688,
-  "releasePublishedAt": "2026-12-10T17:54:55Z",
-  "sourceCommit": "70218401efdb4f8fc81c9a4b8da0a436acd0ce19",
+  "tag": "v3.8.3",
+  "releaseId": 486489875,
+  "releasePublishedAt": "2026-12-17T14:20:20Z",
+  "sourceCommit": "c2f95b0c01003af5c1807f2fe7d1ab75948b8de0",
   "documentCount": 164,
   "indexComplete": true,
   "corpusVolumes": [
     {
       "name": "llms-full.txt",
-      "byteLength": 2821194,
+      "byteLength": 2836899,
       "documentCount": 164,
-      "sha256": "38f567c847017e2e876b314868c8e214645c7e3739b0a038df17d94e2bff3138"
+      "sha256": "fa2234c3e97e8ed67271593c5951e3934e16624716fe159dc2dca09414d2cf7f"
     }
   ],
-  "outputDigest": "cce8e274bdba5eb573e88744fdc822378b03559343e1d1eec4b67269a00b1361",
+  "outputDigest": "1197fdcfc073a9faf6d6791a71a8062596541e623dab739d7443168e1c593e45",
   "notes": [
     "Pages follow docs/mkdocs.yml navigation order from the immutable release tag.",
     "MkDocs include fragments are expanded; repeated commercial callouts and non-text assets are omitted."
