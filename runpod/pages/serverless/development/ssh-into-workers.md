@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/development/ssh-into-workers.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/serverless/development/ssh-into-workers.mdx)
+> Pinned source for Runpod main: [serverless/development/ssh-into-workers.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/serverless/development/ssh-into-workers.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/development/ssh-into-workers
 
 # Connect to workers with SSH
@@ -25,7 +25,7 @@ Before you can connect to a worker, [add your SSH public key to the Credentials 
 2. Select the **Workers** tab in your endpoint's details page to view all running workers for this endpoint.
 
    Here you'll see a list of all workers associated with your endpoint. Find a worker with a status of **Running** and click on it to open its detail pane.
-3. ![](https://raw.githubusercontent.com/runpod/docs/33deff469b5982a125c30521fce3cf040128ffcf/images/ssh-serverless-worker.png)
+3. ![](https://raw.githubusercontent.com/runpod/docs/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/images/ssh-serverless-worker.png)
 
    In the worker's detail pane:
 

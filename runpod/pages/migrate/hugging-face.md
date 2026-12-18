@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/hugging-face.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/migrate/hugging-face.mdx)
+> Pinned source for Runpod main: [migrate/hugging-face.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/migrate/hugging-face.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/hugging-face
 
 # Migrate from Hugging Face Inference Endpoints to Runpod
@@ -7,7 +7,7 @@ Move Hugging Face Inference Endpoints, Inference Providers calls, GPU Spaces, an
 
 This guide moves where your models run, not where they live. Your models, datasets, and access tokens stay on the Hugging Face Hub, and Runpod pulls weights from the Hub by repository ID, the same way [Inference Endpoints](https://huggingface.co/docs/inference-endpoints/index) does today.
 
-It's written for teams that run production inference on Hugging Face compute. Inference Endpoints map to Runpod [Serverless](https://docs.runpod.io/serverless/overview) endpoints, [Inference Providers](https://huggingface.co/docs/inference-providers/index) calls map to [Model APIs](https://docs.runpod.io/public-endpoints/overview) where the model is listed, GPU [Spaces](https://huggingface.co/docs/hub/spaces-gpus) map to [Pods](https://docs.runpod.io/pods/overview), and [Jobs](https://huggingface.co/docs/hub/jobs) map to `@app.task` in the Runpod SDK or to a Pod. At the end, each workload runs on Runpod, your clients call Runpod URLs with a Runpod API key, and the Hugging Face compute is paused or deleted.
+It's written for teams that run production inference on Hugging Face compute. Inference Endpoints map to Runpod [Serverless](https://docs.runpod.io/serverless/overview) endpoints, [Inference Providers](https://huggingface.co/docs/inference-providers/index) calls map to [Model APIs](https://docs.runpod.io/model-apis/overview) where the model is listed, GPU [Spaces](https://huggingface.co/docs/hub/spaces-gpus) map to [Pods](https://docs.runpod.io/pods/overview), and [Jobs](https://huggingface.co/docs/hub/jobs) map to `@app.task` in the Runpod SDK or to a Pod. At the end, each workload runs on Runpod, your clients call Runpod URLs with a Runpod API key, and the Hugging Face compute is paused or deleted.
 
 > **Tip**
 >
@@ -25,7 +25,7 @@ It's written for teams that run production inference on Hugging Face compute. In
 | Inference Endpoints Model Catalog                                       | [Runpod Hub](https://docs.runpod.io/hub/overview)                                                                                                                                                | Preconfigured repos you deploy as endpoints.                                                                                                                                                                                            |
 | Replicas (min and max)                                                  | Workers (active and max)                                                                                                                                                                         | Active workers are always on. Other workers start on demand.                                                                                                                                                                            |
 | Scale-to-zero timeout (minutes)                                         | Idle timeout (seconds)                                                                                                                                                                           | Runpod endpoints scale to zero by default.                                                                                                                                                                                              |
-| Inference Providers (`https://router.huggingface.co/v1`)                | [Model APIs](https://docs.runpod.io/public-endpoints/overview), or your own vLLM endpoint                                                                                                        | Model APIs cover the models in the [model reference](https://docs.runpod.io/public-endpoints/reference).                                                                                                                                |
+| Inference Providers (`https://router.huggingface.co/v1`)                | [Model APIs](https://docs.runpod.io/model-apis/overview), or your own vLLM endpoint                                                                                                              | Model APIs cover the models in the [model reference](https://docs.runpod.io/model-apis/reference).                                                                                                                                      |
 | Spaces on GPU hardware                                                  | [Pod](https://docs.runpod.io/pods/overview) with an exposed HTTP port                                                                                                                            | The Pod proxy URL is public and unauthenticated.                                                                                                                                                                                        |
 | ZeroGPU Spaces                                                          | Queue-based endpoint behind your own UI                                                                                                                                                          | No direct equivalent. See [What has no direct equivalent](#what-has-no-direct-equivalent).                                                                                                                                              |
 | Jobs (`hf jobs run`)                                                    | `@app.task` in the Runpod SDK, or a Pod                                                                                                                                                          | One Pod per call that terminates when the function returns.                                                                                                                                                                             |
@@ -626,7 +626,7 @@ Load balancing endpoints scale on request count. The endpoint is served at `http
 
 ### Model API for an Inference Providers call
 
-There's nothing to deploy. Check the [model reference](https://docs.runpod.io/public-endpoints/reference) for the model you call through `router.huggingface.co`. If it's listed, switch the client in Step 7. If it isn't, deploy it with the vLLM worker above.
+There's nothing to deploy. Check the [model reference](https://docs.runpod.io/model-apis/reference) for the model you call through `router.huggingface.co`. If it's listed, switch the client in Step 7. If it isn't, deploy it with the vLLM worker above.
 
 ### Pod for a Space
 
@@ -803,7 +803,7 @@ Add retries for the cold start window. A request that arrives before a worker is
 
 ### Inference Providers clients
 
-For a model that's listed as a Model API with OpenAI compatibility, such as [Qwen3 32B](https://docs.runpod.io/public-endpoints/models/qwen3-32b), swap the router URL for the model's endpoint:
+For a model that's listed as a Model API with OpenAI compatibility, such as [Qwen3 32B](https://docs.runpod.io/model-apis/models/qwen3-32b), swap the router URL for the model's endpoint:
 
 ```python
 import os
@@ -837,7 +837,7 @@ completion = client.chat.completions.create(
 )
 ```
 
-Each Model API has its own URL, so there's no single router and no provider suffix (`:fastest`, `:cheapest`, `:groq`) on the model name. The Model API may serve a different variant of the model than the provider you used (here, an AWQ quantization), so compare outputs before you switch. Image, video, and audio models use `/runsync` with an `input` object. See [Make API requests](https://docs.runpod.io/public-endpoints/requests).
+Each Model API has its own URL, so there's no single router and no provider suffix (`:fastest`, `:cheapest`, `:groq`) on the model name. The Model API may serve a different variant of the model than the provider you used (here, an AWQ quantization), so compare outputs before you switch. Image, video, and audio models use `/runsync` with an `input` object. See [Make API requests](https://docs.runpod.io/model-apis/requests).
 
 ### Control plane automation
 

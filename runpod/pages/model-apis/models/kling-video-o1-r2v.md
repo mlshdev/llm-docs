@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [model-apis/models/kling-video-o1-r2v.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/model-apis/models/kling-video-o1-r2v.mdx)
+> Pinned source for Runpod main: [model-apis/models/kling-video-o1-r2v.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/model-apis/models/kling-video-o1-r2v.mdx)
 > Canonical documentation: https://docs.runpod.io/model-apis/models/kling-video-o1-r2v
 
 # Kling Video O1 R2V

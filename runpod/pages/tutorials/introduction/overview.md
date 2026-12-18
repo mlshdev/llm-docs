@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [tutorials/introduction/overview.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/tutorials/introduction/overview.mdx)
+> Pinned source for Runpod main: [tutorials/introduction/overview.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/tutorials/introduction/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/tutorials/introduction/overview
 
 # Overview
@@ -59,7 +59,7 @@ For CPU-based inference, follow the [Ollama Serverless tutorial](https://docs.ru
 
 ## Model APIs
 
-- [Build a text-to-video pipeline](https://docs.runpod.io/tutorials/public-endpoints/text-to-video-pipeline)
+- [Build a text-to-video pipeline](https://docs.runpod.io/tutorials/model-apis/text-to-video-pipeline)
 
   Chain multiple Model APIs to generate videos from text.
 

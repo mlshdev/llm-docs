@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [model-apis/models/seedance-1-5-pro.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/model-apis/models/seedance-1-5-pro.mdx)
+> Pinned source for Runpod main: [model-apis/models/seedance-1-5-pro.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/model-apis/models/seedance-1-5-pro.mdx)
 > Canonical documentation: https://docs.runpod.io/model-apis/models/seedance-1-5-pro
 
 # Seedance 1.5 Pro I2V
@@ -9,7 +9,7 @@ Cinematic image-to-video with expressive motion and stable aesthetics. Explore t
 >
 > **Seedance 1.5 Pro I2V is deprecated and will be retired soon.**
 >
-> Seedance 2.5 replaces it as the latest Seedance model on Runpod. Migrate to [Seedance 2.5 Image-to-Video](https://docs.runpod.io/public-endpoints/models/seedance-2-5-i2v) before 1.5 Pro is retired.
+> Seedance 2.5 replaces it as the latest Seedance model on Runpod. Migrate to [Seedance 2.5 Image-to-Video](https://docs.runpod.io/model-apis/models/seedance-2-5-i2v) before 1.5 Pro is retired.
 
 Seedance 1.5 Pro I2V generates cinematic, live-action-leaning clips from a text prompt. It preserves the image's subject and composition while adding expressive motion and stable aesthetics.
 

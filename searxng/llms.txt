@@ -1,6 +1,6 @@
 # SearXNG master
 
-> Documentation generated from the latest `master` branch commit of [searxng/searxng](https://github.com/searxng/searxng) and pinned to immutable source commit `de722ab1bc957fd2e648bc2404b9155db69c617f`.
+> Documentation generated from the latest `master` branch commit of [searxng/searxng](https://github.com/searxng/searxng) and pinned to immutable source commit `d370bd309721f54f4548c93c13fc2161153c4634`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for SearXNG master.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -12,7 +12,7 @@
 
 - [AI Policy](pages/AI_POLICY.md): Every discussion, issue, and pull request is read and reviewed by humans. It is a boundary point at which people interact with each other and the work done. It is rude and disrespectful to approach this boundary with lo… (2183 bytes)
 - [SearXNG](pages/CHANGELOG.md): SearXNG development has been started in the middle of 2021 as a fork of the searx project. Since it beginning its a rolling release pulled from SearXNG's master branch: (371 bytes)
-- [Translations](pages/CONTRIBUTING.md): Thank you for your interest in SearXNG. (3274 bytes)
+- [Translations](pages/CONTRIBUTING.md): Thank you for your interest in SearXNG. (3603 bytes)
 - [Setup](pages/README.md): SearXNG is a metasearch engine. Users are neither tracked nor profiled. (1763 bytes)
 - [Security Policy](pages/SECURITY.md): We love responsible reports of (potential) security issues in SearXNG. (355 bytes)
 
@@ -172,7 +172,7 @@
 - [Suggestion Results](pages/docs/dev/result_types/suggestion.md): The area suggestions results shows the user alternative search terms. (1058 bytes)
 - [Search API](pages/docs/dev/search_api.md): SearXNG supports querying via a simple HTTP API. Two endpoints, / and /search, are supported for both GET and POST methods. The GET method expects parameters as URL query parameters, while the POST method expects parame… (3192 bytes)
 - [Tooling box searxngextra](pages/docs/dev/searxng_extra/index.md): In the folder searxng\extra/ we maintain some tools useful for CI and developers. (291 bytes)
-- [searxngextra/update/](pages/docs/dev/searxng_extra/update.md): [\[source\]](https://github.com/searxng/searxng/blob/de722ab1bc957fd2e648bc2404b9155db69c617f/searxngextra/update/init.py) (3033 bytes)
+- [searxngextra/update/](pages/docs/dev/searxng_extra/update.md): [\[source\]](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/searxngextra/update/init.py) (3033 bytes)
 - [Simple Theme Templates](pages/docs/dev/templates.md): The simple template is complex, it consists of many different elements and also uses macros and include statements. The following is a rough overview that we would like to give the developer at hand, details must still… (11903 bytes)
 - [Translation](pages/docs/dev/translation.md): Translation takes place on translate.codeberg.org\. (3352 bytes)
 

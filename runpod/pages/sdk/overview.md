@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdk/overview.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/sdk/overview.mdx)
+> Pinned source for Runpod main: [sdk/overview.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/sdk/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/sdk/overview
 
 # Runpod Python SDK
@@ -276,4 +276,4 @@ runpod.terminate_pod(pod["id"])
 - [Configure resources](https://docs.runpod.io/sdk/configuration/parameters) such as GPUs, workers, and storage.
 - [Migrate from Flash](https://docs.runpod.io/sdk/migrate-from-flash) if you have an existing Flash project.
 - [Learn about the runtime](https://docs.runpod.io/sdk/runtime) that runs your code on workers.
-- [Browse the examples](https://github.com/runpod/runpod-python/tree/main/examples/apps) in the runpod-python repository.
+- [Browse the examples](https://github.com/runpod/runpod-python/tree/main/examples) in the runpod-python repository for apps, Serverless handlers, endpoint requests, and the API wrapper.

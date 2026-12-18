@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [model-apis/models/flux-schnell.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/model-apis/models/flux-schnell.mdx)
+> Pinned source for Runpod main: [model-apis/models/flux-schnell.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/model-apis/models/flux-schnell.mdx)
 > Canonical documentation: https://docs.runpod.io/model-apis/models/flux-schnell
 
 # Flux Schnell
@@ -19,7 +19,7 @@ Flux Schnell is Black Forest Labs' fastest and most lightweight FLUX model, idea
 
 > **Note**
 >
-> Flux Schnell is optimized for speed and works best with lower step counts. For higher fidelity production images, consider [Flux Dev](https://docs.runpod.io/public-endpoints/models/flux-dev).
+> Flux Schnell is optimized for speed and works best with lower step counts. For higher fidelity production images, consider [Flux Dev](https://docs.runpod.io/model-apis/models/flux-dev).
 
 ## Request
 

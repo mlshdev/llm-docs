@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [model-apis/requests.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/model-apis/requests.mdx)
+> Pinned source for Runpod main: [model-apis/requests.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/model-apis/requests.mdx)
 > Canonical documentation: https://docs.runpod.io/model-apis/requests
 
 # Make API requests
@@ -16,7 +16,7 @@ This guide covers all the ways to interact with Model APIs, from testing in the 
 
 The Model API playground lets you test models directly in your browser before writing any code.
 
-![](https://raw.githubusercontent.com/runpod/docs/33deff469b5982a125c30521fce3cf040128ffcf/images/public-endpoint-playground.png)
+![](https://raw.githubusercontent.com/runpod/docs/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/images/public-endpoint-playground.png)
 
 The playground offers:
 
@@ -43,7 +43,7 @@ Under **Result**, you can use the dropdown menu to show either a preview of the 
 
 ### Generate code from the playground
 
-![](https://raw.githubusercontent.com/runpod/docs/33deff469b5982a125c30521fce3cf040128ffcf/images/public-endpoint-api-playground.png)
+![](https://raw.githubusercontent.com/runpod/docs/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/images/public-endpoint-api-playground.png)
 
 After testing a model in the playground, you can automatically generate an API request to use in your application.
 
@@ -292,7 +292,7 @@ All endpoints return a consistent JSON response format:
 
 For JavaScript and TypeScript projects, you can use the `@runpod/ai-sdk-provider` package to integrate Model APIs with the [Vercel AI SDK](https://ai-sdk.dev/docs/introduction). This provides a streamlined, type-safe interface for text generation, streaming, and image generation.
 
-See the [Vercel AI SDK guide](https://docs.runpod.io/public-endpoints/ai-sdk) for installation, configuration, and usage examples.
+See the [Vercel AI SDK guide](https://docs.runpod.io/model-apis/ai-sdk) for installation, configuration, and usage examples.
 
 ## Best practices
 
@@ -305,13 +305,13 @@ A good prompt example: "A professional portrait of a woman in business attire, s
 
 ### Performance optimization
 
-- **Choose the right model**: Use smaller, cheaper models (e.g. [Flux Schnell](https://docs.runpod.io/public-endpoints/models/flux-schnell)) for testing and development, and more powerful models (e.g. [Flux Dev](https://docs.runpod.io/public-endpoints/models/flux-dev)) for production.
+- **Choose the right model**: Use smaller, cheaper models (e.g. [Flux Schnell](https://docs.runpod.io/model-apis/models/flux-schnell)) for testing and development, and more powerful models (e.g. [Flux Dev](https://docs.runpod.io/model-apis/models/flux-dev)) for production.
 - **Batch with async**: For multiple images, use `/run` to queue requests.
 - **Cache results**: Store generated images to avoid regenerating identical prompts.
 
 ## Next steps
 
-- [Model reference](https://docs.runpod.io/public-endpoints/reference): View all available models and their parameters.
-- [Connect AI coding tools](https://docs.runpod.io/public-endpoints/ai-coding-tools): Configure Cursor, Cline, and OpenCode with Model APIs.
-- [Build a text-to-video pipeline](https://docs.runpod.io/tutorials/public-endpoints/text-to-video-pipeline): Chain multiple endpoints to generate videos from text prompts.
+- [Model reference](https://docs.runpod.io/model-apis/reference): View all available models and their parameters.
+- [Connect AI coding tools](https://docs.runpod.io/model-apis/ai-coding-tools): Configure Cursor, Cline, and OpenCode with Model APIs.
+- [Build a text-to-video pipeline](https://docs.runpod.io/tutorials/model-apis/text-to-video-pipeline): Chain multiple endpoints to generate videos from text prompts.
 - [Build custom endpoints](https://docs.runpod.io/serverless/overview): Deploy your own models with Runpod Serverless.

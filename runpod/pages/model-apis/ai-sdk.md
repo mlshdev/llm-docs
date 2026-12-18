@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [model-apis/ai-sdk.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/model-apis/ai-sdk.mdx)
+> Pinned source for Runpod main: [model-apis/ai-sdk.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/model-apis/ai-sdk.mdx)
 > Canonical documentation: https://docs.runpod.io/model-apis/ai-sdk
 
 # Vercel AI SDK
@@ -215,7 +215,7 @@ const result = await streamText({
 
 ### Text-to-image
 
-Generate images using models like [Flux](https://docs.runpod.io/public-endpoints/models/flux-dev):
+Generate images using models like [Flux](https://docs.runpod.io/model-apis/models/flux-dev):
 
 ```typescript
 import { runpod } from "@runpod/ai-sdk-provider";
@@ -396,20 +396,20 @@ const { video } = await generateVideo({
 
 ### Text models
 
-| Model ID        | Description                                                                                                                             |
-| --------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| `qwen3-32b-awq` | [Qwen3 32B](https://docs.runpod.io/public-endpoints/models/qwen3-32b) with AWQ quantization. Good for general text and code generation. |
-| `gpt-oss-120b`  | [GPT OSS 120B](https://docs.runpod.io/public-endpoints/models/gpt-oss-120b). Supports tool calling.                                     |
+| Model ID        | Description                                                                                                                       |
+| --------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `qwen3-32b-awq` | [Qwen3 32B](https://docs.runpod.io/model-apis/models/qwen3-32b) with AWQ quantization. Good for general text and code generation. |
+| `gpt-oss-120b`  | [GPT OSS 120B](https://docs.runpod.io/model-apis/models/gpt-oss-120b). Supports tool calling.                                     |
 
 ### Image models
 
-| Model ID                           | Description                                                                                                                                                                                 |
-| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `black-forest-labs-flux-1-dev`     | [Flux Dev](https://docs.runpod.io/public-endpoints/models/flux-dev). High quality, detailed images.                                                                                         |
-| `black-forest-labs-flux-1-schnell` | [Flux Schnell](https://docs.runpod.io/public-endpoints/models/flux-schnell). Fast generation, good for prototyping.                                                                         |
-| `google/nano-banana-2-edit`        | [Nano Banana 2 Edit](https://docs.runpod.io/public-endpoints/models/nano-banana-2-edit). Image editing with multiple reference images, 14 aspect ratios, and resolution options (1k/2k/4k). |
-| `bytedance-seedream-4-0-t2i`       | [Seedream 4.0](https://docs.runpod.io/public-endpoints/models/seedream-4-t2i). Text-to-image with good prompt adherence.                                                                    |
-| `tongyi-mai/z-image-turbo`         | [Z-Image Turbo](https://docs.runpod.io/public-endpoints/models/z-image-turbo). Fast 6B parameter model with text-to-image support.                                                          |
+| Model ID                           | Description                                                                                                                                                                           |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `black-forest-labs-flux-1-dev`     | [Flux Dev](https://docs.runpod.io/model-apis/models/flux-dev). High quality, detailed images.                                                                                         |
+| `black-forest-labs-flux-1-schnell` | [Flux Schnell](https://docs.runpod.io/model-apis/models/flux-schnell). Fast generation, good for prototyping.                                                                         |
+| `google/nano-banana-2-edit`        | [Nano Banana 2 Edit](https://docs.runpod.io/model-apis/models/nano-banana-2-edit). Image editing with multiple reference images, 14 aspect ratios, and resolution options (1k/2k/4k). |
+| `bytedance-seedream-4-0-t2i`       | [Seedream 4.0](https://docs.runpod.io/model-apis/models/seedream-4-t2i). Text-to-image with good prompt adherence.                                                                    |
+| `tongyi-mai/z-image-turbo`         | [Z-Image Turbo](https://docs.runpod.io/model-apis/models/z-image-turbo). Fast 6B parameter model with text-to-image support.                                                          |
 
 ### Video models
 
@@ -430,7 +430,7 @@ const { video } = await generateVideo({
 | `openai/sora-2-pro-i2v`                 | i2v         | 720p, 1080p       | 16:9, 9:16, 1:1                 | 4, 8, 12s  |
 | `openai/sora-2-i2v`                     | i2v         | 720p, 1080p       | 16:9, 9:16, 1:1                 | 4, 8, 12s  |
 
-For a complete list of available models and their parameters, see the [model reference](https://docs.runpod.io/public-endpoints/reference).
+For a complete list of available models and their parameters, see the [model reference](https://docs.runpod.io/model-apis/reference).
 
 ## Example: Chat application
 
@@ -486,7 +486,7 @@ prompt();
 
 ## Next steps
 
-- [Model reference](https://docs.runpod.io/public-endpoints/reference): View all available models and their parameters.
-- [Make API requests](https://docs.runpod.io/public-endpoints/requests): Learn about the REST API for lower-level control.
+- [Model reference](https://docs.runpod.io/model-apis/reference): View all available models and their parameters.
+- [Make API requests](https://docs.runpod.io/model-apis/requests): Learn about the REST API for lower-level control.
 - [@runpod/ai-sdk-provider on GitHub](https://github.com/runpod/ai-sdk-provider): View the source code and contribute.
 - [Vercel AI SDK documentation](https://ai-sdk.dev/docs/introduction): Learn more about the AI SDK.

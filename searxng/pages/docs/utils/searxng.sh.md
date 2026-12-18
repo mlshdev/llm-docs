@@ -1,11 +1,11 @@
-> Pinned source for SearXNG master: [docs/utils/searxng.sh.rst](https://github.com/searxng/searxng/blob/de722ab1bc957fd2e648bc2404b9155db69c617f/docs/utils/searxng.sh.rst)
+> Pinned source for SearXNG master: [docs/utils/searxng.sh.rst](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/docs/utils/searxng.sh.rst)
 
 <a id="searxng-sh"></a>
 
 # `utils/searxng.sh`
 
 To simplify the installation and maintenance of a SearXNG instance you can use the
-script [utils/searxng.sh](https://github.com/searxng/searxng/blob/de722ab1bc957fd2e648bc2404b9155db69c617f/utils/searxng.sh).
+script [utils/searxng.sh](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/utils/searxng.sh).
 
 ### further reading
 

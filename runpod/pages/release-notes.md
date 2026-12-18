@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [release-notes.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/release-notes.mdx)
+> Pinned source for Runpod main: [release-notes.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/release-notes.mdx)
 > Canonical documentation: https://docs.runpod.io/release-notes
 
 # Product updates
@@ -56,9 +56,9 @@ New features, fixes, and improvements for the Runpod platform. Review setup, con
 
 **October 13, 2026**
 
-\*\*\*\* [Seedance 2.5 on Public Endpoints](https://docs.runpod.io/public-endpoints/models/seedance-2-5-t2v) You can now generate 4-30 second videos at up to 4K with native audio using Seedance 2.5. [Seedance 2.5 Text-to-Video](https://docs.runpod.io/public-endpoints/models/seedance-2-5-t2v) works from a prompt with optional image, video, and audio references. [Seedance 2.5 Image-to-Video](https://docs.runpod.io/public-endpoints/models/seedance-2-5-i2v) animates a start image.
+\*\*\*\* [Seedance 2.5 on Public Endpoints](https://docs.runpod.io/model-apis/models/seedance-2-5-t2v) You can now generate 4-30 second videos at up to 4K with native audio using Seedance 2.5. [Seedance 2.5 Text-to-Video](https://docs.runpod.io/model-apis/models/seedance-2-5-t2v) works from a prompt with optional image, video, and audio references. [Seedance 2.5 Image-to-Video](https://docs.runpod.io/model-apis/models/seedance-2-5-i2v) animates a start image.
 
-\*\*\*\* [Seedance 1.5 Pro I2V](https://docs.runpod.io/public-endpoints/models/seedance-1-5-pro) The Seedance 1.5 Pro I2V public endpoint is deprecated and is being phased out. Migrate to [Seedance 2.5 Image-to-Video](https://docs.runpod.io/public-endpoints/models/seedance-2-5-i2v).
+\*\*\*\* [Seedance 1.5 Pro I2V](https://docs.runpod.io/model-apis/models/seedance-1-5-pro) The Seedance 1.5 Pro I2V public endpoint is deprecated and is being phased out. Migrate to [Seedance 2.5 Image-to-Video](https://docs.runpod.io/model-apis/models/seedance-2-5-i2v).
 
 **October 8, 2026**
 
@@ -94,7 +94,7 @@ New features, fixes, and improvements for the Runpod platform. Review setup, con
 
 **September 14, 2026**
 
-\*\*\*\* [Nano Banana Edit](https://docs.runpod.io/public-endpoints/models/nano-banana-edit) The Nano Banana Edit public endpoint will be retired on **September 28, 2026**, because Google is discontinuing the underlying model. Migrate to [Nano Banana 2 Edit](https://docs.runpod.io/public-endpoints/models/nano-banana-2-edit) before that date.
+\*\*\*\* [Nano Banana Edit](https://docs.runpod.io/model-apis/models/nano-banana-edit) The Nano Banana Edit public endpoint will be retired on **September 28, 2026**, because Google is discontinuing the underlying model. Migrate to [Nano Banana 2 Edit](https://docs.runpod.io/model-apis/models/nano-banana-2-edit) before that date.
 
 **September 10, 2026**
 
@@ -262,21 +262,21 @@ Flash now supports deploying endpoints to [multiple datacenters](https://docs.ru
 
 ## New Public Endpoints and expanded examples
 
-**[New Public Endpoints](https://docs.runpod.io/public-endpoints/reference):** Expansion of available models across all categories.
+**[New Public Endpoints](https://docs.runpod.io/model-apis/reference):** Expansion of available models across all categories.
 
-- **Video:** [SORA 2](https://docs.runpod.io/public-endpoints/models/sora-2) and [SORA 2 Pro](https://docs.runpod.io/public-endpoints/models/sora-2-pro), Kling v2.1 and [v2.6 Motion Control](https://docs.runpod.io/public-endpoints/models/kling-v2-6-motion-control), [WAN 2.6](https://docs.runpod.io/public-endpoints/models/wan-2-6-t2v).
-- **Image:** [Seedream 4.0](https://docs.runpod.io/public-endpoints/models/seedream-4-t2i).
-- **Text:** [Qwen3 32B](https://docs.runpod.io/public-endpoints/models/qwen3-32b), [IBM Granite 4.0](https://docs.runpod.io/public-endpoints/models/granite-4).
-- **Audio:** [Chatterbox Turbo](https://docs.runpod.io/public-endpoints/models/chatterbox-turbo) for text-to-speech.
+- **Video:** [SORA 2](https://docs.runpod.io/model-apis/models/sora-2) and [SORA 2 Pro](https://docs.runpod.io/model-apis/models/sora-2-pro), Kling v2.1 and [v2.6 Motion Control](https://docs.runpod.io/model-apis/models/kling-v2-6-motion-control), [WAN 2.6](https://docs.runpod.io/model-apis/models/wan-2-6-t2v).
+- **Image:** [Seedream 4.0](https://docs.runpod.io/model-apis/models/seedream-4-t2i).
+- **Text:** [Qwen3 32B](https://docs.runpod.io/model-apis/models/qwen3-32b), [IBM Granite 4.0](https://docs.runpod.io/model-apis/models/granite-4).
+- **Audio:** [Chatterbox Turbo](https://docs.runpod.io/model-apis/models/chatterbox-turbo) for text-to-speech.
 
 **New integrations and guides:**
 
-- [Vercel AI SDK integration](https://docs.runpod.io/public-endpoints/ai-sdk): New `@runpod/ai-sdk-provider` package for TypeScript projects with streaming, text generation, and image generation support.
-- [AI coding tools guide](https://docs.runpod.io/public-endpoints/ai-coding-tools): Configure OpenCode, Cursor, and Cline to use Runpod Public Endpoints as your model provider.
+- [Vercel AI SDK integration](https://docs.runpod.io/model-apis/ai-sdk): New `@runpod/ai-sdk-provider` package for TypeScript projects with streaming, text generation, and image generation support.
+- [AI coding tools guide](https://docs.runpod.io/model-apis/ai-coding-tools): Configure OpenCode, Cursor, and Cline to use Runpod Public Endpoints as your model provider.
 
 **[New tutorials](https://docs.runpod.io/tutorials/introduction/overview):**
 
-- [Build a text-to-video pipeline](https://docs.runpod.io/tutorials/public-endpoints/text-to-video-pipeline): Chain multiple Public Endpoints to generate videos from text prompts.
+- [Build a text-to-video pipeline](https://docs.runpod.io/tutorials/model-apis/text-to-video-pipeline): Chain multiple Public Endpoints to generate videos from text prompts.
 - [Deploy cached models](https://docs.runpod.io/tutorials/serverless/model-caching-text): Reduce cold start times with model caching.
 - [Integrate Serverless with web applications](https://docs.runpod.io/tutorials/serverless/generate-sdxl-turbo): Build a complete image generation app.
 - [Build a chatbot with Gemma 3](https://docs.runpod.io/tutorials/serverless/run-gemma-7b): Deploy vLLM with OpenAI API compatibility.
@@ -297,7 +297,7 @@ Flash now supports deploying endpoints to [multiple datacenters](https://docs.ru
 
 - [Slurm Clusters are now generally available](https://docs.runpod.io/instant-clusters/slurm-clusters): Deploy production-ready HPC clusters in seconds. These clusters support multi-node performance for distributed training and large-scale simulations with pay-as-you-go billing and no idle costs.
 - [Cached models are now in beta](https://docs.runpod.io/serverless/endpoints/model-caching): Eliminate model download times when starting workers. The system places cached models on host machines before workers start, prioritizing hosts with your model already available for instant startup.
-- [New Public Endpoints available](https://docs.runpod.io/public-endpoints/overview): [WAN 2.5](https://docs.runpod.io/public-endpoints/models/wan-2-5) combines image and audio to create lifelike videos, while [Nano Banana](https://docs.runpod.io/public-endpoints/models/nano-banana-edit) merges multiple images for composite creations.
+- [New Public Endpoints available](https://docs.runpod.io/model-apis/overview): [WAN 2.5](https://docs.runpod.io/model-apis/models/wan-2-5) combines image and audio to create lifelike videos, while [Nano Banana](https://docs.runpod.io/model-apis/models/nano-banana-edit) merges multiple images for composite creations.
 
 ## Hub revenue sharing launches and Pods UI gets refreshed
 
@@ -306,7 +306,7 @@ Flash now supports deploying endpoints to [multiple datacenters](https://docs.ru
 
 ## Public Endpoints arrive, Slurm Clusters in beta
 
-- [Public Endpoints](https://docs.runpod.io/public-endpoints/overview): Access state-of-the-art AI models through simple API calls with an integrated playground. Available endpoints include [Qwen Image Edit](https://docs.runpod.io/public-endpoints/models/qwen-image-edit), [Flux Kontext](https://docs.runpod.io/public-endpoints/models/flux-kontext-dev), [Cogito 671B](https://docs.runpod.io/public-endpoints/models/cogito-671b), and [Minimax Speech](https://docs.runpod.io/public-endpoints/models/minimax-speech).
+- [Public Endpoints](https://docs.runpod.io/model-apis/overview): Access state-of-the-art AI models through simple API calls with an integrated playground. Available endpoints include [Qwen Image Edit](https://docs.runpod.io/model-apis/models/qwen-image-edit), [Flux Kontext](https://docs.runpod.io/model-apis/models/flux-kontext-dev), [Cogito 671B](https://docs.runpod.io/model-apis/models/cogito-671b), and [Minimax Speech](https://docs.runpod.io/model-apis/models/minimax-speech).
 - [Slurm Clusters (beta)](https://docs.runpod.io/instant-clusters/slurm-clusters): Create on-demand multi-node clusters instantly with full Slurm scheduling support.
 
 ## S3-compatible storage and updated referral program

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/endpoints/endpoint-configurations.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/serverless/endpoints/endpoint-configurations.mdx)
+> Pinned source for Runpod main: [serverless/endpoints/endpoint-configurations.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/serverless/endpoints/endpoint-configurations.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/endpoints/endpoint-configurations
 
 # Endpoint settings
@@ -149,6 +149,9 @@ Results are permanently deleted after retention expires.
 ### FlashBoot
 
 Reduces cold starts by retaining worker state after spin-down, allowing faster "revival" than fresh boots. Most effective on endpoints with consistent traffic where workers frequently cycle between active and idle.
+
+FlashBoot applies only to Serverless endpoint workers and has no effect on Pods, which stay provisioned until you stop or terminate them.
+
 The console enables FlashBoot by default for new GPU and CPU endpoints, and you can edit existing endpoints to enable or disable it. REST v2 default: `flashboot` is `OFF`. Set it to `FLASHBOOT` to enable it.
 
 ### Model

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [integrations/overview.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/integrations/overview.mdx)
+> Pinned source for Runpod main: [integrations/overview.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/integrations/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/integrations/overview
 
 # Integrate your applications with Runpod
@@ -51,7 +51,7 @@ For protocols that require persistent connections or fall outside of standard HT
 
 ## Integrate with Model APIs
 
-[Model APIs](https://docs.runpod.io/public-endpoints/overview) are pre-deployed AI models that you can use for inference without setting up your own Serverless endpoint. They are extremely simple to integrate, requiring zero infrastructure configuration, and you can start using them immediately by pointing your application to the Model API URL.
+[Model APIs](https://docs.runpod.io/model-apis/overview) are pre-deployed AI models that you can use for inference without setting up your own Serverless endpoint. They are extremely simple to integrate, requiring zero infrastructure configuration, and you can start using them immediately by pointing your application to the Model API URL.
 
 The easiest way to get started is to use the [Model API playground](https://console.runpod.io/hub?tabSelected=public_endpoints) to configure your request parameters, then click the `API` tab to copy the code to your application.
 
@@ -69,7 +69,7 @@ You can integrate OpenAI-compatible tools with Runpod using any of the following
 
 ### Model APIs
 
-[Model APIs](https://docs.runpod.io/public-endpoints/overview) are pre-deployed AI models that you can use without setting up your own Serverless endpoint. They're vLLM-compatible and return OpenAI-compatible responses, so you can get started quickly without deploying
+[Model APIs](https://docs.runpod.io/model-apis/overview) are pre-deployed AI models that you can use without setting up your own Serverless endpoint. They're vLLM-compatible and return OpenAI-compatible responses, so you can get started quickly without deploying
 
 The following Model API URLs are available for OpenAI-compatible models:
 
@@ -81,9 +81,9 @@ https://api.runpod.ai/v2/qwen3-32b-awq/openai/v1
 https://api.runpod.ai/v2/granite-4-0-h-small/openai/v1
 ```
 
-See the [Qwen3 32B](https://docs.runpod.io/public-endpoints/models/qwen3-32b) and [IBM Granite 4.0](https://docs.runpod.io/public-endpoints/models/granite-4) model reference pages for parameters and pricing.
+See the [Qwen3 32B](https://docs.runpod.io/model-apis/models/qwen3-32b) and [IBM Granite 4.0](https://docs.runpod.io/model-apis/models/granite-4) model reference pages for parameters and pricing.
 
-For more information on the parameters and responses for each model, check the [Model API model reference](https://docs.runpod.io/public-endpoints/reference).
+For more information on the parameters and responses for each model, check the [Model API model reference](https://docs.runpod.io/model-apis/reference).
 
 ### vLLM endpoints
 

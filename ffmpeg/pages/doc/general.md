@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/general.texi](https://github.com/FFmpeg/FFmpeg/blob/a969c0ca8ab42e99afa652baf1b724a241893a39/doc/general.texi)
+> Pinned source for FFmpeg master: [doc/general.texi](https://github.com/FFmpeg/FFmpeg/blob/e54070a08c50d8194ecfcb349490b7bb34458f07/doc/general.texi)
 
 # External libraries
 
@@ -608,7 +608,7 @@ library:
 - DFA                        |     |  X
   \|  This format is used in Chronomaster game
 - DirectDraw Surface         |     |  X
-- DSD Stream File (DSF)      |     |  X
+- DSD Stream File (DSF)      |  X  |  X
 - DV video                   |  X  |  X
 - DXA                        |     |  X
   \|  This format is used in the non-Windows version of the Feeble Files
@@ -1433,8 +1433,8 @@ following image formats are supported:
 - DPCM Xilam DERF         |       |   X
 - DSD (Direct Stream Digital), least significant bit first   |    |   X
 - DSD (Direct Stream Digital), most significant bit first    |   X   |   X
-- DSD (Direct Stream Digital), least significant bit first, planar   |    |   X
-- DSD (Direct Stream Digital), most significant bit first, planar    |    |   X
+- DSD (Direct Stream Digital), least significant bit first, planar   |   X   |   X
+- DSD (Direct Stream Digital), most significant bit first, planar    |   X   |   X
 - DSP Group TrueSpeech    |       |   X
 - DST (Direct Stream Transfer)  |    |   X
 - DV audio                |       |   X

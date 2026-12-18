@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [serverless/endpoints/rolling-releases.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/serverless/endpoints/rolling-releases.mdx)
+> Pinned source for Runpod main: [serverless/endpoints/rolling-releases.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/serverless/endpoints/rolling-releases.mdx)
 > Canonical documentation: https://docs.runpod.io/serverless/endpoints/rolling-releases
 
 # Rolling releases

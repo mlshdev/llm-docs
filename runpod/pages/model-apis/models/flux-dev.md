@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [model-apis/models/flux-dev.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/model-apis/models/flux-dev.mdx)
+> Pinned source for Runpod main: [model-apis/models/flux-dev.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/model-apis/models/flux-dev.mdx)
 > Canonical documentation: https://docs.runpod.io/model-apis/models/flux-dev
 
 # Flux Dev
@@ -19,7 +19,7 @@ Flux Dev is Black Forest Labs' flagship image generation model, optimized for hi
 
 > **Note**
 >
-> For faster, cheaper generation during development, consider [Flux Schnell](https://docs.runpod.io/public-endpoints/models/flux-schnell) which is optimized for speed.
+> For faster, cheaper generation during development, consider [Flux Schnell](https://docs.runpod.io/model-apis/models/flux-schnell) which is optimized for speed.
 
 ## Request
 

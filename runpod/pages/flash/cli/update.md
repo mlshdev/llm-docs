@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [flash/cli/update.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/flash/cli/update.mdx)
+> Pinned source for Runpod main: [flash/cli/update.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/flash/cli/update.mdx)
 > Canonical documentation: https://docs.runpod.io/flash/cli/update
 
 # update

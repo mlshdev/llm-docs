@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/a969c0ca8ab42e99afa652baf1b724a241893a39/doc/ffmpeg-formats.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/e54070a08c50d8194ecfcb349490b7bb34458f07/doc/ffmpeg-formats.texi)
 
 # Description
 
@@ -2142,11 +2142,14 @@ of the other conditions to apply.
 - encryption\_kid *kid*
   set the media encryption key identifier in hexadecimal format
 
+- encryption\_iv *encryption\_iv*
+  Set the media constant encryption IV in hexadecimal format (16 bytes). This is
+  only supported with `cenc-aes-cbc` encryption scheme. Setting it otherwise is no-op.
+
 - encryption\_scheme *scheme*
-  configure the encryption scheme, allowed values are `none`, and
-  `cenc-aes-ctr`
-  The QuickTime `mov` muxer does not support `cenc-aes-ctr`.
-  The `hybrid_fragmented` flag is also incompatible with `cenc-aes-ctr`.
+  configure the encryption scheme, allowed values are `none`,
+  `cenc-aes-ctr` and `cenc-aes-cbc`
+  The QuickTime `mov` muxer does not support `cenc-aes-ctr` nor `cenc-aes-cbc`.
 
 - frag\_duration *duration*
   Create fragments that are *duration* microseconds long.
@@ -3181,6 +3184,22 @@ For ffmpeg versions before 7.0 you might have to use the `asetnsamples`
 filter to limit the muxed packet size, because this format does not support
 muxing packets larger than 65535 bytes (3640 samples). For newer ffmpeg
 versions audio is automatically packetized to 36000 byte (2000 sample) packets.
+
+## dsf
+
+DSD Stream File (DSF) muxer.
+
+It accepts a single `dsd_lsbf_planar` or `dsd_msbf_planar` audio
+stream, in packets of 4096 bytes per channel. Only the last packet may be
+shorter. The output must be seekable. Side surround channels are written as the
+back channels that DSF defines, in the same order.
+
+When converting from another DSD format, the decoder must be asked for DSD
+output:
+
+```text
+ffmpeg -request_sample_fmt dsd -i input.dff output.dsf
+```
 
 ## dv
 

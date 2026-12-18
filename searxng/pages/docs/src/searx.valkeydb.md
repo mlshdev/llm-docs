@@ -1,4 +1,4 @@
-> Pinned source for SearXNG master: [docs/src/searx.valkeydb.rst](https://github.com/searxng/searxng/blob/de722ab1bc957fd2e648bc2404b9155db69c617f/docs/src/searx.valkeydb.rst)
+> Pinned source for SearXNG master: [docs/src/searx.valkeydb.rst](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/docs/src/searx.valkeydb.rst)
 
 <a id="valkey-db"></a>
 

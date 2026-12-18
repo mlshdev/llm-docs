@@ -1,11 +1,11 @@
-> Pinned source for Runpod main: [model-apis/quickstart.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/model-apis/quickstart.mdx)
+> Pinned source for Runpod main: [model-apis/quickstart.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/model-apis/quickstart.mdx)
 > Canonical documentation: https://docs.runpod.io/model-apis/quickstart
 
 # Quickstart
 
 Generate your first image with Model APIs in under 5 minutes. Review setup and request guidance for Runpod Model APIs.
 
-This quickstart walks you through generating an image using Runpod Model APIs. You'll use the [Flux Schnell](https://docs.runpod.io/public-endpoints/models/flux-schnell) model, which is optimized for fast generation.
+This quickstart walks you through generating an image using Runpod Model APIs. You'll use the [Flux Schnell](https://docs.runpod.io/model-apis/models/flux-schnell) model, which is optimized for fast generation.
 
 ## Requirements
 
@@ -23,7 +23,7 @@ The fastest way to test Model APIs is through the browser-based playground.
 
 You've just generated your first image. The playground shows the estimated cost (\~$0.0025 for a 1024x1024 image).
 
-![](https://raw.githubusercontent.com/runpod/docs/33deff469b5982a125c30521fce3cf040128ffcf/images/public-endpoints-quickstart-playground.png)
+![](https://raw.githubusercontent.com/runpod/docs/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/images/public-endpoints-quickstart-playground.png)
 
 ## Step 2: Generate an image with the API
 
@@ -103,7 +103,7 @@ Open the `image_url` in your browser to view the generated image.
 
 ## Next steps
 
-- [Make API requests](https://docs.runpod.io/public-endpoints/requests): Learn about async requests, SDKs, and best practices.
-- [Model reference](https://docs.runpod.io/public-endpoints/reference): Explore all available models and their parameters.
-- [Connect AI coding tools](https://docs.runpod.io/public-endpoints/ai-coding-tools): Use Model APIs with Cursor, Cline, and OpenCode.
-- [Build a text-to-video pipeline](https://docs.runpod.io/tutorials/public-endpoints/text-to-video-pipeline): Chain multiple endpoints to generate videos from text prompts.
+- [Make API requests](https://docs.runpod.io/model-apis/requests): Learn about async requests, SDKs, and best practices.
+- [Model reference](https://docs.runpod.io/model-apis/reference): Explore all available models and their parameters.
+- [Connect AI coding tools](https://docs.runpod.io/model-apis/ai-coding-tools): Use Model APIs with Cursor, Cline, and OpenCode.
+- [Build a text-to-video pipeline](https://docs.runpod.io/tutorials/model-apis/text-to-video-pipeline): Chain multiple endpoints to generate videos from text prompts.

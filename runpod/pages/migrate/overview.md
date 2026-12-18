@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [migrate/overview.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/migrate/overview.mdx)
+> Pinned source for Runpod main: [migrate/overview.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/migrate/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/overview
 
 # Migrate to Runpod
@@ -89,7 +89,7 @@ The other platform's product name matters less than what the workload does. Sort
 
 | Workload                                                        | Runpod product                                                                                   | Start here                                                                           |
 | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
-| Calls a model someone else hosts.                               | [Model APIs](https://docs.runpod.io/public-endpoints/overview), when Runpod hosts that model.    | [Quickstart](https://docs.runpod.io/public-endpoints/quickstart)                     |
+| Calls a model someone else hosts.                               | [Model APIs](https://docs.runpod.io/model-apis/overview), when Runpod hosts that model.          | [Quickstart](https://docs.runpod.io/model-apis/quickstart)                           |
 | Takes a request, returns a response, and sits idle in between.  | [Serverless](https://docs.runpod.io/serverless/overview) queue-based endpoint.                   | [Serverless quickstart](https://docs.runpod.io/serverless/quickstart)                |
 | Runs your own HTTP server with custom routes and low latency.   | Serverless [load-balancing endpoint](https://docs.runpod.io/serverless/load-balancing/overview). | [Load balancing overview](https://docs.runpod.io/serverless/load-balancing/overview) |
 | Serves an LLM behind an OpenAI-compatible API.                  | Serverless endpoint running the [vLLM worker](https://docs.runpod.io/serverless/vllm/overview).  | [vLLM quickstart](https://docs.runpod.io/serverless/vllm/get-started)                |

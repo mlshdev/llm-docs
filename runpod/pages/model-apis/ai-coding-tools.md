@@ -1,11 +1,11 @@
-> Pinned source for Runpod main: [model-apis/ai-coding-tools.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/model-apis/ai-coding-tools.mdx)
+> Pinned source for Runpod main: [model-apis/ai-coding-tools.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/model-apis/ai-coding-tools.mdx)
 > Canonical documentation: https://docs.runpod.io/model-apis/ai-coding-tools
 
 # Connect AI coding tools with Model APIs
 
 Configure AI coding tools like OpenCode, Cursor, and Cline with Runpod Model APIs. Review setup and request guidance for Runpod Model APIs.
 
-Runpod's [Model APIs](https://docs.runpod.io/public-endpoints/overview) provide OpenAI-compatible APIs that are compatible with most AI coding assistants. This page shows you how to configure OpenCode, Cursor, and Cline to use Runpod's Model APIs as a model provider.
+Runpod's [Model APIs](https://docs.runpod.io/model-apis/overview) provide OpenAI-compatible APIs that are compatible with most AI coding assistants. This page shows you how to configure OpenCode, Cursor, and Cline to use Runpod's Model APIs as a model provider.
 
 ## Requirements
 
@@ -21,10 +21,10 @@ Before you start, you'll need:
 
 Runpod provides two Model APIs that can be used to power AI coding tools:
 
-| Model                                                                       | Base URL                                           | Model ID              | Context window |
-| --------------------------------------------------------------------------- | -------------------------------------------------- | --------------------- | -------------- |
-| [GPT OSS 120B](https://docs.runpod.io/public-endpoints/models/gpt-oss-120b) | `https://api.runpod.ai/v2/gpt-oss-120b/openai/v1`  | `openai/gpt-oss-120b` | 131,072 tokens |
-| [Qwen3 32B AWQ](https://docs.runpod.io/public-endpoints/models/qwen3-32b)   | `https://api.runpod.ai/v2/qwen3-32b-awq/openai/v1` | `Qwen/Qwen3-32B-AWQ`  | 32,768 tokens  |
+| Model                                                                 | Base URL                                           | Model ID              | Context window |
+| --------------------------------------------------------------------- | -------------------------------------------------- | --------------------- | -------------- |
+| [GPT OSS 120B](https://docs.runpod.io/model-apis/models/gpt-oss-120b) | `https://api.runpod.ai/v2/gpt-oss-120b/openai/v1`  | `openai/gpt-oss-120b` | 131,072 tokens |
+| [Qwen3 32B AWQ](https://docs.runpod.io/model-apis/models/qwen3-32b)   | `https://api.runpod.ai/v2/qwen3-32b-awq/openai/v1` | `Qwen/Qwen3-32B-AWQ`  | 32,768 tokens  |
 
 Both endpoints follow the OpenAI API specification, so they work with any tool that supports custom OpenAI-compatible providers.
 
@@ -115,7 +115,7 @@ OpenCode supports multiple provider configurations, so you can set up both Runpo
 
    Press Ctrl + p to open the command palette and select **Switch model** to select a Runpod endpoint.
 
-   ![](https://raw.githubusercontent.com/runpod/docs/33deff469b5982a125c30521fce3cf040128ffcf/images/ai-coding-opencode-command-palette.png)
+   ![](https://raw.githubusercontent.com/runpod/docs/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/images/ai-coding-opencode-command-palette.png)
 
 ## Configure Cursor
 
@@ -128,7 +128,7 @@ Cursor supports a single global OpenAI-compatible endpoint override, so you can 
 1. Launch Cursor and press Shift + Cmd + J (macOS) or Shift + Ctrl + J (Windows/Linux) to open Settings.
 2. Go to **Cursor Settings > Models** and expand the **API Keys** section.
 
-   ![](https://raw.githubusercontent.com/runpod/docs/33deff469b5982a125c30521fce3cf040128ffcf/images/ai-coding-cursor-settings.png)
+   ![](https://raw.githubusercontent.com/runpod/docs/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/images/ai-coding-cursor-settings.png)
 3. Find the **OpenAI API Key** field. Enable it, then enter your Runpod API key (`rpa_...`).
 4. Enable **Override OpenAI Base URL** and enter:
 
@@ -158,7 +158,7 @@ Cline is a VS Code extension with its own settings panel. Unlike Cursor, Cline s
    | API Key  | `rpa_YOUR_API_KEY`                                |
    | Model ID | `openai/gpt-oss-120b`                             |
 
-   ![](https://raw.githubusercontent.com/runpod/docs/33deff469b5982a125c30521fce3cf040128ffcf/images/ai-coding-cline-settings.png)
+   ![](https://raw.githubusercontent.com/runpod/docs/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/images/ai-coding-cline-settings.png)
 4. Click **Save** to apply your settings.
 
 To use Qwen3 instead, use these values:

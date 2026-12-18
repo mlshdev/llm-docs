@@ -1,4 +1,4 @@
-> Pinned source for SearXNG master: [README.rst](https://github.com/searxng/searxng/blob/de722ab1bc957fd2e648bc2404b9155db69c617f/README.rst)
+> Pinned source for SearXNG master: [README.rst](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/README.rst)
 
 <a id="metasearch-engine"></a> <a id="installation-guide"></a> <a id="configuration-guide"></a> <a id="contributing"></a> <a id="license"></a>
 

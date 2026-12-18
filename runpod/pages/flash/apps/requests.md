@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [flash/apps/requests.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/flash/apps/requests.mdx)
+> Pinned source for Runpod main: [flash/apps/requests.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/flash/apps/requests.mdx)
 > Canonical documentation: https://docs.runpod.io/flash/apps/requests
 
 # Send API requests to deployed endpoints

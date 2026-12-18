@@ -1,4 +1,4 @@
-> Pinned source for SearXNG master: [CONTRIBUTING.rst](https://github.com/searxng/searxng/blob/de722ab1bc957fd2e648bc2404b9155db69c617f/CONTRIBUTING.rst)
+> Pinned source for SearXNG master: [CONTRIBUTING.rst](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/CONTRIBUTING.rst)
 
 <a id="quickstart-guide"></a> <a id="commits-guide"></a> <a id="ai-policy"></a> <a id="weblate"></a> <a id="github-codespaces"></a> <a id="120-hours-per-month"></a> <a id="list-of-existing-codespaces"></a>
 
@@ -45,6 +45,13 @@ If you would like to introduce a big architectural change or do a refactor,
 either in the codebase or the development tooling, please open an issue with a
 proposal first. This way we can think together about the problem and probably
 come up with a better solution.
+
+Tests are only required for architectural changes in SearXNG's core, not for
+specific engine implementations as it's infeasible to maintain them.
+
+Please make sure to test all your changes by hand (i.e. by running SearXNG)
+before submitting a pull request. We (the reviewers) are not responsible for
+testing if your code works.
 
 ## Coding conventions and guidelines
 

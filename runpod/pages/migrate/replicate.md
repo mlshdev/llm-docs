@@ -1,11 +1,11 @@
-> Pinned source for Runpod main: [migrate/replicate.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/migrate/replicate.mdx)
+> Pinned source for Runpod main: [migrate/replicate.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/migrate/replicate.mdx)
 > Canonical documentation: https://docs.runpod.io/migrate/replicate
 
 # Migrate from Replicate to Runpod
 
 Move Replicate models, Cog predictors, deployments, and client code to Runpod Model APIs and Serverless.
 
-This guide is for teams that call models on [Replicate](https://replicate.com/docs) or host their own [Cog](https://cog.run) models there. Calls to [official models](https://replicate.com/docs/topics/models/official-models) map to Runpod [Model APIs](https://docs.runpod.io/public-endpoints/overview) where Runpod hosts the same model. Your own Cog models and [deployments](https://replicate.com/docs/topics/deployments) map to Runpod [Serverless](https://docs.runpod.io/serverless/overview) queue-based endpoints, and [trainings](https://replicate.com/docs/get-started/fine-tune-with-flux) map to Pods or `@app.task` runs in the Runpod SDK. At the end you'll have each workload running on Runpod, your client code calling it, and Replicate scaled down.
+This guide is for teams that call models on [Replicate](https://replicate.com/docs) or host their own [Cog](https://cog.run) models there. Calls to [official models](https://replicate.com/docs/topics/models/official-models) map to Runpod [Model APIs](https://docs.runpod.io/model-apis/overview) where Runpod hosts the same model. Your own Cog models and [deployments](https://replicate.com/docs/topics/deployments) map to Runpod [Serverless](https://docs.runpod.io/serverless/overview) queue-based endpoints, and [trainings](https://replicate.com/docs/get-started/fine-tune-with-flux) map to Pods or `@app.task` runs in the Runpod SDK. At the end you'll have each workload running on Runpod, your client code calling it, and Replicate scaled down.
 
 > **Tip**
 >
@@ -15,7 +15,7 @@ This guide is for teams that call models on [Replicate](https://replicate.com/do
 
 | Replicate concept                                                                           | Runpod equivalent                                                                                                                                                        | Notes                                                                                                                                                |
 | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Official model (always on, billed per output)                                               | [Model API](https://docs.runpod.io/public-endpoints/overview)                                                                                                            | Only for models in the [Model APIs model reference](https://docs.runpod.io/public-endpoints/reference). Billed per output.                           |
+| Official model (always on, billed per output)                                               | [Model API](https://docs.runpod.io/model-apis/overview)                                                                                                                  | Only for models in the [Model APIs model reference](https://docs.runpod.io/model-apis/reference). Billed per output.                                 |
 | Community or public model (shared hardware, billed for run time)                            | Model API, a [Hub](https://docs.runpod.io/hub/overview) repo you deploy, or your own Serverless endpoint                                                                 | On Runpod you run your own copy of anything that isn't a Model API.                                                                                  |
 | Private model                                                                               | Serverless [queue-based endpoint](https://docs.runpod.io/serverless/endpoints/overview)                                                                                  | Scales to zero by default.                                                                                                                           |
 | Deployment (`min_instances`, `max_instances`, `hardware`)                                   | Serverless endpoint (active workers, max workers, GPU pools)                                                                                                             | See [Endpoint settings](https://docs.runpod.io/serverless/endpoints/endpoint-configurations).                                                        |
@@ -176,7 +176,7 @@ If you use a coding agent, also connect the [Runpod MCP server](https://docs.run
 
 | What you run on Replicate                                                          | Where it lands on Runpod                                                                                                              | Why                                                                                   |
 | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Calls to an official or popular public model that Runpod also hosts                | [Model API](https://docs.runpod.io/public-endpoints/overview)                                                                         | Nothing to deploy. You change the URL, the input fields, and how you read the output. |
+| Calls to an official or popular public model that Runpod also hosts                | [Model API](https://docs.runpod.io/model-apis/overview)                                                                               | Nothing to deploy. You change the URL, the input fields, and how you read the output. |
 | Calls to an open-source model that isn't a Model API (for example, speech-to-text) | A [Hub](https://docs.runpod.io/hub/overview) repo deployed to your account                                                            | A maintained worker with a handler already written.                                   |
 | An LLM you call for chat or completions                                            | Model API with an OpenAI-compatible route, or a [vLLM worker](https://docs.runpod.io/serverless/vllm/overview)                        | Both expose `/openai/v1`.                                                             |
 | Your own Cog model, and you want the fastest move                                  | Serverless queue-based endpoint running your Cog image through [cog-worker](https://docs.runpod.io/tutorials/migrations/cog/overview) | No code changes. Adds an HTTP hop inside the worker.                                  |
@@ -188,29 +188,29 @@ If you use a coding agent, also connect the [Runpod MCP server](https://docs.run
 
 ### Model API model map
 
-These are the model families Runpod hosts as Model APIs, with the endpoint ID you put in the URL. Check the [model reference](https://docs.runpod.io/public-endpoints/reference) for the full list, since models are added and retired.
+These are the model families Runpod hosts as Model APIs, with the endpoint ID you put in the URL. Check the [model reference](https://docs.runpod.io/model-apis/reference) for the full list, since models are added and retired.
 
-| Model family                        | Runpod Model API ID                                                                                         | Output field                                        |
-| ----------------------------------- | ----------------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
-| FLUX.1 schnell                      | [`black-forest-labs-flux-1-schnell`](https://docs.runpod.io/public-endpoints/models/flux-schnell)           | `output.image_url`                                  |
-| FLUX.1 dev                          | [`black-forest-labs-flux-1-dev`](https://docs.runpod.io/public-endpoints/models/flux-dev)                   | `output.image_url`                                  |
-| FLUX.1 Kontext dev                  | [`black-forest-labs-flux-1-kontext-dev`](https://docs.runpod.io/public-endpoints/models/flux-kontext-dev)   | `output.image_url`                                  |
-| Qwen Image                          | [`qwen-image-t2i`](https://docs.runpod.io/public-endpoints/models/qwen-image)                               | See the model page.                                 |
-| Seedream 4.0                        | [`seedream-v4-t2i`](https://docs.runpod.io/public-endpoints/models/seedream-4-t2i)                          | See the model page.                                 |
-| Nano Banana 2 (edit)                | [`google-nano-banana-2-edit`](https://docs.runpod.io/public-endpoints/models/nano-banana-2-edit)            | See the model page.                                 |
-| Wan 2.5 (image-to-video)            | [`wan-2-5`](https://docs.runpod.io/public-endpoints/models/wan-2-5)                                         | `output.result`                                     |
-| Wan 2.6 (text-to-video)             | [`wan-2-6-t2v`](https://docs.runpod.io/public-endpoints/models/wan-2-6-t2v)                                 | See the model page.                                 |
-| Wan 2.2 (image-to-video, 720p)      | [`wan-2-2-i2v-720`](https://docs.runpod.io/public-endpoints/models/wan-2-2-i2v)                             | See the model page.                                 |
-| Kling v2.6 Motion Control           | [`kling-v2-6-std-motion-control`](https://docs.runpod.io/public-endpoints/models/kling-v2-6-motion-control) | See the model page.                                 |
-| Kling Video O1 (reference-to-video) | [`kling-video-o1-r2v`](https://docs.runpod.io/public-endpoints/models/kling-video-o1-r2v)                   | `output.result`                                     |
-| Seedance 2.5 (text-to-video)        | [`tdq07exynr7zux`](https://docs.runpod.io/public-endpoints/models/seedance-2-5-t2v)                         | `output.result`                                     |
-| Seedance 2.5 (image-to-video)       | [`16jsvx5ncmm24x`](https://docs.runpod.io/public-endpoints/models/seedance-2-5-i2v)                         | `output.result`                                     |
-| Sora 2 (image-to-video)             | [`sora-2-i2v`](https://docs.runpod.io/public-endpoints/models/sora-2)                                       | See the model page.                                 |
-| Qwen3 32B                           | [`qwen3-32b-awq`](https://docs.runpod.io/public-endpoints/models/qwen3-32b)                                 | `output[0].choices[0].tokens`, or OpenAI-compatible |
-| IBM Granite 4.0                     | [`granite-4-0-h-small`](https://docs.runpod.io/public-endpoints/models/granite-4)                           | See the model page.                                 |
-| Moonshot Kimi                       | [`moonshot-kimi`](https://docs.runpod.io/public-endpoints/models/moonshot-kimi)                             | OpenAI-compatible                                   |
-| Chatterbox Turbo (text-to-speech)   | [`chatterbox-turbo`](https://docs.runpod.io/public-endpoints/models/chatterbox-turbo)                       | `output.audio_url`                                  |
-| Minimax Speech 02 HD                | [`minimax-speech-02-hd`](https://docs.runpod.io/public-endpoints/models/minimax-speech)                     | See the model page.                                 |
+| Model family                        | Runpod Model API ID                                                                                   | Output field                                        |
+| ----------------------------------- | ----------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
+| FLUX.1 schnell                      | [`black-forest-labs-flux-1-schnell`](https://docs.runpod.io/model-apis/models/flux-schnell)           | `output.image_url`                                  |
+| FLUX.1 dev                          | [`black-forest-labs-flux-1-dev`](https://docs.runpod.io/model-apis/models/flux-dev)                   | `output.image_url`                                  |
+| FLUX.1 Kontext dev                  | [`black-forest-labs-flux-1-kontext-dev`](https://docs.runpod.io/model-apis/models/flux-kontext-dev)   | `output.image_url`                                  |
+| Qwen Image                          | [`qwen-image-t2i`](https://docs.runpod.io/model-apis/models/qwen-image)                               | See the model page.                                 |
+| Seedream 4.0                        | [`seedream-v4-t2i`](https://docs.runpod.io/model-apis/models/seedream-4-t2i)                          | See the model page.                                 |
+| Nano Banana 2 (edit)                | [`google-nano-banana-2-edit`](https://docs.runpod.io/model-apis/models/nano-banana-2-edit)            | See the model page.                                 |
+| Wan 2.5 (image-to-video)            | [`wan-2-5`](https://docs.runpod.io/model-apis/models/wan-2-5)                                         | `output.result`                                     |
+| Wan 2.6 (text-to-video)             | [`wan-2-6-t2v`](https://docs.runpod.io/model-apis/models/wan-2-6-t2v)                                 | See the model page.                                 |
+| Wan 2.2 (image-to-video, 720p)      | [`wan-2-2-i2v-720`](https://docs.runpod.io/model-apis/models/wan-2-2-i2v)                             | See the model page.                                 |
+| Kling v2.6 Motion Control           | [`kling-v2-6-std-motion-control`](https://docs.runpod.io/model-apis/models/kling-v2-6-motion-control) | See the model page.                                 |
+| Kling Video O1 (reference-to-video) | [`kling-video-o1-r2v`](https://docs.runpod.io/model-apis/models/kling-video-o1-r2v)                   | `output.result`                                     |
+| Seedance 2.5 (text-to-video)        | [`tdq07exynr7zux`](https://docs.runpod.io/model-apis/models/seedance-2-5-t2v)                         | `output.result`                                     |
+| Seedance 2.5 (image-to-video)       | [`16jsvx5ncmm24x`](https://docs.runpod.io/model-apis/models/seedance-2-5-i2v)                         | `output.result`                                     |
+| Sora 2 (image-to-video)             | [`sora-2-i2v`](https://docs.runpod.io/model-apis/models/sora-2)                                       | See the model page.                                 |
+| Qwen3 32B                           | [`qwen3-32b-awq`](https://docs.runpod.io/model-apis/models/qwen3-32b)                                 | `output[0].choices[0].tokens`, or OpenAI-compatible |
+| IBM Granite 4.0                     | [`granite-4-0-h-small`](https://docs.runpod.io/model-apis/models/granite-4)                           | See the model page.                                 |
+| Moonshot Kimi                       | [`moonshot-kimi`](https://docs.runpod.io/model-apis/models/moonshot-kimi)                             | OpenAI-compatible                                   |
+| Chatterbox Turbo (text-to-speech)   | [`chatterbox-turbo`](https://docs.runpod.io/model-apis/models/chatterbox-turbo)                       | `output.audio_url`                                  |
+| Minimax Speech 02 HD                | [`minimax-speech-02-hd`](https://docs.runpod.io/model-apis/models/minimax-speech)                     | See the model page.                                 |
 
 > **Note**
 >
@@ -1108,7 +1108,7 @@ Scripts that manage Replicate resources map to runpodctl or REST v2. See the [AP
 | `DELETE /v1/deployments/OWNER/NAME`                        | `DELETE https://api.runpod.io/v2/serverless/ENDPOINT_ID`, or `runpodctl serverless delete`                               |
 | `GET /v1/hardware`                                         | `GET https://api.runpod.io/v2/catalog/gpus`, or `runpodctl gpu list`                                                     |
 | `POST /v1/models/OWNER/NAME/versions/VERSION_ID/trainings` | `runpodctl pod create`, or an `@app.task` call                                                                           |
-| `GET /v1/models`, `GET /v1/collections`                    | [Model APIs model reference](https://docs.runpod.io/public-endpoints/reference), `runpodctl hub list` and `search`       |
+| `GET /v1/models`, `GET /v1/collections`                    | [Model APIs model reference](https://docs.runpod.io/model-apis/reference), `runpodctl hub list` and `search`             |
 | `GET /v1/account`                                          | `runpodctl user`                                                                                                         |
 
 ### CLI command map
@@ -1239,7 +1239,7 @@ Use the runpod-cloud-migrate skill to migrate this project from Replicate to Run
 - [Endpoint settings](https://docs.runpod.io/serverless/endpoints/endpoint-configurations)
 
   Tune workers, timeouts, FlashBoot, and GPU priority.
-- [Model APIs model reference](https://docs.runpod.io/public-endpoints/reference)
+- [Model APIs model reference](https://docs.runpod.io/model-apis/reference)
 
   See every hosted model, its parameters, and its pricing.
 - [Runpod SDK](https://docs.runpod.io/sdk/overview)

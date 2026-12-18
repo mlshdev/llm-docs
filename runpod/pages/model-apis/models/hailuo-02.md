@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [model-apis/models/hailuo-02.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/model-apis/models/hailuo-02.mdx)
+> Pinned source for Runpod main: [model-apis/models/hailuo-02.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/model-apis/models/hailuo-02.mdx)
 > Canonical documentation: https://docs.runpod.io/model-apis/models/hailuo-02
 
 # Hailuo 02 Standard
@@ -99,7 +99,7 @@ const result = await response.json();
 console.log(result.output.result);
 ```
 
-Video generation can take longer than a synchronous request waits. If `/runsync` returns a status of `IN_PROGRESS` or `IN_QUEUE`, poll `/status` with the returned job ID, or submit with `/run` from the start. See [Make API requests](https://docs.runpod.io/public-endpoints/requests).
+Video generation can take longer than a synchronous request waits. If `/runsync` returns a status of `IN_PROGRESS` or `IN_QUEUE`, poll `/status` with the returned job ID, or submit with `/run` from the start. See [Make API requests](https://docs.runpod.io/model-apis/requests).
 
 ## Response
 

@@ -1,21 +1,21 @@
-> Pinned source for Runpod main: [tutorials/model-apis/text-to-video-pipeline.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/tutorials/model-apis/text-to-video-pipeline.mdx)
+> Pinned source for Runpod main: [tutorials/model-apis/text-to-video-pipeline.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/tutorials/model-apis/text-to-video-pipeline.mdx)
 > Canonical documentation: https://docs.runpod.io/tutorials/model-apis/text-to-video-pipeline
 
 # Build a text-to-video pipeline
 
 Chain multiple Model APIs to generate videos from text prompts using Python. Follow the implementation steps in this Runpod tutorial.
 
-This tutorial shows you how to build a complete text-to-video pipeline by chaining three Runpod [Model APIs](https://docs.runpod.io/public-endpoints/overview) together. You'll take a simple idea and transform it into an animated video, all with a single Python script.
+This tutorial shows you how to build a complete text-to-video pipeline by chaining three Runpod [Model APIs](https://docs.runpod.io/model-apis/overview) together. You'll take a simple idea and transform it into an animated video, all with a single Python script.
 
-![](https://raw.githubusercontent.com/runpod/docs/33deff469b5982a125c30521fce3cf040128ffcf/images/cool-cat-pe-pipeline.jpeg)
+![](https://raw.githubusercontent.com/runpod/docs/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/images/cool-cat-pe-pipeline.jpeg)
 
 ## What you'll build
 
 The pipeline takes a basic prompt like "a cat wearing sunglasses" and:
 
-1. Uses [Qwen3 32B](https://docs.runpod.io/public-endpoints/models/qwen3-32b) to enhance the prompt into a detailed image description.
-2. Uses [Flux Schnell](https://docs.runpod.io/public-endpoints/models/flux-schnell) to generate an image from the enhanced prompt.
-3. Uses [WAN 2.5](https://docs.runpod.io/public-endpoints/models/wan-2-5) to animate the image into a 5-second video.
+1. Uses [Qwen3 32B](https://docs.runpod.io/model-apis/models/qwen3-32b) to enhance the prompt into a detailed image description.
+2. Uses [Flux Schnell](https://docs.runpod.io/model-apis/models/flux-schnell) to generate an image from the enhanced prompt.
+3. Uses [WAN 2.5](https://docs.runpod.io/model-apis/models/wan-2-5) to animate the image into a 5-second video.
 
 ```mermaid
 %%{init: {'theme':'base', 'themeVariables': { 'primaryColor':'#9289FE','primaryTextColor':'#fff','primaryBorderColor':'#9289FE','lineColor':'#684DF3','secondaryColor':'#AE6DFF','tertiaryColor':'#FCB1FF','edgeLabelBackground':'#5D29F0', 'fontSize':'15px','fontFamily':'font-inter'}}}%%
@@ -527,15 +527,15 @@ Now that you have a working pipeline, you can extend it in several ways:
 
 - **Try different prompts**: Experiment with landscapes, characters, or abstract concepts.
 - **Adjust video settings**: Change the duration or resolution in the WAN 2.5 request.
-- **Use different models**: Swap Flux Schnell for [Flux Dev](https://docs.runpod.io/public-endpoints/models/flux-dev) for higher quality (but slower) generation.
+- **Use different models**: Swap Flux Schnell for [Flux Dev](https://docs.runpod.io/model-apis/models/flux-dev) for higher quality (but slower) generation.
 - **Add error handling**: Implement retries for transient failures.
 - **Build a web interface**: Wrap the pipeline in a Flask or FastAPI application.
 - **Batch processing**: Process multiple prompts in parallel.
 
 ## Related resources
 
-- [Model APIs overview](https://docs.runpod.io/public-endpoints/overview)
-- [Qwen3 32B reference](https://docs.runpod.io/public-endpoints/models/qwen3-32b)
-- [Flux Schnell reference](https://docs.runpod.io/public-endpoints/models/flux-schnell)
-- [WAN 2.5 reference](https://docs.runpod.io/public-endpoints/models/wan-2-5)
-- [Vercel AI SDK](https://docs.runpod.io/public-endpoints/ai-sdk) for TypeScript projects
+- [Model APIs overview](https://docs.runpod.io/model-apis/overview)
+- [Qwen3 32B reference](https://docs.runpod.io/model-apis/models/qwen3-32b)
+- [Flux Schnell reference](https://docs.runpod.io/model-apis/models/flux-schnell)
+- [WAN 2.5 reference](https://docs.runpod.io/model-apis/models/wan-2-5)
+- [Vercel AI SDK](https://docs.runpod.io/model-apis/ai-sdk) for TypeScript projects

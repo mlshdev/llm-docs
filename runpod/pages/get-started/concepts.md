@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [get-started/concepts.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/get-started/concepts.mdx)
+> Pinned source for Runpod main: [get-started/concepts.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/get-started/concepts.mdx)
 > Canonical documentation: https://docs.runpod.io/get-started/concepts
 
 # Concepts
@@ -25,7 +25,7 @@ The decorator-based framework that is now part of the [Runpod SDK](https://docs.
 
 A dedicated GPU or CPU instance for containerized AI/ML workloads, such as training models, running inference, or other compute-intensive tasks.
 
-## [Model API](https://docs.runpod.io/public-endpoints/overview)
+## [Model API](https://docs.runpod.io/model-apis/overview)
 
 An AI model API hosted by Runpod that you can access directly without deploying your own infrastructure.
 

@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/a969c0ca8ab42e99afa652baf1b724a241893a39/doc/ffmpeg-filters.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/e54070a08c50d8194ecfcb349490b7bb34458f07/doc/ffmpeg-filters.texi)
 
 # Description
 
@@ -15042,6 +15042,7 @@ Available value for *flags* is:
 
 Double the frame rate, using Frame Rate Converter (FRC) provided by
 AMD Advanced Media Framework library for hardware acceleration.
+NV12 and P010 inputs require even width and height.
 
 The filter accepts the following options:
 
@@ -15076,6 +15077,10 @@ which the DirectX 11 engine requires. Otherwise, the AMF runtime default
 
 - profile
   Level of hierarchical motion search.
+  - auto
+    Select the profile from the input height: `super` for 1440 lines or
+    more, `high` otherwise.
+
   - low
     Less levels of hierarchical motion search.
     Only recommended for extremely low resolutions.
@@ -15104,6 +15109,7 @@ which the DirectX 11 engine requires. Otherwise, the AMF runtime default
 
 AMD AMF VQ Enhancer filter.
 This filter applies AMD AMF VQ Enhancement to the input video.
+NV12 and P010 inputs require even width and height.
 
 This filter accepts the following option:
 
@@ -23972,6 +23978,9 @@ To get full functionality (such as async execution), please use the dnn\_process
 
 Upscale (size increasing) for the input video using AMD Advanced Media Framework library for hardware acceleration.
 Use advanced algorithms for upscaling with higher output quality.
+NV12 and P010 inputs require even width and height. This restriction applies
+to the format the scaler receives: the `point` and `sr1-1`
+algorithms convert subsampled input to packed RGB first.
 Setting the output width and height works in the same way as for the scale filter.
 
 The filter accepts the following options:
@@ -26792,6 +26801,9 @@ ffmpeg -i ref.mpg -vf vmafmotion -f null -
 
 Scale (resize) and convert colorspace, transfer characteristics or color primaries for the input video, using AMD Advanced Media Framework library for hardware acceleration.
 Setting the output width and height works in the same way as for the scale filter.
+
+The filter applies the cropping of the input frames. AMF may round an exact
+crop of a subsampled surface to chroma-aligned dimensions.
 
 The filter accepts the following options:
 

@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [overview.mdx](https://github.com/runpod/docs/blob/33deff469b5982a125c30521fce3cf040128ffcf/overview.mdx)
+> Pinned source for Runpod main: [overview.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/overview.mdx)
 > Canonical documentation: https://docs.runpod.io/overview
 
 # Welcome to Runpod
@@ -30,7 +30,7 @@ Runpod is a cloud computing platform built for AI, machine learning, and general
 
 ## Use our model endpoints
 
-Runpod offers [Model APIs](https://docs.runpod.io/public-endpoints/overview) for instant API access to pre-deployed AI models for image, video, audio, and text generation. No deployment or infrastructure required—just [create an API key](https://docs.runpod.io/get-started/credentials#api-keys) and make a request:
+Runpod offers [Model APIs](https://docs.runpod.io/model-apis/overview) for instant API access to pre-deployed AI models for image, video, audio, and text generation. No deployment or infrastructure required—just [create an API key](https://docs.runpod.io/get-started/credentials#api-keys) and make a request:
 
 ```python Python
 import requests
@@ -68,7 +68,7 @@ curl -X POST "https://api.runpod.ai/v2/black-forest-labs-flux-1-schnell/runsync"
     }'
 ```
 
-For a list of available models, see the [model reference](https://docs.runpod.io/public-endpoints/reference).
+For a list of available models, see the [model reference](https://docs.runpod.io/model-apis/reference).
 
 ## Guides and examples
 
@@ -81,7 +81,7 @@ For a list of available models, see the [model reference](https://docs.runpod.io
 - [Generate images with Flash scripts](https://docs.runpod.io/tutorials/flash/image-generation-with-sdxl)
 
   Use a hybrid local/remote script to generate images with SDXL.
-- [Text-to-video pipeline](https://docs.runpod.io/tutorials/public-endpoints/text-to-video-pipeline)
+- [Text-to-video pipeline](https://docs.runpod.io/tutorials/model-apis/text-to-video-pipeline)
 
   Create a multi-model pipeline for video generation.
 - [Build a load balancing API](https://docs.runpod.io/tutorials/flash/build-rest-api-with-load-balancer)
