@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [model-apis/requests.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/model-apis/requests.mdx)
+> Pinned source for Runpod main: [model-apis/requests.mdx](https://github.com/runpod/docs/blob/f2816d8b9fcad61c2615fd9f1ad08001679da423/model-apis/requests.mdx)
 > Canonical documentation: https://docs.runpod.io/model-apis/requests
 
 # Make API requests
@@ -16,7 +16,7 @@ This guide covers all the ways to interact with Model APIs, from testing in the 
 
 The Model API playground lets you test models directly in your browser before writing any code.
 
-![](https://raw.githubusercontent.com/runpod/docs/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/images/public-endpoint-playground.png)
+![](https://raw.githubusercontent.com/runpod/docs/f2816d8b9fcad61c2615fd9f1ad08001679da423/images/public-endpoint-playground.png)
 
 The playground offers:
 
@@ -43,7 +43,7 @@ Under **Result**, you can use the dropdown menu to show either a preview of the 
 
 ### Generate code from the playground
 
-![](https://raw.githubusercontent.com/runpod/docs/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/images/public-endpoint-api-playground.png)
+![](https://raw.githubusercontent.com/runpod/docs/f2816d8b9fcad61c2615fd9f1ad08001679da423/images/public-endpoint-api-playground.png)
 
 After testing a model in the playground, you can automatically generate an API request to use in your application.
 

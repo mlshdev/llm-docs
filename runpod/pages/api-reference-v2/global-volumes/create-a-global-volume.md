@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/global-volumes/create-a-global-volume.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/api-reference-v2/global-volumes/create-a-global-volume.mdx)
+> Pinned source for Runpod main: [api-reference-v2/global-volumes/create-a-global-volume.mdx](https://github.com/runpod/docs/blob/f2816d8b9fcad61c2615fd9f1ad08001679da423/api-reference-v2/global-volumes/create-a-global-volume.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/global-volumes/create-a-global-volume
 
 # Create A Global Volume
@@ -72,6 +72,19 @@ Returns `201` with the created global volume, including its assigned
         - `items` (string)
       - `code` (string): Machine-readable reason for the error. Absent when there is none. Routes that set it declare which values they send; branch on `code`, not on `detail`.
     - Example `insufficientAccess`: `{"title":"Forbidden","status":403,"detail":"access denied"}`
+- `409`: The request conflicts with the current state of the account or of another volume.
+  - Header `RateLimit` (string): Live quota state for the caller, per the IETF ratelimit-headers draft.
+  - Header `RateLimit-Policy` (string): The quota policy behind `RateLimit`, per the IETF ratelimit-headers draft.
+  - Media type: `application/problem+json`
+    - Schema: Problem body for a `409` from a global volume route.
+      - allOf:
+        - `variant 1` (object)
+          - `title` (required; string): Short human-readable summary
+          - `status` (required; integer): HTTP status code
+          - `detail` (required; string): Human-readable explanation
+          - `errors` (array): Individual request-validation failures.
+            - `items` (string)
+          - `code` (string): Machine-readable reason for the error. Absent when there is none. Routes that set it declare which values they send; branch on `code`, not on `detail`.
 - `413`: The incoming request body exceeds 1048576 bytes (1 MiB). Body size is checked after authentication and rate limiting. GET and DELETE reject any nonempty request body with `422` instead. An operation can also return this status when the request it expands into is too large, even if the incoming body is within the limit.
   - Header `RateLimit` (string): Live quota state for the caller, per the IETF ratelimit-headers draft.
   - Header `RateLimit-Policy` (string): The quota policy behind `RateLimit`, per the IETF ratelimit-headers draft.

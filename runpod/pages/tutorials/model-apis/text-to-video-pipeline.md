@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [tutorials/model-apis/text-to-video-pipeline.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/tutorials/model-apis/text-to-video-pipeline.mdx)
+> Pinned source for Runpod main: [tutorials/model-apis/text-to-video-pipeline.mdx](https://github.com/runpod/docs/blob/f2816d8b9fcad61c2615fd9f1ad08001679da423/tutorials/model-apis/text-to-video-pipeline.mdx)
 > Canonical documentation: https://docs.runpod.io/tutorials/model-apis/text-to-video-pipeline
 
 # Build a text-to-video pipeline
@@ -7,7 +7,7 @@ Chain multiple Model APIs to generate videos from text prompts using Python. Fol
 
 This tutorial shows you how to build a complete text-to-video pipeline by chaining three Runpod [Model APIs](https://docs.runpod.io/model-apis/overview) together. You'll take a simple idea and transform it into an animated video, all with a single Python script.
 
-![](https://raw.githubusercontent.com/runpod/docs/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/images/cool-cat-pe-pipeline.jpeg)
+![](https://raw.githubusercontent.com/runpod/docs/f2816d8b9fcad61c2615fd9f1ad08001679da423/images/cool-cat-pe-pipeline.jpeg)
 
 ## What you'll build
 

@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [CONTRIBUTING.md](https://github.com/FFmpeg/FFmpeg/blob/e54070a08c50d8194ecfcb349490b7bb34458f07/CONTRIBUTING.md)
+> Pinned source for FFmpeg master: [CONTRIBUTING.md](https://github.com/FFmpeg/FFmpeg/blob/27f3844ea15e790a4cafab4cf1016b8d94927d42/CONTRIBUTING.md)
 
 # Note to Github users
 

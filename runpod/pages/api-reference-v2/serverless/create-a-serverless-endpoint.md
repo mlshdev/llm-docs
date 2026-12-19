@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/serverless/create-a-serverless-endpoint.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/api-reference-v2/serverless/create-a-serverless-endpoint.mdx)
+> Pinned source for Runpod main: [api-reference-v2/serverless/create-a-serverless-endpoint.mdx](https://github.com/runpod/docs/blob/f2816d8b9fcad61c2615fd9f1ad08001679da423/api-reference-v2/serverless/create-a-serverless-endpoint.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/serverless/create-a-serverless-endpoint
 
 # Create A Serverless Endpoint
@@ -61,6 +61,11 @@ one type in the selection — a selection that leaves none is
 rejected.
 
 **Authentication:** `bearerAuth`
+
+**Parameters**
+
+- `Idempotency-Key` (header; string; minimum length: `1`; maximum length: `128`): Makes the create safe to retry after a lost response. Repeating the request with the same key and the same body within 24 hours returns what the first request created instead of creating another: the same `201`, with the resource in its current state. The same key with a different body is a `409`. If what the first request created has been deleted since, the retry is a `409` too: use a new key. A create that fails before anything is created does not use the key, so a retry with it creates again. After 24 hours the key expires and the same request creates anew. Keys are unique per caller, separately for pods and for endpoints, and are compared without regard to case: a key that differs from an earlier one only in case is a `409`. Leading and trailing whitespace is not part of the key (HTTP strips it from header values).
+  - Example: `create-7f3c9a`
 
 **Request body** (required)
 

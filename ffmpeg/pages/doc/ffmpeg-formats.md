@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/e54070a08c50d8194ecfcb349490b7bb34458f07/doc/ffmpeg-formats.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/27f3844ea15e790a4cafab4cf1016b8d94927d42/doc/ffmpeg-formats.texi)
 
 # Description
 
@@ -1262,8 +1262,11 @@ This demuxer accepts the following options:
   to demuxing linearly from the beginning. Default is true.
 
 - ignore\_editlist
-  Ignore any edit list atoms. The demuxer, by default, modifies the stream index to reflect the
-  timeline described by the edit list. Default is false.
+  Ignore any edit list atoms. By default, packet timestamps follow the edit list,
+  while the stream index keeps the coded timestamps. Default is false.
+
+Stream copy can make audio preroll audible or retain packets omitted by
+a cut between edits. Re-encode the audio to keep the cut.
 
 - best\_fit\_ts *bool*
   Fit audio timestamps to the packet length in samples when that length is
@@ -1288,11 +1291,7 @@ read, which may cost extra requests on network input.
 Default is disabled.
 
 - advanced\_editlist
-  Modify the stream index to reflect the timeline described by the edit list. `ignore_editlist`
-  must be set to false for this option to be effective.
-  If both `ignore_editlist` and this option are set to false, then only the
-  start of the stream index is modified to reflect initial dwell time or starting timestamp
-  described by the edit list. Default is true.
+  Deprecated, has no effect.
 
 - ignore\_chapters
   Don't parse chapters. This includes GoPro 'HiLight' tags/moments. Note that chapters are

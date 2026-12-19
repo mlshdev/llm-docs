@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [sdk/cli.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/sdk/cli.mdx)
+> Pinned source for Runpod main: [sdk/cli.mdx](https://github.com/runpod/docs/blob/f2816d8b9fcad61c2615fd9f1ad08001679da423/sdk/cli.mdx)
 > Canonical documentation: https://docs.runpod.io/sdk/cli
 
 # rp CLI reference

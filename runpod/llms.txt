@@ -1,6 +1,6 @@
 # Runpod main
 
-> Documentation generated from the latest `main` branch commit of [runpod/docs](https://github.com/runpod/docs) and pinned to immutable source commit `acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3`.
+> Documentation generated from the latest `main` branch commit of [runpod/docs](https://github.com/runpod/docs) and pinned to immutable source commit `f2816d8b9fcad61c2615fd9f1ad08001679da423`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for Runpod main.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -121,7 +121,7 @@
 - [Integrate Serverless with a web application](pages/tutorials/serverless/generate-sdxl-turbo.md): Deploy an image generation endpoint from the Hub and integrate it into a web application. Follow the implementation steps in this Runpod tutorial. (13107 bytes)
 - [Deploy a Gemma 3 chatbot with the OpenAI API](pages/tutorials/serverless/run-gemma-7b.md): Deploy a Serverless endpoint with Google's Gemma 3 model using vLLM and the OpenAI API to build an interactive chatbot. (8093 bytes)
 - [List Serverless Endpoints](pages/api-reference-v2/serverless/list-serverless-endpoints.md): List all Runpod Serverless endpoints owned by the authenticated user, including compute, worker, scaling, and deployment settings. (25804 bytes)
-- [Create A Serverless Endpoint](pages/api-reference-v2/serverless/create-a-serverless-endpoint.md): Create a Runpod Serverless endpoint with GPU or CPU compute, container or template settings, worker limits, and scaling policies. (43707 bytes)
+- [Create A Serverless Endpoint](pages/api-reference-v2/serverless/create-a-serverless-endpoint.md): Create a Runpod Serverless endpoint with GPU or CPU compute, container or template settings, worker limits, and scaling policies. (44666 bytes)
 - [Get A Serverless Endpoint](pages/api-reference-v2/serverless/get-a-serverless-endpoint.md): Retrieve a Runpod Serverless endpoint by ID with its compute, worker, scaling, container, storage, and current status settings. (21617 bytes)
 - [Delete A Serverless Endpoint](pages/api-reference-v2/serverless/delete-a-serverless-endpoint.md): Permanently delete a Runpod Serverless endpoint, terminate its workers, cancel queued and active jobs, and remove its bound template. (5446 bytes)
 - [Update A Serverless Endpoint](pages/api-reference-v2/serverless/update-a-serverless-endpoint.md): Update selected settings on a Runpod Serverless endpoint, including compute, workers, scaling, storage, and container configuration. (40108 bytes)
@@ -168,7 +168,7 @@
 - [Build Docker images on Runpod with Bazel](pages/tutorials/pods/build-docker-images.md): Build and push Docker images from inside a Runpod Pod using Bazel. Follow the setup and implementation steps in this Runpod tutorial. (6170 bytes)
 - [Use private AWS ECR images](pages/tutorials/pods/use-private-ecr-images.md): Pull private AWS ECR container images into Runpod Pods by configuring cross-account delegation, IAM permissions, and registry authentication. (8946 bytes)
 - [List Pods](pages/api-reference-v2/pods/list-pods.md): List Pods owned by the authenticated Runpod user, with an option to include member Pods that belong to Runpod Clusters. (29570 bytes)
-- [Create A Pod](pages/api-reference-v2/pods/create-a-pod.md): Create a Runpod Pod with GPU or CPU compute, container or template settings, storage, networking, and deployment constraints. (54564 bytes)
+- [Create A Pod](pages/api-reference-v2/pods/create-a-pod.md): Create a Runpod Pod with GPU or CPU compute, container or template settings, storage, networking, and deployment constraints. (55664 bytes)
 - [Get A Pod](pages/api-reference-v2/pods/get-a-pod.md): Retrieve a Runpod Pod by ID with its compute, container, storage, networking, lifecycle status, and connection details. (24243 bytes)
 - [Terminate A Pod](pages/api-reference-v2/pods/terminate-a-pod.md): Permanently terminate a Runpod Pod, release its compute, and understand what happens to persistent mounts, network volumes, and Cluster members. (6229 bytes)
 - [Update A Pod](pages/api-reference-v2/pods/update-a-pod.md): Update selected settings on an existing Runpod Pod while preserving omitted fields, with guidance on mutable fields and restart behavior. (38279 bytes)
@@ -433,9 +433,9 @@
 ## Global Volumes
 
 - [List Global Volumes](pages/api-reference-v2/global-volumes/list-global-volumes.md): List global volumes owned by your Runpod account through the REST API, using cursor pagination to retrieve additional results. (7949 bytes)
-- [Create A Global Volume](pages/api-reference-v2/global-volumes/create-a-global-volume.md): Create a named Runpod global volume through the REST API for storage that Pods and Serverless workers can access across data centers. (8544 bytes)
+- [Create A Global Volume](pages/api-reference-v2/global-volumes/create-a-global-volume.md): Create a named Runpod global volume through the REST API for storage that Pods and Serverless workers can access across data centers. (9488 bytes)
 - [Get A Global Volume](pages/api-reference-v2/global-volumes/get-a-global-volume.md): Retrieve a Runpod global volume by its ID through the REST API, including its name, creation time, and the user who created it. (5780 bytes)
-- [Delete A Global Volume](pages/api-reference-v2/global-volumes/delete-a-global-volume.md): Permanently delete a Runpod global volume and its stored data through the REST API after removing Pod and Serverless attachments. (6333 bytes)
+- [Delete A Global Volume](pages/api-reference-v2/global-volumes/delete-a-global-volume.md): Permanently delete a Runpod global volume and its stored data through the REST API after removing Pod and Serverless attachments. (6568 bytes)
 - [Update A Global Volume](pages/api-reference-v2/global-volumes/update-a-global-volume.md): Rename an existing Runpod global volume by ID through the REST API, updating its name while leaving omitted fields unchanged. (9403 bytes)
 
 ## External Volumes
@@ -464,8 +464,8 @@
 - [Get A Gpu Type](pages/api-reference-v2/catalog/get-a-gpu-type.md): Retrieve one Runpod GPU type with pricing and optional availability details for a specified product and deployment context. (13462 bytes)
 - [List Cpu Types](pages/api-reference-v2/catalog/list-cpu-types.md): List available Runpod CPU types with pricing and optional availability details for a specified product and deployment context. (7699 bytes)
 - [Get A Cpu Type](pages/api-reference-v2/catalog/get-a-cpu-type.md): Retrieve one Runpod CPU type with pricing and optional availability details for a specified product and deployment context. (8545 bytes)
-- [List Data Centers](pages/api-reference-v2/catalog/list-data-centers.md): List Runpod data centers with region, compliance, storage, networking, and optional GPU or CPU availability details. (8115 bytes)
-- [Get A Data Center](pages/api-reference-v2/catalog/get-a-data-center.md): Retrieve a single Runpod data center by ID, optionally including current GPU or CPU availability for Pod deployment. (7816 bytes)
+- [List Data Centers](pages/api-reference-v2/catalog/list-data-centers.md): List Runpod data centers with region, compliance, storage types and prices, networking, and optional GPU or CPU availability details. (9708 bytes)
+- [Get A Data Center](pages/api-reference-v2/catalog/get-a-data-center.md): Retrieve a single Runpod data center by ID, optionally including current GPU or CPU availability for Pod deployment. (9330 bytes)
 - [List Public Templates](pages/api-reference-v2/catalog/list-public-templates.md): Search Runpod public templates by official, verified, or community source and inspect reusable Pod and Serverless configurations. (19734 bytes)
 - [Get A Public Template Readme](pages/api-reference-v2/catalog/get-a-public-template-readme.md): Retrieve the Markdown README of a public Runpod template, with setup and usage instructions. (5747 bytes)
 - [Get A Public Template](pages/api-reference-v2/catalog/get-a-public-template.md): Retrieve a Runpod public template with its health, deploy stats and, for a versioned line, every version and tag. (16639 bytes)

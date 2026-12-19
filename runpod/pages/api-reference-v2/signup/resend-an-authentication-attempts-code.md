@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/signup/resend-an-authentication-attempts-code.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/api-reference-v2/signup/resend-an-authentication-attempts-code.mdx)
+> Pinned source for Runpod main: [api-reference-v2/signup/resend-an-authentication-attempts-code.mdx](https://github.com/runpod/docs/blob/f2816d8b9fcad61c2615fd9f1ad08001679da423/api-reference-v2/signup/resend-an-authentication-attempts-code.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/signup/resend-an-authentication-attempts-code
 
 # Resend An Authentication Attempts Code

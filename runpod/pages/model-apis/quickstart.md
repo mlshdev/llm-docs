@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [model-apis/quickstart.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/model-apis/quickstart.mdx)
+> Pinned source for Runpod main: [model-apis/quickstart.mdx](https://github.com/runpod/docs/blob/f2816d8b9fcad61c2615fd9f1ad08001679da423/model-apis/quickstart.mdx)
 > Canonical documentation: https://docs.runpod.io/model-apis/quickstart
 
 # Quickstart
@@ -23,7 +23,7 @@ The fastest way to test Model APIs is through the browser-based playground.
 
 You've just generated your first image. The playground shows the estimated cost (\~$0.0025 for a 1024x1024 image).
 
-![](https://raw.githubusercontent.com/runpod/docs/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/images/public-endpoints-quickstart-playground.png)
+![](https://raw.githubusercontent.com/runpod/docs/f2816d8b9fcad61c2615fd9f1ad08001679da423/images/public-endpoints-quickstart-playground.png)
 
 ## Step 2: Generate an image with the API
 

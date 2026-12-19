@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/catalog/get-a-data-center.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/api-reference-v2/catalog/get-a-data-center.mdx)
+> Pinned source for Runpod main: [api-reference-v2/catalog/get-a-data-center.mdx](https://github.com/runpod/docs/blob/f2816d8b9fcad61c2615fd9f1ad08001679da423/api-reference-v2/catalog/get-a-data-center.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/catalog/get-a-data-center
 
 # Get A Data Center
@@ -24,6 +24,7 @@ Returns a single data center. Availability is included only when requested with 
 - `200`: OK
   - Header `RateLimit` (string): Live quota state for the caller, per the IETF ratelimit-headers draft.
   - Header `RateLimit-Policy` (string): The quota policy behind `RateLimit`, per the IETF ratelimit-headers draft.
+  - Header `Cache-Control` (string; enum: `private`)
   - Media type: `application/json`
     - Schema (object)
       - `id` (required; string)
@@ -32,6 +33,13 @@ Returns a single data center. Availability is included only when requested with 
       - `globalNetwork` (required; boolean): Whether this data center supports global networking (private cross-datacenter pod-to-pod network).
       - `networkVolumeTypes` (required; array): Network volume tiers this DC supports. Empty = none.
         - `items` (string; enum: `STANDARD`, `HIGH_PERFORMANCE`): Data center network volume storage type.
+      - `networkVolumePrice` (required; object): Price of a new network volume in this data center, in USD per GB per month, for each type in `networkVolumeTypes`; a type the data center does not offer has no price. It is the rate the caller's account is billed for a volume created now, account-specific rates included. An account billed under a postpaid contract may be charged that contract's rates instead.
+        - `standardPerGbMonth` (number; format: double): `STANDARD` network volumes.
+        - `highPerformancePerGbMonth` (number; format: double): `HIGH_PERFORMANCE` network volumes.
+      - `podDiskPrice` (required; object): Pod disk prices in USD per GB per month, charged on top of the GPU or CPU price and the same in every data center. Container disk is the pod's `disk`; volume disk is its `mounts.persistent`. A pod on a reserved private pool is not charged for disk.
+        - `containerDiskPerGbMonth` (required; number; format: double): Container disk while the pod runs. A stopped pod's container disk is not charged.
+        - `volumeDiskRunningPerGbMonth` (required; number; format: double): Volume disk while the pod runs.
+        - `volumeDiskStoppedPerGbMonth` (required; number; format: double): Volume disk while the pod is stopped.
       - `compliance` (required; array): Compliance certifications held by this data center
         - `items` (string; enum: `GDPR`, `ISO_IEC_27001`, `ISO_14001`, `PCI_DSS`, `HITRUST`, `SOC_1_TYPE_2`, `SOC_2_TYPE_2`, `SOC_3_TYPE_2`, `ITAR`, `FISMA_HIGH`, `HIPAA`, `RENEWABLE`): Compliance certifications.
       - `gpuAvailability` (array): Availability of each GPU this data center offers. Present only when requested with include=GPU\_AVAILABILITY, and omitted entirely when the data center offers no GPUs.
@@ -44,7 +52,7 @@ Returns a single data center. Availability is included only when requested with 
           - `id` (required; string): Catalog resource identifier.
           - `name` (required; string): Human-readable catalog resource name.
           - `availability` (required; string; enum: `NONE`, `LOW`, `MEDIUM`, `HIGH`): Catalog stock availability level.
-    - Example `dataCenter`: `{"id":"US-KS-2","name":"US Kansas 2","region":"NORTH_AMERICA","globalNetwork":true,"networkVolumeTypes":["STANDARD","HIGH_PERFORMANCE"],"compliance":["SOC_2_TYPE_2","ISO_IEC_27001"],"gpuAvailability":[{"id":"NVIDIA GeForce RTX 4090","name":"RTX 4090","availability":"HIGH"}],"cpuAvailability":[{"id":"cpu3c-2-4","name":"Compute-Optimized","availability":"MEDIUM"}]}`
+    - Example `dataCenter`: `{"id":"US-KS-2","name":"US Kansas 2","region":"NORTH_AMERICA","globalNetwork":true,"networkVolumeTypes":["STANDARD","HIGH_PERFORMANCE"],"networkVolumePrice":{"standardPerGbMonth":0.09,"highPerformancePerGbMonth":0.14},"podDiskPrice":{"containerDiskPerGbMonth":0.1,"volumeDiskRunningPerGbMonth":0.1,"volumeDiskStoppedPerGbMonth":0.2},"compliance":["SOC_2_TYPE_2","ISO_IEC_27001"],"gpuAvailability":[{"id":"NVIDIA GeForce RTX 4090","name":"RTX 4090","availability":"HIGH"}],"cpuAvailability":[{"id":"cpu3c-2-4","name":"Compute-Optimized","availability":"MEDIUM"}]}`
 - `401`: Authentication failed because the bearer token is missing, malformed, expired, or invalid.
   - Media type: `application/problem+json`
     - Schema (object)

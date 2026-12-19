@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [api-reference-v2/global-volumes/delete-a-global-volume.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/api-reference-v2/global-volumes/delete-a-global-volume.mdx)
+> Pinned source for Runpod main: [api-reference-v2/global-volumes/delete-a-global-volume.mdx](https://github.com/runpod/docs/blob/f2816d8b9fcad61c2615fd9f1ad08001679da423/api-reference-v2/global-volumes/delete-a-global-volume.mdx)
 > Canonical documentation: https://docs.runpod.io/api-reference-v2/global-volumes/delete-a-global-volume
 
 # Delete A Global Volume
@@ -12,7 +12,9 @@ Permanently delete a Runpod global volume and its stored data through the REST A
 Permanently deletes a global volume and its stored data. Fails with
 `409` while the volume is still mounted: terminate every pod that
 mounts it (stopped pods count) and detach it from every serverless
-endpoint first. Nothing is detached or terminated on your behalf.
+endpoint first. It also fails with `409` while volumes forked from it
+exist; delete them first. Nothing is detached, terminated or deleted on
+your behalf.
 
 **Authentication:** `bearerAuth`
 
@@ -60,17 +62,19 @@ endpoint first. Nothing is detached or terminated on your behalf.
         - `items` (string)
       - `code` (string): Machine-readable reason for the error. Absent when there is none. Routes that set it declare which values they send; branch on `code`, not on `detail`.
     - Example `notFound`: `{"title":"Not Found","status":404,"detail":"resource not found"}`
-- `409`: The volume is still mounted by a pod or serverless endpoint.
+- `409`: The volume is still mounted by a pod or serverless endpoint, or volumes are forked from it.
   - Header `RateLimit` (string): Live quota state for the caller, per the IETF ratelimit-headers draft.
   - Header `RateLimit-Policy` (string): The quota policy behind `RateLimit`, per the IETF ratelimit-headers draft.
   - Media type: `application/problem+json`
-    - Schema (object)
-      - `title` (required; string): Short human-readable summary
-      - `status` (required; integer): HTTP status code
-      - `detail` (required; string): Human-readable explanation
-      - `errors` (array): Individual request-validation failures.
-        - `items` (string)
-      - `code` (string): Machine-readable reason for the error. Absent when there is none. Routes that set it declare which values they send; branch on `code`, not on `detail`.
+    - Schema: Problem body for a `409` from a global volume route.
+      - allOf:
+        - `variant 1` (object)
+          - `title` (required; string): Short human-readable summary
+          - `status` (required; integer): HTTP status code
+          - `detail` (required; string): Human-readable explanation
+          - `errors` (array): Individual request-validation failures.
+            - `items` (string)
+          - `code` (string): Machine-readable reason for the error. Absent when there is none. Routes that set it declare which values they send; branch on `code`, not on `detail`.
 - `429`: The caller exceeded its per-user rate limit. The response identifies the window that was exceeded and how long to wait. The `RateLimit` and `RateLimit-Policy` headers (per the IETF ratelimit-headers draft) also accompany successful responses, so clients can track quota before a 429.
   - Header `Retry-After` (integer): Seconds to wait before retrying, per the exceeded window.
   - Header `RateLimit` (string): Live quota state for the caller, per the IETF ratelimit-headers draft.

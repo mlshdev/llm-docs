@@ -1,4 +1,4 @@
-> Pinned source for Runpod main: [model-apis/models/qwen3-32b.mdx](https://github.com/runpod/docs/blob/acf6fa5e54a555f039eea2c1ff1c1c0fd1a32ce3/model-apis/models/qwen3-32b.mdx)
+> Pinned source for Runpod main: [model-apis/models/qwen3-32b.mdx](https://github.com/runpod/docs/blob/f2816d8b9fcad61c2615fd9f1ad08001679da423/model-apis/models/qwen3-32b.mdx)
 > Canonical documentation: https://docs.runpod.io/model-apis/models/qwen3-32b
 
 # Qwen3 32B AWQ
