@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/regexbuilder/zeroormore/init(_:_:)-8f9h4
 
 # init(\_:\_:)

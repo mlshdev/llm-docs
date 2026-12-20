@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/windows
 
 # Windows
@@ -126,7 +126,7 @@ For design guidance, see [Windows](https://developer.apple.com/design/human-inte
 - [WorldTrackingLimitation](worldtrackinglimitation.md): A structure to represent limitations of tracking the user’s surroundings.
 - [SurfaceSnappingInfo](surfacesnappinginfo.md): A type representing information about the window scenes snap state.
 
-### Deprecated Types
+### Deprecated types
 
 - [ControlActiveState](controlactivestate.md): Deprecated. The active appearance expected of controls in a window.
 

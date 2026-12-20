@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-18151e573321; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/analytics-reports/audio-input-route-and-duration-and-call-mode
 
 # Audio Input Route and Duration and Call Mode

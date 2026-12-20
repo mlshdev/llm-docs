@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/sequence/filter(_:)-3gbw
 
 # filter(\_:)
@@ -41,3 +41,12 @@ print(shortNames)
 > **Complexity**
 
 > O(*n*), where *n* is the length of the sequence.
+
+## See Also
+
+### Excluding Elements
+
+- [dropFirst(\_:)](dropfirst%28__%29.md): Returns a sequence containing all but the given number of initial elements.
+- [dropLast(\_:)](droplast%28__%29.md): Returns a sequence containing all but the given number of final elements.
+- [drop(while:)](drop%28while_%29.md): Returns a sequence by skipping the initial, consecutive elements that satisfy the given predicate.
+- [filter(\_:)](filter%28__%29-8li9y.md)

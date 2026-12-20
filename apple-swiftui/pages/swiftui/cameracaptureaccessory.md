@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/cameracaptureaccessory
 
 # CameraCaptureAccessory
 
 **Framework:** SwiftUI  
 **Kind:** Structure  
-**Availability:** iOS 27.1+ beta · iPadOS 27.1+ beta
+**Availability:** iOS 27.1+ · iPadOS 27.1+
 
 A scene accessory that presents content during camera capture.
 
@@ -42,8 +42,8 @@ struct CameraRootView: View {
 
 ### Initializers
 
-- [init(content:)](cameracaptureaccessory/init%28content_%29.md): Beta. Creates a scene accessory that presents content during camera capture.
-- [init(isEnabled:content:)](cameracaptureaccessory/init%28isenabled_content_%29.md): Beta. Creates a scene accessory that presents content during camera capture, with a binding for programmatic enablement.
+- [init(content:)](cameracaptureaccessory/init%28content_%29.md): Creates a scene accessory that presents content during camera capture.
+- [init(isEnabled:content:)](cameracaptureaccessory/init%28isenabled_content_%29.md): Creates a scene accessory that presents content during camera capture, with a binding for programmatic enablement.
 
 ## Relationships
 

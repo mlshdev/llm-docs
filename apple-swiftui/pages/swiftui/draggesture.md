@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/draggesture
 
 # DragGesture
@@ -50,20 +50,17 @@ struct DragGestureView: View {
 
 ### Creating a drag gesture
 
-- [init(minimumDistance:coordinateSpace:)](draggesture/init%28minimumdistance_coordinatespace_%29-8ffe5.md): Creates a dragging gesture with the minimum dragging distance before the gesture succeeds and the coordinate space of the gesture’s location.
-- [init(minimumDistance:coordinateSpace:)](draggesture/init%28minimumdistance_coordinatespace_%29.md): Creates a dragging gesture with the minimum dragging distance before the gesture succeeds and the coordinate space of the gesture’s location.
 - [init(minimumDistance:coordinateSpace3D:)](draggesture/init%28minimumdistance_coordinatespace3d_%29.md): Creates a dragging gesture with the minimum dragging distance before the gesture succeeds and the coordinate space of the gesture’s location.
 - [init(minimumDistance:coordinateSpace:inputKinds:)](draggesture/init%28minimumdistance_coordinatespace_inputkinds_%29.md): Creates a dragging gesture with the minimum dragging distance before the gesture succeeds, the coordinate space of the gesture’s location, and the input kinds the gesture recognizes.
 - [minimumDistance](draggesture/minimumdistance.md): The minimum dragging distance before the gesture succeeds.
 - [coordinateSpace](draggesture/coordinatespace.md): The coordinate space in which to receive location values.
+- [init(minimumDistance:coordinateSpace:)](draggesture/init%28minimumdistance_coordinatespace_%29-8ffe5.md): Creates a dragging gesture with the minimum dragging distance before the gesture succeeds and the coordinate space of the gesture’s location.
+- [init(minimumDistance:coordinateSpace:)](draggesture/init%28minimumdistance_coordinatespace_%29.md): Creates a dragging gesture with the minimum dragging distance before the gesture succeeds and the coordinate space of the gesture’s location.
+- [init(minimumDistance:coordinateSpace:)](draggesture/init%28minimumdistance_coordinatespace_%29-3804h.md): Deprecated. Creates a dragging gesture with the minimum dragging distance before the gesture succeeds and the coordinate space of the gesture’s location.
 
 ### Getting the gesture’s value
 
 - [DragGesture.Value](draggesture/value.md): The attributes of a drag gesture.
-
-### Deprecated initializers
-
-- [init(minimumDistance:coordinateSpace:)](draggesture/init%28minimumdistance_coordinatespace_%29-3804h.md): Deprecated. Creates a dragging gesture with the minimum dragging distance before the gesture succeeds and the coordinate space of the gesture’s location.
 
 ## Relationships
 

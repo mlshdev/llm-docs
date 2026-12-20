@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/unitcurve/easeinout
 
 # easeInOut
@@ -30,3 +30,4 @@ The start and end control points are located at (x: 0.42, y: 0) and (x: 0.58, y:
 - [circularEaseIn](circulareasein.md): A curve that starts out slowly, then speeds up as it finishes.
 - [circularEaseOut](circulareaseout.md): A circular curve that starts out quickly, then slows down as it approaches the end.
 - [circularEaseInOut](circulareaseinout.md): A circular curve that starts out slowly, speeds up over the middle, then slows down again as it approaches the end.
+- [easeInEaseOut](easeineaseout.md): Deprecated. A bezier curve that starts out slowly, speeds up over the middle, then slows down again as it approaches the end.

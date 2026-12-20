@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-18151e573321; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xctest/set-up-and-tear-down-state-in-your-tests
 
 # Set Up and Tear Down State in Your Tests (Swift)

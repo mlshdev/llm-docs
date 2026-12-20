@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/string/init(validatingutf8:)-208fn
 
 # init(validatingUTF8:)
@@ -60,3 +60,4 @@ invalidUTF8.withUnsafeBufferPointer { ptr in
 - [init(utf16CodeUnits:count:)](init%28utf16codeunits_count_%29.md): Creates a new string that contains the specified number of characters from the given C array of Unicode characters.
 - [init(utf16CodeUnitsNoCopy:count:freeWhenDone:)](init%28utf16codeunitsnocopy_count_freewhendone_%29.md): Deprecated. Creates a new string that contains the specified number of characters from the given C array of UTF-16 code units.
 - [init(decoding:as:)](init%28decoding_as_%29.md): Creates a string from the given Unicode code units in the specified encoding.
+- [init(copying:)](init%28copying_%29.md): Creates a new string, copying the specified code units.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/time-and-duration
 
 # Time
@@ -27,7 +27,7 @@ Measure how long an operation takes and determine schedules in the future.
 
 ## See Also
 
-### Values and Collections
+### Values and collections
 
 - [Numbers and Basic Values](numbers-and-basic-values.md): Model data with numbers, Boolean values, and other fundamental types.
 - [Strings and Text](strings-and-text.md): Work with text using Unicode-safe strings.

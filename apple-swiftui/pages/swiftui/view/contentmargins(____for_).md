@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/contentmargins(_:_:for:)
 
 # contentMargins(\_:\_:for:)
@@ -60,3 +60,5 @@ When applying multiple contentMargins modifiers, modifiers with the same placeme
 
 - [contentMargins(\_:for:)](contentmargins%28__for_%29.md): Configures the content margin for a provided placement.
 - [ContentMarginPlacement](../contentmarginplacement.md): The placement of margins.
+- [contentMargins(for:edges:alignment:)](contentmargins%28for_edges_alignment_%29.md): Insets the content of this view by a content margin guide.
+- [ContentMarginGuide](../contentmarginguide.md): A guide for resolving the content margins for a view.

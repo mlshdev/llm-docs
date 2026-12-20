@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/slider/init(value:in:oneditingchanged:label:)
 
 # init(value:in:onEditingChanged:label:)
 
 **Framework:** SwiftUI  
 **Kind:** Initializer  
-**Availability:** iOS 13.0+ (deprecated in 27.2) · iPadOS 13.0+ (deprecated in 27.2) · Mac Catalyst 13.0+ (deprecated in 27.2) · macOS 10.15+ (deprecated in 27.2) · visionOS 1.0+ (deprecated in 27.2) · watchOS 6.0+ (deprecated in 27.2)
+**Availability:** iOS 13.0+ (deprecated in 27.3) · iPadOS 13.0+ (deprecated in 27.3) · Mac Catalyst 13.0+ (deprecated in 27.3) · macOS 10.15+ (deprecated in 27.3) · visionOS 1.0+ (deprecated in 27.3) · watchOS 6.0+ (deprecated in 27.3)
 
 Creates a slider to select a value from a given range, which displays the provided label.
 
@@ -34,7 +34,7 @@ The slider calls `onEditingChanged` when editing begins and ends. For example, o
 
 ## See Also
 
-### Deprecated initializers
+### Deprecated
 
 - [init(value:in:step:onEditingChanged:label:)](init%28value_in_step_oneditingchanged_label_%29.md): Deprecated. Conforms when `Label` conforms to `View` and `ValueLabel` is `EmptyView`. Creates a slider to select a value from a given range, subject to a step increment, which displays the provided label.
 - [init(value:in:onEditingChanged:minimumValueLabel:maximumValueLabel:label:)](init%28value_in_oneditingchanged_minimumvaluelabel_maximumvaluelabel_label_%29.md): Deprecated. Conforms when `Label` conforms to `View` and `ValueLabel` conforms to `View`. Creates a slider to select a value from a given range, which displays the provided labels.

@@ -1,11 +1,13 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/managesubscriptionssheet(ispresented:subscriptiongroupid:)
 
 # manageSubscriptionsSheet(isPresented:subscriptionGroupID:)
 
 **Framework:** StoreKit  
 **Kind:** Instance Method  
-**Availability:** iOS 17.0+ · iPadOS 17.0+ · Mac Catalyst 17.0+ · visionOS 1.0+
+**Availability:** iOS 17.0+ · iPadOS 17.0+ · Mac Catalyst 17.0+ · macOS 27.3+ · visionOS 1.0+
+
+Presents the App Store sheet for managing subscriptions for a subscription group.
 
 ## Declaration
 
@@ -14,12 +16,25 @@ nonisolated func manageSubscriptionsSheet(isPresented: Binding<Bool>, subscripti
 
 ```
 
+## Parameters
+
+- `isPresented`: A binding to a Boolean value that determines whether the system displays the sheet. You set the Boolean value to `true` to cause the system to display the sheet. The system sets it to `false` when the customer dismisses the sheet or the sheet fails to present.
+- `subscriptionGroupID`: The subscription group identifier that the subscription belongs to.
+
+<a id="discussion"></a>
+
+## Discussion
+
+Use this modifier to display the manage subscriptions sheet for the subscriptions in one subscription group. The sheet is the App Store sheet that customers use to view and manage their subscriptions, including multi-seat subscriptions.
+
+To display the sheet using UIKit or AppKit, see `AppStore/showManageSubscriptions(in:subscriptionGroupID:)` or `AppStore/showManageSubscriptions(from:subscriptionGroupID:)`.
+
 ## See Also
 
 ### Interacting with the App Store and Apple Music
 
 - [appStoreOverlay(isPresented:configuration:)](appstoreoverlay%28ispresented_configuration_%29.md): Presents a StoreKit overlay when a given condition is true.
-- [manageSubscriptionsSheet(isPresented:)](managesubscriptionssheet%28ispresented_%29.md)
+- [manageSubscriptionsSheet(isPresented:)](managesubscriptionssheet%28ispresented_%29.md): Presents the App Store sheet for managing subscriptions.
 - [refundRequestSheet(for:isPresented:onDismiss:)](refundrequestsheet%28for_ispresented_ondismiss_%29.md): Display the refund request sheet for the given transaction.
 - [offerCodeRedemption(options:isPresented:onCompletion:)](offercoderedemption%28options_ispresented_oncompletion_%29.md): Presents a sheet that enables customers to redeem offer codes that you configure in App Store Connect.
 - [musicPicker(isPresented:title:selection:)](musicpicker%28ispresented_title_selection_%29.md): Presents a music picker to select items from the Apple Music catalog and the user’s music library.

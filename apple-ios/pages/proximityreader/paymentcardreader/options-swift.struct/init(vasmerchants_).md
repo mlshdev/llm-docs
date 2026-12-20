@@ -1,0 +1,22 @@
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-fa66c05ab1f1; integrity is recorded in the provenance manifest.
+> Canonical documentation: https://developer.apple.com/documentation/proximityreader/paymentcardreader/options-swift.struct/init(vasmerchants:)
+
+# init(vasMerchants:)
+
+**Framework:** Proximity Reader  
+**Kind:** Initializer  
+**Availability:** iOS 15.4+ (deprecated in 18.0) · iPadOS 15.4+ (deprecated in 18.0) · Mac Catalyst 17.0+ (deprecated in 18.0)
+
+Creates a new options structure with the specified list of merchants.
+
+> Use the init without vasMerchants
+
+## Declaration
+
+```swift
+init(vasMerchants: [VASRequest.Merchant] = [])
+```
+
+## Parameters
+
+- `vasMerchants`: An array of merchants with supported loyalty cards.

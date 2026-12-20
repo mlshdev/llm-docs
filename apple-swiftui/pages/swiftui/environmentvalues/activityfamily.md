@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/environmentvalues/activityfamily
 
 # activityFamily
 
 **Framework:** SwiftUI  
 **Kind:** Instance Property  
-**Availability:** iOS 18.0+ · iPadOS 18.0+
+**Availability:** iOS 18.0+ · iPadOS 18.0+ · Mac Catalyst 27.3+ · macOS 27.3+
 
 The size family of the current Live Activity.
 

@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/stepper/init(onincrement:ondecrement:oneditingchanged:label:)
 
 # init(onIncrement:onDecrement:onEditingChanged:label:)
 
 **Framework:** SwiftUI  
 **Kind:** Initializer  
-**Availability:** iOS 13.0+ (deprecated in 27.2) · iPadOS 13.0+ (deprecated in 27.2) · Mac Catalyst 13.0+ (deprecated in 27.2) · macOS 10.15+ (deprecated in 27.2) · visionOS 1.0+ (deprecated in 27.2) · watchOS 9.0+ (deprecated in 27.2)
+**Availability:** iOS 13.0+ (deprecated in 27.3) · iPadOS 13.0+ (deprecated in 27.3) · Mac Catalyst 13.0+ (deprecated in 27.3) · macOS 10.15+ (deprecated in 27.3) · visionOS 1.0+ (deprecated in 27.3) · watchOS 9.0+ (deprecated in 27.3)
 
 Creates a stepper instance that performs the closures you provide when the user increments or decrements the stepper.
 
@@ -64,7 +64,7 @@ struct StepperView: View {
 
 ## See Also
 
-### Deprecated initializers
+### Deprecated
 
 - [init(value:step:onEditingChanged:label:)](init%28value_step_oneditingchanged_label_%29.md): Deprecated. Conforms when `Label` conforms to `View`. Creates a stepper configured to increment or decrement a binding to a value using a step value you provide.
 - [init(value:in:step:onEditingChanged:label:)](init%28value_in_step_oneditingchanged_label_%29.md): Deprecated. Conforms when `Label` conforms to `View`. Creates a stepper configured to increment or decrement a binding to a value using a step value and within a range of values you provide.

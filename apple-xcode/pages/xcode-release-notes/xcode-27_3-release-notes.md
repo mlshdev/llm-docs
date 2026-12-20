@@ -1,7 +1,7 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-18151e573321; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcode-release-notes/xcode-27_3-release-notes
 
-# Xcode 27.3 RC Release Notes
+# Xcode 27.3 Release Notes
 
 **Kind:** Article
 
@@ -11,7 +11,7 @@ Update your apps to use new features, and test your apps against API changes.
 
 ## Overview
 
-Xcode 27.3 RC includes Swift 6.4 and SDKs for iOS 27.3, iPadOS 27.3, tvOS 27.3, watchOS 27.3, macOS 27.3, and visionOS 27.3. Xcode 27.3 RC supports on-device debugging in iOS 17 and later, tvOS 17 and later, watchOS 10 and later, and visionOS. Xcode 27.3 RC requires a Mac running macOS Tahoe 26.6 or later.
+Xcode 27.3 includes Swift 6.4 and SDKs for iOS 27.3, iPadOS 27.3, tvOS 27.3, watchOS 27.3, macOS 27.3, and visionOS 27.3. Xcode 27.3 supports on-device debugging in iOS 17 and later, tvOS 17 and later, watchOS 10 and later, and visionOS. Xcode 27.3 requires a Mac running macOS Tahoe 26.6 or later.
 
 See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more about compatible platforms and deployment targets.
 
@@ -24,6 +24,7 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 #### New Features
 
 - GitHub Copilot is now available in the coding assistant. (185837709)
+- The new “macos-touch-gestures” Coding Intelligence skill can help you add touch support to your app on a Mac with a touch display by adopting gesture recognizers and fixing touch-specific issues with hover, menus, drags, and scrolling. For more information, see [Adopting gesture recognizers in your app](https://developer.apple.com/documentation/appkit/adopting-gesture-recognizers-in-your-app) and [Handling AppKit gestures](https://developer.apple.com/documentation/appkit/handling-appkit-gestures). (189815512)
 
 <a id="Known-Issues"></a>
 
@@ -54,7 +55,7 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 #### Known Issues
 
 - Device Hub support for CarPlay requires devices to be physically connected via USB cable (not over the network). iOS Simulator is not supported for CarPlay. (179494052) (FB23101450)
-- When using Device Hub via Sidecar or a Mac with Touch, only two touches can be sent to the target device. Three or more touches are interpreted by macOS as a system gesture. (185140491)
+- When using Device Hub via Sidecar or a Mac with a touch display, only two touches can be sent to the target device. Three or more touches are interpreted by macOS as a system gesture. (185140491)
 
   **Workaround:** Turn off touch gestures in Settings under Touch Display.
 
@@ -85,7 +86,7 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 - Fixed an issue where the Processor Trace instrument would occasionally show “-0.0000” in the Instructions Per Cycle column. (149570087)
 - Fixed an issue where `xctrace symbolicate` would leave some symbols unresolved, even when other symbols from the same library were resolved successfully. (150743344) (FB17511755)
 - Fixed an issue where an app bundle couldn’t be chosen as a launch target, and dragging one from Finder could select a different copy of the app with the same bundle identifier. (161272736)
-- Fixed: The Power Profiler instrument no longer reports a 0% battery drain rate while the device is connected to power, and shows the rate as unavailable instead. To measure battery drain, record a ‘Performance Trace’ on the iOS device and open the resulting .atrc file in Instruments. (163944448)
+- The Power Profiler instrument no longer reports a 0% battery drain rate while the device is connected to power, and shows the rate as unavailable instead. To measure battery drain, record a ‘Performance Trace’ on the iOS device and open the resulting .atrc file in Instruments. (163944448)
 - Fixed an issue where `xctrace record --launch` would also start a second, suspended copy of the app, leaving an extra Dock icon and a lingering process after recording. (174176781)
 - Fixed an issue where call trees could intermittently be missing a small number of samples. (184136318)
 - Improved the performance of processing SwiftUI instrument data, which could previously take a very long time or appear stuck after recording or importing a trace. (184293877)
@@ -97,7 +98,7 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 - Fixed a crash that occurred when recording with the CPU Counters instrument in the Discarded guided mode. (188841714)
 - Fixed an issue where tapping events and intervals in the timeline and flame graph would not select them when using a touch-enabled display, such as a MacBook with PROLED display or Sidecar. (190050770)
 - Fixed an issue where `xctrace record --attach` would fail with “Cannot find process for provided pid” when the target device was specified by its UDID. (191118993) (FB25339861)
-- Fixed an issue where stopping a recording in immediate mode could discard the recorded data, causing the saved trace to open without any data. (FB25375680) (191979844)
+- Fixed an issue where stopping a recording in immediate mode could discard the recorded data, causing the saved trace to open without any data. (191979844)
 - Fixed an issue where Instruments would hang when opening traces of processes that created a very large number of threads. (191997867)
 - Fixed an issue where `xctrace import` could hang instead of reporting an error when the input file could not be accessed. (192011544)
 
@@ -158,7 +159,7 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 - Fixed: Snapshots from the RenderPreview MCP tool could have the wrong resolution when the image was downscaled. (190043246)
 - Fixed: The software keyboard did not work in previews running on an iOS device. (190043382)
 - Fixed: Previews could fail for newly added files in file system synchronized folders with a “Could not find target description” error. (191245654)
-- The RenderPreview MCP tool can now select child and multi-select preview variants like iPhone Duo’s Inner Display Partially Open option or Widget’s Small’s different rendering options. (191843675)
+- The RenderPreview MCP tool can now select child and multi-select preview variants such as the Inner Display Partially Open option on iPhone Duo or the different rendering options for the small widget. (191843675)
 - The RenderPreview MCP tool now writes files with simple, URL-style names that are easier for LLMs to interact with. (192494743)
 
 <a id="Simulator"></a>
@@ -171,13 +172,23 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 
 - Simulator runtime authenticity validation has been improved. As part of this effort, Xcode now includes checks that protect simulator runtimes from modification. Users who have relaxed their filesystem permissions on `/Library`, `/Library/Developer`, or `/Library/Developer/CoreSimulator` might find that simulators are not discovered. To fix this, restore permissions and ownership back to shipping defaults (`root:wheel 755`). (187122954)
 - Fixed: Simulator runtimes might be inaccessible to users who are in the `daemon` group. User accounts should not be added to the `daemon` group. (190649396)
-- Fixed: Standby mode might render fully blank. (192294186)
+- Fixed: StandBy mode might render fully blank. (192294186)
 
 <a id="Known-Issues"></a>
 
 #### Known Issues
 
 - A simulator device might be shut down without warning if its runtime was mounted as a disk image and subsequently remounted as a cryptex. (191574717) (FB25398296)
+
+<a id="Siri-Evaluations"></a>
+
+### Siri Evaluations
+
+<a id="New-Features"></a>
+
+#### New Features
+
+- A new skill in Xcode aids coding agents in writing, running, and analyzing Siri Evaluations tests that check how Siri uses your app’s intents and entities. Agents can also explain why a scenario fails and what to change in your app or your test. (188762251)
 
 <a id="Swift-Testing"></a>
 
@@ -198,6 +209,16 @@ See [Xcode Support](https://developer.apple.com/support/xcode/) to learn more ab
 #### New Features
 
 - `XCUIAutomation` supports setting the hinge angle on iPhone Duo with a new `XCUIHinge` class. (187479559)
+
+<a id="Xcode"></a>
+
+### Xcode
+
+<a id="New-Features"></a>
+
+#### New Features
+
+- A new skill in Xcode helps coding agents build features with the Foundation Models framework, including sessions, tool calling, guided generation with `@Generable`, agentic workflows, and custom model integration. (187629151)
 
 <a id="Xcode-AEA"></a>
 

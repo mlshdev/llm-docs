@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/string/unicodescalars
 
 # unicodeScalars
@@ -19,6 +19,7 @@ var unicodeScalars: String.UnicodeScalarView { get set }
 
 ### Working with String Views
 
+- [String.UnicodeScalarIndex](unicodescalarindex.md): The index type for a string’s `unicodeScalars` view.
 - [init(\_:)](init%28__%29-2t931.md): Creates a string corresponding to the given collection of Unicode scalars.
 - [init(\_:)](init%28__%29-11jx3.md): Creates a String having the given content.
 - [utf16](utf16.md): A UTF-16 encoding of `self`.

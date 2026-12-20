@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/color
 
 # Color
@@ -94,6 +94,7 @@ SwiftUI only resolves a color to a concrete value just before using it in a give
 - [init(uiColor:)](color/init%28uicolor_%29.md): Creates a color from a UIKit color.
 - [init(nsColor:)](color/init%28nscolor_%29.md): Creates a color from an AppKit color.
 - [init(cgColor:)](color/init%28cgcolor_%29.md): Creates a color from a Core Graphics color.
+- [cgColor](color/cgcolor.md): Deprecated. A Core Graphics representation of the color, if available.
 
 ### Getting standard colors
 
@@ -141,10 +142,6 @@ SwiftUI only resolves a color to a concrete value just before using it in a give
 
 - [==(\_:\_:)](color/==%28____%29.md): Indicates whether two colors are equal.
 - [hash(into:)](color/hash%28into_%29.md): Hashes the essential components of the color by feeding them into the given hash function.
-
-### Deprecated symbols
-
-- [cgColor](color/cgcolor.md): Deprecated. A Core Graphics representation of the color, if available.
 
 ### Default Implementations
 

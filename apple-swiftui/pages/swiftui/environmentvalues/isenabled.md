@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/environmentvalues/isenabled
 
 # isEnabled
@@ -25,6 +25,6 @@ The default value is `true`.
 
 ### Managing view interaction
 
-- [disabled(\_:)](../view/disabled%28__%29.md): Adds a condition that controls whether users can interact with this view.
+- [disabled(\_:)](../view/disabled%28__%29.md): Adds a condition that controls whether someone can interact with this view.
 - [interactionActivityTrackingTag(\_:)](../view/interactionactivitytrackingtag%28__%29.md): Sets a tag that you use for tracking interactivity.
 - [invalidatableContent(\_:)](../view/invalidatablecontent%28__%29.md): Mark the receiver as their content might be invalidated.

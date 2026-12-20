@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/character/_=(_:_:)-5nvyz
 
 # \>=(\_:\_:)
@@ -31,3 +31,13 @@ static func >= (lhs: borrowing Self, rhs: borrowing Self) -> Bool
 ## Discussion
 
 This is the default implementation of the greater-than-or-equal-to operator (`>=`) for any type that conforms to `Comparable`.
+
+## See Also
+
+### Comparing Characters
+
+- [==(\_:\_:)](==%28____%29.md): Returns a Boolean value indicating whether two values are equal.
+- [!=(\_:\_:)](!=%28____%29.md): Returns a Boolean value indicating whether two values are not equal.
+- [\<(\_:\_:)](_%28____%29.md): Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+- [\<=(\_:\_:)](_=%28____%29-5i1qb.md): Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
+- [\>(\_:\_:)](_%28____%29-3izqe.md): Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.

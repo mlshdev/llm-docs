@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/duration/timeformatstyle/init(pattern:locale:)
 
 # init(pattern:locale:)
@@ -24,4 +24,5 @@ init(pattern: Duration.TimeFormatStyle.Pattern, locale: Locale = .autoupdatingCu
 
 ### Creating a time format style
 
+- [time(pattern:)](https://developer.apple.com/documentation/foundation/formatstyle/time%28pattern:%29): Returns a style for formatting a duration using a provided pattern.
 - [Duration.TimeFormatStyle.Pattern](pattern-swift.struct.md): The units — including hours, minutes, or seconds — and the configuration of those units, used to format a duration.

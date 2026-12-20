@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/borderedbuttonstyle/init()
 
 # init()
@@ -14,3 +14,9 @@ Creates a bordered button style.
 ```swift
 nonisolated init()
 ```
+
+## See Also
+
+### Creating the button style
+
+- [init(tint:)](init%28tint_%29.md): Deprecated. Creates a bordered button style with a tint color.

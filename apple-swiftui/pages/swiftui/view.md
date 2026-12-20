@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view
 
 # View
@@ -88,6 +88,10 @@ A type conforming to this protocol inherits `@preconcurrency @MainActor` isolati
 ### Deprecated modifiers
 
 - [Deprecated modifiers](view-deprecated.md): Review unsupported modifiers and their replacements.
+
+### Instance Methods
+
+- [photosPickerAspectRatio(\_:)](view/photospickeraspectratio%28__%29.md): Sets the aspect ratio of items in the Photos picker.
 
 ## Relationships
 

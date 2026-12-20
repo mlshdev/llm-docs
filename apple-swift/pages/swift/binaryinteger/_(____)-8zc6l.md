@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/binaryinteger/_(_:_:)-8zc6l
 
 # /(\_:\_:)
@@ -38,3 +38,4 @@ let x = 21 / 5
 - [+(\_:\_:)](+%28____%29.md): Adds two values and produces their sum.
 - [-(\_:\_:)](-%28____%29.md): Subtracts one value from another and produces their difference.
 - [\*(\_:\_:)](_%28____%29.md): Multiplies two values and produces their product.
+- [%(\_:\_:)](_%28____%29-30ngi.md): Returns the remainder of dividing the first value by the second.

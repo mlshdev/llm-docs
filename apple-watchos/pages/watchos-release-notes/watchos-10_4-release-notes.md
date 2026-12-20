@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple watchOS snapshot-af66971da7c0; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple watchOS snapshot-1703b3db9dab; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/watchos-release-notes/watchos-10_4-release-notes
 
 # watchOS 10.4 Release Notes

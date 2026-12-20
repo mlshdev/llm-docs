@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/unitcurve
 
 # UnitCurve
@@ -37,6 +37,7 @@ The vertical (y) axis maps to the output progress: when a curve is evaluated, th
 - [circularEaseIn](unitcurve/circulareasein.md): A curve that starts out slowly, then speeds up as it finishes.
 - [circularEaseOut](unitcurve/circulareaseout.md): A circular curve that starts out quickly, then slows down as it approaches the end.
 - [circularEaseInOut](unitcurve/circulareaseinout.md): A circular curve that starts out slowly, speeds up over the middle, then slows down again as it approaches the end.
+- [easeInEaseOut](unitcurve/easeineaseout.md): Deprecated. A bezier curve that starts out slowly, speeds up over the middle, then slows down again as it approaches the end.
 
 ### Creating a general Bezier curve
 
@@ -50,10 +51,6 @@ The vertical (y) axis maps to the output progress: when a curve is evaluated, th
 
 - [value(at:)](unitcurve/value%28at_%29.md): Returns the output value (y component) of the curve at the given time.
 - [velocity(at:)](unitcurve/velocity%28at_%29.md): Returns the rate of change (first derivative) of the output value of the curve at the given time.
-
-### Deprecated symbols
-
-- [easeInEaseOut](unitcurve/easeineaseout.md): Deprecated. A bezier curve that starts out slowly, speeds up over the middle, then slows down again as it approaches the end.
 
 ## Relationships
 

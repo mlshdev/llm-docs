@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/pointerstyle/frameresize(position:directions:)
 
 # frameResize(position:directions:)
@@ -19,6 +19,25 @@ static func frameResize(position: FrameResizePosition, directions: FrameResizeDi
 
 - `position`: The position along the perimeter of the frame (its edges and corners) from which it’s resized.
 - `directions`: The directions in which the frame can be resized.
+
+<a id="discussion"></a>
+
+## Discussion
+
+The `position` parameter selects the edge or corner of the frame, and the `directions` parameter specifies whether that edge or corner can resize outward, away from the center of the frame, inward, toward the center, or both. The pointer changes to show the allowed directions.
+
+The following table shows the pointer style for each position and set of directions in a left-to-right layout:
+
+| Position | `.outward` | `.inward` | `.all` |
+| --- | --- | --- | --- |
+| `.top` | ![The bottom edge pointer, resizing inward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-north@2x.png) | ![The bottom edge pointer, resizing outward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-south@2x.png) | ![The bottom edge pointer, resizing inward or outward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-north-south@2x.png) |
+| `.leading` | ![The trailing edge pointer, resizing inward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-west@2x.png) | ![The trailing edge pointer, resizing outward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-east@2x.png) | ![The trailing edge pointer, resizing inward or outward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-east-west@2x.png) |
+| `.bottom` | ![The bottom edge pointer, resizing outward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-south@2x.png) | ![The bottom edge pointer, resizing inward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-north@2x.png) | ![The bottom edge pointer, resizing inward or outward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-north-south@2x.png) |
+| `.trailing` | ![The trailing edge pointer, resizing outward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-east@2x.png) | ![The trailing edge pointer, resizing inward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-west@2x.png) | ![The trailing edge pointer, resizing inward or outward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-east-west@2x.png) |
+| `.topLeading` | ![The bottom trailing corner pointer, resizing inward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-northwest@2x.png) | ![The bottom trailing corner pointer, resizing outward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-southeast@2x.png) | ![The bottom trailing corner pointer, resizing inward or outward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-northwest-southeast@2x.png) |
+| `.topTrailing` | ![The bottom leading corner pointer, resizing inward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-northeast@2x.png) | ![The bottom leading corner pointer, resizing outward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-southwest@2x.png) | ![The bottom leading corner pointer, resizing inward or outward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-northeast-southwest@2x.png) |
+| `.bottomLeading` | ![The bottom leading corner pointer, resizing outward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-southwest@2x.png) | ![The bottom leading corner pointer, resizing inward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-northeast@2x.png) | ![The bottom leading corner pointer, resizing inward or outward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-northeast-southwest@2x.png) |
+| `.bottomTrailing` | ![The bottom trailing corner pointer, resizing outward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-southeast@2x.png) | ![The bottom trailing corner pointer, resizing inward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-northwest@2x.png) | ![The bottom trailing corner pointer, resizing inward or outward.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-frameResize-northwest-southeast@2x.png) |
 
 ## See Also
 

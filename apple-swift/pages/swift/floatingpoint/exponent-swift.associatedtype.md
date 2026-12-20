@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/floatingpoint/exponent-swift.associatedtype
 
 # Exponent
@@ -14,3 +14,16 @@ A type that can represent any written exponent.
 ```swift
 associatedtype Exponent : SignedInteger
 ```
+
+## See Also
+
+### Querying a floating point value
+
+- [sign](sign.md): The sign of the floating-point value.
+- [significand](significand.md): The significand of the floating-point value.
+- [exponent](exponent-swift.property.md): The exponent of the floating-point value.
+- [floatingPointClass](floatingpointclass.md): The classification of this value.
+- [FloatingPointClassification](../floatingpointclassification.md): The IEEE 754 floating-point classes.
+- [ulp](ulp.md): The unit in the last place of this value.
+- [nextDown](nextdown.md): The greatest representable value that compares less than this value.
+- [nextUp](nextup.md): The least representable value that compares greater than this value.

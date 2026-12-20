@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/dictionary/init(_:including:)-7afz2
 
 # init(\_:including:)
@@ -18,4 +18,3 @@ init<S>(_ container: AttributeContainer, including scope: S.Type) throws where S
 ### Creating a Dictionary from an Attribute Container
 
 - [init(\_:including:)](init%28__including_%29-8ls7v.md): Conforms when `Key` is `NSAttributedString.Key` and `Value` is `Any`.
-- [init(\_:)](init%28__%29.md): Conforms when `Key` is `NSAttributedString.Key` and `Value` is `Any`.

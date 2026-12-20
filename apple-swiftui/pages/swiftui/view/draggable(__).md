@@ -1,24 +1,24 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/draggable(_:)
 
 # draggable(\_:)
 
 **Framework:** SwiftUI  
 **Kind:** Instance Method  
-**Availability:** iOS 16.0+ · iPadOS 16.0+ · Mac Catalyst 16.0+ · macOS 13.0+ · visionOS 1.0+
+**Availability:** iOS 27.3+ · iPadOS 27.3+ · Mac Catalyst 27.3+ · macOS 27.3+ · visionOS 27.3+
 
-Activates this view as the source of a drag and drop operation.
+Activates this view as the source of a drag and drop operation, preserving the identifier of the dragged item.
 
 ## Declaration
 
 ```swift
-nonisolated func draggable<T>(_ payload: @autoclosure @escaping () -> T) -> some View where T : Transferable
+nonisolated func draggable<Item>(_ item: @autoclosure @escaping () -> Item) -> some View where Item : Transferable, Item : Identifiable, Item.ID : Sendable
 
 ```
 
 ## Parameters
 
-- `payload`: A closure that returns a single instance or a value conforming to [Transferable](https://developer.apple.com/documentation/coretransferable/transferable) that represents the draggable data from this view.
+- `item`: The item to drag.
 
 <a id="return-value"></a>
 
@@ -36,17 +36,20 @@ A view that activates this view as the source of a drag and drop operation, begi
 
 Applying the `draggable(_:)` modifier adds the appropriate gestures for drag and drop to this view. When a drag operation begins, a rendering of this view is generated and used as the preview image.
 
-To customize the default preview, apply a [contentShape(\_:\_:eoFill:)](contentshape%28____eofill_%29.md) with a [dragPreview](../contentshapekinds/dragpreview.md) kind. For example, you can change the preview’s corner radius or use a nested view as the preview.
+Because the item conforms to `Identifiable`, SwiftUI stores its identifier in the drag session. Drop destinations in the same app read it through [draggedItemIDs(for:)](../dropsession/localsession-swift.struct/draggeditemids%28for_%29.md), and an enclosing [dragContainer(for:in:\_:)](dragcontainer%28for_in___%29.md) uses it to identify this item.
 
-> **Important**
-
-> Don’t perform work on the main actor while exporting the item. Doing so isn’t supported and might cause a hang. Make sure `T`‘s exporting closure doesn’t dispatch to the main actor.
+```swift
+ForEach(books) { book in
+    BookRow(book)
+        .draggable(book)
+}
+```
 
 ## See Also
 
 ### Moving transferable items
 
-- [draggable(\_:preview:)](draggable%28__preview_%29.md): Activates this view as the source of a drag and drop operation.
+- [draggable(\_:preview:)](draggable%28__preview_%29.md): Activates this view as the source of a drag and drop operation with a custom preview, preserving the identifier of the dragged item.
 - [draggable(\_:containerNamespace:\_:)](draggable%28__containernamespace___%29.md): Activates this view as the source of a drag and drop operation, allowing to provide optional identifiable payload and specify the namespace of the drag container this view belongs to.
 - [draggable(\_:id:containerNamespace:\_:)](draggable%28__id_containernamespace___%29.md): Activates this view as the source of a drag and drop operation, allowing to provide optional payload and specify the namespace of the drag container this view belongs to.
 - [draggable(\_:id:item:containerNamespace:)](draggable%28__id_item_containernamespace_%29.md): Activates this view as the source of a drag and drop operation, allowing to provide optional payload and specify the namespace of the drag container this view belongs to.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view-auxiliary-views
 
 # Auxiliary view modifiers
@@ -67,22 +67,22 @@ For information about toolbars, see [Toolbars](toolbars.md).
 
 - [toolbar(content:)](view/toolbar%28content_%29.md): Populates the toolbar or navigation bar with the specified items.
 - [toolbar(id:content:)](view/toolbar%28id_content_%29.md): Populates the toolbar or navigation bar with the specified items, allowing for user customization.
-- [toolbar(\_:for:)](view/toolbar%28__for_%29.md): Deprecated. Specifies the visibility of a bar managed by SwiftUI.
 - [contentToolbar(for:content:)](view/contenttoolbar%28for_content_%29.md): Populates the toolbar of the specified content view type with the views you provide.
 - [toolbar(removing:)](view/toolbar%28removing_%29.md): Remove a toolbar item present by default
 - [toolbarVisibility(\_:for:)](view/toolbarvisibility%28__for_%29.md): Specifies the visibility of a bar managed by SwiftUI.
-- [toolbarBackground(\_:for:)](view/toolbarbackground%28__for_%29.md): Specifies the preferred shape style of the background of a bar managed by SwiftUI.
 - [toolbarBackgroundVisibility(\_:for:)](view/toolbarbackgroundvisibility%28__for_%29.md): Specifies the preferred visibility of backgrounds on a bar managed by SwiftUI.
 - [toolbarItemHidden(\_:)](view/toolbaritemhidden%28__%29.md): Hides an individual view within a control group toolbar item.
 - [toolbarForegroundStyle(\_:for:)](view/toolbarforegroundstyle%28__for_%29.md): Specifies the preferred foreground style of bars managed by SwiftUI.
 - [toolbarColorScheme(\_:for:)](view/toolbarcolorscheme%28__for_%29.md): Specifies the preferred color scheme of a bar managed by SwiftUI.
 - [toolbarOverflowMenu(content:)](view/toolbaroverflowmenu%28content_%29.md): Configures the overflow menu of a toolbar.
 - [toolbarRole(\_:)](view/toolbarrole%28__%29.md): Configures the semantic role for the content populating the toolbar.
+- [toolbarContainerBehavior(\_:)](view/toolbarcontainerbehavior%28__%29.md): Whether the container this modifier is applied to acts as a toolbar container, reading the toolbar content of its child views and placing that content into its own bar.
 - [toolbarMinimizationBehavior(\_:for:)](view/toolbarminimizationbehavior%28__for_%29.md): Sets the minimize behavior for the specified bars.
 - [toolbarMinimizationRestoration(\_:for:)](view/toolbarminimizationrestoration%28__for_%29.md): Sets the restoration behavior for the specified bars during minimization.
 - [toolbarMinimizationSafeAreaAdjustment(\_:for:)](view/toolbarminimizationsafeareaadjustment%28__for_%29.md): Sets the safe area adjustment for the specified bars during minimization.
-- [toolbarTitleMenu(content:)](view/toolbartitlemenu%28content_%29.md): Configure the title menu of a toolbar.
+- [toolbarTitleAlignment(\_:)](view/toolbartitlealignment%28__%29.md): Sets the preferred alignment of the navigation bar’s title.
 - [toolbarTitleDisplayMode(\_:)](view/toolbartitledisplaymode%28__%29.md): Configures the toolbar title display mode for this view.
+- [toolbarTitleMenu(content:)](view/toolbartitlemenu%28content_%29.md): Configure the title menu of a toolbar.
 - [toolbarVerticalBehavior(\_:)](view/toolbarverticalbehavior%28__%29.md): Sets the behavior for the vertical bar.
 - [toolbarVerticalCompressionBehavior(\_:)](view/toolbarverticalcompressionbehavior%28__%29.md): Sets how bars should compress when different types of toolbars are hosted together and space is constrained.
 - [ornament(visibility:attachmentAnchor:contentAlignment:ornament:)](view/ornament%28visibility_attachmentanchor_contentalignment_ornament_%29.md): Presents an ornament.
@@ -108,10 +108,6 @@ For information about menus in your app, see [Menus and commands](menus-and-comm
 
 - [help(\_:)](view/help%28__%29.md): Adds help text to a view using a localized string resource that you provide.
 
-### Status bar
-
-- [statusBarHidden(\_:)](view/statusbarhidden%28__%29.md): Deprecated. Sets the visibility of the status bar.
-
 ### External displays
 
 - [sceneAccessory(content:)](view/sceneaccessory%28content_%29.md): Defines any scene accessories associated with `self`.
@@ -123,6 +119,12 @@ For information about menus in your app, see [Menus and commands](menus-and-comm
 - [touchBarItemPrincipal(\_:)](view/touchbaritemprincipal%28__%29.md): Sets principal views that have special significance to this Touch Bar.
 - [touchBarCustomizationLabel(\_:)](view/touchbarcustomizationlabel%28__%29.md): Sets a user-visible string that identifies the view’s functionality.
 - [touchBarItemPresence(\_:)](view/touchbaritempresence%28__%29.md): Sets the behavior of the user-customized view.
+
+### Deprecated
+
+- [toolbar(\_:for:)](view/toolbar%28__for_%29.md): Deprecated. Specifies the visibility of a bar managed by SwiftUI.
+- [toolbarBackground(\_:for:)](view/toolbarbackground%28__for_%29.md): Specifies the preferred shape style of the background of a bar managed by SwiftUI.
+- [statusBarHidden(\_:)](view/statusbarhidden%28__%29.md): Deprecated. Sets the visibility of the status bar.
 
 ## See Also
 

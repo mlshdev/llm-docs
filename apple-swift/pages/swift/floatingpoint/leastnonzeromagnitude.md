@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/floatingpoint/leastnonzeromagnitude
 
 # leastNonzeroMagnitude
@@ -20,3 +20,10 @@ static var leastNonzeroMagnitude: Self { get }
 ## Discussion
 
 This value compares less than or equal to all positive numbers, but greater than zero. If the type supports subnormal values, `leastNonzeroMagnitude` is smaller than `leastNormalMagnitude`; otherwise they are equal.
+
+## See Also
+
+### Accessing magnitude limits
+
+- [greatestFiniteMagnitude](greatestfinitemagnitude.md): The greatest finite number representable by this type.
+- [leastNormalMagnitude](leastnormalmagnitude.md): The least positive normal number.

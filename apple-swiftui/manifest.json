@@ -1,41 +1,41 @@
 {
   "schemaVersion": 2,
   "generatorVersion": 3,
-  "generatorDigest": "49104766a0640dc41819f01ac0b013701e87719823cb5f7bf8fa1add3776472a",
+  "generatorDigest": "5d77a930eedc5f0ab7a56975b9ee84bebc07b53c080ad948ad1cd99f8de84111",
   "project": "apple-swiftui",
   "title": "Apple SwiftUI",
   "homepage": "https://developer.apple.com/documentation/swiftui",
   "catalog": "swiftui",
-  "tag": "snapshot-8247613c923d",
-  "snapshotDigest": "8247613c923d5f641b343d378c87950d13b1d1852255e25aee94a110e1fadd7a",
-  "contentDigest": "f5f7b95015d610437509960cc99e4ad0a8f3e4e94d5e8eb1ecfd889b36d2ede5",
-  "capturedAt": "2026-10-04T18:39:02.464Z",
-  "documentCount": 7178,
+  "tag": "snapshot-60aa4980b862",
+  "snapshotDigest": "60aa4980b862d24ae6ab88e3857de7c259bc78f77af06b30ea73939ccf16669e",
+  "contentDigest": "6044d14dab09006aafdc01f2f7de04dd5656c8a780bb2afb6c0acabbdc2e970a",
+  "capturedAt": "2026-12-20T22:02:35.313Z",
+  "documentCount": 7227,
   "indexComplete": false,
   "corpusVolumes": [
     {
       "name": "llms-full.txt",
       "byteLength": 707,
       "documentCount": 0,
-      "sha256": "623ea77058ded57d120af9cd22d004dfa810a5e2148feeb33c43125b8a6457fc"
+      "sha256": "c4ccb7046ca6753f1686251bf2e5032549683872a2c81330a3bb819559975634"
     },
     {
       "name": "llms-full.001.txt",
-      "byteLength": 8388210,
-      "documentCount": 4731,
-      "sha256": "aa8d8c4c0d3bafcc09883cecdf5c6dcb5566a026be4098631896478b2ebaaac5"
+      "byteLength": 8387910,
+      "documentCount": 4668,
+      "sha256": "bd611e76e0bcdcef5f61fd9e5bed5de002662a0f22b5e954111133223fc571a6"
     },
     {
       "name": "llms-full.002.txt",
-      "byteLength": 5735475,
-      "documentCount": 2447,
-      "sha256": "4151ff74bd0b646c9fa7ff296497e7dbe9894d1ceea995ea1debb7231fd1cb1b"
+      "byteLength": 6010614,
+      "documentCount": 2559,
+      "sha256": "5d28a4eff3698014fa4176b695c8ea9b9e764108d8366a9c3b98376725765297"
     }
   ],
-  "outputDigest": "a3b415098bee64d736ad0ea52ba55cdaa421d442f23c270e7dc002dd9eecbbdb",
+  "outputDigest": "d898ed459ccc3e0c4d23ae55029ba8014d4c54871f77a6c50dbffe3681936f3a",
   "notes": [
     "Generated from Apple's public DocC endpoints: the framework index under /tutorials/data/index and the render JSON under /tutorials/data/documentation.",
-    "1 framework in this catalog, captured at 2026-10-04T18:39:02.464Z.",
+    "1 framework in this catalog, captured at 2026-12-20T22:02:35.313Z.",
     "Apple publishes continuously and exposes no release tag, so the pin is a digest of the catalog inventory plus a digest of every render payload this snapshot was converted from, rather than a source commit; a rebuild reproduces this snapshot only while Apple still serves those bytes.",
     "Weekly reconciliation rechecks the catalog inventory only. A prose-only edit that leaves the inventory unchanged is detected by an explicit full rebuild, not by the inexpensive weekly check.",
     "Documentation content remains Apple Inc.'s copyrighted material, redistributed here under the developer.apple.com terms of use recorded in LICENSE.upstream."

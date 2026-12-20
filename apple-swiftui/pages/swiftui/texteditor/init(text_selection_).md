@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/texteditor/init(text:selection:)
 
 # init(text:selection:)
@@ -100,4 +100,4 @@ struct StyledTextEditingView: View {
 
 > **See Also**
 
-> [AttributedTextSelection](../attributedtextselection.md), `View/attributedTextFormattingDefinition(_:)-uc57`, [AttributedTextFormattingDefinition](../attributedtextformattingdefinition.md), [AttributedTextValueConstraint](../attributedtextvalueconstraint.md), [AttributedTextFormatting](../attributedtextformatting.md)
+> [AttributedTextSelection](../attributedtextselection.md), [attributedTextFormattingDefinition(\_:)](https://developer.apple.com/documentation/swiftui/view/attributedtextformattingdefinition%28_:%29-81jn6), [AttributedTextFormattingDefinition](../attributedtextformattingdefinition.md), [AttributedTextValueConstraint](../attributedtextvalueconstraint.md), [AttributedTextFormatting](../attributedtextformatting.md)

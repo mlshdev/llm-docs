@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/distributed/distributedtargetinvocationdecoder
 
 # DistributedTargetInvocationDecoder
@@ -40,10 +40,10 @@ mutating func decodeNextArgument<Argument: SerializationRequirement>() throws ->
 
 ### Instance Methods
 
-- [decodeErrorType()](distributedtargetinvocationdecoder/decodeerrortype%28%29.md): Decode the specific error type that the distributed invocation target has recorded. Currently this effectively can only ever be `Error.self`.
+- [decodeErrorType()](distributedtargetinvocationdecoder/decodeerrortype%28%29.md): Deprecated. Decode the specific error type that the distributed invocation target has recorded. Currently this effectively can only ever be `Error.self`.
 - [decodeGenericSubstitutions()](distributedtargetinvocationdecoder/decodegenericsubstitutions%28%29.md): Decode all generic substitutions that were recorded for this invocation.
 - [decodeNextArgument()](distributedtargetinvocationdecoder/decodenextargument%28%29.md): Attempt to decode the next argument from the underlying buffers into pre-allocated storage pointed at by ‘pointer’.
-- [decodeReturnType()](distributedtargetinvocationdecoder/decodereturntype%28%29.md): Attempt to decode the known return type of the distributed invocation.
+- [decodeReturnType()](distributedtargetinvocationdecoder/decodereturntype%28%29.md): Deprecated. Attempt to decode the known return type of the distributed invocation.
 
 ## Relationships
 

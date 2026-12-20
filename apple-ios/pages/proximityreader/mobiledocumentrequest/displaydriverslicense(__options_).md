@@ -1,0 +1,22 @@
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-fa66c05ab1f1; integrity is recorded in the provenance manifest.
+> Canonical documentation: https://developer.apple.com/documentation/proximityreader/mobiledocumentrequest/displaydriverslicense(_:options:)
+
+# displayDriversLicense(\_:options:)
+
+**Framework:** Proximity Reader  
+**Kind:** Type Method  
+**Availability:** iOS 17.0+ · iPadOS 17.0+ · Mac Catalyst 17.0+
+
+A request that displays driver’s license elements onscreen.
+
+## Declaration
+
+```swift
+static func displayDriversLicense(_ elements: [MobileDriversLicenseDisplayRequest.Element], options: MobileDriversLicenseDisplayRequest.Options = .init()) -> Self
+```
+
+## See Also
+
+### Mobile driver’s license display request
+
+- [MobileDriversLicenseDisplayRequest](../mobiledriverslicensedisplayrequest.md): A mobile driver’s license request that retrieves elements from the holder and displays the results onscreen for visual inspection.

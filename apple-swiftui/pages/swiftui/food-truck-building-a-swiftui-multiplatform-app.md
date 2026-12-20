@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/food-truck-building-a-swiftui-multiplatform-app
 
 # Food Truck: Building a SwiftUI multiplatform app (Swift)
 
 **Framework:** SwiftUI  
 **Kind:** Sample Code  
-**Availability:** iOS 16.4+ · iPadOS 16.4+ · Mac Catalyst 16.4+ · macOS 13.3+ · Xcode 14.3+
+**Availability:** iOS 27.0+ · iPadOS 27.0+ · Mac Catalyst 27.0+ · macOS 27.0+ · Xcode 27.0+
 
 Create a single codebase and app target for Mac, iPad, and iPhone.
 
@@ -310,7 +310,7 @@ Task {
 
 **Framework:** SwiftUI  
 **Kind:** Sample Code  
-**Availability:** iOS 16.4+ · iPadOS 16.4+ · Mac Catalyst 16.4+ · macOS 13.3+ · Xcode 14.3+
+**Availability:** iOS 27.0+ · iPadOS 27.0+ · Mac Catalyst 27.0+ · macOS 27.0+ · Xcode 27.0+
 
 Create a single codebase and app target for Mac, iPad, and iPhone.
 

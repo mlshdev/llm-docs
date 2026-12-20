@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/documentgroup/init(viewing:viewer:)
 
 # init(viewing:viewer:)
 
 **Framework:** SwiftUI  
 **Kind:** Initializer  
-**Availability:** iOS 14.0+ (deprecated in 27.2) · iPadOS 14.0+ (deprecated in 27.2) · Mac Catalyst 14.0+ (deprecated in 27.2) · macOS 11.0+ (deprecated in 27.2) · visionOS 1.0+ (deprecated in 27.2)
+**Availability:** iOS 14.0+ (deprecated in 27.3) · iPadOS 14.0+ (deprecated in 27.3) · Mac Catalyst 14.0+ (deprecated in 27.3) · macOS 11.0+ (deprecated in 27.3) · visionOS 1.0+ (deprecated in 27.3)
 
 Creates a document group capable of viewing file documents.
 
@@ -45,6 +45,8 @@ You tell the system about the app’s role with respect to the document type by 
 
 ## See Also
 
-### Deprecated
+### Creating a document group
 
+- [init(allowCreating:editor:makeDocument:)](init%28allowcreating_editor_makedocument_%29.md): Conforms when `Document` conforms to `Observable`, `Document` conforms to `Document`, `Content` conforms to `View`, `Document.Reader.Source` is `URL`, and `Document.Writer.Destination` is `URL`. Creates a document group capable of creating, viewing, and editing documents.
+- [init(viewer:makeReadableDocument:)](init%28viewer_makereadabledocument_%29.md): Conforms when `Document` conforms to `Observable`, `Document` conforms to `ReadableDocument`, `Content` conforms to `View`, and `Document.Reader.Source` is `URL`. Creates a document group capable of opening and viewing read-only documents.
 - [init(newDocument:editor:)](init%28newdocument_editor_%29.md): Deprecated. Conforms when `Document` conforms to `FileDocument` and `Content` conforms to `View`. Creates a document group for creating and editing file documents.

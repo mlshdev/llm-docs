@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/closedrange
 
 # ClosedRange
@@ -83,6 +83,9 @@ Create a new range using the closed range operator (`...`).
 
 ### Checking for Containment
 
+- [contains(\_:)](closedrange/contains%28__%29-9hh5n.md): Conforms when `Bound` conforms to `Comparable`. Returns a Boolean value indicating whether the given element is contained within the range.
+- [contains(\_:)](closedrange/contains%28__%29-822cl.md): Conforms when `Bound` conforms to `Comparable`. Returns a Boolean value indicating whether the given closed range is contained within this closed range.
+- [contains(\_:)](closedrange/contains%28__%29-29358.md): Conforms when `Bound` conforms to `Strideable` and `Bound.Stride` conforms to `SignedInteger`. Returns a Boolean value indicating whether the given range is contained within this closed range.
 - [~=(\_:\_:)](closedrange/~=%28____%29.md): Returns a Boolean value indicating whether a value is included in a range.
 
 ### Clamping a Range
@@ -121,11 +124,6 @@ Create a new range using the closed range operator (`...`).
 - [init(\_:)](closedrange/init%28__%29-er19.md): Conforms when `Bound` conforms to `Strideable` and `Bound.Stride` conforms to `SignedInteger`. Creates an instance equivalent to the given `Range`.
 - [init(\_:)](closedrange/init%28__%29-rhzn.md): Conforms when `Bound` conforms to `Strideable` and `Bound.Stride` conforms to `SignedInteger`. Now that Range is conditionally a collection when Bound: Strideable, CountableRange is no longer needed. This is a deprecated initializer for any remaining uses of Range(countableRange).
 
-### Instance Methods
-
-- [contains(\_:)](closedrange/contains%28__%29-29358.md): Conforms when `Bound` conforms to `Strideable` and `Bound.Stride` conforms to `SignedInteger`. Returns a Boolean value indicating whether the given range is contained within this closed range.
-- [contains(\_:)](closedrange/contains%28__%29-822cl.md): Conforms when `Bound` conforms to `Comparable`. Returns a Boolean value indicating whether the given closed range is contained within this closed range.
-
 ### Default Implementations
 
 - [BidirectionalCollection Implementations](closedrange/bidirectionalcollection-implementations.md)
@@ -137,6 +135,7 @@ Create a new range using the closed range operator (`...`).
 - [Encodable Implementations](closedrange/encodable-implementations.md)
 - [Equatable Implementations](closedrange/equatable-implementations.md)
 - [Hashable Implementations](closedrange/hashable-implementations.md)
+- [HomeAccessoryRangeSettingDescriptor Implementations](closedrange/homeaccessoryrangesettingdescriptor-implementations.md)
 - [RangeExpression Implementations](closedrange/rangeexpression-implementations.md)
 - [Sequence Implementations](closedrange/sequence-implementations.md)
 
@@ -158,6 +157,7 @@ Create a new range using the closed range operator (`...`).
 - [Equatable](equatable.md)
 - [Escapable](escapable.md)
 - [Hashable](hashable.md)
+- [HomeAccessoryRangeSettingDescriptor](https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesettingdescriptor)
 - [MLShapedArrayRangeExpression](https://developer.apple.com/documentation/coreml/mlshapedarrayrangeexpression)
 - [MLTensorRangeExpression](https://developer.apple.com/documentation/coreml/mltensorrangeexpression)
 - [NDArray.RangeExpression](https://developer.apple.com/documentation/coreai/ndarray/rangeexpression)

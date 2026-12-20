@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/closedrange/contains(_:)-29358
 
 # contains(\_:)
@@ -51,3 +51,11 @@ range.contains(20..<20)   // true
 > **Complexity**
 
 > O(1)
+
+## See Also
+
+### Checking for Containment
+
+- [contains(\_:)](contains%28__%29-9hh5n.md): Conforms when `Bound` conforms to `Comparable`. Returns a Boolean value indicating whether the given element is contained within the range.
+- [contains(\_:)](contains%28__%29-822cl.md): Conforms when `Bound` conforms to `Comparable`. Returns a Boolean value indicating whether the given closed range is contained within this closed range.
+- [~=(\_:\_:)](~=%28____%29.md): Returns a Boolean value indicating whether a value is included in a range.

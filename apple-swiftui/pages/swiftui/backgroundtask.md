@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/backgroundtask
 
 # BackgroundTask
@@ -26,6 +26,7 @@ Use a value of this type with the [backgroundTask(\_:action:)](scene/backgroundt
 ### Refreshing the app
 
 - [appRefresh(\_:)](backgroundtask/apprefresh%28__%29.md): A task that updates your app’s state in the background for a matching identifier.
+- [appRefresh](backgroundtask/apprefresh.md): Deprecated. A task that updates your app’s state in the background.
 
 ### Receiving connectivity updates
 
@@ -49,7 +50,6 @@ Use a value of this type with the [backgroundTask(\_:action:)](scene/backgroundt
 
 ### Deprecated symbols
 
-- [appRefresh](backgroundtask/apprefresh.md): Deprecated. A task that updates your app’s state in the background.
 - [snapshot](backgroundtask/snapshot.md): A background task used to update your app’s user interface in preparation for a snapshot.
 
 ## Relationships

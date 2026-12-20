@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/setalgebra/init(_:)
 
 # init(\_:)
@@ -36,3 +36,4 @@ print(validIndices)
 ### SetAlgebra Implementations
 
 - [init(\_:)](init%28__%29-5ink1.md): Creates a new set from a finite sequence of items.
+- [init(\_:)](init%28__%29-5untc.md): Creates a set containing the elements of a C++ container.

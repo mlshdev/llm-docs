@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/navigationsplitviewvisibility
 
 # NavigationSplitViewVisibility
@@ -60,3 +60,4 @@ Use a value of this type to control the visibility of the columns of a [Navigati
 - [navigationSplitViewColumnWidth(\_:)](view/navigationsplitviewcolumnwidth%28__%29.md): Sets a fixed, preferred width for the column containing this view.
 - [navigationSplitViewColumnWidth(min:ideal:max:)](view/navigationsplitviewcolumnwidth%28min_ideal_max_%29.md): Sets a flexible, preferred width for the column containing this view.
 - [NavigationLink](navigationlink.md): A view that controls a navigation presentation.
+- [NavigationView](navigationview.md): Deprecated. A view for presenting a stack of views that represents a visible path in a navigation hierarchy.

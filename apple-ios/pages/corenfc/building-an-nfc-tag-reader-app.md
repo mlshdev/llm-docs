@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-fa66c05ab1f1; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/corenfc/building-an-nfc-tag-reader-app
 
 # Building an NFC Tag-Reader App
@@ -7,7 +7,7 @@
 
 **Framework:** Core NFC  
 **Kind:** Sample Code  
-**Availability:** iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · Xcode 11.0+
+**Availability:** iOS 17.0+ · iPadOS 17.0+ · Mac Catalyst 17.0+ · Xcode 27.0+
 
 Read NFC tags with NDEF messages in your app.
 

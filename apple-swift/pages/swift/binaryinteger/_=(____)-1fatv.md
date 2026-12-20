@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/binaryinteger/_=(_:_:)-1fatv
 
 # ^=(\_:\_:)
@@ -31,3 +31,14 @@ var x: UInt8 = 5          // 0b00000101
 let y: UInt8 = 14         // 0b00001110
 x ^= y                    // 0b00001011
 ```
+
+## See Also
+
+### Bitwise Operations
+
+- [&(\_:\_:)](&%28____%29.md): Returns the result of performing a bitwise AND operation on the two given values.
+- [&=(\_:\_:)](&=%28____%29.md): Stores the result of performing a bitwise AND operation on the two given values in the left-hand-side variable.
+- [|(\_:\_:)](_%28____%29-6qhsw.md): Returns the result of performing a bitwise OR operation on the two given values.
+- [|=(\_:\_:)](_=%28____%29-4vfmj.md): Stores the result of performing a bitwise OR operation on the two given values in the left-hand-side variable.
+- [^(\_:\_:)](_%28____%29-3qw5d.md): Returns the result of performing a bitwise XOR operation on the two given values.
+- [~(\_:)](~%28__%29.md): Returns the inverse of the bits set in the argument.

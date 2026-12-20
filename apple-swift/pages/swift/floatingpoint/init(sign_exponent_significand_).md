@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/floatingpoint/init(sign:exponent:significand:)
 
 # init(sign:exponent:significand:)
@@ -54,3 +54,12 @@ let x0 = F(sign: x.sign, exponent: x.exponent, significand: x.significand)
 ```
 
 This initializer implements the `scaleB` operation defined by the [IEEE 754 specification](http://ieeexplore.ieee.org/servlet/opac?punumber=4610933).
+
+## See Also
+
+### Creating a floating point value
+
+- [init(\_:)](init%28__%29-2f8bx.md): Creates a new value, rounded to the closest possible representation.
+- [init(\_:)](init%28__%29-2xwlo.md): Creates a new value, rounded to the closest possible representation.
+- [init(exactly:)](init%28exactly_%29.md): Creates a new value, if the given integer can be represented exactly.
+- [init(signOf:magnitudeOf:)](init%28signof_magnitudeof_%29.md): Creates a new floating-point value using the sign of one value and the magnitude of another.

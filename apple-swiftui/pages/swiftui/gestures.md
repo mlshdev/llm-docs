@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/gestures
 
 # Gestures
@@ -33,7 +33,6 @@ For design guidance, see [Gestures](https://developer.apple.com/design/human-int
 ### Recognizing tap gestures
 
 - [onTapGesture(count:perform:)](view/ontapgesture%28count_perform_%29.md): Adds an action to perform when this view recognizes a tap gesture.
-- [onTapGesture(count:coordinateSpace:perform:)](view/ontapgesture%28count_coordinatespace_perform_%29.md): Adds an action to perform when this view recognizes a tap gesture, and provides the action with the location of the interaction.
 - [onTapGesture(count:coordinateSpace:inputKinds:perform:)](view/ontapgesture%28count_coordinatespace_inputkinds_perform_%29.md): Adds an action to perform when this view recognizes a tap gesture, and provides the action with the location of the interaction.
 - [TapGesture](tapgesture.md): A gesture that recognizes one or more taps.
 - [SpatialTapGesture](spatialtapgesture.md): A gesture that recognizes one or more taps and reports their location.
@@ -44,7 +43,7 @@ For design guidance, see [Gestures](https://developer.apple.com/design/human-int
 - [onLongPressGesture(minimumDuration:maximumDistance:inputKinds:perform:onPressingChanged:)](view/onlongpressgesture%28minimumduration_maximumdistance_inputkinds_perform_onpressingchanged_%29.md): Adds an action to perform when this view recognizes a long press gesture.
 - [onLongPressGesture(minimumDuration:perform:onPressingChanged:)](view/onlongpressgesture%28minimumduration_perform_onpressingchanged_%29.md): Adds an action to perform when this view recognizes a long press gesture.
 - [onLongTouchGesture(minimumDuration:perform:onTouchingChanged:)](view/onlongtouchgesture%28minimumduration_perform_ontouchingchanged_%29.md): Adds an action to perform when this view recognizes a remote long touch gesture. A long touch gesture is when the finger is on the remote touch surface without actually pressing.
-- [LongPressGesture](longpressgesture.md): A gesture that succeeds when the user performs a long press.
+- [LongPressGesture](longpressgesture.md): A gesture that succeeds when a person performs a long press that elapses a minimum duration.
 
 ### Recognizing spatial events
 
@@ -112,10 +111,11 @@ For design guidance, see [Gestures](https://developer.apple.com/design/human-int
 
 - [allowsWindowActivationEvents(\_:)](view/allowswindowactivationevents%28__%29.md): Configures whether gestures in this view hierarchy can handle events that activate the containing window.
 
-### Deprecated gestures
+### Deprecated
 
 - [MagnificationGesture](magnificationgesture.md): Deprecated. A gesture that recognizes a magnification motion and tracks the amount of magnification.
 - [RotationGesture](rotationgesture.md): Deprecated. A gesture that recognizes a rotation motion and tracks the angle of the rotation.
+- [onTapGesture(count:coordinateSpace:perform:)](view/ontapgesture%28count_coordinatespace_perform_%29.md): Adds an action to perform when this view recognizes a tap gesture, and provides the action with the location of the interaction.
 
 ## See Also
 

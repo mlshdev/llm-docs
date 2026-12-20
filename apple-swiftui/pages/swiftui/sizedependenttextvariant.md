@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/sizedependenttextvariant
 
 # SizeDependentTextVariant
@@ -34,3 +34,4 @@ struct SizeDependentTextVariant
 - [ScaledMetric](scaledmetric.md): A dynamic property that scales a numeric value.
 - [TextVariantPreference](textvariantpreference.md): A protocol for controlling the size variant of text views.
 - [FixedTextVariant](fixedtextvariant.md): The default text variant preference that chooses the largest available variant.
+- [ContentSizeCategory](contentsizecategory.md): Deprecated. The sizes that you can specify for content.

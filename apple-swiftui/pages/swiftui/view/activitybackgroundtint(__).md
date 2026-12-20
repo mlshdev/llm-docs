@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/activitybackgroundtint(_:)
 
 # activityBackgroundTint(\_:)
 
 **Framework:** SwiftUI  
 **Kind:** Instance Method  
-**Availability:** iOS 16.0+ · iPadOS 16.0+
+**Availability:** iOS 16.0+ · iPadOS 16.0+ · Mac Catalyst 27.3+ · macOS 27.3+
 
 Sets the tint color for the background of a Live Activity that appears on the Lock Screen.
 

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/string/localizationoptions
 
 # String.LocalizationOptions
@@ -23,13 +23,13 @@ Use this type to configure how the system localizes strings. You can use the [re
 
 ## Topics
 
+### Creating a localized options instance
+
+- [init()](localizationoptions/init%28%29.md): Creates an empty localization options instance.
+
 ### Specifying localization behavior
 
 - [replacements](localizationoptions/replacements.md): An array of replacement options.
-
-### Initializers
-
-- [init()](localizationoptions/init%28%29.md)
 
 ## See Also
 

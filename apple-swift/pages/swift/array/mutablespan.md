@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/array/mutablespan
 
 # mutableSpan
@@ -28,3 +28,9 @@ A `MutableSpan` over the elements of this array.
 > **Complexity**
 
 > O(1) when the array’s storage is uniquely referenced, O(*n*) otherwise.
+
+## See Also
+
+### Working with Spans
+
+- [span](span.md): A span over the elements of this array.

@@ -1,13 +1,13 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/reservedregion/isactive
 
 # isActive
 
 **Framework:** SwiftUI  
 **Kind:** Instance Property  
-**Availability:** iOS 27.1+ beta · iPadOS 27.1+ beta · Mac Catalyst 27.1+ · macOS 27.1+ · tvOS 27.1+ · visionOS 27.1+ · watchOS 27.1+
+**Availability:** iOS 27.1+ · iPadOS 27.1+ · Mac Catalyst 27.1+ · macOS 27.1+ · tvOS 27.1+ · visionOS 27.1+ · watchOS 27.1+
 
-Whether the region is active.
+A Boolean value that indicates whether the region is active.
 
 ## Declaration
 
@@ -15,13 +15,10 @@ Whether the region is active.
 var isActive: Bool { get }
 ```
 
-## See Also
+<a id="discussion"></a>
 
-### Getting region details
+## Discussion
 
-- [id](id-swift.property.md): The identifier of the region.
-- [ReservedRegion.ID](id-swift.struct.md): An identifier for a reserved region.
-- [frame](frame.md): The rect of the region in the view’s coordinate space, including the margins.
-- [kind](kind-swift.property.md): The kind of the region.
-- [ReservedRegion.Kind](kind-swift.struct.md): A kind of reserved region.
-- [margins](margins.md): The margins included in the frame around the rect for interactive content.
+A region can become active or inactive as conditions change. An active region currently affects your view. An inactive region doesn’t. For example, the fold of iPhone Duo is active when the device is partially open, and inactive when it’s fully open.
+
+By default, [reservedRegions(kind:options:layoutDirectionBehavior:)](../geometryproxy/reservedregions%28kind_options_layoutdirectionbehavior_%29.md) returns only active regions. To also get inactive regions, pass [includeInactive](queryoptions/includeinactive.md).

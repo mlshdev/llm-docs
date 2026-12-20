@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/randomaccesscollection/subscript(_:)-3fc50
 
 # subscript(\_:)
@@ -41,3 +41,13 @@ print(streets[index!])
 > **Complexity**
 
 > O(1)
+
+## Default Implementations
+
+### CxxMutableRandomAccessCollection Implementations
+
+- [subscript(\_:)](https://developer.apple.com/documentation/cxx/cxxmutablerandomaccesscollection/subscript%28_:%29): A C++ implementation of the subscript might be more performant. This overload should only be used if the C++ type does not define `operator[]`.
+
+### CxxRandomAccessCollection Implementations
+
+- [subscript(\_:)](https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection/subscript%28_:%29): A C++ implementation of the subscript might be more performant. This overload should only be used if the C++ type does not define `operator[]`.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/scrollindicatorsflash(trigger:)
 
 # scrollIndicatorsFlash(trigger:)
@@ -59,5 +59,5 @@ Only scroll indicators that you configure to be visible flash. To flash scroll i
 - [scrollIndicatorsFlash(onAppear:)](scrollindicatorsflash%28onappear_%29.md): Flashes the scroll indicators of a scrollable view when it appears.
 - [scrollIndicators(\_:axes:)](scrollindicators%28__axes_%29.md): Sets the visibility of scroll indicators within this view.
 - [horizontalScrollIndicatorVisibility](../environmentvalues/horizontalscrollindicatorvisibility.md): The visibility to apply to scroll indicators of any horizontally scrollable content.
-- [verticalScrollIndicatorVisibility](../environmentvalues/verticalscrollindicatorvisibility.md): The visiblity to apply to scroll indicators of any vertically scrollable content.
+- [verticalScrollIndicatorVisibility](../environmentvalues/verticalscrollindicatorvisibility.md): The visibility to apply to scroll indicators of any vertically scrollable content.
 - [ScrollIndicatorVisibility](../scrollindicatorvisibility.md): The visibility of scroll indicators of a UI element.

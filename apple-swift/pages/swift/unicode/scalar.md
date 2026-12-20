@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/unicode/scalar
 
 # Unicode.Scalar
@@ -74,11 +74,15 @@ print(airplane)
 - [==(\_:\_:)](scalar/==%28____%29.md): Returns a Boolean value indicating whether two values are equal.
 - [!=(\_:\_:)](scalar/!=%28____%29.md): Returns a Boolean value indicating whether two values are not equal.
 - [\<(\_:\_:)](scalar/_%28____%29.md): Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+- [\<=(\_:\_:)](scalar/_=%28____%29-7hkwk.md): Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
+- [\>(\_:\_:)](scalar/_%28____%29-4qx8y.md): Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
+- [\>=(\_:\_:)](scalar/_=%28____%29-2g2qx.md): Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.
 
 ### Creating Ranges of Scalars
 
 - [...(\_:)](scalar/'...%28__%29-9u9rz.md): Returns a partial range extending upward from a lower bound.
 - [...(\_:)](scalar/'...%28__%29-7lhvp.md): Returns a partial range up to, and including, its upper bound.
+- [...(\_:\_:)](scalar/'...%28____%29.md): Returns a closed range that contains both of its bounds.
 - [...(\_:\_:)](scalar/'...%28____%29.md): Returns a closed range that contains both of its bounds.
 - [..\<(\_:)](scalar/'.._%28__%29.md): Returns a partial range up to, but not including, its upper bound.
 - [..\<(\_:\_:)](scalar/'.._%28____%29.md): Returns a half-open range that contains its lower bound but not its upper bound.

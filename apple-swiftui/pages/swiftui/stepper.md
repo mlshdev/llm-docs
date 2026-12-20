@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/stepper
 
 # Stepper
@@ -104,7 +104,7 @@ struct StepperView: View {
 - [init(label:onIncrement:onDecrement:onEditingChanged:)](stepper/init%28label_onincrement_ondecrement_oneditingchanged_%29.md): Creates a stepper instance that performs the closures you provide when the user increments or decrements the stepper.
 - [init(\_:onIncrement:onDecrement:onEditingChanged:)](stepper/init%28__onincrement_ondecrement_oneditingchanged_%29.md): Conforms when `Label` is `Text`. Creates a stepper that uses a title key and executes the closures you provide when the user clicks or taps the stepper’s increment and decrement buttons.
 
-### Deprecated initializers
+### Deprecated
 
 - [init(value:step:onEditingChanged:label:)](stepper/init%28value_step_oneditingchanged_label_%29.md): Deprecated. Conforms when `Label` conforms to `View`. Creates a stepper configured to increment or decrement a binding to a value using a step value you provide.
 - [init(value:in:step:onEditingChanged:label:)](stepper/init%28value_in_step_oneditingchanged_label_%29.md): Deprecated. Conforms when `Label` conforms to `View`. Creates a stepper configured to increment or decrement a binding to a value using a step value and within a range of values you provide.

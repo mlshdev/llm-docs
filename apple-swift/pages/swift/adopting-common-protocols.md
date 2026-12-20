@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/adopting-common-protocols
 
 # Adopting Common Protocols
@@ -174,6 +174,6 @@ As noted in the previous section, two instances that are considered equal must h
 
 ## See Also
 
-### Data Modeling
+### Data modeling
 
 - [Choosing Between Structures and Classes](choosing-between-structures-and-classes.md): Decide how to store data and model behavior.

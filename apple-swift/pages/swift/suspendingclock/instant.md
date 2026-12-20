@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/suspendingclock/instant
 
 # SuspendingClock.Instant
@@ -50,3 +50,10 @@ struct Instant
 - [InstantProtocol](../instantprotocol.md)
 - [Sendable](../sendable.md)
 - [SendableMetatype](../sendablemetatype.md)
+
+## See Also
+
+### Accessing Points in Time
+
+- [now](now-swift.type.property.md): The current instant accounting for machine suspension.
+- [systemEpoch](systemepoch.md)

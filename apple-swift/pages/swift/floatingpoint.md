@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/floatingpoint
 
 # FloatingPoint
@@ -150,23 +150,7 @@ print("Average: \(average)°F in \(validTemps.count) " +
 
 ## Topics
 
-### Operators
-
-- [\*(\_:\_:)](floatingpoint/_%28____%29.md): Multiplies two values and produces their product, rounding to a representable value.
-- [\*=(\_:\_:)](floatingpoint/_=%28____%29.md): Multiplies two values and stores the result in the left-hand-side variable, rounding to a representable value.
-- [+(\_:\_:)](floatingpoint/+%28____%29.md): Adds two values and produces their sum, rounded to a representable value.
-- [+=(\_:\_:)](floatingpoint/+=%28____%29.md): Adds two values and stores the result in the left-hand-side variable, rounded to a representable value.
-- [-(\_:)](floatingpoint/-%28__%29.md): Calculates the additive inverse of a value.
-- [-(\_:\_:)](floatingpoint/-%28____%29.md): Subtracts one value from another and produces their difference, rounded to a representable value.
-- [-=(\_:\_:)](floatingpoint/-=%28____%29.md): Subtracts the second value from the first and stores the difference in the left-hand-side variable, rounding to a representable value.
-- [/(\_:\_:)](floatingpoint/_%28____%29~6aab55c4.md): Returns the quotient of dividing the first value by the second, rounded to a representable value.
-- [/=(\_:\_:)](floatingpoint/_=%28____%29~40a136d8.md): Divides the first value by the second and stores the quotient in the left-hand-side variable, rounding to a representable value.
-
-### Associated Types
-
-- [Exponent](floatingpoint/exponent-swift.associatedtype.md): A type that can represent any written exponent.
-
-### Initializers
+### Creating a floating point value
 
 - [init(\_:)](floatingpoint/init%28__%29-2f8bx.md): Creates a new value, rounded to the closest possible representation.
 - [init(\_:)](floatingpoint/init%28__%29-2xwlo.md): Creates a new value, rounded to the closest possible representation.
@@ -174,10 +158,65 @@ print("Average: \(average)°F in \(validTemps.count) " +
 - [init(sign:exponent:significand:)](floatingpoint/init%28sign_exponent_significand_%29.md): Creates a new value from the given sign, exponent, and significand.
 - [init(signOf:magnitudeOf:)](floatingpoint/init%28signof_magnitudeof_%29.md): Creates a new floating-point value using the sign of one value and the magnitude of another.
 
-### Instance Properties
+### Performing arithmetic
 
+- [+(\_:\_:)](floatingpoint/+%28____%29.md): Adds two values and produces their sum, rounded to a representable value.
+- [-(\_:\_:)](floatingpoint/-%28____%29.md): Subtracts one value from another and produces their difference, rounded to a representable value.
+- [-(\_:)](floatingpoint/-%28__%29.md): Calculates the additive inverse of a value.
+- [\*(\_:\_:)](floatingpoint/_%28____%29.md): Multiplies two values and produces their product, rounding to a representable value.
+- [/(\_:\_:)](floatingpoint/_%28____%29~6aab55c4.md): Returns the quotient of dividing the first value by the second, rounded to a representable value.
+
+### Performing arithmetic with assignment
+
+- [+=(\_:\_:)](floatingpoint/+=%28____%29.md): Adds two values and stores the result in the left-hand-side variable, rounded to a representable value.
+- [-=(\_:\_:)](floatingpoint/-=%28____%29.md): Subtracts the second value from the first and stores the difference in the left-hand-side variable, rounding to a representable value.
+- [\*=(\_:\_:)](floatingpoint/_=%28____%29.md): Multiplies two values and stores the result in the left-hand-side variable, rounding to a representable value.
+- [/=(\_:\_:)](floatingpoint/_=%28____%29~40a136d8.md): Divides the first value by the second and stores the quotient in the left-hand-side variable, rounding to a representable value.
+
+### Performing calculations
+
+- [addProduct(\_:\_:)](floatingpoint/addproduct%28____%29.md): Adds the product of the two given values to this value in place, computed without intermediate rounding.
+- [addingProduct(\_:\_:)](floatingpoint/addingproduct%28____%29.md): Returns the result of adding the product of the two given values to this value, computed without intermediate rounding.
+- [remainder(dividingBy:)](floatingpoint/remainder%28dividingby_%29.md): Returns the remainder of this value divided by the given value.
+- [formRemainder(dividingBy:)](floatingpoint/formremainder%28dividingby_%29.md): Replaces this value with the remainder of itself divided by the given value.
+- [squareRoot()](floatingpoint/squareroot%28%29.md): Returns the square root of the value, rounded to a representable value.
+- [formSquareRoot()](floatingpoint/formsquareroot%28%29.md): Replaces this value with its square root, rounded to a representable value.
+- [truncatingRemainder(dividingBy:)](floatingpoint/truncatingremainder%28dividingby_%29.md): Returns the remainder of this value divided by the given value using truncating division.
+- [formTruncatingRemainder(dividingBy:)](floatingpoint/formtruncatingremainder%28dividingby_%29.md): Replaces this value with the remainder of itself divided by the given value using truncating division.
+- [negate()](floatingpoint/negate%28%29.md): Replaces this value with its additive inverse.
+
+### Rounding
+
+- [round()](floatingpoint/round%28%29.md)
+- [round(\_:)](floatingpoint/round%28__%29.md): Rounds the value to an integral value using the specified rounding rule.
+- [rounded()](floatingpoint/rounded%28%29.md)
+- [rounded(\_:)](floatingpoint/rounded%28__%29.md): Returns this value rounded to an integral value using the specified rounding rule.
+
+### Comparing values
+
+- [isEqual(to:)](floatingpoint/isequal%28to_%29.md): Returns a Boolean value indicating whether this instance is equal to the given value.
+- [isLess(than:)](floatingpoint/isless%28than_%29.md): Returns a Boolean value indicating whether this instance is less than the given value.
+- [isLessThanOrEqualTo(\_:)](floatingpoint/islessthanorequalto%28__%29.md): Returns a Boolean value indicating whether this instance is less than or equal to the given value.
+- [isTotallyOrdered(belowOrEqualTo:)](floatingpoint/istotallyordered%28beloworequalto_%29.md): Returns a Boolean value indicating whether this instance should precede or tie positions with the given value in an ascending sort.
+- [maximum(\_:\_:)](floatingpoint/maximum%28____%29.md): Returns the greater of the two given values.
+- [maximumMagnitude(\_:\_:)](floatingpoint/maximummagnitude%28____%29.md): Returns the value with greater magnitude.
+- [minimum(\_:\_:)](floatingpoint/minimum%28____%29.md): Returns the lesser of the two given values.
+- [minimumMagnitude(\_:\_:)](floatingpoint/minimummagnitude%28____%29.md): Returns the value with lesser magnitude.
+
+### Querying a floating point value
+
+- [sign](floatingpoint/sign.md): The sign of the floating-point value.
+- [significand](floatingpoint/significand.md): The significand of the floating-point value.
 - [exponent](floatingpoint/exponent-swift.property.md): The exponent of the floating-point value.
+- [Exponent](floatingpoint/exponent-swift.associatedtype.md): A type that can represent any written exponent.
 - [floatingPointClass](floatingpoint/floatingpointclass.md): The classification of this value.
+- [FloatingPointClassification](floatingpointclassification.md): The IEEE 754 floating-point classes.
+- [ulp](floatingpoint/ulp.md): The unit in the last place of this value.
+- [nextDown](floatingpoint/nextdown.md): The greatest representable value that compares less than this value.
+- [nextUp](floatingpoint/nextup.md): The least representable value that compares greater than this value.
+
+### Querying a floating point value’s state
+
 - [isCanonical](floatingpoint/iscanonical.md): A Boolean value indicating whether the instance’s representation is in its canonical form.
 - [isFinite](floatingpoint/isfinite.md): A Boolean value indicating whether this instance is finite.
 - [isInfinite](floatingpoint/isinfinite.md): A Boolean value indicating whether the instance is infinite.
@@ -186,50 +225,21 @@ print("Average: \(average)°F in \(validTemps.count) " +
 - [isSignalingNaN](floatingpoint/issignalingnan.md): A Boolean value indicating whether the instance is a signaling NaN.
 - [isSubnormal](floatingpoint/issubnormal.md): A Boolean value indicating whether the instance is subnormal.
 - [isZero](floatingpoint/iszero.md): A Boolean value indicating whether the instance is equal to zero.
-- [nextDown](floatingpoint/nextdown.md): The greatest representable value that compares less than this value.
-- [nextUp](floatingpoint/nextup.md): The least representable value that compares greater than this value.
-- [sign](floatingpoint/sign.md): The sign of the floating-point value.
-- [significand](floatingpoint/significand.md): The significand of the floating-point value.
-- [ulp](floatingpoint/ulp.md): The unit in the last place of this value.
 
-### Instance Methods
+### Accessing numeric constants
 
-- [addProduct(\_:\_:)](floatingpoint/addproduct%28____%29.md): Adds the product of the two given values to this value in place, computed without intermediate rounding.
-- [addingProduct(\_:\_:)](floatingpoint/addingproduct%28____%29.md): Returns the result of adding the product of the two given values to this value, computed without intermediate rounding.
-- [formRemainder(dividingBy:)](floatingpoint/formremainder%28dividingby_%29.md): Replaces this value with the remainder of itself divided by the given value.
-- [formSquareRoot()](floatingpoint/formsquareroot%28%29.md): Replaces this value with its square root, rounded to a representable value.
-- [formTruncatingRemainder(dividingBy:)](floatingpoint/formtruncatingremainder%28dividingby_%29.md): Replaces this value with the remainder of itself divided by the given value using truncating division.
-- [isEqual(to:)](floatingpoint/isequal%28to_%29.md): Returns a Boolean value indicating whether this instance is equal to the given value.
-- [isLess(than:)](floatingpoint/isless%28than_%29.md): Returns a Boolean value indicating whether this instance is less than the given value.
-- [isLessThanOrEqualTo(\_:)](floatingpoint/islessthanorequalto%28__%29.md): Returns a Boolean value indicating whether this instance is less than or equal to the given value.
-- [isTotallyOrdered(belowOrEqualTo:)](floatingpoint/istotallyordered%28beloworequalto_%29.md): Returns a Boolean value indicating whether this instance should precede or tie positions with the given value in an ascending sort.
-- [negate()](floatingpoint/negate%28%29.md): Replaces this value with its additive inverse.
-- [remainder(dividingBy:)](floatingpoint/remainder%28dividingby_%29.md): Returns the remainder of this value divided by the given value.
-- [round()](floatingpoint/round%28%29.md)
-- [round(\_:)](floatingpoint/round%28__%29.md): Rounds the value to an integral value using the specified rounding rule.
-- [rounded()](floatingpoint/rounded%28%29.md)
-- [rounded(\_:)](floatingpoint/rounded%28__%29.md): Returns this value rounded to an integral value using the specified rounding rule.
-- [squareRoot()](floatingpoint/squareroot%28%29.md): Returns the square root of the value, rounded to a representable value.
-- [truncatingRemainder(dividingBy:)](floatingpoint/truncatingremainder%28dividingby_%29.md): Returns the remainder of this value divided by the given value using truncating division.
-
-### Type Properties
-
-- [greatestFiniteMagnitude](floatingpoint/greatestfinitemagnitude.md): The greatest finite number representable by this type.
 - [infinity](floatingpoint/infinity.md): Positive infinity.
-- [leastNonzeroMagnitude](floatingpoint/leastnonzeromagnitude.md): The least positive number.
-- [leastNormalMagnitude](floatingpoint/leastnormalmagnitude.md): The least positive normal number.
 - [nan](floatingpoint/nan.md): A quiet NaN (“not a number”).
 - [pi](floatingpoint/pi.md): The mathematical constant pi (π), approximately equal to 3.14159.
 - [radix](floatingpoint/radix.md): The radix, or base of exponentiation, for a floating-point type.
 - [signalingNaN](floatingpoint/signalingnan.md): A signaling NaN (“not a number”).
 - [ulpOfOne](floatingpoint/ulpofone.md): The unit in the last place of 1.0.
 
-### Type Methods
+### Accessing magnitude limits
 
-- [maximum(\_:\_:)](floatingpoint/maximum%28____%29.md): Returns the greater of the two given values.
-- [maximumMagnitude(\_:\_:)](floatingpoint/maximummagnitude%28____%29.md): Returns the value with greater magnitude.
-- [minimum(\_:\_:)](floatingpoint/minimum%28____%29.md): Returns the lesser of the two given values.
-- [minimumMagnitude(\_:\_:)](floatingpoint/minimummagnitude%28____%29.md): Returns the value with lesser magnitude.
+- [greatestFiniteMagnitude](floatingpoint/greatestfinitemagnitude.md): The greatest finite number representable by this type.
+- [leastNonzeroMagnitude](floatingpoint/leastnonzeromagnitude.md): The least positive number.
+- [leastNormalMagnitude](floatingpoint/leastnormalmagnitude.md): The least positive normal number.
 
 ## Relationships
 

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/section
 
 # Section
@@ -56,7 +56,7 @@ Create sections that expand and collapse by using an initializer that accepts an
 - [init(\_:isExpanded:content:)](section/init%28__isexpanded_content_%29.md): Conforms when `Parent` is `Text` and `Footer` is `EmptyView`. Creates a section with the provided section content.
 - [init(isExpanded:content:header:)](section/init%28isexpanded_content_header_%29.md): Conforms when `Footer` is `EmptyView`. Creates a section with the provided section content.
 
-### Deprecated symbols
+### Deprecated
 
 - [init(header:content:)](section/init%28header_content_%29.md): Deprecated. Conforms when `Parent` conforms to `View`, `Content` conforms to `View`, and `Footer` is `EmptyView`. Creates a section with a header and the provided section content.
 - [init(footer:content:)](section/init%28footer_content_%29.md): Deprecated. Conforms when `Parent` is `EmptyView`, `Content` conforms to `View`, and `Footer` conforms to `View`. Creates a section with a footer and the provided section content.

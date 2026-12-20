@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/font/design
 
 # Font.Design
@@ -38,6 +38,8 @@ enum Design
 ### Getting system fonts
 
 - [system(\_:design:weight:)](system%28__design_weight_%29.md): Gets a system font that uses the specified style, design, and weight.
-- [system(size:weight:design:)](system%28size_weight_design_%29-697b2.md): Specifies a system font to use, along with the style, weight, and any design parameters you want applied to the text.
 - [Font.TextStyle](textstyle.md): A dynamic text style to use for fonts.
 - [Font.Weight](weight.md): A weight to use for fonts.
+- [system(size:weight:design:)](system%28size_weight_design_%29-697b2.md): Specifies a system font to use, along with the style, weight, and any design parameters you want applied to the text.
+- [system(\_:design:)](system%28__design_%29.md): Deprecated. Gets a system font with the given text style and design.
+- [system(size:weight:design:)](system%28size_weight_design_%29-73a88.md): Deprecated. Specifies a system font to use, along with the style, weight, and any design parameters you want applied to the text.

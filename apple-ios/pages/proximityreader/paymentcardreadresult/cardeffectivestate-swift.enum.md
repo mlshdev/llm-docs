@@ -1,0 +1,34 @@
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-fa66c05ab1f1; integrity is recorded in the provenance manifest.
+> Canonical documentation: https://developer.apple.com/documentation/proximityreader/paymentcardreadresult/cardeffectivestate-swift.enum
+
+# PaymentCardReadResult.CardEffectiveState
+
+**Framework:** Proximity Reader  
+**Kind:** Enumeration  
+**Availability:** iOS 18.4+ · iPadOS 18.4+ · Mac Catalyst 18.4+
+
+Values that describe the effective state of the card that was read.
+
+## Declaration
+
+```swift
+enum CardEffectiveState
+```
+
+## Topics
+
+### Enumeration Cases
+
+- [PaymentCardReadResult.CardEffectiveState.active](cardeffectivestate-swift.enum/active.md): The card is active.
+- [PaymentCardReadResult.CardEffectiveState.inactive](cardeffectivestate-swift.enum/inactive.md): The card is inactive.
+- [PaymentCardReadResult.CardEffectiveState.invalid](cardeffectivestate-swift.enum/invalid.md): The card effective state is invalid.
+- [PaymentCardReadResult.CardEffectiveState.unknown](cardeffectivestate-swift.enum/unknown.md): The card effective state is not available.
+
+## Relationships
+
+### Conforms To
+
+- [Equatable](https://developer.apple.com/documentation/swift/equatable)
+- [Hashable](https://developer.apple.com/documentation/swift/hashable)
+- [Sendable](https://developer.apple.com/documentation/swift/sendable)
+- [SendableMetatype](https://developer.apple.com/documentation/swift/sendablemetatype)

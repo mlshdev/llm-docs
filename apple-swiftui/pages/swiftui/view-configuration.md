@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view-configuration
 
 # View configuration
@@ -31,13 +31,13 @@ Many modifiers apply to specific kinds of views or behaviors, but some apply mor
 - [labelsVisibility(\_:)](view/labelsvisibility%28__%29.md): Controls the visibility of labels of any controls contained within this view.
 - [labelsVisibility](environmentvalues/labelsvisibility.md): The labels visibility set by [labelsVisibility(\_:)](view/labelsvisibility%28__%29.md).
 - [menuIndicator(\_:)](view/menuindicator%28__%29.md): Sets the menu indicator visibility for controls within this view.
-- [statusBarHidden(\_:)](view/statusbarhidden%28__%29.md): Deprecated. Sets the visibility of the status bar.
 - [persistentSystemOverlays(\_:)](view/persistentsystemoverlays%28__%29.md): Sets the preferred visibility of the non-transient system views overlaying the app.
 - [Visibility](visibility.md): The visibility of a UI element, chosen automatically based on the platform, current context, and other factors.
+- [statusBarHidden(\_:)](view/statusbarhidden%28__%29.md): Deprecated. Sets the visibility of the status bar.
 
 ### Managing view interaction
 
-- [disabled(\_:)](view/disabled%28__%29.md): Adds a condition that controls whether users can interact with this view.
+- [disabled(\_:)](view/disabled%28__%29.md): Adds a condition that controls whether someone can interact with this view.
 - [isEnabled](environmentvalues/isenabled.md): A Boolean value that indicates whether the view associated with this environment allows user interaction.
 - [interactionActivityTrackingTag(\_:)](view/interactionactivitytrackingtag%28__%29.md): Sets a tag that you use for tracking interactivity.
 - [invalidatableContent(\_:)](view/invalidatablecontent%28__%29.md): Mark the receiver as their content might be invalidated.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/list/init(_:id:editactions:rowcontent:)
 
 # init(\_:id:editActions:rowContent:)
@@ -39,7 +39,7 @@ List($foods, editActions: [.delete, .move]) { $food in
 
 Use [deleteDisabled(\_:)](../view/deletedisabled%28__%29.md) and [moveDisabled(\_:)](../view/movedisabled%28__%29.md) to disable respectively delete or move actions on a per-row basis.
 
-Explicit `DynamicViewContent.onDelete(perform:)`, `DynamicViewContent.onMove(perform:)`, or `View.swipeActions(edge:allowsFullSwipe:content:)` modifiers will override any synthesized action
+Explicit [onDelete(perform:)](../dynamicviewcontent/ondelete%28perform_%29.md), [onMove(perform:)](../dynamicviewcontent/onmove%28perform_%29.md), or [swipeActions(edge:allowsFullSwipe:content:)](../view/swipeactions%28edge_allowsfullswipe_content_%29.md) modifiers override any synthesized action.
 
 ## See Also
 

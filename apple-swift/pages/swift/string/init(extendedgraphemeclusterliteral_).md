@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/string/init(extendedgraphemeclusterliteral:)
 
 # init(extendedGraphemeClusterLiteral:)
@@ -24,3 +24,11 @@ init(extendedGraphemeClusterLiteral value: Self.StringLiteralType)
 - [init(unicodeScalarLiteral:)](init%28unicodescalarliteral_%29.md): Conforms when `ExtendedGraphemeClusterLiteralType` is `Self.UnicodeScalarLiteralType`.
 - [customPlaygroundQuickLook](customplaygroundquicklook.md): Deprecated. A custom playground Quick Look for the `String` instance.
 - [withContiguousStorageIfAvailable(\_:)](withcontiguousstorageifavailable%28__%29.md): Executes a closure on the sequence’s contiguous storage.
+- [init(cString:)](init%28cstring_%29-1gatt.md): Deprecated.
+- [init(cString:)](init%28cstring_%29-295hy.md): Deprecated.
+- [init(cString:)](init%28cstring_%29-cgw2.md): Deprecated.
+- [init(decodingCString:as:)](init%28decodingcstring_as_%29-2zmjc.md): Deprecated.
+- [init(decodingCString:as:)](init%28decodingcstring_as_%29-534rp.md): Deprecated.
+- [init(validatingCString:)](init%28validatingcstring_%29-1x5p0.md): Deprecated.
+- [init(validatingCString:)](init%28validatingcstring_%29-7gjlg.md): Deprecated.
+- [String.IndexDistance](indexdistance.md): Deprecated. A type that represents the number of steps between two `String.Index` values, where one value is reachable from the other.

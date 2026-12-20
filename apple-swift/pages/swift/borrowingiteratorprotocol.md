@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/borrowingiteratorprotocol
 
 # BorrowingIteratorProtocol
@@ -33,6 +33,7 @@ protocol BorrowingIteratorProtocol<Element, Failure> : ~Copyable, ~Escapable
 ### Conforming Types
 
 - [BorrowingIteratorAdapter](borrowingiteratoradapter.md)
+- [CxxBorrowingIterator](https://developer.apple.com/documentation/cxx/cxxborrowingiterator)
 - [Span.BorrowingIterator](span/borrowingiterator.md)
 
 ## See Also

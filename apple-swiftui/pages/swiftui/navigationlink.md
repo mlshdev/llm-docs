@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/navigationlink
 
 # NavigationLink
@@ -152,7 +152,6 @@ The list coordinates with the navigation logic so that changing the selection st
 ### Presenting a destination view
 
 - [init(\_:destination:)](navigationlink/init%28__destination_%29.md): Conforms when `Label` is `Text` and `Destination` conforms to `View`. Creates a navigation link that presents a destination view, with a text label that the link generates from a localized string key.
-- [init(destination:label:)](navigationlink/init%28destination_label_%29.md): Creates a navigation link that presents the destination view.
 
 ### Presenting a value
 
@@ -163,9 +162,9 @@ The list coordinates with the navigation logic so that changing the selection st
 
 - [isDetailLink(\_:)](navigationlink/isdetaillink%28__%29.md): Conforms when `Label` conforms to `View` and `Destination` conforms to `View`. Sets the navigation link to present its destination as the detail component of the containing navigation view.
 
-### Deprecated symbols
+### Deprecated
 
-- [Deprecated symbols](navigationlink-deprecated.md): Review deprecated navigation link initializers.
+- [Deprecated symbols](navigationlink-deprecated.md): Review symbols that are no longer in active development, and their recommended replacements.
 
 ## Relationships
 
@@ -184,3 +183,4 @@ The list coordinates with the navigation logic so that changing the selection st
 - [navigationSplitViewColumnWidth(\_:)](view/navigationsplitviewcolumnwidth%28__%29.md): Sets a fixed, preferred width for the column containing this view.
 - [navigationSplitViewColumnWidth(min:ideal:max:)](view/navigationsplitviewcolumnwidth%28min_ideal_max_%29.md): Sets a flexible, preferred width for the column containing this view.
 - [NavigationSplitViewVisibility](navigationsplitviewvisibility.md): The visibility of the leading columns in a navigation split view.
+- [NavigationView](navigationview.md): Deprecated. A view for presenting a stack of views that represents a visible path in a navigation hierarchy.

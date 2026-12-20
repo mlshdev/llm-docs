@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/font/weight/semibold
 
 # semibold
@@ -17,11 +17,11 @@ static let semibold: Font.Weight
 
 ### Getting font weights
 
-- [black](black.md)
+- [ultraLight](ultralight.md)
+- [thin](thin.md)
+- [light](light.md)
+- [regular](regular.md)
+- [medium](medium.md)
 - [bold](bold.md)
 - [heavy](heavy.md)
-- [light](light.md)
-- [medium](medium.md)
-- [regular](regular.md)
-- [thin](thin.md)
-- [ultraLight](ultralight.md)
+- [black](black.md)

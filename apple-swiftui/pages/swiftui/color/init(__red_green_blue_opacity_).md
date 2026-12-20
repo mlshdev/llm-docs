@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/color/init(_:red:green:blue:opacity:)
 
 # init(\_:red:green:blue:opacity:)
@@ -29,7 +29,7 @@ init(_ colorSpace: Color.RGBColorSpace = .sRGB, red: Double, green: Double, blue
 
 This initializer creates a constant color that doesn’t change based on context. For example, it doesn’t have distinct light and dark appearances, unlike various system-defined colors, or a color that you load from an Asset Catalog with [init(\_:bundle:)](init%28__bundle_%29.md).
 
-A standard sRGB color space clamps each color component — `red`, `green`, and `blue` — to a range of `0` to `1`, but SwiftUI colors use an extended sRGB color space, so you can use component values outside that range. This makes it possible to create colors using the [Color.RGBColorSpace.sRGB](rgbcolorspace/srgb.md) or [Color.RGBColorSpace.sRGBLinear](rgbcolorspace/srgblinear.md) color space that make full use of the wider gamut of a diplay that supports [Color.RGBColorSpace.displayP3](rgbcolorspace/displayp3.md).
+A standard sRGB color space clamps each color component — `red`, `green`, and `blue` — to a range of `0` to `1`, but SwiftUI colors use an extended sRGB color space, so you can use component values outside that range. This makes it possible to create colors using the [Color.RGBColorSpace.sRGB](rgbcolorspace/srgb.md) or [Color.RGBColorSpace.sRGBLinear](rgbcolorspace/srgblinear.md) color space that make full use of the wider gamut of a display that supports [Color.RGBColorSpace.displayP3](rgbcolorspace/displayp3.md).
 
 ## See Also
 

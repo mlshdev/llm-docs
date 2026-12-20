@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/string/init(_:)-2t931
 
 # init(\_:)
@@ -41,6 +41,7 @@ The `adjective` constant is created by calling this initializer with a slice of 
 ### Working with String Views
 
 - [unicodeScalars](unicodescalars.md): The string’s value represented as a collection of Unicode scalar values.
+- [String.UnicodeScalarIndex](unicodescalarindex.md): The index type for a string’s `unicodeScalars` view.
 - [init(\_:)](init%28__%29-11jx3.md): Creates a String having the given content.
 - [utf16](utf16.md): A UTF-16 encoding of `self`.
 - [init(\_:)](init%28__%29-wbcx.md): Creates a string corresponding to the given sequence of UTF-16 code units.

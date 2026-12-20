@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/preferredwindowclippingmargins(_:_:)
 
 # preferredWindowClippingMargins(\_:\_:)
@@ -25,7 +25,7 @@ Requests additional margins for drawing beyond the bounds of the window.
 
 ## Discussion
 
-This modifier will only have an effect on windows with a `.volumetric` window style.
+This modifier will only have an effect on windows with a [volumetric](../windowstyle/volumetric.md) window style.
 
 A window’s bounds are based on its content, and resizable by dragging the corners. By default, the system clips any content that draws beyond the bounds. This modifier requests additional space for drawing outside the window’s bounds. Use this space to render extra visual effects that enhance the impact of your app. This content does not receive events, and may be clipped by the system at any time.
 

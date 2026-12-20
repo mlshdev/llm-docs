@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/mixinglanguagesinanxcodeproject
 
 # Mixing Languages in an Xcode project
@@ -25,6 +25,6 @@ Before you run the sample code project in Xcode, ensure you’re using macOS 14.
 
 ## See Also
 
-### Language Interoperability with C++
+### Language interoperability with C++
 
 - [Calling APIs Across Language Boundaries](callingapisacrosslanguageboundaries.md): Use a variety of C++ APIs in Swift – and vice-versa – across multiple targets and frameworks in an Xcode project.

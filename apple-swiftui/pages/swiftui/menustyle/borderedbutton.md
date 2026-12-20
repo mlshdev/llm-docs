@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/menustyle/borderedbutton
 
 # borderedButton
 
 **Framework:** SwiftUI  
 **Kind:** Type Property  
-**Availability:** macOS 11.0+ (deprecated in 27.2)
+**Availability:** macOS 11.0+ (deprecated in 27.3)
 
 A menu style that displays a bordered button that toggles the display of the menu’s contents when pressed.
 
@@ -27,8 +27,8 @@ Pressing and then dragging into the contents triggers the chosen action on relea
 
 ## See Also
 
-### Getting built-in menu styles
+### Deprecated
 
-- [automatic](automatic.md): Conforms when `Self` is `DefaultMenuStyle`. The default menu style, based on the menu’s context.
-- [button](button.md): Conforms when `Self` is `ButtonMenuStyle`. A menu style that displays a button that toggles the display of the menu’s contents when pressed.
 - [borderlessButton](borderlessbutton.md): Deprecated. Conforms when `Self` is `BorderlessButtonMenuStyle`. A menu style that displays a borderless button that toggles the display of the menu’s contents when pressed.
+- [BorderlessButtonMenuStyle](../borderlessbuttonmenustyle.md): Deprecated. A menu style that displays a borderless button that toggles the display of the menu’s contents when pressed.
+- [BorderedButtonMenuStyle](../borderedbuttonmenustyle.md): Deprecated. A menu style that displays a bordered button that toggles the display of the menu’s contents when pressed.

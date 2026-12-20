@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/devicehingecontext
 
 # DeviceHingeContext
 
 **Framework:** SwiftUI  
 **Kind:** Structure  
-**Availability:** iOS 27.1+ beta · iPadOS 27.1+ beta · Mac Catalyst 27.1+ · macOS 27.1+ · tvOS 27.1+ · visionOS 27.1+ · watchOS 27.1+
+**Availability:** iOS 27.1+ · iPadOS 27.1+ · Mac Catalyst 27.1+ · macOS 27.1+ · tvOS 27.1+ · visionOS 27.1+ · watchOS 27.1+
 
 A type describing the context of hinges on the device.
 
@@ -19,7 +19,7 @@ struct DeviceHingeContext
 
 ## Overview
 
-You use this type with the `View/onHingeChange(_:)` view modifier.
+You use this type with the [onHingeChange(isEnabled:\_:)](view/onhingechange%28isenabled___%29.md) view modifier.
 
 ## Topics
 

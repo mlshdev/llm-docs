@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/pointerstyle/grabidle
 
 # grabIdle
@@ -20,6 +20,10 @@ static let grabIdle: PointerStyle
 ## Discussion
 
 This pointer style displays an open hand to indicate that the content can be repositioned. Typically it’s used along with the `PointerStyle.grabActive` pointer style while a mouse or trackpad is actively clicked to indicate that the content is currently being repositioned.
+
+The following image shows the grab idle pointer:
+
+![An open hand pointer.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-grabIdle@2x.png)
 
 You may apply this pointer style to a single view or a view hierarchy using the [pointerStyle(\_:)](../view/pointerstyle%28__%29.md) modifier.
 

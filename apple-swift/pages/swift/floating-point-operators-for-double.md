@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/floating-point-operators-for-double
 
 # Floating-Point Operators for Double
@@ -28,6 +28,10 @@ Perform arithmetic and bitwise operations or compare values.
 
 - [==(\_:\_:)](double/==%28____%29-12hdv.md): Returns a Boolean value indicating whether two values are equal.
 - [!=(\_:\_:)](double/!=%28____%29.md): Returns a Boolean value indicating whether two values are not equal.
+- [\<(\_:\_:)](double/_%28____%29-7lwp5.md): Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+- [\<=(\_:\_:)](double/_=%28____%29-5yoz7.md)
+- [\>(\_:\_:)](double/_%28____%29-552jp.md)
+- [\>=(\_:\_:)](double/_=%28____%29-9o6h8.md)
 
 ### Negation
 
@@ -36,6 +40,7 @@ Perform arithmetic and bitwise operations or compare values.
 
 ### Range Expressions
 
+- [..\<(\_:)](double/'.._%28__%29.md): Returns a partial range up to, but not including, its upper bound.
 - [...(\_:)](double/'...%28__%29-4mm67.md): Returns a partial range up to, and including, its upper bound.
 - [...(\_:)](double/'...%28__%29-6ct5v.md): Returns a partial range extending upward from a lower bound.
 

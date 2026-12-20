@@ -1,7 +1,7 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-fa66c05ab1f1; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27_3-release-notes
 
-# iOS & iPadOS 27.3 RC Release Notes
+# iOS & iPadOS 27.3 Release Notes
 
 **Kind:** Article
 
@@ -11,7 +11,7 @@ Update your apps to use new features, and test your apps against API changes.
 
 ## Overview
 
-The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad running iOS & iPadOS 27.3 RC. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](https://developer.apple.com/documentation/Xcode-Release-Notes/xcode-27_3-release-notes).
+The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad running iOS & iPadOS 27.3. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](https://developer.apple.com/documentation/Xcode-Release-Notes/xcode-27_3-release-notes).
 
 <a id="App-Intents"></a>
 
@@ -147,5 +147,6 @@ The iOS & iPadOS 27.3 SDK provides support to develop apps for iPhone and iPad r
 
 ### iOS & iPadOS 27
 
+- [iOS & iPadOS 27.4 Beta Release Notes](ios-ipados-27_4-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [iOS & iPadOS 27.2 Release Notes](ios-ipados-27_2-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [iOS & iPadOS 27 Release Notes](ios-ipados-27-release-notes.md): Update your apps to use new features, and test your apps against API changes.

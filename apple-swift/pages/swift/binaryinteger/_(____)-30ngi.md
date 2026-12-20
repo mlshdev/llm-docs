@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/binaryinteger/_(_:_:)-30ngi
 
 # %(\_:\_:)
@@ -36,3 +36,12 @@ let z = -22 % -5
 ```
 
 For any two integers `a` and `b`, their quotient `q`, and their remainder `r`, `a == b * q + r`.
+
+## See Also
+
+### Arithmetic
+
+- [+(\_:\_:)](+%28____%29.md): Adds two values and produces their sum.
+- [-(\_:\_:)](-%28____%29.md): Subtracts one value from another and produces their difference.
+- [\*(\_:\_:)](_%28____%29.md): Multiplies two values and produces their product.
+- [/(\_:\_:)](_%28____%29-8zc6l.md): Returns the quotient of dividing the first value by the second.

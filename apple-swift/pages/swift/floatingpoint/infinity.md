@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/floatingpoint/infinity
 
 # infinity
@@ -27,3 +27,13 @@ let y = x * 2
 // y == Double.infinity
 // y > x
 ```
+
+## See Also
+
+### Accessing numeric constants
+
+- [nan](nan.md): A quiet NaN (“not a number”).
+- [pi](pi.md): The mathematical constant pi (π), approximately equal to 3.14159.
+- [radix](radix.md): The radix, or base of exponentiation, for a floating-point type.
+- [signalingNaN](signalingnan.md): A signaling NaN (“not a number”).
+- [ulpOfOne](ulpofone.md): The unit in the last place of 1.0.

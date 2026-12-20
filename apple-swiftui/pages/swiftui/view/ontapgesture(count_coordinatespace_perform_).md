@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/ontapgesture(count:coordinatespace:perform:)
 
 # onTapGesture(count:coordinateSpace:perform:)
@@ -51,9 +51,7 @@ struct TapGestureExample: View {
 
 ## See Also
 
-### Recognizing tap gestures
+### Deprecated
 
-- [onTapGesture(count:perform:)](ontapgesture%28count_perform_%29.md): Adds an action to perform when this view recognizes a tap gesture.
-- [onTapGesture(count:coordinateSpace:inputKinds:perform:)](ontapgesture%28count_coordinatespace_inputkinds_perform_%29.md): Adds an action to perform when this view recognizes a tap gesture, and provides the action with the location of the interaction.
-- [TapGesture](../tapgesture.md): A gesture that recognizes one or more taps.
-- [SpatialTapGesture](../spatialtapgesture.md): A gesture that recognizes one or more taps and reports their location.
+- [MagnificationGesture](../magnificationgesture.md): Deprecated. A gesture that recognizes a magnification motion and tracks the amount of magnification.
+- [RotationGesture](../rotationgesture.md): Deprecated. A gesture that recognizes a rotation motion and tracks the angle of the rotation.

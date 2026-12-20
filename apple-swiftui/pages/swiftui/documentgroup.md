@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/documentgroup
 
 # DocumentGroup
@@ -169,6 +169,8 @@ The URL can be used, for example, to present the file path of the file name in t
 
 - [init(allowCreating:editor:makeDocument:)](documentgroup/init%28allowcreating_editor_makedocument_%29.md): Conforms when `Document` conforms to `Observable`, `Document` conforms to `Document`, `Content` conforms to `View`, `Document.Reader.Source` is `URL`, and `Document.Writer.Destination` is `URL`. Creates a document group capable of creating, viewing, and editing documents.
 - [init(viewer:makeReadableDocument:)](documentgroup/init%28viewer_makereadabledocument_%29.md): Conforms when `Document` conforms to `Observable`, `Document` conforms to `ReadableDocument`, `Content` conforms to `View`, and `Document.Reader.Source` is `URL`. Creates a document group capable of opening and viewing read-only documents.
+- [init(newDocument:editor:)](documentgroup/init%28newdocument_editor_%29.md): Deprecated. Conforms when `Document` conforms to `FileDocument` and `Content` conforms to `View`. Creates a document group for creating and editing file documents.
+- [init(viewing:viewer:)](documentgroup/init%28viewing_viewer_%29.md): Deprecated. Conforms when `Document` conforms to `FileDocument` and `Content` conforms to `View`. Creates a document group capable of viewing file documents.
 
 ### Editing a document backed by a persistent store
 
@@ -179,11 +181,6 @@ The URL can be used, for example, to present the file path of the file name in t
 
 - [init(viewing:contentType:viewer:)](documentgroup/init%28viewing_contenttype_viewer_%29.md): Conforms when `Document` is `ModelDocument` and `Content` conforms to `View`. Instantiates a document group for viewing documents that store a specific model type.
 - [init(viewing:migrationPlan:viewer:)](documentgroup/init%28viewing_migrationplan_viewer_%29.md): Conforms when `Document` is `ModelDocument` and `Content` conforms to `View`. Instantiates a document group for viewing documents described by the last `Schema` in the migration plan.
-
-### Deprecated
-
-- [init(newDocument:editor:)](documentgroup/init%28newdocument_editor_%29.md): Deprecated. Conforms when `Document` conforms to `FileDocument` and `Content` conforms to `View`. Creates a document group for creating and editing file documents.
-- [init(viewing:viewer:)](documentgroup/init%28viewing_viewer_%29.md): Deprecated. Conforms when `Document` conforms to `FileDocument` and `Content` conforms to `View`. Creates a document group capable of viewing file documents.
 
 ## Relationships
 

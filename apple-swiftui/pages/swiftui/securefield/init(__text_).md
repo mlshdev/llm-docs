@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/securefield/init(_:text:)
 
 # init(\_:text:)
@@ -32,3 +32,4 @@ Use the [onSubmit(of:\_:)](../view/onsubmit%28of___%29.md) modifier to invoke an
 
 - [init(\_:text:prompt:)](init%28__text_prompt_%29.md): Conforms when `Label` is `Text`. Creates a secure field with a prompt generated from a `Text`.
 - [init(text:prompt:label:)](init%28text_prompt_label_%29.md): Conforms when `Label` conforms to `View`. Creates a secure field with a prompt generated from a `Text`.
+- [init(\_:text:onCommit:)](init%28__text_oncommit_%29.md): Deprecated. Conforms when `Label` is `Text`. Creates an instance.

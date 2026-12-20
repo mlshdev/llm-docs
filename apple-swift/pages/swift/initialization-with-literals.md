@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/initialization-with-literals
 
 # Initialization with Literals
@@ -38,7 +38,7 @@ Allow values of your type to be expressed using different kinds of literals.
 
 ## See Also
 
-### Tools for Your Types
+### Tools for your types
 
 - [Basic Behaviors](basic-behaviors.md): Use your custom types in operations that depend on testing for equality or order and as members of sets and dictionaries.
 - [Encoding, Decoding, and Serialization](encoding-decoding-and-serialization.md): Serialize and deserialize instances of your types with implicit or customized encoding.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple watchOS snapshot-af66971da7c0; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple watchOS snapshot-1703b3db9dab; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/watchos-apps/supporting-multiple-watch-sizes
 
 # Supporting multiple watch sizes

@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/borderedbuttonmenustyle/init()
 
 # init()
 
 **Framework:** SwiftUI  
 **Kind:** Initializer  
-**Availability:** macOS 11.0+ (deprecated in 27.2)
+**Availability:** macOS 11.0+ (deprecated in 27.3)
 
 Creates a bordered button menu style.
 

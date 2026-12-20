@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/visibility
 
 # Visibility
@@ -49,5 +49,5 @@ For example, the preferred visibility of list row separators can be configured u
 - [labelsVisibility(\_:)](view/labelsvisibility%28__%29.md): Controls the visibility of labels of any controls contained within this view.
 - [labelsVisibility](environmentvalues/labelsvisibility.md): The labels visibility set by [labelsVisibility(\_:)](view/labelsvisibility%28__%29.md).
 - [menuIndicator(\_:)](view/menuindicator%28__%29.md): Sets the menu indicator visibility for controls within this view.
-- [statusBarHidden(\_:)](view/statusbarhidden%28__%29.md): Deprecated. Sets the visibility of the status bar.
 - [persistentSystemOverlays(\_:)](view/persistentsystemoverlays%28__%29.md): Sets the preferred visibility of the non-transient system views overlaying the app.
+- [statusBarHidden(\_:)](view/statusbarhidden%28__%29.md): Deprecated. Sets the visibility of the status bar.

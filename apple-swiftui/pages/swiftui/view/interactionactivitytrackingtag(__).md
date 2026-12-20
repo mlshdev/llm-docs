@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/interactionactivitytrackingtag(_:)
 
 # interactionActivityTrackingTag(\_:)
@@ -67,6 +67,6 @@ struct Home: View {
 
 ### Managing view interaction
 
-- [disabled(\_:)](disabled%28__%29.md): Adds a condition that controls whether users can interact with this view.
+- [disabled(\_:)](disabled%28__%29.md): Adds a condition that controls whether someone can interact with this view.
 - [isEnabled](../environmentvalues/isenabled.md): A Boolean value that indicates whether the view associated with this environment allows user interaction.
 - [invalidatableContent(\_:)](invalidatablecontent%28__%29.md): Mark the receiver as their content might be invalidated.

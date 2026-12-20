@@ -1,18 +1,22 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/environmentvalues/isactivityfullscreen
 
 # isActivityFullscreen
 
 **Framework:** SwiftUI  
 **Kind:** Instance Property  
-**Availability:** iOS 16.1+ · iPadOS 16.1+
+**Availability:** iOS 16.1+ · iPadOS 16.1+ · Mac Catalyst 27.3+ · macOS 27.3+
 
 A Boolean value that indicates whether the Live Activity appears in a full-screen presentation.
 
 ## Declaration
 
 ```swift
-@backDeployed(before: iOS 17.0)
+@backDeployed(before: iOS 18.0)
+var isActivityFullscreen: Bool { get }
+```
+
+```swift
 var isActivityFullscreen: Bool { get }
 ```
 

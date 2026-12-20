@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/randomaccesscollection
 
 # RandomAccessCollection
@@ -64,6 +64,11 @@ The `RandomAccessCollection` protocol adds further constraints on the associated
 - [BidirectionalCollection](bidirectionalcollection.md)
 - [Collection](collection.md)
 - [Sequence](sequence.md)
+
+### Inherited By
+
+- [CxxMutableRandomAccessCollection](https://developer.apple.com/documentation/cxx/cxxmutablerandomaccesscollection)
+- [CxxRandomAccessCollection](https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection)
 
 ### Conforming Types
 

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/duration/unitsformatstyle
 
 # Duration.UnitsFormatStyle
@@ -45,6 +45,8 @@ The formatted string omits any units that aren’t needed to accurately represen
 
 - [init(allowedUnits:width:maximumUnitCount:zeroValueUnits:valueLength:fractionalPart:)](unitsformatstyle/init%28allowedunits_width_maximumunitcount_zerovalueunits_valuelength_fractionalpart_%29.md): Creates a units format style using the given parameters.
 - [init(allowedUnits:width:maximumUnitCount:zeroValueUnits:valueLengthLimits:fractionalPart:)](unitsformatstyle/init%28allowedunits_width_maximumunitcount_zerovalueunits_valuelengthlimits_fractionalpart_%29.md): Creates a units format style using the given parameters.
+- [units(allowed:width:maximumUnitCount:zeroValueUnits:valueLength:fractionalPart:)](https://developer.apple.com/documentation/foundation/formatstyle/units%28allowed:width:maximumunitcount:zerovalueunits:valuelength:fractionalpart:%29): Returns a style for formatting a duration that uses the specified units.
+- [units(allowed:width:maximumUnitCount:zeroValueUnits:valueLengthLimits:fractionalPart:)](https://developer.apple.com/documentation/foundation/formatstyle/units%28allowed:width:maximumunitcount:zerovalueunits:valuelengthlimits:fractionalpart:%29): Returns a style for formatting a duration range that uses the specified units, with padding/truncating behavior defined as a range.
 
 ### Formatting a duration
 

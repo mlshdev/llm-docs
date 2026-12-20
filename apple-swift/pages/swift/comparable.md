@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/comparable
 
 # Comparable
@@ -123,11 +123,20 @@ Note that the `>` operator provided by the standard library is used in this exam
 
 ## Topics
 
+### Comparable Requirements
+
+- [\<(\_:\_:)](comparable/_%28____%29-9jp4d.md): Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+- [\<=(\_:\_:)](comparable/_=%28____%29-buc5.md): Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
+- [\>(\_:\_:)](comparable/_%28____%29-8j02g.md): Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
+- [\>=(\_:\_:)](comparable/_=%28____%29-4hu01.md): Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.
+
 ### Range Expressions
 
+- [..\<(\_:\_:)](comparable/'.._%28____%29.md): Returns a half-open range that contains its lower bound but not its upper bound.
 - [...(\_:\_:)](comparable/'...%28____%29.md): Returns a closed range that contains both of its bounds.
 - [...(\_:)](comparable/'...%28__%29-6mvrh.md): Returns a partial range extending upward from a lower bound.
 - [...(\_:)](comparable/'...%28__%29-1quco.md): Returns a partial range up to, and including, its upper bound.
+- [..\<(\_:)](comparable/'.._%28__%29.md): Returns a partial range up to, but not including, its upper bound.
 
 ### Tuple Comparison
 
@@ -157,15 +166,6 @@ Compare tuples of between two and six `Comparable` elements using these comparat
 - [\>=(\_:\_:)](_=%28____%29-43xgn.md): Returns a Boolean value indicating whether the first tuple is ordered after or the same as the second in a lexicographical ordering.
 - [\>=(\_:\_:)](_=%28____%29-6i1ov.md): Returns a Boolean value indicating whether the first tuple is ordered after or the same as the second in a lexicographical ordering.
 - [\>=(\_:\_:)](_=%28____%29-1n7oc.md): Returns a Boolean value indicating whether the first tuple is ordered after or the same as the second in a lexicographical ordering.
-
-### Operators
-
-- [..\<(\_:)](comparable/'.._%28__%29.md): Returns a partial range up to, but not including, its upper bound.
-- [..\<(\_:\_:)](comparable/'.._%28____%29.md): Returns a half-open range that contains its lower bound but not its upper bound.
-- [\>(\_:\_:)](comparable/_%28____%29-8j02g.md): Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
-- [\<(\_:\_:)](comparable/_%28____%29-9jp4d.md): Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
-- [\>=(\_:\_:)](comparable/_=%28____%29-4hu01.md): Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.
-- [\<=(\_:\_:)](comparable/_=%28____%29-buc5.md): Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
 
 ## Relationships
 

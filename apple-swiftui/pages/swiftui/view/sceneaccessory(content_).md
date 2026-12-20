@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/sceneaccessory(content:)
 
 # sceneAccessory(content:)
@@ -39,7 +39,7 @@ struct RootView: View {
 }
 ```
 
-Use the `SceneAccessoryContent/onAvailabilityChange` modifier to observe a scene accessory’s system-determined availability. Observe the lifecycle of the accessory’s content using `View/onAppear`, `View/onDisappear`, and [scenePhase](../environmentvalues/scenephase.md).
+Use the [onAvailabilityChange(perform:)](../sceneaccessorycontent/onavailabilitychange%28perform_%29.md) modifier to observe a scene accessory’s system-determined availability. Observe the lifecycle of the accessory’s content using [onAppear(perform:)](onappear%28perform_%29.md), [onDisappear(perform:)](ondisappear%28perform_%29.md), and [scenePhase](../environmentvalues/scenephase.md).
 
 For example, you can present various controls based on the scene accessory’s current state:
 
@@ -85,6 +85,6 @@ struct RootView: View {
 
 ### Presenting content on an external display
 
-- [CameraCaptureAccessory](../cameracaptureaccessory.md): Beta. A scene accessory that presents content during camera capture.
+- [CameraCaptureAccessory](../cameracaptureaccessory.md): A scene accessory that presents content during camera capture.
 - [SceneAccessoryContent](../sceneaccessorycontent.md): Conforming types represent items which define content for scene accessories.
 - [ExternalNonInteractiveAccessory](../externalnoninteractiveaccessory.md): A scene accessory that presents non-interactive content on an external display.

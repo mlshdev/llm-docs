@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/labelshidden()
 
 # labelsHidden()
@@ -52,6 +52,6 @@ Always provide a label for controls, even when you hide the label, because Swift
 - [labelsVisibility(\_:)](labelsvisibility%28__%29.md): Controls the visibility of labels of any controls contained within this view.
 - [labelsVisibility](../environmentvalues/labelsvisibility.md): The labels visibility set by [labelsVisibility(\_:)](labelsvisibility%28__%29.md).
 - [menuIndicator(\_:)](menuindicator%28__%29.md): Sets the menu indicator visibility for controls within this view.
-- [statusBarHidden(\_:)](statusbarhidden%28__%29.md): Deprecated. Sets the visibility of the status bar.
 - [persistentSystemOverlays(\_:)](persistentsystemoverlays%28__%29.md): Sets the preferred visibility of the non-transient system views overlaying the app.
 - [Visibility](../visibility.md): The visibility of a UI element, chosen automatically based on the platform, current context, and other factors.
+- [statusBarHidden(\_:)](statusbarhidden%28__%29.md): Deprecated. Sets the visibility of the status bar.

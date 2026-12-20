@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/font
 
 # Font
@@ -32,20 +32,22 @@ The system resolves a font’s value at the time it uses the font in a given env
 - [title2](font/title2.md): Create a font for second level hierarchical headings.
 - [title3](font/title3.md): Create a font for third level hierarchical headings.
 - [headline](font/headline.md): A font with the headline text style.
-- [subheadline](font/subheadline.md): A font with the subheadline text style.
 - [body](font/body.md): A font with the body text style.
 - [callout](font/callout.md): A font with the callout text style.
+- [subheadline](font/subheadline.md): A font with the subheadline text style.
+- [footnote](font/footnote.md): A font with the footnote text style.
 - [caption](font/caption.md): A font with the caption text style.
 - [caption2](font/caption2.md): Create a font with the alternate caption text style.
-- [footnote](font/footnote.md): A font with the footnote text style.
 
 ### Getting system fonts
 
 - [system(\_:design:weight:)](font/system%28__design_weight_%29.md): Gets a system font that uses the specified style, design, and weight.
-- [system(size:weight:design:)](font/system%28size_weight_design_%29-697b2.md): Specifies a system font to use, along with the style, weight, and any design parameters you want applied to the text.
 - [Font.Design](font/design.md): A design to use for fonts.
 - [Font.TextStyle](font/textstyle.md): A dynamic text style to use for fonts.
 - [Font.Weight](font/weight.md): A weight to use for fonts.
+- [system(size:weight:design:)](font/system%28size_weight_design_%29-697b2.md): Specifies a system font to use, along with the style, weight, and any design parameters you want applied to the text.
+- [system(\_:design:)](font/system%28__design_%29.md): Deprecated. Gets a system font with the given text style and design.
+- [system(size:weight:design:)](font/system%28size_weight_design_%29-73a88.md): Deprecated. Specifies a system font to use, along with the style, weight, and any design parameters you want applied to the text.
 
 ### Creating custom fonts
 
@@ -71,11 +73,6 @@ The system resolves a font’s value at the time it uses the font in a given env
 - [Font.Width](font/width.md): A width to use for fonts that have multiple widths.
 - [leading(\_:)](font/leading%28__%29.md): Adjusts the line spacing of a font.
 - [Font.Leading](font/leading.md): A line spacing adjustment that you can apply to a font.
-
-### Deprecated symbols
-
-- [system(\_:design:)](font/system%28__design_%29.md): Deprecated. Gets a system font with the given text style and design.
-- [system(size:weight:design:)](font/system%28size_weight_design_%29-73a88.md): Deprecated. Specifies a system font to use, along with the style, weight, and any design parameters you want applied to the text.
 
 ### Structures
 

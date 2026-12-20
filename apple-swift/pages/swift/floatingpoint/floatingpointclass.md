@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/floatingpoint/floatingpointclass
 
 # floatingPointClass
@@ -26,3 +26,16 @@ A value’s `floatingPointClass` property describes its “class” as described
 ### FloatingPoint Implementations
 
 - [floatingPointClass](floatingpointclass-2cj4n.md): The classification of this value.
+
+## See Also
+
+### Querying a floating point value
+
+- [sign](sign.md): The sign of the floating-point value.
+- [significand](significand.md): The significand of the floating-point value.
+- [exponent](exponent-swift.property.md): The exponent of the floating-point value.
+- [Exponent](exponent-swift.associatedtype.md): A type that can represent any written exponent.
+- [FloatingPointClassification](../floatingpointclassification.md): The IEEE 754 floating-point classes.
+- [ulp](ulp.md): The unit in the last place of this value.
+- [nextDown](nextdown.md): The greatest representable value that compares less than this value.
+- [nextUp](nextup.md): The least representable value that compares greater than this value.

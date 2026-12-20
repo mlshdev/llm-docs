@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/string/init(utf16codeunits:count:)
 
 # init(utf16CodeUnits:count:)
@@ -28,3 +28,4 @@ init(utf16CodeUnits: UnsafePointer<unichar>, count: Int)
 - [init(utf8String:)](init%28utf8string_%29-3mcco.md): Creates a string by copying the data from a given null-terminated C array of UTF8-encoded bytes.
 - [init(utf16CodeUnitsNoCopy:count:freeWhenDone:)](init%28utf16codeunitsnocopy_count_freewhendone_%29.md): Deprecated. Creates a new string that contains the specified number of characters from the given C array of UTF-16 code units.
 - [init(decoding:as:)](init%28decoding_as_%29.md): Creates a string from the given Unicode code units in the specified encoding.
+- [init(copying:)](init%28copying_%29.md): Creates a new string, copying the specified code units.

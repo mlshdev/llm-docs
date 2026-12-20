@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/color/init(cgcolor:)
 
 # init(cgColor:)
@@ -25,3 +25,4 @@ init(cgColor: CGColor)
 
 - [init(uiColor:)](init%28uicolor_%29.md): Creates a color from a UIKit color.
 - [init(nsColor:)](init%28nscolor_%29.md): Creates a color from an AppKit color.
+- [cgColor](cgcolor.md): Deprecated. A Core Graphics representation of the color, if available.

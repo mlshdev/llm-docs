@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/expressiblebynilliteral/init(nilliteral:)
 
 # init(nilLiteral:)
@@ -14,3 +14,9 @@ Creates an instance initialized with `nil`.
 ```swift
 init(nilLiteral: ())
 ```
+
+## Default Implementations
+
+### CxxOptional Implementations
+
+- [init(nilLiteral:)](https://developer.apple.com/documentation/cxx/cxxoptional/init%28nilliteral:%29): Creates an instance initialized with `nil`.

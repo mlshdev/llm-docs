@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/filedocumentconfiguration/creationsource
 
 # creationSource
 
 **Framework:** SwiftUI  
 **Kind:** Instance Property  
-**Availability:** iOS 27.0+ (deprecated in 27.2) · iPadOS 27.0+ (deprecated in 27.2) · Mac Catalyst 27.0+ (deprecated in 27.2) · visionOS 27.0+ (deprecated in 27.2)
+**Availability:** iOS 27.0+ (deprecated in 27.3) · iPadOS 27.0+ (deprecated in 27.3) · Mac Catalyst 27.0+ (deprecated in 27.3) · visionOS 27.0+ (deprecated in 27.3)
 
 The source associated with the button that created this document.
 

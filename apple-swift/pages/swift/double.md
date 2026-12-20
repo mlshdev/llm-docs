@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/double
 
 # Double
@@ -154,6 +154,7 @@ These initializers result in `nil` if the value passed can’t be represented wi
 
 ### Creating a Range
 
+- [..\<(\_:\_:)](double/'.._%28____%29.md): Returns a half-open range that contains its lower bound but not its upper bound.
 - [...(\_:\_:)](double/'...%28____%29.md): Returns a closed range that contains both of its bounds.
 
 ### Describing a Double
@@ -162,6 +163,10 @@ These initializers result in `nil` if the value passed can’t be represented wi
 - [debugDescription](double/debugdescription.md): A textual representation of the value, suitable for debugging.
 - [customMirror](double/custommirror.md): A mirror that reflects the `Double` instance.
 - [hash(into:)](double/hash%28into_%29.md): Hashes the essential components of this value by feeding them into the given hasher.
+
+### Using a Double as a Data Value
+
+- [init(from:)](double/init%28from_%29.md): Creates a new instance by decoding from the given decoder.
 
 ### Infrequently Used Functionality
 
@@ -287,10 +292,7 @@ These initializers result in `nil` if the value passed can’t be represented wi
 
 ## See Also
 
-### Standard Library
+### Numeric Values
 
 - [Int](int.md): A signed integer value type.
-- [String](string.md): A Unicode string value that is a collection of characters.
-- [Array](array.md): An ordered, random-access collection.
-- [Dictionary](dictionary.md): A collection whose elements are key-value pairs.
-- [Swift Standard Library](swift-standard-library.md): Solve complex problems and write high-performance, readable code.
+- [Float](float.md): A single-precision (32-bit), floating-point value type.

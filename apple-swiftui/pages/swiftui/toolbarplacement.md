@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/toolbarplacement
 
 # ToolbarPlacement
@@ -34,9 +34,6 @@ See [ToolbarItemPlacement](toolbaritemplacement.md) to learn about the different
 - [navigationBar](toolbarplacement/navigationbar.md): The navigation bar of an app.
 - [tabBar](toolbarplacement/tabbar.md): The tab bar of an app.
 - [windowToolbar](toolbarplacement/windowtoolbar.md): The placement for the containing window’s toolbar, sometimes referred to as the titlebar.
-
-### Deprecated symbols
-
 - [init(id:)](toolbarplacement/init%28id_%29.md): Deprecated. Creates a custom accessory bar placement.
 
 ### Type Properties
@@ -47,7 +44,7 @@ See [ToolbarItemPlacement](toolbaritemplacement.md) to learn about the different
 
 ### Setting toolbar visibility
 
-- [toolbar(\_:for:)](view/toolbar%28__for_%29.md): Deprecated. Specifies the visibility of a bar managed by SwiftUI.
 - [toolbarVisibility(\_:for:)](view/toolbarvisibility%28__for_%29.md): Specifies the visibility of a bar managed by SwiftUI.
 - [toolbarBackgroundVisibility(\_:for:)](view/toolbarbackgroundvisibility%28__for_%29.md): Specifies the preferred visibility of backgrounds on a bar managed by SwiftUI.
 - [ContentToolbarPlacement](contenttoolbarplacement.md): A region of the interface that hosts its own toolbar content.
+- [toolbar(\_:for:)](view/toolbar%28__for_%29.md): Deprecated. Specifies the visibility of a bar managed by SwiftUI.

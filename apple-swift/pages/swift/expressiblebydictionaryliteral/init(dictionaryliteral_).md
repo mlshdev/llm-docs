@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/expressiblebydictionaryliteral/init(dictionaryliteral:)
 
 # init(dictionaryLiteral:)
@@ -14,3 +14,9 @@ Creates an instance initialized with the given key-value pairs.
 ```swift
 init(dictionaryLiteral elements: (Self.Key, Self.Value)...)
 ```
+
+## Default Implementations
+
+### CxxDictionary Implementations
+
+- [init(dictionaryLiteral:)](https://developer.apple.com/documentation/cxx/cxxdictionary/init%28dictionaryliteral:%29): Creates an instance initialized with the given key-value pairs.

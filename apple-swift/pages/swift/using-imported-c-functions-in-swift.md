@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/using-imported-c-functions-in-swift
 
 # Using Imported C Functions in Swift
@@ -97,5 +97,6 @@ If the type of the value pointed to by a C pointer cannot be represented by Swif
 
 ### C APIs
 
+- [Customizing Your C Code for Swift](customizing-your-c-code-for-swift.md): Use the `CF_SWIFT_NAME` macro to group functions that have related behavior.
 - [Using Imported C Structs and Unions in Swift](using-imported-c-structs-and-unions-in-swift.md): Learn how Swift represents imported C structures and unions, including types with bitfields and unnamed fields.
 - [Using Imported C Macros in Swift](using-imported-c-macros-in-swift.md): Use imported C-defined macros as constants.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/bidirectionalcollection/startindex
 
 # startIndex
@@ -20,3 +20,9 @@ override var startIndex: Self.Index { get }
 ## Discussion
 
 If the collection is empty, `startIndex` is equal to `endIndex`.
+
+## Default Implementations
+
+### CxxRandomAccessCollection Implementations
+
+- [startIndex](https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection/startindex)

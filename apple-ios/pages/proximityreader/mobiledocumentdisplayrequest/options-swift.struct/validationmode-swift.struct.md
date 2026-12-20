@@ -1,0 +1,39 @@
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-fa66c05ab1f1; integrity is recorded in the provenance manifest.
+> Canonical documentation: https://developer.apple.com/documentation/proximityreader/mobiledocumentdisplayrequest/options-swift.struct/validationmode-swift.struct
+
+# MobileDocumentDisplayRequest.Options.ValidationMode
+
+**Framework:** Proximity Reader  
+**Kind:** Structure  
+**Availability:** iOS 26.0+ · iPadOS 26.0+ · Mac Catalyst 26.0+
+
+A type that represents the validation mode of the mobile document request.
+
+## Declaration
+
+```swift
+struct ValidationMode
+```
+
+<a id="overview"></a>
+
+## Overview
+
+The validation mode controls how the system UI behaves when a display request has been successfully performed.
+
+## Topics
+
+### Type Properties
+
+- [check](validationmode-swift.struct/check.md): A button that enables the user to perform a single document request.
+- [checkMultiple](validationmode-swift.struct/checkmultiple.md): A button that enables the user to perform multiple document requests in one session.
+- [confirm](validationmode-swift.struct/confirm.md): Confirmation buttons that enable the user to express their validation decision.
+
+## Relationships
+
+### Conforms To
+
+- [Equatable](https://developer.apple.com/documentation/swift/equatable)
+- [Hashable](https://developer.apple.com/documentation/swift/hashable)
+- [Sendable](https://developer.apple.com/documentation/swift/sendable)
+- [SendableMetatype](https://developer.apple.com/documentation/swift/sendablemetatype)

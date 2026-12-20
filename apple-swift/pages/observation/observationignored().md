@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/observation/observationignored()
 
 # ObservationIgnored()
@@ -20,3 +20,9 @@ Disables observation tracking of a property.
 ## Overview
 
 By default, an object can observe any property of an observable type that is accessible to the observing object. To prevent observation of an accessible property, attach the `ObservationIgnored` macro to the property.
+
+## See Also
+
+### Fine-tuning
+
+- [ObservationTracked()](observationtracked%28%29.md): Synthesizes a property for accessors.

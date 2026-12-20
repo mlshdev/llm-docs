@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/adoptingswift6
 
 # Adopting strict concurrency in Swift 6 apps
@@ -54,6 +54,6 @@ For information about how to migrate, including techniques for interoperating wi
 
 ## See Also
 
-### Essentials
+### Swift language
 
 - [Swift updates](https://developer.apple.com/documentation/updates/swift): Learn about important changes to Swift.

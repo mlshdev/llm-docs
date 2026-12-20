@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/partialrangeupto
 
 # PartialRangeUpTo
@@ -55,6 +55,7 @@ print(numbers[..<3])
 
 - [Decodable Implementations](partialrangeupto/decodable-implementations.md)
 - [Encodable Implementations](partialrangeupto/encodable-implementations.md)
+- [HomeAccessoryRangeSettingDescriptor Implementations](partialrangeupto/homeaccessoryrangesettingdescriptor-implementations.md)
 - [RangeExpression Implementations](partialrangeupto/rangeexpression-implementations.md)
 
 ## Relationships
@@ -70,6 +71,7 @@ print(numbers[..<3])
 - [Decodable](decodable.md)
 - [Encodable](encodable.md)
 - [Escapable](escapable.md)
+- [HomeAccessoryRangeSettingDescriptor](https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesettingdescriptor)
 - [MLShapedArrayRangeExpression](https://developer.apple.com/documentation/coreml/mlshapedarrayrangeexpression)
 - [MLTensorRangeExpression](https://developer.apple.com/documentation/coreml/mltensorrangeexpression)
 - [NDArray.RangeExpression](https://developer.apple.com/documentation/coreai/ndarray/rangeexpression)

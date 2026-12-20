@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/toolbars
 
 # Toolbars
@@ -51,20 +51,24 @@ For design guidance, see [Toolbars](https://developer.apple.com/design/human-int
 
 ### Setting toolbar visibility
 
-- [toolbar(\_:for:)](view/toolbar%28__for_%29.md): Deprecated. Specifies the visibility of a bar managed by SwiftUI.
 - [toolbarVisibility(\_:for:)](view/toolbarvisibility%28__for_%29.md): Specifies the visibility of a bar managed by SwiftUI.
 - [toolbarBackgroundVisibility(\_:for:)](view/toolbarbackgroundvisibility%28__for_%29.md): Specifies the preferred visibility of backgrounds on a bar managed by SwiftUI.
 - [ToolbarPlacement](toolbarplacement.md): The placement of a toolbar.
 - [ContentToolbarPlacement](contenttoolbarplacement.md): A region of the interface that hosts its own toolbar content.
+- [toolbar(\_:for:)](view/toolbar%28__for_%29.md): Deprecated. Specifies the visibility of a bar managed by SwiftUI.
 
 ### Specifying the role of toolbar content
 
 - [toolbarRole(\_:)](view/toolbarrole%28__%29.md): Configures the semantic role for the content populating the toolbar.
 - [ToolbarRole](toolbarrole.md): The purpose of content that populates the toolbar.
 
+### Configuring toolbar container behavior
+
+- [toolbarContainerBehavior(\_:)](view/toolbarcontainerbehavior%28__%29.md): Whether the container this modifier is applied to acts as a toolbar container, reading the toolbar content of its child views and placing that content into its own bar.
+- [ToolbarContainerBehavior](toolbarcontainerbehavior.md): Whether a container acts as a toolbar container, reading the toolbar content of its child views and placing that content into its own bar.
+
 ### Styling a toolbar
 
-- [toolbarBackground(\_:for:)](view/toolbarbackground%28__for_%29.md): Specifies the preferred shape style of the background of a bar managed by SwiftUI.
 - [toolbarColorScheme(\_:for:)](view/toolbarcolorscheme%28__for_%29.md): Specifies the preferred color scheme of a bar managed by SwiftUI.
 - [toolbarForegroundStyle(\_:for:)](view/toolbarforegroundstyle%28__for_%29.md): Specifies the preferred foreground style of bars managed by SwiftUI.
 - [windowToolbarStyle(\_:)](scene/windowtoolbarstyle%28__%29.md): Sets the style for the toolbar defined within this scene.
@@ -72,11 +76,14 @@ For design guidance, see [Toolbars](https://developer.apple.com/design/human-int
 - [toolbarLabelStyle](environmentvalues/toolbarlabelstyle.md): The label style to apply to controls within a toolbar.
 - [ToolbarLabelStyle](toolbarlabelstyle.md): The label style of a toolbar.
 - [SpacerSizing](spacersizing.md): A type which defines how spacers should size themselves.
+- [toolbarBackground(\_:for:)](view/toolbarbackground%28__for_%29.md): Specifies the preferred shape style of the background of a bar managed by SwiftUI.
 
-### Configuring the toolbar title display mode
+### Configuring the toolbar title display
 
 - [toolbarTitleDisplayMode(\_:)](view/toolbartitledisplaymode%28__%29.md): Configures the toolbar title display mode for this view.
 - [ToolbarTitleDisplayMode](toolbartitledisplaymode.md): A type that defines the behavior of title of a toolbar.
+- [toolbarTitleAlignment(\_:)](view/toolbartitlealignment%28__%29.md): Sets the preferred alignment of the navigation bar’s title.
+- [ToolbarTitleAlignment](toolbartitlealignment.md): A preferred alignment for a navigation bar’s title.
 
 ### Setting the toolbar title menu
 

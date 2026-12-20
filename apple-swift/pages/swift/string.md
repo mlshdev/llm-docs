@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/string
 
 # String
@@ -328,6 +328,7 @@ In addition to creating a string from a single string literal, you can also crea
 - [init(utf16CodeUnits:count:)](string/init%28utf16codeunits_count_%29.md): Creates a new string that contains the specified number of characters from the given C array of Unicode characters.
 - [init(utf16CodeUnitsNoCopy:count:freeWhenDone:)](string/init%28utf16codeunitsnocopy_count_freewhendone_%29.md): Deprecated. Creates a new string that contains the specified number of characters from the given C array of UTF-16 code units.
 - [init(decoding:as:)](string/init%28decoding_as_%29.md): Creates a string from the given Unicode code units in the specified encoding.
+- [init(copying:)](string/init%28copying_%29.md): Creates a new string, copying the specified code units.
 
 ### Creating a String Using Formats
 
@@ -364,6 +365,8 @@ In addition to creating a string from a single string literal, you can also crea
 - [init(cString:encoding:)](string/init%28cstring_encoding_%29-3qgzd.md): Produces a string by copying the null-terminated bytes in a given C array, interpreted according to a given encoding.
 - [init(decodingCString:as:)](string/init%28decodingcstring_as_%29-8way7.md): Deprecated. Creates a new string by copying the null-terminated sequence of code units referenced by the given array.
 - [decodeCString(\_:as:repairingInvalidCodeUnits:)](string/decodecstring%28__as_repairinginvalidcodeunits_%29-46n2p.md): Creates a new string by copying the null-terminated data referenced by the given pointer using the specified encoding.
+- [init(cString:)](string/init%28cstring_%29-472zs.md): Deprecated. Creates a new string by copying the null-terminated UTF-8 data referenced by the given array.
+- [init(cString:)](string/init%28cstring_%29-54awj.md): Deprecated. Creates a new string by copying the null-terminated UTF-8 data referenced by the given array.
 
 ### Converting Other Types to Strings
 
@@ -429,6 +432,8 @@ In addition to creating a string from a single string literal, you can also crea
 - [removeSubrange(\_:)](string/removesubrange%28__%29.md): Removes the characters in the given range.
 - [removeSubrange(\_:)](string/removesubrange%28__%29-8maxn.md): Removes the elements in the specified subrange from the collection.
 - [removeSubrange(\_:)](string/removesubrange%28__%29-9twng.md): Removes the elements in the specified subrange from the collection.
+- [filter(\_:)](string/filter%28__%29-66nw7.md): Returns a new collection of the same type containing, in order, the elements of the original collection that satisfy the given predicate.
+- [filter(\_:)](string/filter%28__%29-7pg66.md): Returns an array containing, in order, the elements of the sequence that satisfy the given predicate.
 - [drop(while:)](string/drop%28while_%29.md): Returns a subsequence by skipping elements while `predicate` returns `true` and returning the remaining elements.
 - [dropFirst(\_:)](string/dropfirst%28__%29.md): Returns a subsequence containing all but the given number of initial elements.
 - [dropLast(\_:)](string/droplast%28__%29.md): Returns a subsequence containing all but the specified number of final elements.
@@ -445,8 +450,21 @@ Comparing strings using the equal-to operator (==) or a relational operator (lik
 
 - [==(\_:\_:)](string/==%28____%29.md): Returns a Boolean value indicating whether two values are equal.
 - [==(\_:\_:)](string/==%28____%29-8kzxf.md)
+- [!=(\_:\_:)](string/!=%28____%29-9vqnx.md): Returns a Boolean value indicating whether two values are not equal.
 - [!=(\_:\_:)](string/!=%28____%29-frzf.md)
+- [\<(\_:\_:)](string/_%28____%29.md): Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+- [\<(\_:\_:)](string/_%28____%29-8d1wy.md)
+- [\<=(\_:\_:)](string/_=%28____%29-5i1qy.md): Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
+- [\<=(\_:\_:)](string/_=%28____%29-5y22v.md)
+- [\>(\_:\_:)](string/_%28____%29-3izr3.md): Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
+- [\>(\_:\_:)](string/_%28____%29-6o7qv.md)
+- [\>=(\_:\_:)](string/_=%28____%29-5nvya.md): Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.
+- [\>=(\_:\_:)](string/_=%28____%29-nd86.md)
 - [~=(\_:\_:)](string/~=%28____%29.md)
+
+### Comparing Strings Using Methods
+
+- [isTriviallyIdentical(to:)](string/istriviallyidentical%28to_%29.md): Returns a boolean value indicating whether this string is identical to `other`.
 
 ### Comparing Characters
 
@@ -470,6 +488,8 @@ Comparing strings using the equal-to operator (==) or a relational operator (lik
 
 ### Finding Characters
 
+- [characters](string/characters.md): A view of the string’s contents as a collection of characters.
+- [utf8Span](string/utf8span.md): A UTF-8 span over the code units that make up this string.
 - [contains(\_:)](string/contains%28__%29.md): Conforms when `Element` conforms to `Equatable`. Returns a Boolean value indicating whether the sequence contains the given element.
 - [allSatisfy(\_:)](string/allsatisfy%28__%29.md): Returns a Boolean value indicating whether every element of a sequence satisfies a given predicate.
 - [contains(where:)](string/contains%28where_%29.md): Returns a Boolean value indicating whether the sequence contains an element that satisfies the given predicate.
@@ -523,6 +543,7 @@ Comparing strings using the equal-to operator (==) or a relational operator (lik
 ### Working with String Views
 
 - [unicodeScalars](string/unicodescalars.md): The string’s value represented as a collection of Unicode scalar values.
+- [String.UnicodeScalarIndex](string/unicodescalarindex.md): The index type for a string’s `unicodeScalars` view.
 - [init(\_:)](string/init%28__%29-2t931.md): Creates a string corresponding to the given collection of Unicode scalars.
 - [init(\_:)](string/init%28__%29-11jx3.md): Creates a String having the given content.
 - [utf16](string/utf16.md): A UTF-16 encoding of `self`.
@@ -540,6 +561,7 @@ Comparing strings using the equal-to operator (==) or a relational operator (lik
 - [reduce(\_:\_:)](string/reduce%28____%29.md): Returns the result of combining the elements of the sequence using the given closure.
 - [reduce(into:\_:)](string/reduce%28into___%29.md): Returns the result of combining the elements of the sequence using the given closure.
 - [lazy](string/lazy.md): A sequence containing the same elements as this sequence, but on which some operations, such as `map` and `filter`, are implemented lazily.
+- [withMutableCharacters(\_:)](string/withmutablecharacters%28__%29.md): Applies the given closure to a mutable view of the string’s characters.
 
 ### Iterating over a String’s Characters
 
@@ -584,7 +606,9 @@ Comparing strings using the equal-to operator (==) or a relational operator (lik
 
 ### Creating a Range Expression
 
+- [..\<(\_:\_:)](string/'.._%28____%29.md): Returns a half-open range that contains its lower bound but not its upper bound.
 - [...(\_:\_:)](string/'...%28____%29.md): Returns a closed range that contains both of its bounds.
+- [..\<(\_:)](string/'.._%28__%29.md): Returns a partial range up to, but not including, its upper bound.
 - [...(\_:)](string/'...%28__%29-4mm4o.md): Returns a partial range up to, and including, its upper bound.
 - [...(\_:)](string/'...%28__%29-6ct5g.md): Returns a partial range extending upward from a lower bound.
 
@@ -601,6 +625,10 @@ Comparing strings using the equal-to operator (==) or a relational operator (lik
 - [hashValue](string/hashvalue.md): The hash value.
 - [hash(into:)](string/hash%28into_%29.md): Hashes the essential components of this value by feeding them into the given hasher.
 
+### Using a String as a Data Value
+
+- [init(from:)](string/init%28from_%29.md): Creates a new instance by decoding from the given decoder.
+
 ### Infrequently Used Functionality
 
 - [index(of:)](string/index%28of_%29.md): Deprecated. Conforms when `Element` conforms to `Equatable`. Returns the first index where the specified value appears in the collection.
@@ -611,6 +639,17 @@ Comparing strings using the equal-to operator (==) or a relational operator (lik
 - [init(extendedGraphemeClusterLiteral:)](string/init%28extendedgraphemeclusterliteral_%29.md): Conforms when `ExtendedGraphemeClusterLiteralType` is `Self.StringLiteralType`.
 - [customPlaygroundQuickLook](string/customplaygroundquicklook.md): Deprecated. A custom playground Quick Look for the `String` instance.
 - [withContiguousStorageIfAvailable(\_:)](string/withcontiguousstorageifavailable%28__%29.md): Executes a closure on the sequence’s contiguous storage.
+- [init(cString:)](string/init%28cstring_%29-1gatt.md): Deprecated.
+- [init(cString:)](string/init%28cstring_%29-295hy.md): Deprecated.
+- [init(cString:)](string/init%28cstring_%29-cgw2.md): Deprecated.
+- [init(decodingCString:as:)](string/init%28decodingcstring_as_%29-2zmjc.md): Deprecated.
+- [init(decodingCString:as:)](string/init%28decodingcstring_as_%29-534rp.md): Deprecated.
+- [init(validatingCString:)](string/init%28validatingcstring_%29-1x5p0.md): Deprecated.
+- [init(validatingCString:)](string/init%28validatingcstring_%29-7gjlg.md): Deprecated.
+- [String.IndexDistance](string/indexdistance.md): Deprecated. A type that represents the number of steps between two `String.Index` values, where one value is reachable from the other.
+- [decodeCString(\_:as:repairingInvalidCodeUnits:)](string/decodecstring%28__as_repairinginvalidcodeunits_%29-2l7u6.md): Deprecated.
+- [decodeCString(\_:as:repairingInvalidCodeUnits:)](string/decodecstring%28__as_repairinginvalidcodeunits_%29-9pdmv.md): Deprecated.
+- [decodeCString(\_:as:repairingInvalidCodeUnits:)](string/decodecstring%28__as_repairinginvalidcodeunits_%29-3mvvy.md)
 
 ### Reference Types
 
@@ -624,10 +663,12 @@ Use bridged reference types when you need reference semantics or Foundation-spec
 - [Substring](substring.md): A slice of a string.
 - [StringProtocol](stringprotocol.md): A type that can represent a string as a collection of characters.
 - [String.Index](string/index.md): A position of a character or code unit in a string.
+- [String.CharacterView](string/characterview.md): A view of a string’s contents as a collection of characters.
 - [String.UnicodeScalarView](string/unicodescalarview.md): A view of a string’s contents as a collection of Unicode scalar values.
 - [String.UTF16View](string/utf16view.md): A view of a string’s contents as a collection of UTF-16 code units.
 - [String.UTF8View](string/utf8view.md): A view of a string’s contents as a collection of UTF-8 code units.
 - [String.Iterator](string/iterator.md): A type that provides the collection’s iteration interface and encapsulates its iteration state.
+- [String.Output](string/output.md)
 - [String.Encoding](string/encoding.md)
 
 ### Structures
@@ -641,18 +682,10 @@ Use bridged reference types when you need reference semantics or Foundation-spec
 - [init(\_:)](string/init%28__%29-1oup7.md)
 - [init(\_:)](string/init%28__%29-2cuu.md)
 - [init(\_:)](string/init%28__%29-5ruqx.md)
-- [init(cString:)](string/init%28cstring_%29-1gatt.md): Deprecated.
-- [init(cString:)](string/init%28cstring_%29-295hy.md): Deprecated.
-- [init(cString:)](string/init%28cstring_%29-472zs.md): Deprecated. Creates a new string by copying the null-terminated UTF-8 data referenced by the given array.
-- [init(cString:)](string/init%28cstring_%29-54awj.md): Deprecated. Creates a new string by copying the null-terminated UTF-8 data referenced by the given array.
-- [init(cString:)](string/init%28cstring_%29-cgw2.md): Deprecated.
 - [init(cString:encoding:)](string/init%28cstring_encoding_%29-358mb.md): Deprecated.
 - [init(cString:encoding:)](string/init%28cstring_encoding_%29-4ydt6.md): Deprecated.
-- [init(copying:)](string/init%28copying_%29.md): Creates a new string, copying the specified code units.
 - [init(decoding:)](string/init%28decoding_%29-364r2.md): On Unix, creates the string `"/"`
 - [init(decoding:)](string/init%28decoding_%29-9xh58.md): Creates a string by interpreting the path component’s content as UTF-8 on Unix and UTF-16 on Windows.
-- [init(decodingCString:as:)](string/init%28decodingcstring_as_%29-2zmjc.md): Deprecated.
-- [init(decodingCString:as:)](string/init%28decodingcstring_as_%29-534rp.md): Deprecated.
 - [init(describingForTest:)](string/init%28describingfortest_%29.md): Initialize this instance so that it can be presented in a test’s output.
 - [init(platformString:)](string/init%28platformstring_%29-341sr.md): Deprecated.
 - [init(platformString:)](string/init%28platformstring_%29-36ydz.md): Deprecated.
@@ -663,8 +696,6 @@ Use bridged reference types when you need reference semantics or Foundation-spec
 - [init(validating:)](string/init%28validating_%29-6r2j9.md): On Unix, creates the string `"/"`
 - [init(validating:)](string/init%28validating_%29-95n8b.md): Creates a string from a path component, validating its contents as UTF-8 on Unix and UTF-16 on Windows.
 - [init(validating:)](string/init%28validating_%29-9dx2b.md): Creates a string from a file path, validating its contents as UTF-8 on Unix and UTF-16 on Windows.
-- [init(validatingCString:)](string/init%28validatingcstring_%29-1x5p0.md): Deprecated.
-- [init(validatingCString:)](string/init%28validatingcstring_%29-7gjlg.md): Deprecated.
 - [init(validatingPlatformString:)](string/init%28validatingplatformstring_%29-2920w.md): Creates a string by interpreting the null-terminated platform string as UTF-8 on Unix and UTF-16 on Windows.
 - [init(validatingPlatformString:)](string/init%28validatingplatformstring_%29-8x1kn.md): Deprecated.
 - [init(validatingPlatformString:)](string/init%28validatingplatformstring_%29-91z6f.md): Creates a string by interpreting the null-terminated platform string as UTF-8 on Unix and UTF-16 on Windows.
@@ -673,40 +704,23 @@ Use bridged reference types when you need reference semantics or Foundation-spec
 - [init(validatingUTF8:)](string/init%28validatingutf8_%29-2o7g5.md): Deprecated.
 - [init(validatingUTF8:)](string/init%28validatingutf8_%29-8awk3.md): Deprecated.
 
-### Instance Properties
-
-- [characters](string/characters.md): A view of the string’s contents as a collection of characters.
-- [utf8Span](string/utf8span.md): A UTF-8 span over the code units that make up this string.
-
 ### Instance Methods
 
 - [data(using:allowLossyConversion:)](string/data%28using_allowlossyconversion_%29.md)
-- [isTriviallyIdentical(to:)](string/istriviallyidentical%28to_%29.md): Returns a boolean value indicating whether this string is identical to `other`.
-- [withMutableCharacters(\_:)](string/withmutablecharacters%28__%29.md): Applies the given closure to a mutable view of the string’s characters.
 - [withPlatformString(\_:)](string/withplatformstring%28__%29.md): Calls the given closure with a pointer to the contents of the string, represented as a null-terminated platform string.
 
 ### Type Aliases
 
-- [String.CharacterView](string/characterview.md): A view of a string’s contents as a collection of characters.
 - [String.CompareOptions](string/compareoptions.md)
 - [String.EncodingConversionOptions](string/encodingconversionoptions.md)
 - [String.EnumerationOptions](string/enumerationoptions.md)
-- [String.IndexDistance](string/indexdistance.md): Deprecated. A type that represents the number of steps between two `String.Index` values, where one value is reachable from the other.
-- [String.Output](string/output.md)
 - [String.Specification](string/specification.md)
-- [String.UnicodeScalarIndex](string/unicodescalarindex.md): The index type for a string’s `unicodeScalars` view.
 - [String.UnwrappedType](string/unwrappedtype.md)
 - [String.ValueType](string/valuetype.md)
 
 ### Type Properties
 
 - [defaultResolverSpecification](string/defaultresolverspecification.md)
-
-### Type Methods
-
-- [decodeCString(\_:as:repairingInvalidCodeUnits:)](string/decodecstring%28__as_repairinginvalidcodeunits_%29-2l7u6.md): Deprecated.
-- [decodeCString(\_:as:repairingInvalidCodeUnits:)](string/decodecstring%28__as_repairinginvalidcodeunits_%29-3mvvy.md)
-- [decodeCString(\_:as:repairingInvalidCodeUnits:)](string/decodecstring%28__as_repairinginvalidcodeunits_%29-9pdmv.md): Deprecated.
 
 ### Default Implementations
 
@@ -791,10 +805,6 @@ Use bridged reference types when you need reference semantics or Foundation-spec
 
 ## See Also
 
-### Standard Library
+### Strings and Characters
 
-- [Int](int.md): A signed integer value type.
-- [Double](double.md): A double-precision (64-bit), floating-point value type.
-- [Array](array.md): An ordered, random-access collection.
-- [Dictionary](dictionary.md): A collection whose elements are key-value pairs.
-- [Swift Standard Library](swift-standard-library.md): Solve complex problems and write high-performance, readable code.
+- [Character](character.md): A single extended grapheme cluster that approximates a user-perceived character.

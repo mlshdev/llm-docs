@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/range/contains(_:)-76nb4
 
 # contains(\_:)
@@ -30,3 +30,11 @@ func contains(_ element: Bound) -> Bool
 ## Discussion
 
 Because `Range` represents a half-open range, a `Range` instance does not contain its upper bound. `element` is contained in the range if it is greater than or equal to the lower bound and less than the upper bound.
+
+## See Also
+
+### Checking for Containment
+
+- [contains(\_:)](contains%28__%29-680jp.md): Conforms when `Bound` conforms to `Comparable`. Returns a Boolean value indicating whether the given closed range is contained within this range.
+- [contains(\_:)](contains%28__%29-4xxju.md): Conforms when `Bound` conforms to `Comparable`. Returns a Boolean value indicating whether the given range is contained within this range.
+- [~=(\_:\_:)](~=%28____%29.md): Returns a Boolean value indicating whether a value is included in a range.

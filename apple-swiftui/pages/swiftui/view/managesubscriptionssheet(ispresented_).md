@@ -1,11 +1,13 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/managesubscriptionssheet(ispresented:)
 
 # manageSubscriptionsSheet(isPresented:)
 
 **Framework:** StoreKit  
 **Kind:** Instance Method  
-**Availability:** iOS 15.0+ · iPadOS 15.0+ · Mac Catalyst 15.0+ · visionOS 1.0+
+**Availability:** iOS 15.0+ · iPadOS 15.0+ · Mac Catalyst 15.0+ · macOS 27.3+ · visionOS 1.0+
+
+Presents the App Store sheet for managing subscriptions.
 
 ## Declaration
 
@@ -13,6 +15,18 @@
 nonisolated func manageSubscriptionsSheet(isPresented: Binding<Bool>) -> some View
 
 ```
+
+## Parameters
+
+- `isPresented`: A binding to a Boolean value that determines whether the system displays the sheet. You set the Boolean value to `true` to cause the system to display the sheet. The system sets it to `false` when the customer dismisses the sheet or the sheet fails to present.
+
+<a id="discussion"></a>
+
+## Discussion
+
+Use this modifier to display the manage subscriptions sheet within your app. The sheet is the App Store sheet that customers use to view and manage their subscriptions, including multi-seat subscriptions.
+
+To display the sheet using UIKit or AppKit, see `AppStore/showManageSubscriptions(in:)` or `AppStore/showManageSubscriptions(from:)`.
 
 ## See Also
 
@@ -25,7 +39,7 @@ nonisolated func manageSubscriptionsSheet(isPresented: Binding<Bool>) -> some Vi
 - [musicSubscriptionOffer(isPresented:options:onLoadCompletion:)](musicsubscriptionoffer%28ispresented_options_onloadcompletion_%29.md): Initiates the process of presenting a sheet with subscription offers for Apple Music when the `isPresented` binding is `true`.
 - [currentEntitlementTask(for:priority:action:)](currententitlementtask%28for_priority_action_%29.md): Declares the view as dependent on the entitlement of an In-App Purchase product, and returns a modified view.
 - [inAppPurchaseOptions(\_:)](inapppurchaseoptions%28__%29.md): Add a function to call before initiating a purchase from StoreKit view within this view, providing a set of options for the purchase.
-- [manageSubscriptionsSheet(isPresented:subscriptionGroupID:)](managesubscriptionssheet%28ispresented_subscriptiongroupid_%29.md)
+- [manageSubscriptionsSheet(isPresented:subscriptionGroupID:)](managesubscriptionssheet%28ispresented_subscriptiongroupid_%29.md): Presents the App Store sheet for managing subscriptions for a subscription group.
 - [onInAppPurchaseCompletion(perform:)](oninapppurchasecompletion%28perform_%29.md): Add an action to perform when a purchase initiated from a StoreKit view within this view completes.
 - [onInAppPurchaseStart(perform:)](oninapppurchasestart%28perform_%29.md): Add an action to perform when a user triggers the purchase button on a StoreKit view within this view.
 - [productIconBorder()](producticonborder%28%29.md): Adds a standard border to an in-app purchase product’s icon .

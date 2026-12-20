@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/scrolltargetbehavior/viewaligned(limitbehavior:anchor:)
 
 # viewAligned(limitBehavior:anchor:)
@@ -34,8 +34,8 @@ ScrollView(.horizontal) {
 .padding(.horizontal, 20.0)
 ```
 
-You configure which views should be used for settling using the `View/scrollTargetLayout()` modifier. Apply this modifier to a layout container like [LazyVStack](../lazyvstack.md) or [HStack](../hstack.md) and each individual view in that layout will be considered for alignment.
+You configure which views should be used for settling using the [scrollTargetLayout(isEnabled:)](../view/scrolltargetlayout%28isenabled_%29.md) modifier. Apply this modifier to a layout container like [LazyVStack](../lazyvstack.md) or [HStack](../hstack.md) and each individual view in that layout will be considered for alignment.
 
-You can customize whether the view aligned behavior limits the number of views that can be scrolled at a time by using the `ViewAlignedScrollTargetBehavior.LimitBehavior` type. Provide a value of `ViewAlignedScrollTargetBehavior.LimitBehavior/always` to always have the behavior only allow a few views to be scrolled at a time.
+You can customize whether the view aligned behavior limits the number of views that can be scrolled at a time by using the [ViewAlignedScrollTargetBehavior.LimitBehavior](../viewalignedscrolltargetbehavior/limitbehavior.md) type. Provide a value of [always](../viewalignedscrolltargetbehavior/limitbehavior/always.md) to always have the behavior only allow a few views to be scrolled at a time.
 
 You can further customize how the view aligned behavior aligns the view within the visible region of the scroll view by providing a custom anchor. By default, the behavior will align the view to the top or leading edge of the scroll view.

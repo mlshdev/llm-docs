@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/comparable/_(_:_:)-9jp4d
 
 # \<(\_:\_:)
@@ -34,3 +34,11 @@ This function is the only requirement of the `Comparable` protocol. The remainde
 - [\<(\_:\_:)](_%28____%29-8kchc.md): Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
 - [\<(\_:\_:)](_%28____%29-8ogs5.md)
 - [\<(\_:\_:)](_%28____%29-z2os.md): Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+
+## See Also
+
+### Comparable Requirements
+
+- [\<=(\_:\_:)](_=%28____%29-buc5.md): Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
+- [\>(\_:\_:)](_%28____%29-8j02g.md): Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
+- [\>=(\_:\_:)](_=%28____%29-4hu01.md): Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.

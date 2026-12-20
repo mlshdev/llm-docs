@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/onpastecommand(of:validator:perform:)-964k1
 
 # onPasteCommand(of:validator:perform:)
 
 **Framework:** SwiftUI  
 **Kind:** Instance Method  
-**Availability:** macOS 10.15+ (deprecated in 27.2)
+**Availability:** macOS 10.15+ (deprecated in 27.3)
 
 Adds an action to perform in response to the system’s Paste command with items that you validate.
 

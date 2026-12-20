@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/observation
 
 # Observation
@@ -57,6 +57,11 @@ func render() {
 - [Observable()](observation/observable%28%29.md): Defines and implements conformance of the Observable protocol.
 - [Observable](observation/observable.md): A type that emits notifications to observers when underlying data changes.
 
+### Fine-tuning
+
+- [ObservationIgnored()](observation/observationignored%28%29.md): Disables observation tracking of a property.
+- [ObservationTracked()](observation/observationtracked%28%29.md): Synthesizes a property for accessors.
+
 ### Change tracking
 
 - [withObservationTracking(\_:onChange:)](observation/withobservationtracking%28__onchange_%29.md): Tracks access to properties.
@@ -76,8 +81,3 @@ func render() {
 
 - [withContinuousObservation(options:apply:)](observation/withcontinuousobservation%28options_apply_%29.md)
 - [withObservationTracking(options:\_:onChange:)](observation/withobservationtracking%28options___onchange_%29.md)
-
-### Macros
-
-- [ObservationIgnored()](observation/observationignored%28%29.md): Disables observation tracking of a property.
-- [ObservationTracked()](observation/observationtracked%28%29.md): Synthesizes a property for accessors.

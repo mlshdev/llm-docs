@@ -1,0 +1,22 @@
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-fa66c05ab1f1; integrity is recorded in the provenance manifest.
+> Canonical documentation: https://developer.apple.com/documentation/proximityreader/mobiledocumentrequest/nationalidcard(region:_:options:)
+
+# nationalIDCard(region:\_:options:)
+
+**Framework:** Proximity Reader  
+**Kind:** Type Method  
+**Availability:** iOS 18.0+ · iPadOS 18.0+ · Mac Catalyst 18.0+
+
+A request that displays national ID card elements onscreen.
+
+## Declaration
+
+```swift
+static func nationalIDCard(region: Locale.Region, _ elements: [MobileNationalIDCardDisplayRequest.Element], options: MobileNationalIDCardDisplayRequest.Options = .init()) -> Self
+```
+
+## See Also
+
+### National ID card display request
+
+- [MobileNationalIDCardDisplayRequest](../mobilenationalidcarddisplayrequest.md): A mobile national ID card request that retrieves elements from the holder and displays the results onscreen for visual inspection.

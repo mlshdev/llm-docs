@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/windowlayoutroot
 
 # WindowLayoutRoot
@@ -19,7 +19,7 @@ struct WindowLayoutRoot
 
 ## Overview
 
-This type acts like a proxy for the contents of the window defined by a SwiftUI [Scene](scene.md). The `Scene.defaultWindowPlacement(_:)` modifier receives an instance of this type, representing the contents of the window being created.
+This type acts like a proxy for the contents of the window defined by a SwiftUI [Scene](scene.md). The [defaultWindowPlacement(\_:)](scene/defaultwindowplacement%28__%29.md) modifier receives an instance of this type, representing the contents of the window being created.
 
 Use this proxy to get information about the window’s contents, like it’s size.
 

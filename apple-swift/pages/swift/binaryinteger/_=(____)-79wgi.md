@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/binaryinteger/_=(_:_:)-79wgi
 
 # %=(\_:\_:)
@@ -39,3 +39,12 @@ var z = -22
 z %= -5
 // z == -2
 ```
+
+## See Also
+
+### Arithmetic with Assignment
+
+- [+=(\_:\_:)](+=%28____%29.md): Adds two values and stores the result in the left-hand-side variable.
+- [-=(\_:\_:)](-=%28____%29.md): Subtracts the second value from the first and stores the difference in the left-hand-side variable.
+- [\*=(\_:\_:)](_=%28____%29.md): Multiplies two values and stores the result in the left-hand-side variable.
+- [/=(\_:\_:)](_=%28____%29-20xv1.md): Divides the first value by the second and stores the quotient in the left-hand-side variable.

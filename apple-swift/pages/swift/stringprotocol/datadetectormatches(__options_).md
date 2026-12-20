@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/stringprotocol/datadetectormatches(_:options:)
 
 # dataDetectorMatches(\_:options:)
@@ -18,13 +18,14 @@ func dataDetectorMatches(_ types: DataDetector.MatchType = .all, options: DataDe
 
 ## Parameters
 
-- `options`: The `DataDetector.Options` to customize the search.
+- `types`: The kinds of [DataDetector.MatchType](https://developer.apple.com/documentation/datadetection/datadetector/matchtype) to scan for.
+- `options`: The [DataDetector.Options](https://developer.apple.com/documentation/datadetection/datadetector/options) to customize the search.
 
 <a id="return-value"></a>
 
 ## Return Value
 
-An [AsyncSequence](../asyncsequence.md) of `DataDetector/Match` objects that match the provided string.
+An [AsyncSequence](../asyncsequence.md) of [DataDetector.Match](https://developer.apple.com/documentation/datadetection/datadetector/match) objects that match the provided string.
 
 <a id="Discussion"></a>
 

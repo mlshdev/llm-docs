@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/backyard-birds-sample
 
 # Backyard Birds: Building an app with SwiftData and widgets (Swift)
 
 **Framework:** SwiftUI  
 **Kind:** Sample Code  
-**Availability:** iOS 17.2+ · iPadOS 17.2+ · Mac Catalyst 17.2+ · macOS 14.2+ · watchOS 10.2+ · Xcode 15.1+
+**Availability:** iOS 27.0+ · iPadOS 27.0+ · Mac Catalyst 27.0+ · macOS 27.0+ · watchOS 27.0+ · Xcode 27.0+
 
 Create an app with persistent data, interactive widgets, and an all new in-app purchase experience.
 
@@ -162,7 +162,7 @@ SubscriptionStoreView(
 
 **Framework:** SwiftUI  
 **Kind:** Sample Code  
-**Availability:** iOS 17.2+ · iPadOS 17.2+ · Mac Catalyst 17.2+ · macOS 14.2+ · watchOS 10.2+ · Xcode 15.1+
+**Availability:** iOS 27.0+ · iPadOS 27.0+ · Mac Catalyst 27.0+ · macOS 27.0+ · watchOS 27.0+ · Xcode 27.0+
 
 Create an app with persistent data, interactive widgets, and an all new in-app purchase experience.
 

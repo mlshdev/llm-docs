@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/menubutton/init(_:content:)
 
 # init(\_:content:)
 
 **Framework:** SwiftUI  
 **Kind:** Initializer  
-**Availability:** macOS 10.15+ (deprecated in 27.2)
+**Availability:** macOS 10.15+ (deprecated in 27.3)
 
 Creates a menu button with the specified localized title and content.
 

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-fa66c05ab1f1; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-17-release-notes
 
 # iOS & iPadOS 17 Release Notes
@@ -680,7 +680,7 @@ The iOS & iPadOS 17 SDK provides support to develop apps for iPhone and iPad run
 
 #### Resolved Issues
 
-- Fixed: Calling the [prepare(using:)](https://developer.apple.com/documentation/proximityreader/mobiledocumentreader/prepare%28using:%29) method on a [MobileDocumentReader](https://developer.apple.com/documentation/proximityreader/mobiledocumentreader) instance might fail if the device is set to certain languages and regions.  (110013699)
+- Fixed: Calling the [prepare(using:)](../proximityreader/mobiledocumentreader/prepare%28using_%29.md) method on a [MobileDocumentReader](../proximityreader/mobiledocumentreader.md) instance might fail if the device is set to certain languages and regions.  (110013699)
 
 <a id="Reactions"></a>
 

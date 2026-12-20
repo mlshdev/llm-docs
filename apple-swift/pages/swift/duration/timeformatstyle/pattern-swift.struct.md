@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/duration/timeformatstyle/pattern-swift.struct
 
 # Duration.TimeFormatStyle.Pattern
@@ -19,7 +19,7 @@ struct Pattern
 
 ## Overview
 
-Use a pattern when initializing a [Duration.TimeFormatStyle](../timeformatstyle.md), or creating a time format style from the convenience method `Swift/Duration/TimeFormatStyle/time(pattern:)`.
+Use a pattern when initializing a [Duration.TimeFormatStyle](../timeformatstyle.md), or creating a time format style from the convenience method [time(pattern:)](https://developer.apple.com/documentation/foundation/formatstyle/time%28pattern:%29).
 
 Use the type properties [hourMinute](pattern-swift.struct/hourminute.md), [hourMinuteSecond](pattern-swift.struct/hourminutesecond.md), or [minuteSecond](pattern-swift.struct/minutesecond.md) to create patterns with default behavior. To customize how a pattern handles zero-padding and fractional parts, use one of the type methods that take these customizations as parameters.
 
@@ -53,3 +53,4 @@ Use the type properties [hourMinute](pattern-swift.struct/hourminute.md), [hourM
 ### Creating a time format style
 
 - [init(pattern:locale:)](init%28pattern_locale_%29.md): Creates a time format style using the provided pattern and optional locale.
+- [time(pattern:)](https://developer.apple.com/documentation/foundation/formatstyle/time%28pattern:%29): Returns a style for formatting a duration using a provided pattern.

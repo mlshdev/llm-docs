@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/tuplecontent
 
 # TupleContent
@@ -45,6 +45,7 @@ This type should be conformed to builder DSL protocols to represent tuple conten
 - [Copyable](https://developer.apple.com/documentation/swift/copyable)
 - [CustomizableToolbarContent](customizabletoolbarcontent.md)
 - [Escapable](https://developer.apple.com/documentation/swift/escapable)
+- [HomeContent](https://developer.apple.com/documentation/homeextensions/homecontent)
 - [SceneAccessoryContent](sceneaccessorycontent.md)
 - [Sendable](https://developer.apple.com/documentation/swift/sendable)
 - [SendableMetatype](https://developer.apple.com/documentation/swift/sendablemetatype)

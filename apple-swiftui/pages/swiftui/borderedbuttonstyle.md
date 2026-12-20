@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/borderedbuttonstyle
 
 # BorderedButtonStyle
@@ -26,14 +26,11 @@ You can also use [bordered](primitivebuttonstyle/bordered.md) to construct this 
 ### Creating the button style
 
 - [init()](borderedbuttonstyle/init%28%29.md): Creates a bordered button style.
+- [init(tint:)](borderedbuttonstyle/init%28tint_%29.md): Deprecated. Creates a bordered button style with a tint color.
 
 ### Supporting types
 
 - [makeBody(configuration:)](borderedbuttonstyle/makebody%28configuration_%29.md): Creates a view that represents the body of a button.
-
-### Deprecated symbols
-
-- [init(tint:)](borderedbuttonstyle/init%28tint_%29.md): Deprecated. Creates a bordered button style with a tint color.
 
 ## Relationships
 

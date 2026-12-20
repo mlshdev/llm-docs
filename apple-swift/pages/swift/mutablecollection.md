@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/mutablecollection
 
 # MutableCollection
@@ -93,6 +93,10 @@ let y = x
 
 - [Collection](collection.md)
 - [Sequence](sequence.md)
+
+### Inherited By
+
+- [CxxMutableRandomAccessCollection](https://developer.apple.com/documentation/cxx/cxxmutablerandomaccesscollection)
 
 ### Conforming Types
 

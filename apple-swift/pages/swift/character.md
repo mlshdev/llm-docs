@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/character
 
 # Character
@@ -65,6 +65,10 @@ In addition to creating a character from a single-character string literal, you 
 
 - [==(\_:\_:)](character/==%28____%29.md): Returns a Boolean value indicating whether two values are equal.
 - [!=(\_:\_:)](character/!=%28____%29.md): Returns a Boolean value indicating whether two values are not equal.
+- [\<(\_:\_:)](character/_%28____%29.md): Returns a Boolean value indicating whether the value of the first argument is less than that of the second argument.
+- [\<=(\_:\_:)](character/_=%28____%29-5i1qb.md): Returns a Boolean value indicating whether the value of the first argument is less than or equal to that of the second argument.
+- [\>(\_:\_:)](character/_%28____%29-3izqe.md): Returns a Boolean value indicating whether the value of the first argument is greater than that of the second argument.
+- [\>=(\_:\_:)](character/_=%28____%29-5nvyz.md): Returns a Boolean value indicating whether the value of the first argument is greater than or equal to that of the second argument.
 
 ### Working with a Character’s Unicode Values
 
@@ -102,7 +106,10 @@ In addition to creating a character from a single-character string literal, you 
 
 ### Creating a Range Expression
 
+- [..\<(\_:\_:)](character/'.._%28____%29.md): Returns a half-open range that contains its lower bound but not its upper bound.
 - [...(\_:\_:)](character/'...%28____%29.md): Returns a closed range that contains both of its bounds.
+- [...(\_:\_:)](character/'...%28____%29.md): Returns a closed range that contains both of its bounds.
+- [..\<(\_:)](character/'.._%28__%29.md): Returns a partial range up to, but not including, its upper bound.
 - [...(\_:)](character/'...%28__%29-4mm4x.md): Returns a partial range up to, and including, its upper bound.
 - [...(\_:)](character/'...%28__%29-6ct59.md): Returns a partial range extending upward from a lower bound.
 

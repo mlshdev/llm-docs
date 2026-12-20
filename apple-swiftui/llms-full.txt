@@ -1,11 +1,11 @@
-# Apple SwiftUI snapshot-8247613c923d: full documentation
+# Apple SwiftUI snapshot-60aa4980b862: full documentation
 
 Source: https://developer.apple.com/documentation/swiftui
-Catalog snapshot: 8247613c923d5f641b343d378c87950d13b1d1852255e25aee94a110e1fadd7a
-Content digest: f5f7b95015d610437509960cc99e4ad0a8f3e4e94d5e8eb1ecfd889b36d2ede5
-Captured at: 2026-10-04T18:39:02.464Z
+Catalog snapshot: 60aa4980b862d24ae6ab88e3857de7c259bc78f77af06b30ea73939ccf16669e
+Content digest: 6044d14dab09006aafdc01f2f7de04dd5656c8a780bb2afb6c0acabbdc2e970a
+Captured at: 2026-12-20T22:02:35.313Z
 
 This corpus is published as 2 retrieval-sized volumes. Read the volumes in order for the complete corpus.
 
-- [Volume 1](llms-full.001.txt): 4731 documents, 8388210 bytes, SHA-256 `aa8d8c4c0d3bafcc09883cecdf5c6dcb5566a026be4098631896478b2ebaaac5`.
-- [Volume 2](llms-full.002.txt): 2447 documents, 5735475 bytes, SHA-256 `4151ff74bd0b646c9fa7ff296497e7dbe9894d1ceea995ea1debb7231fd1cb1b`.
+- [Volume 1](llms-full.001.txt): 4668 documents, 8387910 bytes, SHA-256 `bd611e76e0bcdcef5f61fd9e5bed5de002662a0f22b5e954111133223fc571a6`.
+- [Volume 2](llms-full.002.txt): 2559 documents, 6010614 bytes, SHA-256 `5d28a4eff3698014fa4176b695c8ea9b9e764108d8366a9c3b98376725765297`.

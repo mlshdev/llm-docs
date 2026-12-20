@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/windowplacement
 
 # WindowPlacement
@@ -19,7 +19,7 @@ struct WindowPlacement
 
 ## Overview
 
-When using the `Scene.defaultWindowPlacement(_:)` modifier, you return an instance of a `WindowPlacement` in the closure you provide.
+When using the [defaultWindowPlacement(\_:)](scene/defaultwindowplacement%28__%29.md) modifier, you return an instance of a `WindowPlacement` in the closure you provide.
 
 When constructing a window placement, many initial parameters are optional. Any value not specified will fall back to the scene’s default behavior and configuration for sizing and positioning it’s windows.
 

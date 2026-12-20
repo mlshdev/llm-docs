@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/pointerstyle/rectselection
 
 # rectSelection
@@ -20,6 +20,10 @@ static let rectSelection: PointerStyle
 ## Discussion
 
 This pointer style displays a crosshair. You may apply this pointer style to a single view or a view hierarchy using the [pointerStyle(\_:)](../view/pointerstyle%28__%29.md) modifier.
+
+The following image shows the rectangular selection pointer:
+
+![A crosshair pointer.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-rectSelection@2x.png)
 
 ## See Also
 

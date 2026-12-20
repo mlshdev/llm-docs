@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/longpressgesture
 
 # LongPressGesture
@@ -7,7 +7,7 @@
 **Kind:** Structure  
 **Availability:** iOS 13.0+ · iPadOS 13.0+ · Mac Catalyst 13.0+ · macOS 10.15+ · tvOS 14.0+ · visionOS 1.0+ · watchOS 6.0+
 
-A gesture that succeeds when the user performs a long press.
+A gesture that succeeds when a person performs a long press that elapses a minimum duration.
 
 ## Declaration
 
@@ -23,6 +23,8 @@ nonisolated struct LongPressGesture
 <a id="overview"></a>
 
 ## Overview
+
+The default minimum duration is `0.5` seconds.
 
 To recognize a long-press gesture on a view, create and configure the gesture, then add it to the view using the [gesture(\_:including:)](view/gesture%28__including_%29.md) modifier.
 
@@ -55,6 +57,10 @@ struct LongPressGestureView: View {
     }
 }
 ```
+
+> **Note**
+
+> The closure passed to [onChanged(\_:)](gesture/onchanged%28__%29.md) runs whenever the gesture’s value changes, starting as soon as a person begins interacting with the modified view.
 
 ## Topics
 

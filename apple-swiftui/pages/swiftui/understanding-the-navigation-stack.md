@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/understanding-the-navigation-stack
 
 # Understanding the navigation stack
@@ -82,7 +82,7 @@ When you use [init(destination:label:)](navigationlink/init%28destination_label_
 - SwiftUI tracks the navigation state and the content of the navigation path; however, there are no stateful hooks for your app that indicate when the system pushes a view.
 - Its state can’t be restored programmatically.
 
-Use the stateful navigation techniques described in [Manage navigation state and compose links](understanding-the-navigation-stack.md#Manage-navigation-state-and-compose-links) to track when a navigation link triggers, instead of [onAppear(perform:)](view/onappear%28perform_%29.md) or `View/task(priority:_:)`.
+Use the stateful navigation techniques described in [Manage navigation state and compose links](understanding-the-navigation-stack.md#Manage-navigation-state-and-compose-links) to track when a navigation link triggers, instead of [onAppear(perform:)](view/onappear%28perform_%29.md) or [task(name:priority:file:line:\_:)](view/task%28name_priority_file_line___%29.md).
 
 Use a [navigationDestination(isPresented:destination:)](view/navigationdestination%28ispresented_destination_%29.md) modifier to navigate programmatically by providing a binding to a `Boolean` value. For example, you can programmatically push `ColorDetail` view onto the stack:
 

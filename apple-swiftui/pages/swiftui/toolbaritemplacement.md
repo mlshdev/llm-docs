@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/toolbaritemplacement
 
 # ToolbarItemPlacement
@@ -53,7 +53,7 @@ In iOS, iPadOS, and macOS, the system uses the space available to the toolbar wh
 - [keyboard](toolbaritemplacement/keyboard.md): A placement for items in the keyboard section.
 - [accessoryBar(id:)](toolbaritemplacement/accessorybar%28id_%29.md): Creates a unique accessory bar placement.
 
-### Deprecated symbols
+### Deprecated
 
 - [init(id:)](toolbaritemplacement/init%28id_%29.md): Deprecated. Creates a custom accessory bar item placement.
 - [navigationBarLeading](toolbaritemplacement/navigationbarleading.md): Deprecated. Places the item in the leading edge of the navigation bar.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/floatingpoint/init(exactly:)
 
 # init(exactly:)
@@ -31,3 +31,12 @@ If the given integer cannot be represented exactly, the result is `nil`.
 
 - [init(exactly:)](../binaryfloatingpoint/init%28exactly_%29-6fobm.md): Creates a new instance from the given value, if it can be represented exactly.
 - [init(exactly:)](../binaryfloatingpoint/init%28exactly_%29-9lyid.md): Conforms when `RawSignificand` conforms to `FixedWidthInteger`. Creates a new value, if the given integer can be represented exactly.
+
+## See Also
+
+### Creating a floating point value
+
+- [init(\_:)](init%28__%29-2f8bx.md): Creates a new value, rounded to the closest possible representation.
+- [init(\_:)](init%28__%29-2xwlo.md): Creates a new value, rounded to the closest possible representation.
+- [init(sign:exponent:significand:)](init%28sign_exponent_significand_%29.md): Creates a new value from the given sign, exponent, and significand.
+- [init(signOf:magnitudeOf:)](init%28signof_magnitudeof_%29.md): Creates a new floating-point value using the sign of one value and the magnitude of another.

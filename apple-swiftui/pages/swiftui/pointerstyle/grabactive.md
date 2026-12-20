@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/pointerstyle/grabactive
 
 # grabActive
@@ -20,6 +20,10 @@ static let grabActive: PointerStyle
 ## Discussion
 
 This pointer style displays a closed hand to indicate that the content is currently being repositioned. Typically it’s used along with the `PointerStyle.grabIdle` pointer style to indicate that repositioning the content is possible.
+
+The following image shows the grab active pointer:
+
+![A closed hand pointer.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-grabActive@2x.png)
 
 You may apply this pointer style to a single view or a view hierarchy using the [pointerStyle(\_:)](../view/pointerstyle%28__%29.md) modifier.
 

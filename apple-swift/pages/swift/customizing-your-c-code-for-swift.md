@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/customizing-your-c-code-for-swift
 
 # Customizing Your C Code for Swift
@@ -59,3 +59,11 @@ extension Color {
 > **Note**
 
 > You can’t reorder or change the number of arguments for type members imported using the `CF_SWIFT_NAME` macro.
+
+## See Also
+
+### C APIs
+
+- [Using Imported C Structs and Unions in Swift](using-imported-c-structs-and-unions-in-swift.md): Learn how Swift represents imported C structures and unions, including types with bitfields and unnamed fields.
+- [Using Imported C Functions in Swift](using-imported-c-functions-in-swift.md): Learn how to call imported functions that are declared in a C header.
+- [Using Imported C Macros in Swift](using-imported-c-macros-in-swift.md): Use imported C-defined macros as constants.

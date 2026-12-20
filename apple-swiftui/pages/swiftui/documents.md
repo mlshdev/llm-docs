@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/documents
 
 # Documents
@@ -86,12 +86,7 @@ SwiftUI supports standard behaviors people expect from a document-based app, app
 
 ### Deprecated
 
-- [FileDocument](filedocument.md): Deprecated. A type that you use to serialize documents to and from file.
-- [FileDocumentConfiguration](filedocumentconfiguration.md): Deprecated. The properties of an open file document.
-- [FileDocumentReadConfiguration](filedocumentreadconfiguration.md): Deprecated. The configuration for reading file contents.
-- [FileDocumentWriteConfiguration](filedocumentwriteconfiguration.md): Deprecated. The configuration for serializing file contents.
-- [ReferenceFileDocument](referencefiledocument.md): Deprecated. A type that you use to serialize reference type documents to and from file.
-- [ReferenceFileDocumentConfiguration](referencefiledocumentconfiguration.md): Deprecated. The properties of an open reference file document.
+- [Deprecated symbols](documents-deprecated.md): Review symbols that are no longer in active development, and their recommended replacements.
 
 ## See Also
 

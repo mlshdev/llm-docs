@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/onscrolltargetvisibilitychange(idtype:threshold:_:)
 
 # onScrollTargetVisibilityChange(idType:threshold:\_:)
@@ -26,7 +26,7 @@ nonisolated func onScrollTargetVisibilityChange<ID>(idType: ID.Type, threshold: 
 
 ## Discussion
 
-Use this modifier along with the modifier `View/scrollTargetLayout()` to be informed when the views in the targetted scroll view have crossed the provided threshold to be considered on/off screen.
+Use this modifier along with the modifier [scrollTargetLayout(isEnabled:)](scrolltargetlayout%28isenabled_%29.md) to be informed when the views in the targetted scroll view have crossed the provided threshold to be considered on/off screen.
 
 ```swift
 ScrollView {

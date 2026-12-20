@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/asyncsequence/flatmap(_:)-4bl9a
 
 # flatMap(\_:)
@@ -41,3 +41,23 @@ for await number in stream {
 }
 // Prints "1 1 2 1 2 3 1 2 3 4 1 2 3 4 5 "
 ```
+
+## See Also
+
+### Transforming a Sequence
+
+- [map(\_:)](map%28__%29-1q1k3.md): Creates an asynchronous sequence that maps the given closure over the asynchronous sequence’s elements.
+- [AsyncMapSequence](../asyncmapsequence.md): An asynchronous sequence that maps the given closure over the asynchronous sequence’s elements.
+- [map(\_:)](map%28__%29-70wgb.md): Creates an asynchronous sequence that maps the given error-throwing closure over the asynchronous sequence’s elements.
+- [AsyncThrowingMapSequence](../asyncthrowingmapsequence.md): An asynchronous sequence that maps the given error-throwing closure over the asynchronous sequence’s elements.
+- [compactMap(\_:)](compactmap%28__%29-gfdq.md): Creates an asynchronous sequence that maps the given closure over the asynchronous sequence’s elements, omitting results that don’t return a value.
+- [AsyncCompactMapSequence](../asynccompactmapsequence.md): An asynchronous sequence that maps a given closure over the asynchronous sequence’s elements, omitting results that don’t return a value.
+- [compactMap(\_:)](compactmap%28__%29-1f8zn.md): Creates an asynchronous sequence that maps an error-throwing closure over the base sequence’s elements, omitting results that don’t return a value.
+- [AsyncThrowingCompactMapSequence](../asyncthrowingcompactmapsequence.md): An asynchronous sequence that maps an error-throwing closure over the base sequence’s elements, omitting results that don’t return a value.
+- [AsyncFlatMapSequence](../asyncflatmapsequence.md): An asynchronous sequence that concatenates the results of calling a given transformation with each element of this sequence.
+- [flatMap(\_:)](flatmap%28__%29-5rn1j.md): Creates an asynchronous sequence that concatenates the results of calling the given transformation with each element of this sequence.
+- [flatMap(\_:)](flatmap%28__%29-54rrt.md): Creates an asynchronous sequence that concatenates the results of calling the given transformation with each element of this sequence.
+- [flatMap(\_:)](flatmap%28__%29-5j8ra.md): Creates an asynchronous sequence that concatenates the results of calling the given error-throwing transformation with each element of this sequence.
+- [AsyncThrowingFlatMapSequence](../asyncthrowingflatmapsequence.md): An asynchronous sequence that concatenates the results of calling a given error-throwing transformation with each element of this sequence.
+- [reduce(\_:\_:)](reduce%28____%29.md): Returns the result of combining the elements of the asynchronous sequence using the given closure.
+- [reduce(into:\_:)](reduce%28into___%29.md): Returns the result of combining the elements of the asynchronous sequence using the given closure, given a mutable initial value.

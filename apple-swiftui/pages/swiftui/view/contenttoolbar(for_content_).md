@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/contenttoolbar(for:content:)
 
 # contentToolbar(for:content:)
@@ -62,16 +62,16 @@ TabView {
 
 - [toolbar(content:)](toolbar%28content_%29.md): Populates the toolbar or navigation bar with the specified items.
 - [toolbar(id:content:)](toolbar%28id_content_%29.md): Populates the toolbar or navigation bar with the specified items, allowing for user customization.
-- [toolbar(\_:for:)](toolbar%28__for_%29.md): Deprecated. Specifies the visibility of a bar managed by SwiftUI.
 - [toolbar(removing:)](toolbar%28removing_%29.md): Remove a toolbar item present by default
 - [toolbarVisibility(\_:for:)](toolbarvisibility%28__for_%29.md): Specifies the visibility of a bar managed by SwiftUI.
-- [toolbarBackground(\_:for:)](toolbarbackground%28__for_%29.md): Specifies the preferred shape style of the background of a bar managed by SwiftUI.
 - [toolbarBackgroundVisibility(\_:for:)](toolbarbackgroundvisibility%28__for_%29.md): Specifies the preferred visibility of backgrounds on a bar managed by SwiftUI.
 - [toolbarItemHidden(\_:)](toolbaritemhidden%28__%29.md): Hides an individual view within a control group toolbar item.
 - [toolbarForegroundStyle(\_:for:)](toolbarforegroundstyle%28__for_%29.md): Specifies the preferred foreground style of bars managed by SwiftUI.
 - [toolbarColorScheme(\_:for:)](toolbarcolorscheme%28__for_%29.md): Specifies the preferred color scheme of a bar managed by SwiftUI.
 - [toolbarOverflowMenu(content:)](toolbaroverflowmenu%28content_%29.md): Configures the overflow menu of a toolbar.
 - [toolbarRole(\_:)](toolbarrole%28__%29.md): Configures the semantic role for the content populating the toolbar.
+- [toolbarContainerBehavior(\_:)](toolbarcontainerbehavior%28__%29.md): Whether the container this modifier is applied to acts as a toolbar container, reading the toolbar content of its child views and placing that content into its own bar.
 - [toolbarMinimizationBehavior(\_:for:)](toolbarminimizationbehavior%28__for_%29.md): Sets the minimize behavior for the specified bars.
 - [toolbarMinimizationRestoration(\_:for:)](toolbarminimizationrestoration%28__for_%29.md): Sets the restoration behavior for the specified bars during minimization.
 - [toolbarMinimizationSafeAreaAdjustment(\_:for:)](toolbarminimizationsafeareaadjustment%28__for_%29.md): Sets the safe area adjustment for the specified bars during minimization.
+- [toolbarTitleAlignment(\_:)](toolbartitlealignment%28__%29.md): Sets the preferred alignment of the navigation bar’s title.

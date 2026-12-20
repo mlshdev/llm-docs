@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/focusstate
 
 # FocusState
@@ -24,7 +24,7 @@ Use this property wrapper in conjunction with [focused(\_:equals:)](view/focused
 In the following example of a simple login screen, when the user presses the Sign In button and one of the fields is still empty, focus moves to that field. Otherwise, the sign-in process proceeds.
 
 ```swift
-struct LoginForm {
+struct LoginForm: View {
     enum Field: Hashable {
         case username
         case password

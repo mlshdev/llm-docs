@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/spatialtapgesture
 
 # SpatialTapGesture
@@ -45,20 +45,17 @@ struct TapGestureView: View {
 
 ### Creating a spatial tap gesture
 
-- [init(count:coordinateSpace:)](spatialtapgesture/init%28count_coordinatespace_%29-75s7q.md): Creates a tap gesture with the number of required taps and the coordinate space of the gesture’s location.
-- [init(count:coordinateSpace:)](spatialtapgesture/init%28count_coordinatespace_%29.md): Creates a tap gesture with the number of required taps and the coordinate space of the gesture’s location.
 - [init(count:coordinateSpace3D:)](spatialtapgesture/init%28count_coordinatespace3d_%29.md): Creates a tap gesture with the number of required taps and the coordinate space of the gesture’s location.
 - [init(count:coordinateSpace:inputKinds:)](spatialtapgesture/init%28count_coordinatespace_inputkinds_%29.md): Creates a tap gesture with the number of required taps, the coordinate space of the gesture’s location, and the input kinds the gesture recognizes.
 - [coordinateSpace](spatialtapgesture/coordinatespace.md): The coordinate space in which to receive location values.
 - [count](spatialtapgesture/count.md): The required number of tap events.
+- [init(count:coordinateSpace:)](spatialtapgesture/init%28count_coordinatespace_%29-75s7q.md): Creates a tap gesture with the number of required taps and the coordinate space of the gesture’s location.
+- [init(count:coordinateSpace:)](spatialtapgesture/init%28count_coordinatespace_%29.md): Creates a tap gesture with the number of required taps and the coordinate space of the gesture’s location.
+- [init(count:coordinateSpace:)](spatialtapgesture/init%28count_coordinatespace_%29-1b85g.md): Deprecated. Creates a tap gesture with the number of required taps and the coordinate space of the gesture’s location.
 
 ### Getting the gesture’s value
 
 - [SpatialTapGesture.Value](spatialtapgesture/value.md): The attributes of a tap gesture.
-
-### Deprecated initializers
-
-- [init(count:coordinateSpace:)](spatialtapgesture/init%28count_coordinatespace_%29-1b85g.md): Deprecated. Creates a tap gesture with the number of required taps and the coordinate space of the gesture’s location.
 
 ## Relationships
 
@@ -71,6 +68,5 @@ struct TapGestureView: View {
 ### Recognizing tap gestures
 
 - [onTapGesture(count:perform:)](view/ontapgesture%28count_perform_%29.md): Adds an action to perform when this view recognizes a tap gesture.
-- [onTapGesture(count:coordinateSpace:perform:)](view/ontapgesture%28count_coordinatespace_perform_%29.md): Adds an action to perform when this view recognizes a tap gesture, and provides the action with the location of the interaction.
 - [onTapGesture(count:coordinateSpace:inputKinds:perform:)](view/ontapgesture%28count_coordinatespace_inputkinds_perform_%29.md): Adds an action to perform when this view recognizes a tap gesture, and provides the action with the location of the interaction.
 - [TapGesture](tapgesture.md): A gesture that recognizes one or more taps.

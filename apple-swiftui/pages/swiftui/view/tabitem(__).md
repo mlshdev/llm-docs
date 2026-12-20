@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/tabitem(_:)
 
 # tabItem(\_:)
 
 **Framework:** SwiftUI  
 **Kind:** Instance Method  
-**Availability:** iOS 13.0+ (deprecated in 27.2) · iPadOS 13.0+ (deprecated in 27.2) · Mac Catalyst 13.0+ (deprecated in 27.2) · macOS 10.15+ (deprecated in 27.2) · tvOS 13.0+ (deprecated in 27.2) · visionOS 1.0+ · watchOS 7.0+ (deprecated in 27.2)
+**Availability:** iOS 13.0+ (deprecated in 27.3) · iPadOS 13.0+ (deprecated in 27.3) · Mac Catalyst 13.0+ (deprecated in 27.3) · macOS 10.15+ (deprecated in 27.3) · tvOS 13.0+ (deprecated in 27.3) · visionOS 1.0+ · watchOS 7.0+ (deprecated in 27.3)
 
 Sets the tab bar item associated with this view.
 
@@ -62,6 +62,11 @@ struct TabItem: View {
 
 ## See Also
 
-### Deprecated Types
+### Presenting views in tabs
 
-- [NavigationView](../navigationview.md): Deprecated. A view for presenting a stack of views that represents a visible path in a navigation hierarchy.
+- [Enhancing your app’s content with tab navigation](../enhancing-your-app-content-with-tab-navigation.md): Keep your app content front and center while providing quick access to navigation using the tab bar.
+- [TabView](../tabview.md): A view that switches between multiple child views using interactive user interface elements.
+- [Tab](../tab.md): The content for a tab and the tab’s associated tab item in a tab view.
+- [TabRole](../tabrole.md): A value that defines the purpose of the tab.
+- [TabSection](../tabsection.md): A container that you can use to add hierarchy within a tab view.
+- [tabViewStyle(\_:)](tabviewstyle%28__%29.md): Sets the style for the tab view within the current environment.

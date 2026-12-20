@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/allowshittesting(_:)
 
 # allowsHitTesting(\_:)
@@ -15,3 +15,11 @@ Configures whether this view participates in hit test operations.
 nonisolated func allowsHitTesting(_ enabled: Bool) -> some View
 
 ```
+
+<a id="discussion"></a>
+
+## Discussion
+
+Specify `true` to indicate this view participates in hit testing for a method such as [hitTest(\_:)](../nshostingview/hittest%28__%29.md) to determine whether a point is inside a view. Otherwise specify `false`.
+
+For more information, see [hitTest(\_:)](https://developer.apple.com/documentation/appkit/nsview/hittest%28_:%29).

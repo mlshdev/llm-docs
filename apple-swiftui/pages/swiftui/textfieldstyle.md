@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/textfieldstyle
 
 # TextFieldStyle
@@ -22,14 +22,17 @@ protocol TextFieldStyle
 - [automatic](textfieldstyle/automatic.md): Conforms when `Self` is `DefaultTextFieldStyle`. The default text field style, based on the text field’s context.
 - [bordered](textfieldstyle/bordered.md): Conforms when `Self` is `BorderedTextFieldStyle`. A text field style with a system-defined border whose shape is determined by the [textInputBorderShape(\_:)](view/textinputbordershape%28__%29.md) modifier.
 - [plain](textfieldstyle/plain.md): Conforms when `Self` is `PlainTextFieldStyle`. A text field style with no decoration.
-- [roundedBorder](textfieldstyle/roundedborder.md): Deprecated. Conforms when `Self` is `RoundedBorderTextFieldStyle`. A text field style with a system-defined rounded border.
-- [squareBorder](textfieldstyle/squareborder.md): Deprecated. Conforms when `Self` is `SquareBorderTextFieldStyle`. A text field style with a system-defined square border.
 
 ### Supporting types
 
 - [BorderedTextFieldStyle](borderedtextfieldstyle.md): A text field style with a system-defined border.
 - [DefaultTextFieldStyle](defaulttextfieldstyle.md): The default text field style, based on the text field’s context.
 - [PlainTextFieldStyle](plaintextfieldstyle.md): A text field style with no decoration.
+
+### Deprecated
+
+- [roundedBorder](textfieldstyle/roundedborder.md): Deprecated. Conforms when `Self` is `RoundedBorderTextFieldStyle`. A text field style with a system-defined rounded border.
+- [squareBorder](textfieldstyle/squareborder.md): Deprecated. Conforms when `Self` is `SquareBorderTextFieldStyle`. A text field style with a system-defined square border.
 - [RoundedBorderTextFieldStyle](roundedbordertextfieldstyle.md): Deprecated. A text field style with a system-defined rounded border.
 - [SquareBorderTextFieldStyle](squarebordertextfieldstyle.md): Deprecated. A text field style with a system-defined square border.
 

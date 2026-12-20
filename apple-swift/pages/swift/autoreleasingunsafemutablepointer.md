@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/autoreleasingunsafemutablepointer
 
 # AutoreleasingUnsafeMutablePointer
@@ -50,6 +50,8 @@ This type does not carry an owner pointer unlike the other C\*Pointer types beca
 ### Comparing Pointers
 
 - [==(\_:\_:)](autoreleasingunsafemutablepointer/==%28____%29-4wfti.md): Returns a Boolean value indicating whether two values are equal.
+- [!=(\_:\_:)](autoreleasingunsafemutablepointer/!=%28____%29-9vqnj.md): Returns a Boolean value indicating whether two values are not equal.
+- [!=(\_:\_:)](autoreleasingunsafemutablepointer/!=%28____%29-48qvt.md): Returns a Boolean value indicating whether two pointers represent different memory addresses.
 
 ### Instance Properties
 

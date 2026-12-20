@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/eventmodifiers/shift
 
 # shift
@@ -25,3 +25,4 @@ static let shift: EventModifiers
 - [control](control.md): The Control key.
 - [numericPad](numericpad.md): Any key on the numeric keypad.
 - [option](option.md): The Option key.
+- [function](function.md): Deprecated. The Function key.

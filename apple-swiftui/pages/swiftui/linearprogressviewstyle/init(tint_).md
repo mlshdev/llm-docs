@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/linearprogressviewstyle/init(tint:)
 
 # init(tint:)
 
 **Framework:** SwiftUI  
 **Kind:** Initializer  
-**Availability:** iOS 14.0+ (deprecated in 27.2) · iPadOS 14.0+ (deprecated in 27.2) · Mac Catalyst 14.0+ (deprecated in 27.2) · macOS 11.0+ (deprecated in 27.2) · tvOS 14.0+ (deprecated in 27.2) · visionOS 1.0+ (deprecated in 27.2) · watchOS 7.0+ (deprecated in 27.2)
+**Availability:** iOS 14.0+ (deprecated in 27.3) · iPadOS 14.0+ (deprecated in 27.3) · Mac Catalyst 14.0+ (deprecated in 27.3) · macOS 11.0+ (deprecated in 27.3) · tvOS 14.0+ (deprecated in 27.3) · visionOS 1.0+ (deprecated in 27.3) · watchOS 7.0+ (deprecated in 27.3)
 
 Creates a linear progress view style with a tint color.
 
@@ -16,3 +16,9 @@ Creates a linear progress view style with a tint color.
 ```swift
 nonisolated init(tint: Color)
 ```
+
+## See Also
+
+### Creating the progress view style
+
+- [init()](init%28%29.md): Creates a linear progress view style.

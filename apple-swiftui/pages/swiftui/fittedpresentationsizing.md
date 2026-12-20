@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/fittedpresentationsizing
 
 # FittedPresentationSizing
@@ -38,5 +38,5 @@ The presentation is sized by proposing `nil` in the horizontal and vertical dime
 ### Supporting types
 
 - [AutomaticPresentationSizing](automaticpresentationsizing.md): The default presentation sizing, appropriate for the platform.
-- [FormPresentationSizing](formpresentationsizing.md): The size is appropriate for forms and slightly less wide than`.page`
+- [FormPresentationSizing](formpresentationsizing.md): The size is appropriate for forms and slightly less wide than a page.
 - [PagePresentationSizing](pagepresentationsizing.md): The size is roughly the size of a page of paper, appropriate for informational or compositional content.

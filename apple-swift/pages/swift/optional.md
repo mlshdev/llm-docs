@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/optional
 
 # Optional
@@ -132,6 +132,10 @@ Unconditionally unwrapping a `nil` instance with `!` triggers a runtime error.
 - [Optional.none](optional/none.md): The absence of a value.
 - [init(nilLiteral:)](optional/init%28nilliteral_%29.md): Creates an instance initialized with `nil`.
 
+### Taking a Value
+
+- [take()](optional/take%28%29.md): Takes the wrapped value being stored in this instance and returns it while also setting the instance to `nil`. If there is no value being stored in this instance, this returns `nil` instead.
+
 ### Transforming an Optional Value
 
 - [map(\_:)](optional/map%28__%29.md): Evaluates the given closure when this `Optional` instance is not `nil`, passing the unwrapped value as a parameter.
@@ -144,6 +148,12 @@ Unconditionally unwrapping a `nil` instance with `!` triggers a runtime error.
 
 ### Comparing Optional Values
 
+- [==(\_:\_:)](optional/==%28____%29-m6x.md): Conforms when `Wrapped` conforms to `Equatable`. Returns a Boolean value indicating whether two optional instances are equal.
+- [==(\_:\_:)](optional/==%28____%29-1j2c8.md): Returns a Boolean value indicating whether the right-hand-side argument is `nil`.
+- [==(\_:\_:)](optional/==%28____%29-2tyup.md): Returns a Boolean value indicating whether the left-hand-side argument is `nil`.
+- [!=(\_:\_:)](optional/!=%28____%29-9vqn3.md): Returns a Boolean value indicating whether two values are not equal.
+- [!=(\_:\_:)](optional/!=%28____%29-6y4t6.md): Returns a Boolean value indicating whether the right-hand-side argument is not `nil`.
+- [!=(\_:\_:)](optional/!=%28____%29-9e46a.md): Returns a Boolean value indicating whether the left-hand-side argument is not `nil`.
 - [~=(\_:\_:)](optional/~=%28____%29.md): Returns a Boolean value indicating whether an argument matches `nil`.
 
 ### Encoding and Decoding
@@ -167,16 +177,9 @@ Unconditionally unwrapping a `nil` instance with `!` triggers a runtime error.
 
 - [hashValue](optional/hashvalue.md): Conforms when `Wrapped` conforms to `Hashable`. The hash value.
 
-### Operators
+### Initializers
 
-- [!=(\_:\_:)](optional/!=%28____%29-6y4t6.md): Returns a Boolean value indicating whether the right-hand-side argument is not `nil`.
-- [!=(\_:\_:)](optional/!=%28____%29-9e46a.md): Returns a Boolean value indicating whether the left-hand-side argument is not `nil`.
-- [==(\_:\_:)](optional/==%28____%29-1j2c8.md): Returns a Boolean value indicating whether the right-hand-side argument is `nil`.
-- [==(\_:\_:)](optional/==%28____%29-2tyup.md): Returns a Boolean value indicating whether the left-hand-side argument is `nil`.
-
-### Instance Methods
-
-- [take()](optional/take%28%29.md): Takes the wrapped value being stored in this instance and returns it while also setting the instance to `nil`. If there is no value being stored in this instance, this returns `nil` instead.
+- [init(fromCxx:)](optional/init%28fromcxx_%29.md)
 
 ### Type Aliases
 
@@ -234,6 +237,7 @@ Unconditionally unwrapping a `nil` instance with `!` triggers a runtime error.
 - [ExpressibleByNilLiteral](expressiblebynilliteral.md)
 - [Gesture](https://developer.apple.com/documentation/swiftui/gesture)
 - [Hashable](hashable.md)
+- [HomeContent](https://developer.apple.com/documentation/homeextensions/homecontent)
 - [InstructionsRepresentable](https://developer.apple.com/documentation/foundationmodels/instructionsrepresentable)
 - [IntentValueConvertible](https://developer.apple.com/documentation/appintents/intentvalueconvertible)
 - [IntentValueExpressing](https://developer.apple.com/documentation/appintents/intentvalueexpressing)
@@ -249,4 +253,5 @@ Unconditionally unwrapping a `nil` instance with `!` triggers a runtime error.
 - [TableColumnContent](https://developer.apple.com/documentation/swiftui/tablecolumncontent)
 - [TableRowContent](https://developer.apple.com/documentation/swiftui/tablerowcontent)
 - [ToolbarContent](https://developer.apple.com/documentation/swiftui/toolbarcontent)
+- [UnsafeCxxInputIterator](https://developer.apple.com/documentation/cxx/unsafecxxinputiterator)
 - [View](https://developer.apple.com/documentation/swiftui/view)

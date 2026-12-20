@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/defaulttextfieldstyle
 
 # DefaultTextFieldStyle
@@ -39,5 +39,3 @@ You can also use [automatic](textfieldstyle/automatic.md) to construct this styl
 
 - [BorderedTextFieldStyle](borderedtextfieldstyle.md): A text field style with a system-defined border.
 - [PlainTextFieldStyle](plaintextfieldstyle.md): A text field style with no decoration.
-- [RoundedBorderTextFieldStyle](roundedbordertextfieldstyle.md): Deprecated. A text field style with a system-defined rounded border.
-- [SquareBorderTextFieldStyle](squarebordertextfieldstyle.md): Deprecated. A text field style with a system-defined square border.

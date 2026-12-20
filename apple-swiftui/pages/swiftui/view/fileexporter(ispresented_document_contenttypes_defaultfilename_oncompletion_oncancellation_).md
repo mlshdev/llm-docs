@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/fileexporter(ispresented:document:contenttypes:defaultfilename:oncompletion:oncancellation:)
 
 # fileExporter(isPresented:document:contentTypes:defaultFilename:onCompletion:onCancellation:)
 
 **Framework:** SwiftUI  
 **Kind:** Instance Method  
-**Availability:** iOS 17.0+ (deprecated in 27.2) · iPadOS 17.0+ (deprecated in 27.2) · Mac Catalyst 17.0+ (deprecated in 27.2) · macOS 14.0+ (deprecated in 27.2) · visionOS 1.0+ (deprecated in 27.2)
+**Availability:** iOS 17.0+ (deprecated in 27.3) · iPadOS 17.0+ (deprecated in 27.3) · Mac Catalyst 17.0+ (deprecated in 27.3) · macOS 14.0+ (deprecated in 27.3) · visionOS 1.0+ (deprecated in 27.3)
 
 Presents a system dialog for allowing the user to export a `FileDocument` to a file on disk.
 

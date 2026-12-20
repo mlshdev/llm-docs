@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/floatingpoint/leastnormalmagnitude
 
 # leastNormalMagnitude
@@ -22,3 +22,10 @@ static var leastNormalMagnitude: Self { get }
 This value compares less than or equal to all positive normal numbers. There may be smaller positive numbers, but they are *subnormal*, meaning that they are represented with less precision than normal numbers.
 
 This value corresponds to type-specific C macros such as `FLT_MIN` and `DBL_MIN`. The naming of those macros is slightly misleading, because subnormals, zeros, and negative numbers are smaller than this value.
+
+## See Also
+
+### Accessing magnitude limits
+
+- [greatestFiniteMagnitude](greatestfinitemagnitude.md): The greatest finite number representable by this type.
+- [leastNonzeroMagnitude](leastnonzeromagnitude.md): The least positive number.

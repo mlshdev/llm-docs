@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/navigationlink/init(destination:label:)
 
 # init(destination:label:)
@@ -23,9 +23,3 @@ Creates a navigation link that presents the destination view.
 ## Mentioned In
 
 - [Understanding the navigation stack](../understanding-the-navigation-stack.md)
-
-## See Also
-
-### Presenting a destination view
-
-- [init(\_:destination:)](init%28__destination_%29.md): Conforms when `Label` is `Text` and `Destination` conforms to `View`. Creates a navigation link that presents a destination view, with a text label that the link generates from a localized string key.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/toolbarplacement/bottomornament
 
 # bottomOrnament
@@ -25,3 +25,4 @@ static var bottomOrnament: ToolbarPlacement { get }
 - [navigationBar](navigationbar.md): The navigation bar of an app.
 - [tabBar](tabbar.md): The tab bar of an app.
 - [windowToolbar](windowtoolbar.md): The placement for the containing window’s toolbar, sometimes referred to as the titlebar.
+- [init(id:)](init%28id_%29.md): Deprecated. Creates a custom accessory bar placement.

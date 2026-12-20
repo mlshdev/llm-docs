@@ -171,16 +171,16 @@
       "sourceCommit": "1b588389b488eb9f8a9cb8ad5ca3073c7661f073"
     },
     "apple-swift": {
-      "tag": "snapshot-3cd4d1098779",
-      "snapshotDigest": "3cd4d1098779f6b6fc16e524bcbb296cd3ca44b5de1a8f9d83171d61b7b63adb",
-      "capturedAt": "2026-10-04T18:39:02.454Z",
-      "contentDigest": "cb3ffbf838cd5f0be6ae77f16fdae59481730abbd878246936617c12df1785d3"
+      "tag": "snapshot-a337880801c0",
+      "snapshotDigest": "a337880801c083133dee2d0f71bd4ae986748807cc1988db4d55589e82e2867e",
+      "capturedAt": "2026-12-20T22:02:35.304Z",
+      "contentDigest": "a70083c06f79d631c9e931478b925b9f0ebfe4fa30ca765d65ee5d31e175197d"
     },
     "apple-swiftui": {
-      "tag": "snapshot-8247613c923d",
-      "snapshotDigest": "8247613c923d5f641b343d378c87950d13b1d1852255e25aee94a110e1fadd7a",
-      "capturedAt": "2026-10-04T18:39:02.464Z",
-      "contentDigest": "f5f7b95015d610437509960cc99e4ad0a8f3e4e94d5e8eb1ecfd889b36d2ede5"
+      "tag": "snapshot-60aa4980b862",
+      "snapshotDigest": "60aa4980b862d24ae6ab88e3857de7c259bc78f77af06b30ea73939ccf16669e",
+      "capturedAt": "2026-12-20T22:02:35.313Z",
+      "contentDigest": "6044d14dab09006aafdc01f2f7de04dd5656c8a780bb2afb6c0acabbdc2e970a"
     },
     "apple-webkit": {
       "tag": "snapshot-8cd502625a0a",
@@ -189,16 +189,16 @@
       "contentDigest": "b37471c392a15490eefe07724ec02165879a2030edcf4c23120a65c18ab721d2"
     },
     "apple-xcode": {
-      "tag": "snapshot-4800061331f8",
-      "snapshotDigest": "4800061331f89f70c4745fad460691846630dd337a9c0767209d0c75422d17c5",
-      "capturedAt": "2026-12-14T08:26:20.450Z",
-      "contentDigest": "013214b5e455b341e6c735ce7867c983e6d8af85923a7e56b8e0a66c7207fcec"
+      "tag": "snapshot-18151e573321",
+      "snapshotDigest": "18151e573321b829d8570461bd39a5c4b1f2e400ec7090ed07dc3d6b42941bbb",
+      "capturedAt": "2026-12-20T22:02:35.340Z",
+      "contentDigest": "81c8520aa3f736de7a8f8fc4787b94344846dc05230d5a50c3f9aa03c53e5cbf"
     },
     "apple-ios": {
-      "tag": "snapshot-9082c97cb632",
-      "snapshotDigest": "9082c97cb6325e2d2674e5f8c6a3c35b0f0072bf5f04d831386168810647f229",
-      "capturedAt": "2026-12-14T08:26:20.459Z",
-      "contentDigest": "c957749c94f5c877b666d7d16b0649f88c548325bd191a3eb4cff8437bd5dc2b"
+      "tag": "snapshot-fa66c05ab1f1",
+      "snapshotDigest": "fa66c05ab1f1284c717ec067f9a7dd238287b353b9ca218a49918b229262a284",
+      "capturedAt": "2026-12-20T22:02:35.356Z",
+      "contentDigest": "144317e55711338487a8ceacb8842c370e03be287adfa157f5fc2ea24ebfdd8a"
     },
     "apple-macos": {
       "tag": "snapshot-8257b11be327",
@@ -207,10 +207,10 @@
       "contentDigest": "41edb3868bb6a657018aafb557356ddd3f56fdf018e3a85b9e0b68b3c5e76f1d"
     },
     "apple-watchos": {
-      "tag": "snapshot-af66971da7c0",
-      "snapshotDigest": "af66971da7c0911102307896278ddf43756d7ac617a85a5edfca924809f8bdd7",
-      "capturedAt": "2026-12-14T08:26:20.554Z",
-      "contentDigest": "19be262d6be51bf6a1e4ad0c5eadea043621e2a27f3694faac52af033f51a11f"
+      "tag": "snapshot-1703b3db9dab",
+      "snapshotDigest": "1703b3db9dab0cf2192d0c91268260a751c07fb6e8ddc6bef891cc4a311d9cf3",
+      "capturedAt": "2026-12-20T22:02:35.467Z",
+      "contentDigest": "b0ea11dcc9e3b44cb9cb3987a1c6454a61130cc23b6815c3f5127cd24587707d"
     },
     "apple-frameworks": {
       "tag": "snapshot-2d7a1d789740",

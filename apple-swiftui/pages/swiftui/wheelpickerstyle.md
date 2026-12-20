@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/wheelpickerstyle
 
 # WheelPickerStyle
@@ -45,3 +45,4 @@ You can also use [wheel](pickerstyle/wheel.md) to construct this style.
 - [RadioGroupPickerStyle](radiogrouppickerstyle.md): A picker style that presents the options as a group of radio buttons.
 - [SegmentedPickerStyle](segmentedpickerstyle.md): A picker style that presents the options in a segmented control.
 - [TabsPickerStyle](tabspickerstyle.md): A picker style that presents options as segmented tabs.
+- [PopUpButtonPickerStyle](popupbuttonpickerstyle.md): Deprecated. A picker style that presents the options as a menu when the user presses a button.

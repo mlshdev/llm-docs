@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/mirror
 
 # Mirror
@@ -90,3 +90,5 @@ To customize the mirror representation of a custom type, add conformance to the 
 
 - [ObjectIdentifier](objectidentifier.md): A unique identifier for a class instance, actor instance, or metatype.
 - [type(of:)](type%28of_%29.md): Returns the dynamic type of a value.
+- [==(\_:\_:)](==%28____%29-958in.md): Returns a Boolean value indicating whether the corresponding components of two tuples are equal.
+- [!=(\_:\_:)](!=%28____%29-18co7.md): Returns a Boolean value indicating whether any corresponding components of the two tuples are not equal.

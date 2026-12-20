@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/strings-and-text
 
 # Strings and Text
@@ -35,7 +35,7 @@ Work with text using Unicode-safe strings.
 
 ## See Also
 
-### Values and Collections
+### Values and collections
 
 - [Numbers and Basic Values](numbers-and-basic-values.md): Model data with numbers, Boolean values, and other fundamental types.
 - [Collections](collections.md): Store and organize data using arrays, dictionaries, sets, and other data structures.

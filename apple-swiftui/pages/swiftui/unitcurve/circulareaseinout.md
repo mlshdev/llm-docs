@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/unitcurve/circulareaseinout
 
 # circularEaseInOut
@@ -30,3 +30,4 @@ The shape of the curve is defined by a piecewise combination of `circularEaseIn`
 - [easeInOut](easeinout.md): A bezier curve that starts out slowly, speeds up over the middle, then slows down again as it approaches the end.
 - [circularEaseIn](circulareasein.md): A curve that starts out slowly, then speeds up as it finishes.
 - [circularEaseOut](circulareaseout.md): A circular curve that starts out quickly, then slows down as it approaches the end.
+- [easeInEaseOut](easeineaseout.md): Deprecated. A bezier curve that starts out slowly, speeds up over the middle, then slows down again as it approaches the end.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/result
 
 # Result
@@ -31,6 +31,7 @@ A value that represents either a success or a failure, including an associated v
 ### Converting a Throwing Expression to a Result
 
 - [Preserving the Results of a Throwing Expression](preserving-the-results-of-a-throwing-expression.md): Call the initializer that wraps a throwing expression when you need to serialize or memoize the result.
+- [init(catching:)](result/init%28catching_%29-62kyq.md): Conforms when `Failure` conforms to `Error`. Creates a new result by evaluating a throwing closure, capturing the returned value as a success, or any thrown error as a failure.
 
 ### Converting a Result to a Throwing Expression
 
@@ -56,7 +57,6 @@ A value that represents either a success or a failure, including an associated v
 ### Initializers
 
 - [init(catching:)](result/init%28catching_%29-1tno.md): Conforms when `Failure` conforms to `Error`. Creates a new result by evaluating an async throwing closure, capturing the returned value as a success, or any thrown error as a failure.
-- [init(catching:)](result/init%28catching_%29-62kyq.md): Conforms when `Failure` conforms to `Error`. Creates a new result by evaluating a throwing closure, capturing the returned value as a success, or any thrown error as a failure.
 
 ### Default Implementations
 

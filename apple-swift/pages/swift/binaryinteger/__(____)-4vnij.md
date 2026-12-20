@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/binaryinteger/__(_:_:)-4vnij
 
 # \>\>(\_:\_:)
@@ -71,3 +71,11 @@ let s = q >> 11
 
 - [\>\>(\_:\_:)](__%28____%29-6ne6o.md): Returns the result of shifting a value’s binary representation the specified number of digits to the right.
 - [\>\>(\_:\_:)](__%28____%29-7llmt.md): Returns the result of shifting a value’s binary representation the specified number of digits to the right.
+
+## See Also
+
+### Bit Shift
+
+- [\<\<(\_:\_:)](__%28____%29-28lmu.md): Returns the result of shifting a value’s binary representation the specified number of digits to the left.
+- [\<\<=(\_:\_:)](__=%28____%29-9pzpp.md): Stores the result of shifting a value’s binary representation the specified number of digits to the left in the left-hand-side variable.
+- [\>\>=(\_:\_:)](__=%28____%29-5lhky.md): Stores the result of shifting a value’s binary representation the specified number of digits to the right in the left-hand-side variable.

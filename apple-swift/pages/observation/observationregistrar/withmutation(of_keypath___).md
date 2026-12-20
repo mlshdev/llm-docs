@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/observation/observationregistrar/withmutation(of:keypath:_:)
 
 # withMutation(of:keyPath:\_:)
@@ -19,6 +19,7 @@ func withMutation<Subject, Member, T>(of subject: Subject, keyPath: KeyPath<Subj
 
 - `subject`: An instance of an observable type.
 - `keyPath`: The key path of an observed property.
+- `mutation`: The closure that performs the mutation.
 
 <a id="discussion"></a>
 

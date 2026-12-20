@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/pointerstyle/verticaltext
 
 # verticalText
@@ -20,6 +20,10 @@ static let verticalText: PointerStyle
 ## Discussion
 
 This pointer style is sometimes referred to as the I-beam pointer. You may apply this pointer style to a single view or a view hierarchy using the [pointerStyle(\_:)](../view/pointerstyle%28__%29.md) modifier.
+
+The following image shows the vertical text pointer:
+
+![An I-beam pointer rotated to lie on its side, with a horizontal bar](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-verticalText@2x.png)
 
 ## See Also
 

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/customizabletoolbarcontent
 
 # CustomizableToolbarContent
@@ -20,6 +20,7 @@ protocol CustomizableToolbarContent : ToolbarContent where Self.Body : Customiza
 ### Using default options
 
 - [defaultCustomization(\_:options:)](customizabletoolbarcontent/defaultcustomization%28__options_%29.md): Configures the way customizable toolbar items with the default behavior behave.
+- [defaultCustomization()](customizabletoolbarcontent/defaultcustomization%28%29.md): Deprecated. Configures customizable toolbar content with the default visibility and options.
 
 ### Customizing behaviors
 
@@ -39,10 +40,6 @@ protocol CustomizableToolbarContent : ToolbarContent where Self.Body : Customiza
 ### Adjusting content margins
 
 - [contentMarginsRemoved(\_:)](customizabletoolbarcontent/contentmarginsremoved%28__%29.md): Configures whether the content margins are removed.
-
-### Deprecated
-
-- [defaultCustomization()](customizabletoolbarcontent/defaultcustomization%28%29.md): Deprecated. Configures customizable toolbar content with the default visibility and options.
 
 ## Relationships
 

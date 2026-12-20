@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/suspendingclock
 
 # SuspendingClock
@@ -25,21 +25,15 @@ This clock is suitable for high resolution measurements of execution.
 
 ## Topics
 
-### Structures
-
-- [SuspendingClock.Instant](suspendingclock/instant.md)
-
-### Initializers
+### Creating a Suspending Clock
 
 - [init()](suspendingclock/init%28%29.md)
 
-### Instance Properties
-
-- [systemEpoch](suspendingclock/systemepoch.md)
-
-### Type Properties
+### Accessing Points in Time
 
 - [now](suspendingclock/now-swift.type.property.md): The current instant accounting for machine suspension.
+- [systemEpoch](suspendingclock/systemepoch.md)
+- [SuspendingClock.Instant](suspendingclock/instant.md)
 
 ### Default Implementations
 

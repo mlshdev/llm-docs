@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/menubuttonstyle(_:)
 
 # menuButtonStyle(\_:)
 
 **Framework:** SwiftUI  
 **Kind:** Instance Method  
-**Availability:** macOS 10.15+ (deprecated in 27.2)
+**Availability:** macOS 10.15+ (deprecated in 27.3)
 
 Sets the style for menu buttons within this view.
 

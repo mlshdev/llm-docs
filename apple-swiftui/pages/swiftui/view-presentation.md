@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view-presentation
 
 # Presentation modifiers
@@ -96,9 +96,6 @@ For more information about how to use these modifiers, see [Modal presentations]
 - [fileExporter(isPresented:item:contentTypes:defaultFilename:onCompletion:onCancellation:)](view/fileexporter%28ispresented_item_contenttypes_defaultfilename_oncompletion_oncancellation_%29.md): Presents a system dialog allowing the user to export a `Transferable` item to a file on disk.
 - [fileExporter(isPresented:items:contentTypes:onCompletion:onCancellation:)](view/fileexporter%28ispresented_items_contenttypes_oncompletion_oncancellation_%29.md): Presents a system dialog allowing the user to export a collection of `Transferable` items to files on disk.
 - [fileExporterFilenameLabel(\_:)](view/fileexporterfilenamelabel%28__%29.md): On macOS, configures the `fileExporter` with a label for the file name field.
-- [fileExporter(isPresented:document:contentType:defaultFilename:onCompletion:)](view/fileexporter%28ispresented_document_contenttype_defaultfilename_oncompletion_%29.md): Deprecated. Presents a system dialog for exporting a document that’s stored in a value type, like a structure, to a file on disk.
-- [fileExporter(isPresented:documents:contentType:onCompletion:)](view/fileexporter%28ispresented_documents_contenttype_oncompletion_%29.md): Deprecated. Presents a system dialog for exporting a collection of value type documents to files on disk.
-- [fileExporter(isPresented:document:contentTypes:defaultFilename:onCompletion:onCancellation:)](view/fileexporter%28ispresented_document_contenttypes_defaultfilename_oncompletion_oncancellation_%29.md): Deprecated. Presents a system dialog for allowing the user to export a `FileDocument` to a file on disk.
 
 ### File importer
 
@@ -178,7 +175,7 @@ For more information about how to use these modifiers, see [Modal presentations]
 
 - [appStoreOverlay(isPresented:configuration:)](view/appstoreoverlay%28ispresented_configuration_%29.md): Presents a StoreKit overlay when a given condition is true.
 - [appStoreMerchandising(isPresented:kind:onDismiss:)](view/appstoremerchandising%28ispresented_kind_ondismiss_%29.md): Display a merchandising view.
-- [manageSubscriptionsSheet(isPresented:)](view/managesubscriptionssheet%28ispresented_%29.md)
+- [manageSubscriptionsSheet(isPresented:)](view/managesubscriptionssheet%28ispresented_%29.md): Presents the App Store sheet for managing subscriptions.
 - [refundRequestSheet(for:isPresented:onDismiss:)](view/refundrequestsheet%28for_ispresented_ondismiss_%29.md): Display the refund request sheet for the given transaction.
 - [offerCodeRedemption(options:isPresented:onCompletion:)](view/offercoderedemption%28options_ispresented_oncompletion_%29.md): Presents a sheet that enables customers to redeem offer codes that you configure in App Store Connect.
 
@@ -188,17 +185,31 @@ For more information about how to use these modifiers, see [Modal presentations]
 - [photosPicker(isPresented:selection:matching:preferredItemEncoding:photoLibrary:)](view/photospicker%28ispresented_selection_matching_preferreditemencoding_photolibrary_%29.md): Presents a Photos picker that selects a `PhotosPickerItem` from a given photo library.
 - [photosPicker(isPresented:selection:maxSelectionCount:selectionBehavior:matching:preferredItemEncoding:)](view/photospicker%28ispresented_selection_maxselectioncount_selectionbehavior_matching_preferreditemencoding_%29.md): Presents a Photos picker that selects a collection of `PhotosPickerItem`.
 - [photosPicker(isPresented:selection:maxSelectionCount:selectionBehavior:matching:preferredItemEncoding:photoLibrary:)](view/photospicker%28ispresented_selection_maxselectioncount_selectionbehavior_matching_preferreditemencoding_photolibrary_%29.md): Presents a Photos picker that selects a collection of `PhotosPickerItem` from a given photo library.
+- [photosPicker(isPresented:selection:selectionRange:selectionBehavior:matching:preferredItemEncoding:)](view/photospicker%28ispresented_selection_selectionrange_selectionbehavior_matching_preferreditemencoding_%29.md): Presents a Photos picker that selects a collection of `PhotosPickerItem`, constrained to a range of selection counts.
+- [photosPicker(isPresented:selection:selectionRange:selectionBehavior:matching:preferredItemEncoding:photoLibrary:)](view/photospicker%28ispresented_selection_selectionrange_selectionbehavior_matching_preferreditemencoding_photolibrary_%29.md): Presents a Photos picker that selects a collection of `PhotosPickerItem` from a given photo library, constrained to a range of selection counts.
 - [photosPickerAccessoryVisibility(\_:edges:)](view/photospickeraccessoryvisibility%28__edges_%29.md): Sets the accessory visibility of the Photos picker. Accessories include anything between the content and the edge, like the navigation bar or the sidebar.
+- [photosPickerAutomaticDismissDisabled(\_:)](view/photospickerautomaticdismissdisabled%28__%29.md): Conditionally prevents automatic dismissal of the Photos picker.
+- [photosPickerButtonType(primary:secondary:)](view/photospickerbuttontype%28primary_secondary_%29.md): Sets the primary and secondary button types of the Photos picker.
+- [photosPickerContainerIdentifier(\_:)](view/photospickercontaineridentifier%28__%29.md): Limits the Photos picker to only show items in the specified container.
 - [photosPickerDisabledCapabilities(\_:)](view/photospickerdisabledcapabilities%28__%29.md): Disables capabilities of the Photos picker.
+- [photosPickerMetadataOptions(\_:)](view/photospickermetadataoptions%28__%29.md): Sets metadata options for the Photos picker.
+- [photosPickerOnPrimaryAction(\_:)](view/photospickeronprimaryaction%28__%29.md): Sets the primary action handler for the Photos picker.
+- [photosPickerOnSecondaryAction(\_:)](view/photospickeronsecondaryaction%28__%29.md): Sets the secondary action handler for the Photos picker.
+- [photosPickerPrompt(\_:)](view/photospickerprompt%28__%29.md): Sets the prompt of the Photos picker.
 - [photosPickerSearchText(\_:)](view/photospickersearchtext%28__%29.md): Sets search text of the Photos picker.
 - [photosPickerStyle(\_:)](view/photospickerstyle%28__%29.md): Sets the mode of the Photos picker.
+- [photosPickerTitle(\_:)](view/photospickertitle%28__%29.md): Overrides the title of the Photos picker.
 - [photosSharedAlbumCreationSheet(isPresented:defaultTitle:defaultSharingPolicy:photoLibrary:onCompletion:)](view/photossharedalbumcreationsheet%28ispresented_defaulttitle_defaultsharingpolicy_photolibrary_oncompletion_%29.md): Presents a view for allowing the user to create a new shared album.
 - [photosSharedAlbumCustomizationSheet(isPresented:albumIdentifier:photoLibrary:onCompletion:)](view/photossharedalbumcustomizationsheet%28ispresented_albumidentifier_photolibrary_oncompletion_%29.md): Presents a view for allowing the user to customize a specified shared album.
 - [photosSharedAlbumPostingSheet(isPresented:items:defaultAlbumIdentifier:photoLibrary:completion:)](view/photossharedalbumpostingsheet%28ispresented_items_defaultalbumidentifier_photolibrary_completion_%29.md): Presents an “Add to Shared Album” sheet that allows the user to post the given items to a shared album.
-- [photosReferenceImageViewer(asset:onProcessingCompletion:)](view/photosreferenceimageviewer%28asset_onprocessingcompletion_%29.md): Presents an image viewer for an asset in a photo library that contains Apple Reference Image data when `isPresented` is set to true.
+- [photosReferenceImageViewer(asset:onProcessingCompletion:)](view/photosreferenceimageviewer%28asset_onprocessingcompletion_%29.md): Presents an image viewer for an asset in a photo library that contains Apple Reference Image data when `asset` is set.
+- [photosReferenceImageViewer(asset:adjustedImage:onProcessingCompletion:)](view/photosreferenceimageviewer%28asset_adjustedimage_onprocessingcompletion_%29.md): Presents an image viewer for an asset in a photo library that contains Apple Reference Image data when `asset` is set.
 - [photosReferenceImageViewer(fileURL:onProcessingCompletion:)](view/photosreferenceimageviewer%28fileurl_onprocessingcompletion_%29.md): Presents an image viewer for a given image file containing Apple Reference Image data when `fileURL` is set.
-- [photosReferenceImageViewer(pickerItem:onProcessingCompletion:)](view/photosreferenceimageviewer%28pickeritem_onprocessingcompletion_%29.md): Presents an image viewer for an image containing Apple Reference Image data selected from the Photos picker when `isPresented` is set to true.
-- [photosReferenceImageViewer(pickerResult:onProcessingCompletion:)](view/photosreferenceimageviewer%28pickerresult_onprocessingcompletion_%29.md): Presents an image viewer for the resulting image containing Apple Reference Image data from `PHPickerViewController` when `isPresented` is set to true.
+- [photosReferenceImageViewer(fileURL:adjustedImage:onProcessingCompletion:)](view/photosreferenceimageviewer%28fileurl_adjustedimage_onprocessingcompletion_%29.md): Presents an image viewer for a given image file containing Apple Reference Image data when `fileURL` is set.
+- [photosReferenceImageViewer(pickerItem:onProcessingCompletion:)](view/photosreferenceimageviewer%28pickeritem_onprocessingcompletion_%29.md): Presents an image viewer for an image containing Apple Reference Image data selected from the Photos picker when `pickerItem` is set.
+- [photosReferenceImageViewer(pickerItem:adjustedImage:onProcessingCompletion:)](view/photosreferenceimageviewer%28pickeritem_adjustedimage_onprocessingcompletion_%29.md): Presents an image viewer for an image containing Apple Reference Image data selected from the Photos picker when `pickerItem` is set.
+- [photosReferenceImageViewer(pickerResult:onProcessingCompletion:)](view/photosreferenceimageviewer%28pickerresult_onprocessingcompletion_%29.md): Presents an image viewer for the resulting image containing Apple Reference Image data from `PHPickerViewController` when `pickerResult` is set.
+- [photosReferenceImageViewer(pickerResult:adjustedImage:onProcessingCompletion:)](view/photosreferenceimageviewer%28pickerresult_adjustedimage_onprocessingcompletion_%29.md): Presents an image viewer for the resulting image containing Apple Reference Image data from `PHPickerViewController` when `pickerResult` is set.
 
 ### Translation
 
@@ -210,6 +221,12 @@ For more information about how to use these modifiers, see [Modal presentations]
 ### Security
 
 - [certificateSheet(trust:title:message:help:)](view/certificatesheet%28trust_title_message_help_%29.md): Displays a certificate sheet using the provided certificate trust.
+
+### Deprecated
+
+- [fileExporter(isPresented:document:contentType:defaultFilename:onCompletion:)](view/fileexporter%28ispresented_document_contenttype_defaultfilename_oncompletion_%29.md): Deprecated. Presents a system dialog for exporting a document that’s stored in a value type, like a structure, to a file on disk.
+- [fileExporter(isPresented:documents:contentType:onCompletion:)](view/fileexporter%28ispresented_documents_contenttype_oncompletion_%29.md): Deprecated. Presents a system dialog for exporting a collection of value type documents to files on disk.
+- [fileExporter(isPresented:document:contentTypes:defaultFilename:onCompletion:onCancellation:)](view/fileexporter%28ispresented_document_contenttypes_defaultfilename_oncompletion_oncancellation_%29.md): Deprecated. Presents a system dialog for allowing the user to export a `FileDocument` to a file on disk.
 
 ## See Also
 

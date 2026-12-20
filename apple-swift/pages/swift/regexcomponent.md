@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/regexcomponent
 
 # RegexComponent
@@ -121,11 +121,7 @@ You can use types that conform to `RegexComponent` as parameters to string searc
 
 ## See Also
 
-### Regular Expressions
+### Builders
 
-- [Regex](regex.md): A regular expression.
-- [RegexRepetitionBehavior](regexrepetitionbehavior.md): Specifies how much to attempt to match when using a quantifier.
-- [RegexSemanticLevel](regexsemanticlevel.md): A semantic level to use during regex matching.
-- [RegexWordBoundaryKind](regexwordboundarykind.md): A word boundary algorithm to use during regex matching.
-- [AnyRegexOutput](anyregexoutput.md): The type-erased, dynamic output of a regular expression match.
-- [CustomConsumingRegexComponent](customconsumingregexcomponent.md)
+- [RegexComponentBuilder](../regexbuilder/regexcomponentbuilder.md): A custom parameter attribute that constructs regular expressions from closures.
+- [AlternationBuilder](../regexbuilder/alternationbuilder.md): A custom parameter attribute that constructs regular expression alternations from closures.

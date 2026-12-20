@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/font/largetitle
 
 # largeTitle
@@ -25,9 +25,9 @@ static let largeTitle: Font
 - [title2](title2.md): Create a font for second level hierarchical headings.
 - [title3](title3.md): Create a font for third level hierarchical headings.
 - [headline](headline.md): A font with the headline text style.
-- [subheadline](subheadline.md): A font with the subheadline text style.
 - [body](body.md): A font with the body text style.
 - [callout](callout.md): A font with the callout text style.
+- [subheadline](subheadline.md): A font with the subheadline text style.
+- [footnote](footnote.md): A font with the footnote text style.
 - [caption](caption.md): A font with the caption text style.
 - [caption2](caption2.md): Create a font with the alternate caption text style.
-- [footnote](footnote.md): A font with the footnote text style.

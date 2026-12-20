@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view-graphics-and-rendering
 
 # Graphics and rendering modifiers
@@ -84,7 +84,6 @@ For more information about using these effects in your app, see [Drawing and gra
 
 ### Animations
 
-- [animation(\_:)](view/animation%28__%29.md): Conforms when `Self` conforms to `Equatable`. Applies the given animation to this view when this view changes.
 - [animation(\_:value:)](view/animation%28__value_%29.md): Applies the given animation to this view when the specified value changes.
 - [animation(\_:body:)](view/animation%28__body_%29.md): Applies the given animation to all animatable values within the `body` closure.
 - [contentTransition(\_:)](view/contenttransition%28__%29.md): Modifies the view to use a given transition as its method of animating changes to the contents of its views.
@@ -100,6 +99,7 @@ For more information about using these effects in your app, see [Drawing and gra
 - [transaction(\_:)](view/transaction%28__%29.md): Applies the given transaction mutation function to all animations used within the view.
 - [transaction(value:\_:)](view/transaction%28value___%29.md): Applies the given transaction mutation function to all animations used within the view.
 - [transaction(\_:body:)](view/transaction%28__body_%29.md): Applies the given transaction mutation function to all animations used within the `body` closure.
+- [animation(\_:)](view/animation%28__%29.md): Conforms when `Self` conforms to `Equatable`. Applies the given animation to this view when this view changes.
 
 ## See Also
 

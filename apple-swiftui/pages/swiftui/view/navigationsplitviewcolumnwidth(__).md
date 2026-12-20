@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/navigationsplitviewcolumnwidth(_:)
 
 # navigationSplitViewColumnWidth(\_:)
@@ -50,3 +50,4 @@ Only some platforms enable resizing columns. If you specify a width that the cur
 - [navigationSplitViewColumnWidth(min:ideal:max:)](navigationsplitviewcolumnwidth%28min_ideal_max_%29.md): Sets a flexible, preferred width for the column containing this view.
 - [NavigationSplitViewVisibility](../navigationsplitviewvisibility.md): The visibility of the leading columns in a navigation split view.
 - [NavigationLink](../navigationlink.md): A view that controls a navigation presentation.
+- [NavigationView](../navigationview.md): Deprecated. A view for presenting a stack of views that represents a visible path in a navigation hierarchy.

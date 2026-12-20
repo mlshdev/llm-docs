@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/copyable
 
 # Copyable
@@ -36,7 +36,7 @@ In a declaration that includes generic type parameters, each generic type parame
 
 ```swift
 struct MyStructure { }
-struct MyStructere: Copyable { }
+struct MyStructure: Copyable { }
 
 protocol MyProtocol { }
 protocol MyProtocol: Copyable { }

@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/menubutton
 
 # MenuButton
 
 **Framework:** SwiftUI  
 **Kind:** Structure  
-**Availability:** macOS 10.15+ (deprecated in 27.2)
+**Availability:** macOS 10.15+ (deprecated in 27.3)
 
 A button that displays a menu containing a list of choices when pressed.
 
@@ -37,7 +37,7 @@ nonisolated struct MenuButton<Label, Content> where Label : View, Content : View
 
 ## See Also
 
-### Deprecated types
+### Deprecated
 
 - [PullDownButton](pulldownbutton.md): Deprecated.
 - [ContextMenu](contextmenu.md): Deprecated. A container for views that you present as menu items in a context menu.

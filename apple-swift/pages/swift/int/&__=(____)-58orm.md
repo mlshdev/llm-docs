@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/int/&__=(_:_:)-58orm
 
 # &\<\<=(\_:\_:)
@@ -41,3 +41,21 @@ var y: UInt8 = 30                 // 0b00011110
 y &<<= 19
 // y == 240                       // 0b11110000
 ```
+
+## See Also
+
+### Bit Shift
+
+- [\<\<(\_:\_:)](__%28____%29-60q97.md): Returns the result of shifting a value’s binary representation the specified number of digits to the left.
+- [\<\<(\_:\_:)](__%28____%29-2xfjq.md): Returns the result of shifting a value’s binary representation the specified number of digits to the left.
+- [\<\<=(\_:\_:)](__=%28____%29-66xgb.md): Stores the result of shifting a value’s binary representation the specified number of digits to the left in the left-hand-side variable.
+- [\>\>(\_:\_:)](__%28____%29-635pg.md): Returns the result of shifting a value’s binary representation the specified number of digits to the right.
+- [\>\>(\_:\_:)](__%28____%29-97tkh.md): Returns the result of shifting a value’s binary representation the specified number of digits to the right.
+- [\>\>=(\_:\_:)](__=%28____%29-9p0ct.md): Stores the result of shifting a value’s binary representation the specified number of digits to the right in the left-hand-side variable.
+- [&\<\<(\_:\_:)](&__%28____%29-3euzz.md): Returns the result of shifting a value’s binary representation the specified number of digits to the left, masking the shift amount to the type’s bit width.
+- [&\<\<(\_:\_:)](&__%28____%29-voti.md): Returns the result of shifting a value’s binary representation the specified number of digits to the left, masking the shift amount to the type’s bit width.
+- [&\<\<=(\_:\_:)](&__=%28____%29-13miv.md): Returns the result of shifting a value’s binary representation the specified number of digits to the left, masking the shift amount to the type’s bit width, and stores the result in the left-hand-side variable.
+- [&\>\>(\_:\_:)](&__%28____%29-35o0c.md): Returns the result of shifting a value’s binary representation the specified number of digits to the right, masking the shift amount to the type’s bit width.
+- [&\>\>(\_:\_:)](&__%28____%29-76ndv.md): Returns the result of shifting a value’s binary representation the specified number of digits to the right, masking the shift amount to the type’s bit width.
+- [&\>\>=(\_:\_:)](&__=%28____%29-2i06i.md): Calculates the result of shifting a value’s binary representation the specified number of digits to the right, masking the shift amount to the type’s bit width, and stores the result in the left-hand-side variable.
+- [&\>\>=(\_:\_:)](&__=%28____%29-704vj.md): Calculates the result of shifting a value’s binary representation the specified number of digits to the right, masking the shift amount to the type’s bit width, and stores the result in the left-hand-side variable.

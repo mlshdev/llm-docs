@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/ondrop(of:delegate:)-2vr9o
 
 # onDrop(of:delegate:)
 
 **Framework:** SwiftUI  
 **Kind:** Instance Method  
-**Availability:** iOS 13.4+ (deprecated in 27.2) · iPadOS 13.4+ (deprecated in 27.2) · Mac Catalyst 13.4+ (deprecated in 27.2) · macOS 10.15+ (deprecated in 27.2) · visionOS 1.0+ (deprecated in 27.2)
+**Availability:** iOS 13.4+ (deprecated in 27.3) · iPadOS 13.4+ (deprecated in 27.3) · Mac Catalyst 13.4+ (deprecated in 27.3) · macOS 10.15+ (deprecated in 27.3) · visionOS 1.0+ (deprecated in 27.3)
 
 Defines the destination for a drag and drop operation with the same size and position as this view, with behavior controlled by the given delegate.
 

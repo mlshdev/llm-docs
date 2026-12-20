@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/securefield
 
 # SecureField
@@ -114,9 +114,6 @@ If you remove the prompt from the previous example, the field keeps the label on
 - [init(\_:text:)](securefield/init%28__text_%29.md): Conforms when `Label` is `Text`. Creates a secure field with a prompt generated from a `Text`.
 - [init(\_:text:prompt:)](securefield/init%28__text_prompt_%29.md): Conforms when `Label` is `Text`. Creates a secure field with a prompt generated from a `Text`.
 - [init(text:prompt:label:)](securefield/init%28text_prompt_label_%29.md): Conforms when `Label` conforms to `View`. Creates a secure field with a prompt generated from a `Text`.
-
-### Deprecated initializers
-
 - [init(\_:text:onCommit:)](securefield/init%28__text_oncommit_%29.md): Deprecated. Conforms when `Label` is `Text`. Creates an instance.
 
 ## Relationships
@@ -133,3 +130,4 @@ If you remove the prompt from the previous example, the field keeps the label on
 - [TextField](textfield.md): A control that displays an editable text interface.
 - [textFieldStyle(\_:)](view/textfieldstyle%28__%29.md): Sets the style for text fields within this view.
 - [TextEditor](texteditor.md): A view that can display and edit long-form text.
+- [TextFieldLink](textfieldlink.md): A control that requests text input from the user when pressed.

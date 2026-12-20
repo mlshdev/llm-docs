@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/substring
 
 # Substring
@@ -173,8 +173,10 @@ You can call this generic function with an instance of either `String` or `Subst
 
 - [StringProtocol](stringprotocol.md): A type that can represent a string as a collection of characters.
 - [String.Index](string/index.md): A position of a character or code unit in a string.
+- [String.CharacterView](string/characterview.md): A view of a string’s contents as a collection of characters.
 - [String.UnicodeScalarView](string/unicodescalarview.md): A view of a string’s contents as a collection of Unicode scalar values.
 - [String.UTF16View](string/utf16view.md): A view of a string’s contents as a collection of UTF-16 code units.
 - [String.UTF8View](string/utf8view.md): A view of a string’s contents as a collection of UTF-8 code units.
 - [String.Iterator](string/iterator.md): A type that provides the collection’s iteration interface and encapsulates its iteration state.
+- [String.Output](string/output.md)
 - [String.Encoding](string/encoding.md)

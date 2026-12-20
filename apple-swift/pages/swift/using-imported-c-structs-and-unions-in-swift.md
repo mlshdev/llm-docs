@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/using-imported-c-structs-and-unions-in-swift
 
 # Using Imported C Structs and Unions in Swift
@@ -139,5 +139,6 @@ Because the first field of the `Cake` structure is unnamed, its initializer’s 
 
 ### C APIs
 
+- [Customizing Your C Code for Swift](customizing-your-c-code-for-swift.md): Use the `CF_SWIFT_NAME` macro to group functions that have related behavior.
 - [Using Imported C Functions in Swift](using-imported-c-functions-in-swift.md): Learn how to call imported functions that are declared in a C header.
 - [Using Imported C Macros in Swift](using-imported-c-macros-in-swift.md): Use imported C-defined macros as constants.

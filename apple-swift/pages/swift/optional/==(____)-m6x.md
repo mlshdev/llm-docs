@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/optional/==(_:_:)-m6x
 
 # ==(\_:\_:)
@@ -54,3 +54,14 @@ if 23 == numberFromString {
 }
 // Prints "It's a match!"
 ```
+
+## See Also
+
+### Comparing Optional Values
+
+- [==(\_:\_:)](==%28____%29-1j2c8.md): Returns a Boolean value indicating whether the right-hand-side argument is `nil`.
+- [==(\_:\_:)](==%28____%29-2tyup.md): Returns a Boolean value indicating whether the left-hand-side argument is `nil`.
+- [!=(\_:\_:)](!=%28____%29-9vqn3.md): Returns a Boolean value indicating whether two values are not equal.
+- [!=(\_:\_:)](!=%28____%29-6y4t6.md): Returns a Boolean value indicating whether the right-hand-side argument is not `nil`.
+- [!=(\_:\_:)](!=%28____%29-9e46a.md): Returns a Boolean value indicating whether the left-hand-side argument is not `nil`.
+- [~=(\_:\_:)](~=%28____%29.md): Returns a Boolean value indicating whether an argument matches `nil`.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/environmentvalues
 
 # EnvironmentValues
@@ -151,7 +151,7 @@ Clients of your value then access the value in the usual way, reading it with th
 - [materialActiveAppearance](environmentvalues/materialactiveappearance.md): The behavior materials should use for their active state, defaulting to `automatic`.
 - [TabBarPlacement](tabbarplacement.md): A placement for tabs in a tab view.
 - [toolbarLabelStyle](environmentvalues/toolbarlabelstyle.md): The label style to apply to controls within a toolbar.
-- [toolbarVerticalEdge](environmentvalues/toolbarverticaledge.md): This value reflects the system’s preferred edge for the vertical bar in the current context, regardless of whether a vertical bar is currently visible. Use it to position custom bars or other UI relative to the system’s bar placement.
+- [toolbarVerticalEdge](environmentvalues/toolbarverticaledge.md): The horizontal edge where the system places the vertical bar.
 
 ### Global objects
 
@@ -167,7 +167,7 @@ Clients of your value then access the value in the usual way, reading it with th
 
 - [isScrollEnabled](environmentvalues/isscrollenabled.md): A Boolean value that indicates whether any scroll views associated with this environment allow scrolling to occur.
 - [horizontalScrollIndicatorVisibility](environmentvalues/horizontalscrollindicatorvisibility.md): The visibility to apply to scroll indicators of any horizontally scrollable content.
-- [verticalScrollIndicatorVisibility](environmentvalues/verticalscrollindicatorvisibility.md): The visiblity to apply to scroll indicators of any vertically scrollable content.
+- [verticalScrollIndicatorVisibility](environmentvalues/verticalscrollindicatorvisibility.md): The visibility to apply to scroll indicators of any vertically scrollable content.
 - [scrollDismissesKeyboardMode](environmentvalues/scrolldismisseskeyboardmode.md): The way that scrollable content interacts with the software keyboard.
 - [horizontalScrollBounceBehavior](environmentvalues/horizontalscrollbouncebehavior.md): The scroll bounce mode for the horizontal axis of scrollable views.
 - [verticalScrollBounceBehavior](environmentvalues/verticalscrollbouncebehavior.md): The scroll bounce mode for the vertical axis of scrollable views.
@@ -237,15 +237,9 @@ Clients of your value then access the value in the usual way, reading it with th
 - [widgetRenderingMode](environmentvalues/widgetrenderingmode.md): The widget’s rendering mode, based on where the system is displaying it.
 - [widgetContentMargins](environmentvalues/widgetcontentmargins.md): A property that identifies the content margins of a widget.
 
-### Deprecated environment values
+### Deprecated
 
-- [accessibilityShowButtonShapes](environmentvalues/accessibilityshowbuttonshapes.md): Deprecated. Whether the system preference for Show Button Shapes is enabled.
-- [complicationRenderingMode](environmentvalues/complicationrenderingmode.md): Deprecated. The complication rendering mode for the current environment.
-- [controlActiveState](environmentvalues/controlactivestate.md): Deprecated. The active appearance expected of controls in a window.
-- [disableAutocorrection](environmentvalues/disableautocorrection.md): Deprecated. A Boolean value that determines whether the view hierarchy has auto-correction enabled.
-- [presentationMode](environmentvalues/presentationmode.md): Deprecated. A binding to the current presentation mode of the view associated with this environment.
-- [PresentationMode](presentationmode.md): Deprecated. An indication whether a view is currently presented by another view.
-- [sizeCategory](environmentvalues/sizecategory.md): Deprecated. The size of content.
+- [Deprecated symbols](environmentvalues-deprecated.md): Review symbols that are no longer in active development, and their recommended replacements.
 
 ### Instance Properties
 
@@ -261,12 +255,12 @@ Clients of your value then access the value in the usual way, reading it with th
 - [devicePickerSupports](environmentvalues/devicepickersupports.md): Checks for support to present a DevicePicker.
 - [findContext](environmentvalues/findcontext.md)
 - [fontResolutionContext](environmentvalues/fontresolutioncontext.md): Information used to resolve a font.
+- [homeContext](environmentvalues/homecontext.md): The context that the Home app provides to your extension’s views.
 - [imagePlaygroundAllowedGenerationStyles](environmentvalues/imageplaygroundallowedgenerationstyles.md)
 - [imagePlaygroundOptions](environmentvalues/imageplaygroundoptions.md)
-- [imagePlaygroundPersonalizationPolicy](environmentvalues/imageplaygroundpersonalizationpolicy.md): Deprecated.
 - [imagePlaygroundSelectedGenerationStyle](environmentvalues/imageplaygroundselectedgenerationstyle.md)
 - [isActivityUpdateReduced](environmentvalues/isactivityupdatereduced.md): A Boolean value that indicates whether the Live Activity update synchronization rate is reduced.
-- [isDynamicIslandLimitedInWidth](environmentvalues/isdynamicislandlimitedinwidth.md): A Boolean value that indicates whether the Dynamic Island view displays with a limited width.
+- [isDynamicIslandLimitedInWidth](environmentvalues/isdynamicislandlimitedinwidth.md): A Boolean value that indicates whether the Dynamic Island appears with reduced width.
 - [isTabViewSidebarAvailable](environmentvalues/istabviewsidebaravailable.md): A Boolean value that indicates whether a tab sidebar is available within the content of a surrounding [TabView](tabview.md).
 - [isUserAuthenticationEnabled](environmentvalues/isuserauthenticationenabled.md): The current system user authentication enablement status.
 - [labelIconToTitleSpacing](environmentvalues/labelicontotitlespacing.md): The spacing between the icon and title of a label.
@@ -278,6 +272,7 @@ Clients of your value then access the value in the usual way, reading it with th
 - [requestAgeRange](environmentvalues/requestagerange.md): An action that presents a system interface to request a person’s age range.
 - [requestAppDeletion](environmentvalues/requestappdeletion.md)
 - [showSignificantUpdateAcknowledgment](environmentvalues/showsignificantupdateacknowledgment.md): Presents a system interface to inform people about significant app changes and request their acknowledgment.
+- [snippetContentMargins](environmentvalues/snippetcontentmargins.md): The default content margins of the snippet being rendered.
 - [supportedActivityFamilies](environmentvalues/supportedactivityfamilies.md): An environment value that that indicates potential rendered family for a Live Activity.
 - [supportsImagePlayground](environmentvalues/supportsimageplayground.md): A Boolean value that indicates whether image generation is available on the current device.
 - [supportsRemoteScenes](environmentvalues/supportsremotescenes.md): Indicates if the current device supports presenting a [RemoteImmersiveSpace](remoteimmersivespace.md) on a remote device.
@@ -287,6 +282,7 @@ Clients of your value then access the value in the usual way, reading it with th
 - [systemPrefersReducedResourceUsage](environmentvalues/systemprefersreducedresourceusage.md): A boolean value indicating whether the system would prefer the app to reduce its overall resource usage.
 - [tabBarPlacement](environmentvalues/tabbarplacement.md): The current placement of the tab bar.
 - [tabViewBottomAccessoryPlacement](environmentvalues/tabviewbottomaccessoryplacement.md): The current placement of the tab view bottom accessory.
+- [toolbarTitleAlignment](environmentvalues/toolbartitlealignment.md): The alignment the navigation bar resolved for its title.
 - [windowClippingMargins](environmentvalues/windowclippingmargins.md)
 - [writingToolsBehavior](environmentvalues/writingtoolsbehavior.md): The current Writing Tools behavior for text and text input.
 

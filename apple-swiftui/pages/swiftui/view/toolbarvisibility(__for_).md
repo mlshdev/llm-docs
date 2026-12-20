@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/toolbarvisibility(_:for:)
 
 # toolbarVisibility(\_:for:)
@@ -67,7 +67,7 @@ Depending on the specified bars, the requested visibility may not be able to be 
 
 ### Setting toolbar visibility
 
-- [toolbar(\_:for:)](toolbar%28__for_%29.md): Deprecated. Specifies the visibility of a bar managed by SwiftUI.
 - [toolbarBackgroundVisibility(\_:for:)](toolbarbackgroundvisibility%28__for_%29.md): Specifies the preferred visibility of backgrounds on a bar managed by SwiftUI.
 - [ToolbarPlacement](../toolbarplacement.md): The placement of a toolbar.
 - [ContentToolbarPlacement](../contenttoolbarplacement.md): A region of the interface that hosts its own toolbar content.
+- [toolbar(\_:for:)](toolbar%28__for_%29.md): Deprecated. Specifies the visibility of a bar managed by SwiftUI.

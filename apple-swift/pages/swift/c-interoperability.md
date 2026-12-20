@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/c-interoperability
 
 # C Interoperability
@@ -58,7 +58,7 @@ Access a pointer to a variable in memory for explicit passing to C functions.
 
 ## See Also
 
-### Programming Tasks
+### Programming tasks
 
 - [Input and Output](input-and-output.md): Print values to the console, read from and write to text streams, and use command line arguments.
 - [Debugging and Reflection](debugging-and-reflection.md): Fortify your code with runtime checks, and examine your values’ runtime representation.

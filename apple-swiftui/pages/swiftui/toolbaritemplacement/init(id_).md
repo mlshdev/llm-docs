@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/toolbaritemplacement/init(id:)
 
 # init(id:)
@@ -19,7 +19,7 @@ init<ID>(id: ID) where ID : Hashable
 
 ## See Also
 
-### Deprecated symbols
+### Deprecated
 
 - [navigationBarLeading](navigationbarleading.md): Deprecated. Places the item in the leading edge of the navigation bar.
 - [navigationBarTrailing](navigationbartrailing.md): Deprecated. Places the item in the trailing edge of the navigation bar.

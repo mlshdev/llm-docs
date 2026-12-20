@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/string/flatmap(_:)-i3m9
 
 # flatMap(\_:)
@@ -58,3 +58,4 @@ In fact, `s.flatMap(transform)`  is equivalent to `Array(s.map(transform).joined
 - [reduce(\_:\_:)](reduce%28____%29.md): Returns the result of combining the elements of the sequence using the given closure.
 - [reduce(into:\_:)](reduce%28into___%29.md): Returns the result of combining the elements of the sequence using the given closure.
 - [lazy](lazy.md): A sequence containing the same elements as this sequence, but on which some operations, such as `map` and `filter`, are implemented lazily.
+- [withMutableCharacters(\_:)](withmutablecharacters%28__%29.md): Applies the given closure to a mutable view of the string’s characters.

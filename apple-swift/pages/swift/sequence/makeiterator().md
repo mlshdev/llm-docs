@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/sequence/makeiterator()
 
 # makeIterator()
@@ -16,6 +16,10 @@ func makeIterator() -> Self.Iterator
 ```
 
 ## Default Implementations
+
+### CxxSequence Implementations
+
+- [makeIterator()](https://developer.apple.com/documentation/cxx/cxxsequence/makeiterator%28%29): Returns an iterator over the elements of this C++ container.
 
 ### Sequence Implementations
 

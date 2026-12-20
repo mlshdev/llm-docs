@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/expressiblebynilliteral
 
 # ExpressibleByNilLiteral
@@ -28,6 +28,10 @@ protocol ExpressibleByNilLiteral : ~Copyable, ~Escapable
 - [init(nilLiteral:)](expressiblebynilliteral/init%28nilliteral_%29.md): Creates an instance initialized with `nil`.
 
 ## Relationships
+
+### Inherited By
+
+- [CxxOptional](https://developer.apple.com/documentation/cxx/cxxoptional)
 
 ### Conforming Types
 

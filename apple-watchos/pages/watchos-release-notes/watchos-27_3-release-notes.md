@@ -1,7 +1,7 @@
-> Snapshot-pinned source payload for Apple watchOS snapshot-af66971da7c0; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple watchOS snapshot-1703b3db9dab; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/watchos-release-notes/watchos-27_3-release-notes
 
-# watchOS 27.3 RC Release Notes
+# watchOS 27.3 Release Notes
 
 **Kind:** Article
 
@@ -11,7 +11,7 @@ Update your apps to use new features, and test your apps against API changes.
 
 ## Overview
 
-The watchOS 27.3 SDK provides support to develop watchOS apps for Apple Watch devices running watchOS 27.3 RC. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](https://developer.apple.com/documentation/Xcode-Release-Notes/xcode-27_3-release-notes).
+The watchOS 27.3 SDK provides support to develop watchOS apps for Apple Watch devices running watchOS 27.3. The SDK comes bundled with Xcode 27.3. For information on the compatibility requirements for Xcode 27.3, see [Xcode 27.3 Release Notes](https://developer.apple.com/documentation/Xcode-Release-Notes/xcode-27_3-release-notes).
 
 <a id="StoreKit-Testing-in-Xcode"></a>
 
@@ -28,5 +28,6 @@ The watchOS 27.3 SDK provides support to develop watchOS apps for Apple Watch de
 
 ### watchOS 27
 
+- [watchOS 27.4 Beta Release Notes](watchos-27_4-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [watchOS 27.2 Release Notes](watchos-27_2-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [watchOS 27 Release Notes](watchos-27-release-notes.md): Update your apps to use new features, and test your apps against API changes.

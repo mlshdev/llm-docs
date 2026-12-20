@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/circularprogressviewstyle
 
 # CircularProgressViewStyle
@@ -30,9 +30,6 @@ Use [circular](progressviewstyle/circular.md) to construct the circular progress
 ### Creating the progress view style
 
 - [init()](circularprogressviewstyle/init%28%29.md): Creates a circular progress view style.
-
-### Deprecated initializers
-
 - [init(tint:)](circularprogressviewstyle/init%28tint_%29.md): Deprecated. Creates a circular progress view style with a tint color.
 
 ## Relationships

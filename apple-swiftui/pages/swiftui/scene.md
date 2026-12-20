@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/scene
 
 # Scene
@@ -95,6 +95,7 @@ extension MyCustomType: Transition {
 
 - [onChange(of:initial:\_:)](scene/onchange%28of_initial___%29.md): Adds an action to perform when the given value changes.
 - [handlesExternalEvents(matching:)](scene/handlesexternalevents%28matching_%29.md): Specifies the external events for which SwiftUI opens a new instance of the modified scene.
+- [onChange(of:perform:)](scene/onchange%28of_perform_%29.md): Deprecated. Adds an action to perform when the given value changes.
 
 ### Creating background tasks
 
@@ -182,10 +183,6 @@ extension MyCustomType: Transition {
 
 - [immersiveContentBrightness(\_:)](scene/immersivecontentbrightness%28__%29.md): Sets the content brightness of an immersive space.
 - [immersiveEnvironmentBehavior(\_:)](scene/immersiveenvironmentbehavior%28__%29.md): Sets the immersive environment behavior that should apply when this scene opens.
-
-### Deprecated symbols
-
-- [onChange(of:perform:)](scene/onchange%28of_perform_%29.md): Deprecated. Adds an action to perform when the given value changes.
 
 ## Relationships
 

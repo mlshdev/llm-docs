@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/section/collapsible(_:)
 
 # collapsible(\_:)
 
 **Framework:** SwiftUI  
 **Kind:** Instance Method  
-**Availability:** macOS 10.15+ (deprecated in 27.2)
+**Availability:** macOS 10.15+ (deprecated in 27.3)
 
 Sets whether a section can be collapsed by the user.
 
@@ -26,7 +26,7 @@ This modifier only applies to sections in [List](../list.md) views that have the
 
 ## See Also
 
-### Deprecated symbols
+### Deprecated
 
 - [init(header:content:)](init%28header_content_%29.md): Deprecated. Conforms when `Parent` conforms to `View`, `Content` conforms to `View`, and `Footer` is `EmptyView`. Creates a section with a header and the provided section content.
 - [init(footer:content:)](init%28footer_content_%29.md): Deprecated. Conforms when `Parent` is `EmptyView`, `Content` conforms to `View`, and `Footer` conforms to `View`. Creates a section with a footer and the provided section content.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/equatable
 
 # Equatable
@@ -194,6 +194,12 @@ Compare tuples of between two and six `Equatable` elements for equality or inequ
 - [SignedNumeric](signednumeric.md)
 - [Strideable](strideable.md)
 - [StringProtocol](stringprotocol.md)
+- [UnsafeCxxContiguousIterator](https://developer.apple.com/documentation/cxx/unsafecxxcontiguousiterator)
+- [UnsafeCxxInputIterator](https://developer.apple.com/documentation/cxx/unsafecxxinputiterator)
+- [UnsafeCxxMutableContiguousIterator](https://developer.apple.com/documentation/cxx/unsafecxxmutablecontiguousiterator)
+- [UnsafeCxxMutableInputIterator](https://developer.apple.com/documentation/cxx/unsafecxxmutableinputiterator)
+- [UnsafeCxxMutableRandomAccessIterator](https://developer.apple.com/documentation/cxx/unsafecxxmutablerandomaccessiterator)
+- [UnsafeCxxRandomAccessIterator](https://developer.apple.com/documentation/cxx/unsafecxxrandomaccessiterator)
 - [UnsignedInteger](unsignedinteger.md)
 
 ### Conforming Types

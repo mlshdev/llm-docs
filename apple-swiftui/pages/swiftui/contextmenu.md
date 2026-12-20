@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/contextmenu
 
 # ContextMenu
 
 **Framework:** SwiftUI  
 **Kind:** Structure  
-**Availability:** iOS 13.0+ (deprecated in 27.2) · iPadOS 13.0+ (deprecated in 27.2) · Mac Catalyst 13.0+ (deprecated in 27.2) · macOS 10.15+ (deprecated in 27.2) · visionOS 1.0+ (deprecated in 27.2) · watchOS 6.0+ (deprecated in 7.0)
+**Availability:** iOS 13.0+ (deprecated in 27.3) · iPadOS 13.0+ (deprecated in 27.3) · Mac Catalyst 13.0+ (deprecated in 27.3) · macOS 10.15+ (deprecated in 27.3) · visionOS 1.0+ (deprecated in 27.3) · watchOS 6.0+ (deprecated in 7.0)
 
 A container for views that you present as menu items in a context menu.
 
@@ -61,7 +61,7 @@ private struct ContextMenuMenuItems: View {
 
 ## See Also
 
-### Deprecated types
+### Deprecated
 
 - [MenuButton](menubutton.md): Deprecated. A button that displays a menu containing a list of choices when pressed.
 - [PullDownButton](pulldownbutton.md): Deprecated.

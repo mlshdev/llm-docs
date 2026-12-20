@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/legibilityweight
 
 # LegibilityWeight
@@ -45,6 +45,6 @@ The app can’t override the user’s choice before iOS 16, tvOS 16 or watchOS 9
 
 ### Improving legibility
 
-- [accessibilityShowButtonShapes](environmentvalues/accessibilityshowbuttonshapes.md): Deprecated. Whether the system preference for Show Button Shapes is enabled.
 - [accessibilityReduceTransparency](environmentvalues/accessibilityreducetransparency.md): Whether the system preference for Reduce Transparency is enabled.
 - [legibilityWeight](environmentvalues/legibilityweight.md): The font weight to apply to text.
+- [accessibilityShowButtonShapes](environmentvalues/accessibilityshowbuttonshapes.md): Deprecated. Whether the system preference for Show Button Shapes is enabled.

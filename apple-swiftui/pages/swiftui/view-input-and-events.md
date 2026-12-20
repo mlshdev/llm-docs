@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view-input-and-events
 
 # Input and event modifiers
@@ -18,7 +18,7 @@ Use input and event modifiers to configure and provide handlers for a wide varie
 
 ### Interactivity
 
-- [disabled(\_:)](view/disabled%28__%29.md): Adds a condition that controls whether users can interact with this view.
+- [disabled(\_:)](view/disabled%28__%29.md): Adds a condition that controls whether someone can interact with this view.
 - [interactionActivityTrackingTag(\_:)](view/interactionactivitytrackingtag%28__%29.md): Sets a tag that you use for tracking interactivity.
 
 ### List controls
@@ -47,6 +47,8 @@ Use input and event modifiers to configure and provide handlers for a wide varie
 - [onScrollTargetVisibilityChange(idType:threshold:\_:)](view/onscrolltargetvisibilitychange%28idtype_threshold___%29.md): Adds an action to be called with information about what views would be considered visible.
 - [onScrollVisibilityChange(threshold:\_:)](view/onscrollvisibilitychange%28threshold___%29.md): Adds an action to be called when the view crosses the threshold to be considered on/off screen.
 - [onScrollPhaseChange(\_:)](view/onscrollphasechange%28__%29.md): Adds an action to perform when the scroll phase of the first scroll view in the hierarchy changes.
+- [scrollGestureAxisLock(\_:)](view/scrollgestureaxislock%28__%29.md): Sets whether scrollable views within this view lock each scroll gesture to its predominant axis.
+- [ScrollGestureAxisLock](scrollgestureaxislock.md): Controls whether a scrollable view locks scroll gestures to one axis during scrolling.
 
 ### Geometry
 
@@ -58,8 +60,8 @@ Use input and event modifiers to configure and provide handlers for a wide varie
 
 For more information, see [Gestures](gestures.md).
 
+- [directTouchSystemGesturesDisabled(\_:)](view/directtouchsystemgesturesdisabled%28__%29.md): Disables direct-touch system gestures.
 - [onTapGesture(count:perform:)](view/ontapgesture%28count_perform_%29.md): Adds an action to perform when this view recognizes a tap gesture.
-- [onTapGesture(count:coordinateSpace:perform:)](view/ontapgesture%28count_coordinatespace_perform_%29.md): Adds an action to perform when this view recognizes a tap gesture, and provides the action with the location of the interaction.
 - [onTapGesture(count:coordinateSpace:inputKinds:perform:)](view/ontapgesture%28count_coordinatespace_inputkinds_perform_%29.md): Adds an action to perform when this view recognizes a tap gesture, and provides the action with the location of the interaction.
 - [onLongPressGesture(minimumDuration:maximumDistance:perform:onPressingChanged:)](view/onlongpressgesture%28minimumduration_maximumdistance_perform_onpressingchanged_%29.md): Adds an action to perform when this view recognizes a long press gesture.
 - [onLongPressGesture(minimumDuration:maximumDistance:inputKinds:perform:onPressingChanged:)](view/onlongpressgesture%28minimumduration_maximumdistance_inputkinds_perform_onpressingchanged_%29.md): Adds an action to perform when this view recognizes a long press gesture.
@@ -80,6 +82,7 @@ For more information, see [Gestures](gestures.md).
 - [onPencilSqueeze(perform:)](view/onpencilsqueeze%28perform_%29.md): Adds an action to perform when the user squeezes their Apple Pencil.
 - [allowsWindowActivationEvents()](view/allowswindowactivationevents%28%29.md): Configures gestures in this view hierarchy to handle events that activate the containing window.
 - [allowsWindowActivationEvents(\_:)](view/allowswindowactivationevents%28__%29.md): Configures whether gestures in this view hierarchy can handle events that activate the containing window.
+- [onTapGesture(count:coordinateSpace:perform:)](view/ontapgesture%28count_coordinatespace_perform_%29.md): Adds an action to perform when this view recognizes a tap gesture, and provides the action with the location of the interaction.
 
 ### Keyboard input
 
@@ -109,7 +112,6 @@ For more information, see [Gestures](gestures.md).
 ### Hover
 
 - [onHover(perform:)](view/onhover%28perform_%29.md): Adds an action to perform when the user moves the pointer over or away from the view’s frame.
-- [onContinuousHover(coordinateSpace:perform:)](view/oncontinuoushover%28coordinatespace_perform_%29.md): Adds an action to perform when the pointer enters, moves within, and exits the view’s bounds.
 - [hoverEffect(\_:)](view/hovereffect%28__%29.md): Applies a hover effect to this view.
 - [hoverEffect(\_:isEnabled:)](view/hovereffect%28__isenabled_%29.md): Applies a hover effect to this view.
 - [hoverEffect(\_:in:isEnabled:)](view/hovereffect%28__in_isenabled_%29.md): Applies a hover effect to this view, optionally adding it to a [HoverEffectGroup](hovereffectgroup.md).
@@ -121,6 +123,7 @@ For more information, see [Gestures](gestures.md).
 - [defaultHoverEffect(\_:)](view/defaulthovereffect%28__%29.md): Sets the default hover effect to use for views within this view.
 - [listRowHoverEffect(\_:)](view/listrowhovereffect%28__%29.md): Requests that the containing list row use the provided hover effect.
 - [listRowHoverEffectDisabled(\_:)](view/listrowhovereffectdisabled%28__%29.md): Requests that the containing list row have its hover effect disabled.
+- [onContinuousHover(coordinateSpace:perform:)](view/oncontinuoushover%28coordinatespace_perform_%29.md): Adds an action to perform when the pointer enters, moves within, and exits the view’s bounds.
 
 ### Pointer
 
@@ -170,8 +173,10 @@ For more information, see [Drag and drop](drag-and-drop.md).
 - [dragContainer(for:itemID:in:\_:)](view/dragcontainer%28for_itemid_in___%29.md): A container with draggable views.
 - [dragContainerSelection(\_:containerNamespace:)](view/dragcontainerselection%28__containernamespace_%29.md): Provides multiple item selection support for drag containers.
 - [dragPreviewsFormation(\_:)](view/dragpreviewsformation%28__%29.md): Describes the way dragged previews are visually composed.
-- [draggable(\_:)](view/draggable%28__%29.md): Activates this view as the source of a drag and drop operation.
-- [draggable(\_:preview:)](view/draggable%28__preview_%29.md): Activates this view as the source of a drag and drop operation.
+- [draggable(\_:)](view/draggable%28__%29.md): Activates this view as the source of a drag and drop operation, preserving the identifier of the dragged item.
+- [draggable(\_:preview:)](view/draggable%28__preview_%29.md): Activates this view as the source of a drag and drop operation with a custom preview, preserving the identifier of the dragged item.
+- [draggable(\_:containerNamespace:)](view/draggable%28__containernamespace_%29.md): Activates this view as the source of a drag and drop operation, preserving the identifier of the dragged item.
+- [draggable(\_:containerNamespace:preview:)](view/draggable%28__containernamespace_preview_%29.md): Activates this view as the source of a drag and drop operation with a custom preview, preserving the identifier of the dragged item.
 - [draggable(\_:containerNamespace:\_:)](view/draggable%28__containernamespace___%29.md): Activates this view as the source of a drag and drop operation, allowing to provide optional identifiable payload and specify the namespace of the drag container this view belongs to.
 - [draggable(\_:id:containerNamespace:\_:)](view/draggable%28__id_containernamespace___%29.md): Activates this view as the source of a drag and drop operation, allowing to provide optional payload and specify the namespace of the drag container this view belongs to.
 - [draggable(\_:id:item:containerNamespace:)](view/draggable%28__id_item_containernamespace_%29.md): Activates this view as the source of a drag and drop operation, allowing to provide optional payload and specify the namespace of the drag container this view belongs to.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/color/init(nscolor:)
 
 # init(nsColor:)
@@ -48,3 +48,4 @@ The `Box` view defined above automatically changes its appearance when the user 
 
 - [init(uiColor:)](init%28uicolor_%29.md): Creates a color from a UIKit color.
 - [init(cgColor:)](init%28cgcolor_%29.md): Creates a color from a Core Graphics color.
+- [cgColor](cgcolor.md): Deprecated. A Core Graphics representation of the color, if available.

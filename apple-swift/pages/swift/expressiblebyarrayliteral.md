@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/expressiblebyarrayliteral
 
 # ExpressibleByArrayLiteral
@@ -130,6 +130,9 @@ extension OrderedSet: ExpressibleByArrayLiteral {
 
 ### Inherited By
 
+- [CxxSet](https://developer.apple.com/documentation/cxx/cxxset)
+- [CxxUniqueSet](https://developer.apple.com/documentation/cxx/cxxuniqueset)
+- [CxxVector](https://developer.apple.com/documentation/cxx/cxxvector)
 - [OptionSet](optionset.md)
 - [SIMD](simd.md)
 - [SetAlgebra](setalgebra.md)

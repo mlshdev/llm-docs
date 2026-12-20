@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/dropdestination(for:action:istargeted:)
 
 # dropDestination(for:action:isTargeted:)
 
 **Framework:** SwiftUI  
 **Kind:** Instance Method  
-**Availability:** iOS 16.0+ (deprecated in 27.2) · iPadOS 16.0+ (deprecated in 27.2) · Mac Catalyst 16.0+ (deprecated in 27.2) · macOS 13.0+ (deprecated in 27.2) · visionOS 1.0+
+**Availability:** iOS 16.0+ (deprecated in 27.3) · iPadOS 16.0+ (deprecated in 27.3) · Mac Catalyst 16.0+ (deprecated in 27.3) · macOS 13.0+ (deprecated in 27.3) · visionOS 1.0+
 
 Defines the destination of a drag and drop operation that handles the dropped content with a closure that you specify.
 

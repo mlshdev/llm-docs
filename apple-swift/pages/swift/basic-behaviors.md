@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/basic-behaviors
 
 # Basic Behaviors
@@ -49,7 +49,7 @@ Store your custom types in sets or use them as dictionary keys.
 
 ## See Also
 
-### Tools for Your Types
+### Tools for your types
 
 - [Encoding, Decoding, and Serialization](encoding-decoding-and-serialization.md): Serialize and deserialize instances of your types with implicit or customized encoding.
 - [Initialization with Literals](initialization-with-literals.md): Allow values of your type to be expressed using different kinds of literals.

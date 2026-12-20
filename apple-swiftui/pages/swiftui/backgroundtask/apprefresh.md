@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/backgroundtask/apprefresh
 
 # appRefresh
@@ -19,6 +19,6 @@ static var appRefresh: BackgroundTask<String?, Void> { get }
 
 ## See Also
 
-### Deprecated symbols
+### Refreshing the app
 
-- [snapshot](snapshot.md): A background task used to update your app’s user interface in preparation for a snapshot.
+- [appRefresh(\_:)](apprefresh%28__%29.md): A task that updates your app’s state in the background for a matching identifier.

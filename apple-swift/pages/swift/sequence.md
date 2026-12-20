@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/sequence
 
 # Sequence
@@ -128,6 +128,7 @@ A sequence should provide its iterator in O(1). The `Sequence` protocol makes no
 
 - [contains(\_:)](sequence/contains%28__%29.md): Conforms when `Element` conforms to `Equatable`. Returns a Boolean value indicating whether the sequence contains the given element.
 - [contains(where:)](sequence/contains%28where_%29.md): Returns a Boolean value indicating whether the sequence contains an element that satisfies the given predicate.
+- [count(where:)](sequence/count%28where_%29.md): Returns the number of elements in the sequence that satisfy the given predicate.
 - [allSatisfy(\_:)](sequence/allsatisfy%28__%29.md): Returns a Boolean value indicating whether every element of a sequence satisfies a given predicate.
 - [first(where:)](sequence/first%28where_%29.md): Returns the first element of the sequence that satisfies the given predicate.
 - [min()](sequence/min%28%29.md): Conforms when `Element` conforms to `Comparable`. Returns the minimum element in the sequence.
@@ -146,6 +147,8 @@ A sequence should provide its iterator in O(1). The `Sequence` protocol makes no
 - [dropFirst(\_:)](sequence/dropfirst%28__%29.md): Returns a sequence containing all but the given number of initial elements.
 - [dropLast(\_:)](sequence/droplast%28__%29.md): Returns a sequence containing all but the given number of final elements.
 - [drop(while:)](sequence/drop%28while_%29.md): Returns a sequence by skipping the initial, consecutive elements that satisfy the given predicate.
+- [filter(\_:)](sequence/filter%28__%29-8li9y.md)
+- [filter(\_:)](sequence/filter%28__%29-3gbw.md): Returns an array containing, in order, the elements of the sequence that satisfy the given predicate.
 
 ### Transforming a Sequence
 
@@ -201,6 +204,10 @@ A sequence should provide its iterator in O(1). The `Sequence` protocol makes no
 
 - [withContiguousStorageIfAvailable(\_:)](sequence/withcontiguousstorageifavailable%28__%29.md): Executes a closure on the sequence’s contiguous storage.
 
+### Working with Borrowing Iterators
+
+- [makeBorrowingIterator()](sequence/makeborrowingiterator%28%29.md): Conforms when `Self` conforms to `Iterable`.
+
 ### Publishing a Sequence
 
 - [publisher](sequence/publisher.md)
@@ -216,16 +223,12 @@ Use a sequence of rectangles and other types to perform operations on an AppKit 
 ### Instance Methods
 
 - [compare(\_:\_:)](sequence/compare%28____%29.md): If `lhs` is ordered before `rhs` in the ordering described by the given sequence of `SortComparator`s
-- [count(where:)](sequence/count%28where_%29.md): Returns the number of elements in the sequence that satisfy the given predicate.
 - [donatedWithin(\_:)](sequence/donatedwithin%28__%29.md): Filters donations to only those that occurred within the specified time range.
 - [fill(using:)](sequence/fill%28using_%29-6sdhf.md): Conforms when `Element` is `(CGRect, gray: CGFloat)`. Fills this list of rects in the current NSGraphicsContext with that rect’s associated gray component value in the DeviceGray color space. The compositing operation of the fill defaults to the context’s compositing operation, not necessarily using `.copy` like `NSRectFillListWithGrays()`.
-- [filter(\_:)](sequence/filter%28__%29-3gbw.md): Returns an array containing, in order, the elements of the sequence that satisfy the given predicate.
-- [filter(\_:)](sequence/filter%28__%29-8li9y.md)
 - [filter(matchingCategory:)](sequence/filter%28matchingcategory_%29.md): Conforms when `Element` inherits `CMTag`. Filters a sequence of tags based on matching the specified category. Returns the tags that match the specified category.
 - [first(matchingCategory:)](sequence/first%28matchingcategory_%29.md): Conforms when `Element` inherits `CMTag`. Finds and returns the first tag matching the specified category.
 - [firstValue(matchingCategory:)](sequence/firstvalue%28matchingcategory_%29.md): Conforms when `Element` inherits `CMTag`. Finds the first tag matching the specified category and returns the value of the matching tag.
 - [largestSubset(groupedBy:)](sequence/largestsubset%28groupedby_%29.md): Returns the largest group of donations when grouped by the specified key path.
-- [makeBorrowingIterator()](sequence/makeborrowingiterator%28%29.md): Conforms when `Self` conforms to `Iterable`.
 - [mapAnnotations(\_:)](sequence/mapannotations%28__%29-48olp.md): Returns an array containing the results of mapping the given async closure over the sequence’s annotations.
 - [mapAnnotations(\_:)](sequence/mapannotations%28__%29-9q4pb.md): Returns an array containing the results of mapping the given closure over the sequence’s annotations.
 - [mapFeatures(\_:)](sequence/mapfeatures%28__%29-83n0d.md): Returns an array containing the results of mapping the given async closure over the sequence’s features.
@@ -249,6 +252,9 @@ Use a sequence of rectangles and other types to perform operations on an AppKit 
 
 - [BidirectionalCollection](bidirectionalcollection.md)
 - [Collection](collection.md)
+- [CxxMutableRandomAccessCollection](https://developer.apple.com/documentation/cxx/cxxmutablerandomaccesscollection)
+- [CxxRandomAccessCollection](https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection)
+- [CxxSequence](https://developer.apple.com/documentation/cxx/cxxsequence)
 - [LazyCollectionProtocol](lazycollectionprotocol.md)
 - [LazySequenceProtocol](lazysequenceprotocol.md)
 - [MutableCollection](mutablecollection.md)

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/array/init(_:)-2ln1a
 
 # init(\_:)
@@ -20,3 +20,4 @@ init(_ column: MLDataColumn<Element>)
 ### Converting Between Arrays and Create ML Types
 
 - [init(\_:)](init%28__%29-86ka8.md): Conforms when `Element` is `MLDataValue`. Constructs an Array with the elements of an MLUntypedColumn.
+- [init(from:)](init%28from_%29.md): Conforms when `Element` conforms to `Decodable`. Creates a new array by decoding from the given decoder.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/customizabletoolbarcontent/matchedtransitionsource(id:in:)
 
 # matchedTransitionSource(id:in:)
@@ -19,13 +19,13 @@ nonisolated func matchedTransitionSource(id: some Hashable, in namespace: Namesp
 ## Parameters
 
 - `id`: The identifier, often derived from the identifier of the data being displayed by the toolbar content.
-- `namespace`: The namespace in which defines the `id`. New namespaces are created by adding an [Namespace](../namespace.md) variable to a [View](../view.md) or \`\`ToolbarContent\` type and reading its value in the type’s body method.
+- `namespace`: The namespace in which defines the `id`. New namespaces are created by adding an [Namespace](../namespace.md) variable to a [View](../view.md) or [ToolbarContent](../toolbarcontent.md) type and reading its value in the type’s body method.
 
 <a id="discussion"></a>
 
 ## Discussion
 
-Use this modifier in conjunction with `View.navigationTransition(_:)` to provide a source for the transition effect:
+Use this modifier in conjunction with [navigationTransition(\_:)](../view/navigationtransition%28__%29.md) to provide a source for the transition effect:
 
 ```swift
 struct ContentView: View {

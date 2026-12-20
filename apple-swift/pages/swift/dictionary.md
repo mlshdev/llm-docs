@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/dictionary
 
 # Dictionary
@@ -185,10 +185,15 @@ In addition to using a dictionary literal, you can also create a dictionary usin
 - [first](dictionary/first.md): The first element of the collection.
 - [randomElement()](dictionary/randomelement%28%29.md): Returns a random element of the collection.
 - [randomElement(using:)](dictionary/randomelement%28using_%29.md): Returns a random element of the collection, using the given generator as a source for randomness.
+- [indices](dictionary/indices-swift.property.md): Conforms when `Indices` is `DefaultIndices<Self>`. The indices that are valid for subscripting the collection, in ascending order.
 
 ### Adding Keys and Values
 
 - [updateValue(\_:forKey:)](dictionary/updatevalue%28__forkey_%29.md): Conforms when `Key` conforms to `Hashable`. Updates the value stored in the dictionary for the given key, or adds a new key-value pair if the key does not exist.
+- [merge(\_:uniquingKeysWith:)](dictionary/merge%28__uniquingkeyswith_%29-84ffe.md): Conforms when `Key` conforms to `Hashable`. Merges the key-value pairs in the given sequence into the dictionary, using a combining closure to determine the value for any duplicate keys.
+- [merge(\_:uniquingKeysWith:)](dictionary/merge%28__uniquingkeyswith_%29-1u8be.md): Conforms when `Key` conforms to `Hashable`. Merges the given dictionary into this dictionary, using a combining closure to determine the value for any duplicate keys.
+- [merging(\_:uniquingKeysWith:)](dictionary/merging%28__uniquingkeyswith_%29-6cztu.md): Conforms when `Key` conforms to `Hashable`. Creates a dictionary by merging key-value pairs in a sequence into the dictionary, using a combining closure to determine the value for duplicate keys.
+- [merging(\_:uniquingKeysWith:)](dictionary/merging%28__uniquingkeyswith_%29-4vrqz.md): Conforms when `Key` conforms to `Hashable`. Creates a dictionary by merging the given dictionary into this dictionary, using a combining closure to determine the value for duplicate keys.
 - [reserveCapacity(\_:)](dictionary/reservecapacity%28__%29.md): Conforms when `Key` conforms to `Hashable`. Reserves enough space to store the specified number of key-value pairs.
 
 ### Removing Keys and Values
@@ -202,6 +207,7 @@ In addition to using a dictionary literal, you can also create a dictionary usin
 
 - [==(\_:\_:)](dictionary/==%28____%29.md): Conforms when `Key` conforms to `Hashable` and `Value` conforms to `Equatable`. Returns a Boolean value indicating whether two values are equal.
 - [!=(\_:\_:)](dictionary/!=%28____%29.md): Returns a Boolean value indicating whether two values are not equal.
+- [isTriviallyIdentical(to:)](dictionary/istriviallyidentical%28to_%29.md): Conforms when `Key` conforms to `Hashable`. Returns a boolean value indicating whether this dictionary is identical to `other`.
 
 ### Iterating over Keys and Values
 
@@ -267,29 +273,26 @@ Use bridged reference types when you need reference semantics or Foundation-spec
 - [Dictionary.Index](dictionary/index.md): Conforms when `Key` conforms to `Hashable`. The position of a key-value pair in a dictionary.
 - [Dictionary.Indices](dictionary/indices.md): Conforms when `Key` conforms to `Hashable`. A type that represents the indices that are valid for subscripting the collection, in ascending order.
 - [Dictionary.Iterator](dictionary/iterator.md): Conforms when `Key` conforms to `Hashable`. An iterator over the members of a `Dictionary<Key, Value>`.
+- [Dictionary.Element](dictionary/element.md): The element type of a dictionary: a tuple containing an individual key-value pair.
+
+### Converting Between Dictionaries and Create ML Types
+
+- [init(from:)](dictionary/init%28from_%29-5zhfu.md): Conforms when `Key` conforms to `MLDataValueConvertible`, `Key` conforms to `Hashable`, and `Value` conforms to `MLDataValueConvertible`.
 
 ### Creating a Dictionary from an Attribute Container
 
 - [init(\_:including:)](dictionary/init%28__including_%29-7afz2.md): Conforms when `Key` is `NSAttributedString.Key` and `Value` is `Any`.
 - [init(\_:including:)](dictionary/init%28__including_%29-8ls7v.md): Conforms when `Key` is `NSAttributedString.Key` and `Value` is `Any`.
-- [init(\_:)](dictionary/init%28__%29.md): Conforms when `Key` is `NSAttributedString.Key` and `Value` is `Any`.
 
 ### Infrequently Used Functionality
 
 - [init(dictionaryLiteral:)](dictionary/init%28dictionaryliteral_%29.md): Conforms when `Key` conforms to `Hashable`. Creates a dictionary initialized with a dictionary literal.
 - [hashValue](dictionary/hashvalue.md): Conforms when `Key` conforms to `Hashable` and `Value` conforms to `Hashable`. The hash value.
 
-### Instance Methods
+### Initializers
 
-- [isTriviallyIdentical(to:)](dictionary/istriviallyidentical%28to_%29.md): Conforms when `Key` conforms to `Hashable`. Returns a boolean value indicating whether this dictionary is identical to `other`.
-- [merge(\_:uniquingKeysWith:)](dictionary/merge%28__uniquingkeyswith_%29-1u8be.md): Conforms when `Key` conforms to `Hashable`. Merges the given dictionary into this dictionary, using a combining closure to determine the value for any duplicate keys.
-- [merge(\_:uniquingKeysWith:)](dictionary/merge%28__uniquingkeyswith_%29-84ffe.md): Conforms when `Key` conforms to `Hashable`. Merges the key-value pairs in the given sequence into the dictionary, using a combining closure to determine the value for any duplicate keys.
-- [merging(\_:uniquingKeysWith:)](dictionary/merging%28__uniquingkeyswith_%29-4vrqz.md): Conforms when `Key` conforms to `Hashable`. Creates a dictionary by merging the given dictionary into this dictionary, using a combining closure to determine the value for duplicate keys.
-- [merging(\_:uniquingKeysWith:)](dictionary/merging%28__uniquingkeyswith_%29-6cztu.md): Conforms when `Key` conforms to `Hashable`. Creates a dictionary by merging key-value pairs in a sequence into the dictionary, using a combining closure to determine the value for duplicate keys.
-
-### Type Aliases
-
-- [Dictionary.Element](dictionary/element.md): The element type of a dictionary: a tuple containing an individual key-value pair.
+- [init(\_:)](dictionary/init%28__%29-6rac8.md): Conforms when `Key` is `NSAttributedString.Key` and `Value` is `Any`.
+- [init(\_:)](dictionary/init%28__%29-8t80j.md): Conforms when `Key` conforms to `Hashable`.
 
 ### Default Implementations
 
@@ -328,10 +331,7 @@ Use bridged reference types when you need reference semantics or Foundation-spec
 
 ## See Also
 
-### Standard Library
+### Arrays and Dictionaries
 
-- [Int](int.md): A signed integer value type.
-- [Double](double.md): A double-precision (64-bit), floating-point value type.
-- [String](string.md): A Unicode string value that is a collection of characters.
 - [Array](array.md): An ordered, random-access collection.
-- [Swift Standard Library](swift-standard-library.md): Solve complex problems and write high-performance, readable code.
+- [InlineArray](inlinearray.md): A fixed-size array.

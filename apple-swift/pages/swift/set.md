@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/set
 
 # Set
@@ -298,6 +298,7 @@ Use bridged reference types when you need reference semantics or Foundation-spec
 
 ### Conforms To
 
+- [AppEntityCollectionValue](https://developer.apple.com/documentation/appintents/appentitycollectionvalue)
 - [CVAttachmentValueRepresentable](https://developer.apple.com/documentation/corevideo/cvattachmentvaluerepresentable)
 - [CVarArg](cvararg.md)
 - [Collection](collection.md)

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/concurrency
 
 # Concurrency
@@ -30,6 +30,23 @@ Perform asynchronous and parallel operations.
 - [withThrowingDiscardingTaskGroup(returning:isolation:body:)](withthrowingdiscardingtaskgroup%28returning_isolation_body_%29.md): Starts a new scope that can contain a dynamic number of child tasks.
 - [UnsafeCurrentTask](unsafecurrenttask.md): An unsafe reference to the current task.
 
+### Task-Local Storage
+
+- [TaskLocal](tasklocal.md): Wrapper type that defines a task-local value key.
+- [TaskLocal()](tasklocal%28%29.md): Macro that introduces a [TaskLocal](tasklocal.md) binding.
+
+### Task Cancellation
+
+- [isCancelled](task/iscancelled-swift.type.property.md): Conforms when `Success` is `Never` and `Failure` is `Never`. A Boolean value that indicates whether the task should stop executing.
+- [cancel()](task/cancel%28%29.md): Conforms when `Success` conforms to `Sendable` and `Failure` conforms to `Error`. Cancels this task.
+- [checkCancellation()](task/checkcancellation%28%29.md): Conforms when `Success` is `Never` and `Failure` is `Never`. Throws an error if the task was canceled.
+- [CancellationError](cancellationerror.md): An error that indicates a task was canceled.
+- [withTaskCancellationHandler(operation:onCancel:)](withtaskcancellationhandler%28operation_oncancel_%29.md): Execute an operation with a cancellation handler that’s immediately invoked if the current task is canceled.
+- [withTaskCancellationHandler(operation:onCancel:isolation:)](withtaskcancellationhandler%28operation_oncancel_isolation_%29.md): Execute an operation with a cancellation handler that’s immediately invoked if the current task is canceled.
+- [withTaskCancellationShield(operation:)](withtaskcancellationshield%28operation_%29-8zlgh.md): Enters a scope in which a task cancellation shield is active.
+- [withTaskCancellationShield(operation:)](withtaskcancellationshield%28operation_%29-2lzl8.md): Enters a scope in which a task cancellation shield is active.
+- [hasActiveCancellationShield](task/hasactivecancellationshield.md): Conforms when `Success` is `Never` and `Failure` is `Never`. Checks if the current task is executing in a scope with a task cancellation shield activated by the `withTaskCancellationShield(operation:)-(()->Value)` function.
+
 ### Asynchronous Sequences
 
 - [AsyncSequence](asyncsequence.md): A type that provides asynchronous, sequential, iterated access to its elements.
@@ -58,11 +75,6 @@ Perform asynchronous and parallel operations.
 - [GlobalActor](globalactor.md): A type that represents a globally-unique actor that can be used to isolate various declarations anywhere in the program.
 - [SendableMetatype](sendablemetatype.md): A type whose metatype can be shared across arbitrary isolation domains without introducing a risk of data races.
 - [isolation()](isolation%28%29.md): Produce a reference to the actor to which the enclosing code is isolated, or `nil` if the code is nonisolated.
-
-### Task-Local Storage
-
-- [TaskLocal](tasklocal.md): Wrapper type that defines a task-local value key.
-- [TaskLocal()](tasklocal%28%29.md): Macro that introduces a [TaskLocal](tasklocal.md) binding.
 
 ### Executors
 
@@ -94,7 +106,7 @@ Perform asynchronous and parallel operations.
 
 ## See Also
 
-### Programming Tasks
+### Programming tasks
 
 - [Input and Output](input-and-output.md): Print values to the console, read from and write to text streams, and use command line arguments.
 - [Debugging and Reflection](debugging-and-reflection.md): Fortify your code with runtime checks, and examine your values’ runtime representation.

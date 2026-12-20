@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/environmentvalues/legibilityweight
 
 # legibilityWeight
@@ -25,6 +25,6 @@ This value reflects the value of the Bold Text display setting found in the Acce
 
 ### Improving legibility
 
-- [accessibilityShowButtonShapes](accessibilityshowbuttonshapes.md): Deprecated. Whether the system preference for Show Button Shapes is enabled.
 - [accessibilityReduceTransparency](accessibilityreducetransparency.md): Whether the system preference for Reduce Transparency is enabled.
 - [LegibilityWeight](../legibilityweight.md): The Accessibility Bold Text user setting options.
+- [accessibilityShowButtonShapes](accessibilityshowbuttonshapes.md): Deprecated. Whether the system preference for Show Button Shapes is enabled.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/range
 
 # Range
@@ -84,6 +84,9 @@ Create a new range using the half-open range operator (`..<`).
 
 ### Checking for Containment
 
+- [contains(\_:)](range/contains%28__%29-76nb4.md): Returns a Boolean value indicating whether the given element is contained within the range.
+- [contains(\_:)](range/contains%28__%29-680jp.md): Conforms when `Bound` conforms to `Comparable`. Returns a Boolean value indicating whether the given closed range is contained within this range.
+- [contains(\_:)](range/contains%28__%29-4xxju.md): Conforms when `Bound` conforms to `Comparable`. Returns a Boolean value indicating whether the given range is contained within this range.
 - [~=(\_:\_:)](range/~=%28____%29.md): Returns a Boolean value indicating whether a value is included in a range.
 
 ### Clamping a Range
@@ -133,9 +136,6 @@ Create a new range using the half-open range operator (`..<`).
 
 ### Instance Methods
 
-- [contains(\_:)](range/contains%28__%29-4xxju.md): Conforms when `Bound` conforms to `Comparable`. Returns a Boolean value indicating whether the given range is contained within this range.
-- [contains(\_:)](range/contains%28__%29-680jp.md): Conforms when `Bound` conforms to `Comparable`. Returns a Boolean value indicating whether the given closed range is contained within this range.
-- [contains(\_:)](range/contains%28__%29-76nb4.md): Returns a Boolean value indicating whether the given element is contained within the range.
 - [formatted()](range/formatted%28%29.md): Conforms when `Bound` is `Date`. Formats the date range as an interval.
 - [formatted(\_:)](range/formatted%28__%29.md): Conforms when `Bound` is `Date`. Formats the date range using the specified style.
 - [formatted(date:time:)](range/formatted%28date_time_%29.md): Conforms when `Bound` is `Date`. Formats the date range using the specified date and time format styles.
@@ -158,6 +158,7 @@ Create a new range using the half-open range operator (`..<`).
 - [Encodable Implementations](range/encodable-implementations.md)
 - [Equatable Implementations](range/equatable-implementations.md)
 - [Hashable Implementations](range/hashable-implementations.md)
+- [HomeAccessoryRangeSettingDescriptor Implementations](range/homeaccessoryrangesettingdescriptor-implementations.md)
 - [RangeExpression Implementations](range/rangeexpression-implementations.md)
 - [Sequence Implementations](range/sequence-implementations.md)
 
@@ -179,6 +180,7 @@ Create a new range using the half-open range operator (`..<`).
 - [Equatable](equatable.md)
 - [Escapable](escapable.md)
 - [Hashable](hashable.md)
+- [HomeAccessoryRangeSettingDescriptor](https://developer.apple.com/documentation/homeextensions/homeaccessoryrangesettingdescriptor)
 - [MLShapedArrayRangeExpression](https://developer.apple.com/documentation/coreml/mlshapedarrayrangeexpression)
 - [MLTensorRangeExpression](https://developer.apple.com/documentation/coreml/mltensorrangeexpression)
 - [NDArray.RangeExpression](https://developer.apple.com/documentation/coreai/ndarray/rangeexpression)

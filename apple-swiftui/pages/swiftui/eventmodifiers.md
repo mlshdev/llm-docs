@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/eventmodifiers
 
 # EventModifiers
@@ -26,15 +26,12 @@ A set of key modifiers that you can add to a gesture.
 - [numericPad](eventmodifiers/numericpad.md): Any key on the numeric keypad.
 - [option](eventmodifiers/option.md): The Option key.
 - [shift](eventmodifiers/shift.md): The Shift key.
+- [function](eventmodifiers/function.md): Deprecated. The Function key.
 
 ### Creating a set of options
 
 - [init(rawValue:)](eventmodifiers/init%28rawvalue_%29.md): Creates a new set from a raw value.
 - [rawValue](eventmodifiers/rawvalue.md): The raw value.
-
-### Deprecated modifiers
-
-- [function](eventmodifiers/function.md): Deprecated. The Function key.
 
 ## Relationships
 

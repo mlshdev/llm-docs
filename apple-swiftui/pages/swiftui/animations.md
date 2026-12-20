@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/animations
 
 # Animations
@@ -39,9 +39,9 @@ For design guidance, see [Motion](https://developer.apple.com/design/human-inter
 
 ### Adding state-based animation to a view
 
-- [animation(\_:)](view/animation%28__%29.md): Conforms when `Self` conforms to `Equatable`. Applies the given animation to this view when this view changes.
 - [animation(\_:value:)](view/animation%28__value_%29.md): Applies the given animation to this view when the specified value changes.
 - [animation(\_:body:)](view/animation%28__body_%29.md): Applies the given animation to all animatable values within the `body` closure.
+- [animation(\_:)](view/animation%28__%29.md): Conforms when `Self` conforms to `Equatable`. Applies the given animation to this view when this view changes.
 
 ### Creating phase-based animation
 
@@ -82,6 +82,7 @@ For design guidance, see [Motion](https://developer.apple.com/design/human-inter
 - [AnimatablePair](animatablepair.md): A pair of animatable values, which is itself animatable.
 - [VectorArithmetic](vectorarithmetic.md): A type that can serve as the animatable data of an animatable type.
 - [EmptyAnimatableData](emptyanimatabledata.md): An empty type for animatable data.
+- [AnimatableModifier](animatablemodifier.md): Deprecated. A modifier that can create another modifier with animation.
 
 ### Updating a view on a schedule
 
@@ -136,10 +137,6 @@ For design guidance, see [Motion](https://developer.apple.com/design/human-inter
 - [Transaction](transaction.md): The context of the current state-processing update.
 - [Entry()](entry%28%29.md): Creates an environment values, transaction, container values, or focused values entry.
 - [TransactionKey](transactionkey.md): A key for accessing values in a transaction.
-
-### Deprecated types
-
-- [AnimatableModifier](animatablemodifier.md): Deprecated. A modifier that can create another modifier with animation.
 
 ## See Also
 

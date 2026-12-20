@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/onlongpressgesture(minimumduration:maximumdistance:perform:onpressingchanged:)
 
 # onLongPressGesture(minimumDuration:maximumDistance:perform:onPressingChanged:)
@@ -30,4 +30,4 @@ Adds an action to perform when this view recognizes a long press gesture.
 - [onLongPressGesture(minimumDuration:maximumDistance:inputKinds:perform:onPressingChanged:)](onlongpressgesture%28minimumduration_maximumdistance_inputkinds_perform_onpressingchanged_%29.md): Adds an action to perform when this view recognizes a long press gesture.
 - [onLongPressGesture(minimumDuration:perform:onPressingChanged:)](onlongpressgesture%28minimumduration_perform_onpressingchanged_%29.md): Adds an action to perform when this view recognizes a long press gesture.
 - [onLongTouchGesture(minimumDuration:perform:onTouchingChanged:)](onlongtouchgesture%28minimumduration_perform_ontouchingchanged_%29.md): Adds an action to perform when this view recognizes a remote long touch gesture. A long touch gesture is when the finger is on the remote touch surface without actually pressing.
-- [LongPressGesture](../longpressgesture.md): A gesture that succeeds when the user performs a long press.
+- [LongPressGesture](../longpressgesture.md): A gesture that succeeds when a person performs a long press that elapses a minimum duration.

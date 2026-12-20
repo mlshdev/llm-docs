@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/continuousclock/now-swift.type.property
 
 # now
@@ -14,3 +14,10 @@ The current continuous instant.
 ```swift
 static var now: ContinuousClock.Instant { get }
 ```
+
+## See Also
+
+### Accessing Points in Time
+
+- [systemEpoch](systemepoch.md)
+- [ContinuousClock.Instant](instant.md): A continuous point in time used for `ContinuousClock`.

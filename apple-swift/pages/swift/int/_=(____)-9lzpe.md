@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/int/_=(_:_:)-9lzpe
 
 # /=(\_:\_:)
@@ -38,3 +38,4 @@ x /= 5
 
 - [+=(\_:\_:)](+=%28____%29.md): Adds two values and stores the result in the left-hand-side variable.
 - [\*=(\_:\_:)](_=%28____%29.md): Multiplies two values and stores the result in the left-hand-side variable.
+- [%=(\_:\_:)](_=%28____%29-30t77.md): Divides the first value by the second and stores the remainder in the left-hand-side variable.

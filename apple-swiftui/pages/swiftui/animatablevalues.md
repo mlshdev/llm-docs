@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/animatablevalues
 
 # AnimatableValues
@@ -42,3 +42,4 @@
 - [AnimatablePair](animatablepair.md): A pair of animatable values, which is itself animatable.
 - [VectorArithmetic](vectorarithmetic.md): A type that can serve as the animatable data of an animatable type.
 - [EmptyAnimatableData](emptyanimatabledata.md): An empty type for animatable data.
+- [AnimatableModifier](animatablemodifier.md): Deprecated. A modifier that can create another modifier with animation.

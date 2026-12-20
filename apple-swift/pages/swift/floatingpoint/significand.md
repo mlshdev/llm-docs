@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/floatingpoint/significand
 
 # significand
@@ -43,3 +43,16 @@ If a type’s radix is 2, then for finite nonzero numbers, the significand is in
 > **Note**
 
 > The significand is frequently also called the *mantissa*, but significand is the preferred terminology in the [IEEE 754 specification](http://ieeexplore.ieee.org/servlet/opac?punumber=4610933), to allay confusion with the use of mantissa for the fractional part of a logarithm.
+
+## See Also
+
+### Querying a floating point value
+
+- [sign](sign.md): The sign of the floating-point value.
+- [exponent](exponent-swift.property.md): The exponent of the floating-point value.
+- [Exponent](exponent-swift.associatedtype.md): A type that can represent any written exponent.
+- [floatingPointClass](floatingpointclass.md): The classification of this value.
+- [FloatingPointClassification](../floatingpointclassification.md): The IEEE 754 floating-point classes.
+- [ulp](ulp.md): The unit in the last place of this value.
+- [nextDown](nextdown.md): The greatest representable value that compares less than this value.
+- [nextUp](nextup.md): The least representable value that compares greater than this value.

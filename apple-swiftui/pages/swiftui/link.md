@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/link
 
 # Link
@@ -57,5 +57,4 @@ As with other views, you can style links using standard view modifiers depending
 
 - [ShareLink](sharelink.md): A view that controls a sharing presentation.
 - [SharePreview](sharepreview.md): A representation of a type to display in a share preview.
-- [TextFieldLink](textfieldlink.md): A control that requests text input from the user when pressed.
 - [HelpLink](helplink.md): A button with a standard appearance that opens app-specific help documentation.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/switchtogglestyle
 
 # SwitchToggleStyle
@@ -31,14 +31,11 @@ Toggle("Enhance Sound", isOn: $isEnhanced)
 ### Creating the toggle style
 
 - [init()](switchtogglestyle/init%28%29.md): Creates a switch toggle style.
+- [init(tint:)](switchtogglestyle/init%28tint_%29.md): Deprecated. Creates a switch style with a tint color.
 
 ### Supporting types
 
 - [makeBody(configuration:)](switchtogglestyle/makebody%28configuration_%29.md): Creates a view that represents the body of a toggle switch.
-
-### Deprecated initializers
-
-- [init(tint:)](switchtogglestyle/init%28tint_%29.md): Deprecated. Creates a switch style with a tint color.
 
 ## Relationships
 

@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/navigationlink/init(destinationname:label:)
 
 # init(destinationName:label:)
 
 **Framework:** SwiftUI  
 **Kind:** Initializer  
-**Availability:** watchOS 6.0+ (deprecated in 27.2)
+**Availability:** watchOS 6.0+ (deprecated in 27.3)
 
 Creates a navigation link that presents a view from a WatchKit storyboard.
 

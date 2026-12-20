@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/text
 
 # Text
@@ -176,6 +176,7 @@ Using [appendInterpolation(\_:)](https://developer.apple.com/documentation/swift
 - [Text.Case](text/case.md): A scheme for transforming the capitalization of characters within text.
 - [Text.DateStyle](text/datestyle.md): A predefined style used to display a `Date`.
 - [Text.LineStyle](text/linestyle.md): Description of the style used to draw the line for `StrikethroughStyleAttribute` and `UnderlineStyleAttribute`.
+- [foregroundColor(\_:)](text/foregroundcolor%28__%29.md): Deprecated. Sets the color of the text displayed by this view.
 
 ### Fitting text into available space
 
@@ -203,10 +204,6 @@ Using [appendInterpolation(\_:)](https://developer.apple.com/documentation/swift
 ### Combining text views
 
 - [+(\_:\_:)](text/+%28____%29.md): Deprecated. Concatenates the text in two text views in a new text view.
-
-### Deprecated symbols
-
-- [foregroundColor(\_:)](text/foregroundcolor%28__%29.md): Deprecated. Sets the color of the text displayed by this view.
 
 ### Structures
 

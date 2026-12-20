@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/environmentvalues/accessibilityreducetransparency
 
 # accessibilityReduceTransparency
@@ -25,6 +25,6 @@ If this property’s value is true, UI (mainly window) backgrounds should not be
 
 ### Improving legibility
 
-- [accessibilityShowButtonShapes](accessibilityshowbuttonshapes.md): Deprecated. Whether the system preference for Show Button Shapes is enabled.
 - [legibilityWeight](legibilityweight.md): The font weight to apply to text.
 - [LegibilityWeight](../legibilityweight.md): The Accessibility Bold Text user setting options.
+- [accessibilityShowButtonShapes](accessibilityshowbuttonshapes.md): Deprecated. Whether the system preference for Show Button Shapes is enabled.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/floatingpoint/istotallyordered(beloworequalto:)
 
 # isTotallyOrdered(belowOrEqualTo:)
@@ -47,3 +47,15 @@ The `isTotallyOrdered(belowOrEqualTo:)` method implements the total order relati
 ### FloatingPoint Implementations
 
 - [isTotallyOrdered(belowOrEqualTo:)](istotallyordered%28beloworequalto_%29-itx6.md): Returns a Boolean value indicating whether this instance should precede or tie positions with the given value in an ascending sort.
+
+## See Also
+
+### Comparing values
+
+- [isEqual(to:)](isequal%28to_%29.md): Returns a Boolean value indicating whether this instance is equal to the given value.
+- [isLess(than:)](isless%28than_%29.md): Returns a Boolean value indicating whether this instance is less than the given value.
+- [isLessThanOrEqualTo(\_:)](islessthanorequalto%28__%29.md): Returns a Boolean value indicating whether this instance is less than or equal to the given value.
+- [maximum(\_:\_:)](maximum%28____%29.md): Returns the greater of the two given values.
+- [maximumMagnitude(\_:\_:)](maximummagnitude%28____%29.md): Returns the value with greater magnitude.
+- [minimum(\_:\_:)](minimum%28____%29.md): Returns the lesser of the two given values.
+- [minimumMagnitude(\_:\_:)](minimummagnitude%28____%29.md): Returns the value with lesser magnitude.

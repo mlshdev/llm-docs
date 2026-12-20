@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/insetliststyle/init(alternatesrowbackgrounds:)
 
 # init(alternatesRowBackgrounds:)
 
 **Framework:** SwiftUI  
 **Kind:** Initializer  
-**Availability:** macOS 12.0+ (deprecated in 27.2)
+**Availability:** macOS 12.0+ (deprecated in 27.3)
 
 Creates an inset list style with optional alternating row backgrounds.
 

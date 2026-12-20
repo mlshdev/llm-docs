@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/regexbuilder/regexcomponentbuilder
 
 # RegexComponentBuilder
@@ -110,4 +110,5 @@ You typically see `RegexComponentBuilder` as a parameter attribute for `Regex`\-
 
 ### Builders
 
+- [RegexComponent](../swift/regexcomponent.md): A type that represents a regular expression.
 - [AlternationBuilder](alternationbuilder.md): A custom parameter attribute that constructs regular expression alternations from closures.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/pastebutton
 
 # PasteButton
@@ -51,7 +51,7 @@ A paste button automatically validates and invalidates based on changes to the p
 - [init(supportedContentTypes:payloadAction:)](pastebutton/init%28supportedcontenttypes_payloadaction_%29.md): Creates a Paste button that accepts specific types of data from the pasteboard.
 - [init(payloadType:onPaste:)](pastebutton/init%28payloadtype_onpaste_%29.md): Creates an instance that accepts values of the specified type.
 
-### Deprecated initializers
+### Deprecated
 
 - [init(supportedTypes:payloadAction:)](pastebutton/init%28supportedtypes_payloadaction_%29.md): Deprecated. Creates a Paste button that accepts specific types of data from the pasteboard.
 - [init(supportedTypes:validator:payloadAction:)](pastebutton/init%28supportedtypes_validator_payloadaction_%29.md): Deprecated. Creates a Paste button that accepts specific types of data from the pasteboard, performing a custom validation of the data before sending it to your app.

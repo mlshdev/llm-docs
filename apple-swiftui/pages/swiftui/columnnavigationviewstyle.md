@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/columnnavigationviewstyle
 
 # ColumnNavigationViewStyle
 
 **Framework:** SwiftUI  
 **Kind:** Structure  
-**Availability:** iOS 15.0+ (deprecated in 27.2) · iPadOS 15.0+ (deprecated in 27.2) · Mac Catalyst 15.0+ (deprecated in 27.2) · macOS 12.0+ (deprecated in 27.2) · visionOS 1.0+ (deprecated in 27.2)
+**Availability:** iOS 15.0+ (deprecated in 27.3) · iPadOS 15.0+ (deprecated in 27.3) · Mac Catalyst 15.0+ (deprecated in 27.3) · macOS 12.0+ (deprecated in 27.3) · visionOS 1.0+ (deprecated in 27.3)
 
 A navigation view style represented by a series of views in columns.
 

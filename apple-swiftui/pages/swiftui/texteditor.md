@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/texteditor
 
 # TextEditor
@@ -49,7 +49,7 @@ struct TextEditingView: View {
 }
 ```
 
-If you want to change the spacing or font scaling aspects of the text, you can use modifiers like [lineLimit(\_:)](view/linelimit%28__%29.md), [lineSpacing(\_:)](view/linespacing%28__%29.md), and [minimumScaleFactor(\_:)](view/minimumscalefactor%28__%29.md) to configure how the view displays text depending on the space constraints. For example, here the [lineSpacing(\_:)](view/linespacing%28__%29.md) modifier sets the spacing between lines to 5 points:
+If you want to change the spacing or font scaling aspects of the text, you can use modifiers like [lineSpacing(\_:)](view/linespacing%28__%29.md) and [minimumScaleFactor(\_:)](view/minimumscalefactor%28__%29.md) to configure how the view displays text depending on the space constraints. For example, here the [lineSpacing(\_:)](view/linespacing%28__%29.md) modifier sets the spacing between lines to 5 points:
 
 ```swift
 struct TextEditingView: View {
@@ -98,3 +98,4 @@ For more information on formatting attributed text with `TextEditor`, see [init(
 - [TextField](textfield.md): A control that displays an editable text interface.
 - [textFieldStyle(\_:)](view/textfieldstyle%28__%29.md): Sets the style for text fields within this view.
 - [SecureField](securefield.md): A control into which people securely enter private text.
+- [TextFieldLink](textfieldlink.md): A control that requests text input from the user when pressed.

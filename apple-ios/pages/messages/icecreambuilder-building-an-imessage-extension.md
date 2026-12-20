@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-fa66c05ab1f1; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/messages/icecreambuilder-building-an-imessage-extension
 
 # IceCreamBuilder: Building an iMessage Extension
@@ -7,7 +7,7 @@
 
 **Framework:** Messages  
 **Kind:** Sample Code  
-**Availability:** iOS 12.0+ · iPadOS 12.0+ · Mac Catalyst 12.0+ · Xcode 15.0+
+**Availability:** iOS 17.0+ · iPadOS 17.0+ · Mac Catalyst 17.0+ · Xcode 27.0+
 
 Allow users to collaborate on the design of ice cream sundae stickers.
 

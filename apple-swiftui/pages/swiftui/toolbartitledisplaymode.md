@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/toolbartitledisplaymode
 
 # ToolbarTitleDisplayMode
@@ -39,6 +39,8 @@ NavigationStack {
 
 ## See Also
 
-### Configuring the toolbar title display mode
+### Configuring the toolbar title display
 
 - [toolbarTitleDisplayMode(\_:)](view/toolbartitledisplaymode%28__%29.md): Configures the toolbar title display mode for this view.
+- [toolbarTitleAlignment(\_:)](view/toolbartitlealignment%28__%29.md): Sets the preferred alignment of the navigation bar’s title.
+- [ToolbarTitleAlignment](toolbartitlealignment.md): A preferred alignment for a navigation bar’s title.

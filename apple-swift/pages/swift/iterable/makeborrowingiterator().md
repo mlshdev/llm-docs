@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/iterable/makeborrowingiterator()
 
 # makeBorrowingIterator()
@@ -16,6 +16,10 @@ func makeBorrowingIterator() -> Self.BorrowingIterator
 ```
 
 ## Default Implementations
+
+### CxxIterable Implementations
+
+- [makeBorrowingIterator()](https://developer.apple.com/documentation/cxx/cxxiterable/makeborrowingiterator%28%29)
 
 ### Iterable Implementations
 

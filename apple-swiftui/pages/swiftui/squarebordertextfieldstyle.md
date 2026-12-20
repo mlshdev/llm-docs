@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/squarebordertextfieldstyle
 
 # SquareBorderTextFieldStyle
 
 **Framework:** SwiftUI  
 **Kind:** Structure  
-**Availability:** macOS 10.15+ (deprecated in 27.2)
+**Availability:** macOS 10.15+ (deprecated in 27.3)
 
 A text field style with a system-defined square border.
 
@@ -37,9 +37,8 @@ You can also use [squareBorder](textfieldstyle/squareborder.md) to construct thi
 
 ## See Also
 
-### Supporting types
+### Deprecated
 
-- [BorderedTextFieldStyle](borderedtextfieldstyle.md): A text field style with a system-defined border.
-- [DefaultTextFieldStyle](defaulttextfieldstyle.md): The default text field style, based on the text field’s context.
-- [PlainTextFieldStyle](plaintextfieldstyle.md): A text field style with no decoration.
+- [roundedBorder](textfieldstyle/roundedborder.md): Deprecated. Conforms when `Self` is `RoundedBorderTextFieldStyle`. A text field style with a system-defined rounded border.
+- [squareBorder](textfieldstyle/squareborder.md): Deprecated. Conforms when `Self` is `SquareBorderTextFieldStyle`. A text field style with a system-defined square border.
 - [RoundedBorderTextFieldStyle](roundedbordertextfieldstyle.md): Deprecated. A text field style with a system-defined rounded border.

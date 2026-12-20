@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/result/init(catching:)-62kyq
 
 # init(catching:)
@@ -18,3 +18,13 @@ init(catching body: () throws(Failure) -> Success)
 ## Parameters
 
 - `body`: A potentially throwing closure to evaluate.
+
+## Mentioned In
+
+- [Preserving the Results of a Throwing Expression](../preserving-the-results-of-a-throwing-expression.md)
+
+## See Also
+
+### Converting a Throwing Expression to a Result
+
+- [Preserving the Results of a Throwing Expression](../preserving-the-results-of-a-throwing-expression.md): Call the initializer that wraps a throwing expression when you need to serialize or memoize the result.

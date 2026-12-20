@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/geometryproxy
 
 # GeometryProxy
@@ -23,11 +23,12 @@ struct GeometryProxy
 - [concentricCornerRadii](geometryproxy/concentriccornerradii.md): The concentric corner radii for this view’s bounds relative to the container shape.
 - [concentricCornerRadii(in:)](geometryproxy/concentriccornerradii%28in_%29.md): Returns the concentric corner radii for the specified frame relative to the container shape.
 - [containerCornerInsets](geometryproxy/containercornerinsets.md): Returns the corner insets of the container view. Use this value to adjust the geometry of a view based on the overlapping corner insets of the container view. Corner insets may include pieces of system UI as well as the corner radii for windows and presentations.
-- [frame(in:)](geometryproxy/frame%28in_%29.md): Returns the container view’s bounds rectangle, converted to a defined coordinate space.
+- [contentMargins(for:edges:)](geometryproxy/contentmargins%28for_edges_%29.md): The insets of a content margin guide for the given edges.
 - [size](geometryproxy/size.md): The size of the container view.
 - [safeAreaInsets](geometryproxy/safeareainsets.md): The safe area inset of the container view.
 - [subscript(\_:)](geometryproxy/subscript%28__%29.md): Resolves the value of an anchor to the container view.
 - [transform(in:)](geometryproxy/transform%28in_%29.md): The container view’s 3D transform converted to a defined coordinate space.
+- [frame(in:)](geometryproxy/frame%28in_%29.md): Returns the container view’s bounds rectangle, converted to a defined coordinate space.
 
 ### Inspecting reserved regions
 

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/picker/init(selection:content:label:)
 
 # init(selection:content:label:)
@@ -26,3 +26,4 @@ Creates a picker that displays a custom label.
 ### Creating a picker
 
 - [init(\_:selection:content:)](init%28__selection_content_%29.md): Conforms when `Label` is `Text`, `SelectionValue` conforms to `Hashable`, and `Content` conforms to `View`. Creates a picker that generates its label from a localized string resource.
+- [init(selection:label:content:)](init%28selection_label_content_%29.md): Deprecated. Conforms when `Label` conforms to `View`, `SelectionValue` conforms to `Hashable`, and `Content` conforms to `View`. Creates a picker that displays a custom label.

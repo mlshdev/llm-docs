@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/textinputbordershape
 
 # TextInputBorderShape
@@ -22,6 +22,10 @@ struct TextInputBorderShape
 - [automatic](textinputbordershape/automatic.md): A shape that defers to the system to determine an appropriate shape for the given context and platform.
 - [capsule](textinputbordershape/capsule.md): A capsule shape.
 - [roundedRectangle](textinputbordershape/roundedrectangle.md): A rounded rectangle shape.
+
+### Resolving the shape from the environment
+
+- [textInputBorder](shape/textinputborder.md): Conforms when `Self` is `TextInputBorderShape`. A shape that defers to the environment to determine the resolved text input border shape.
 
 ## Relationships
 

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/text-input-and-output
 
 # Text input and output
@@ -35,6 +35,7 @@ For design guidance, see [Typography](https://developer.apple.com/design/human-i
 - [textFieldStyle(\_:)](view/textfieldstyle%28__%29.md): Sets the style for text fields within this view.
 - [SecureField](securefield.md): A control into which people securely enter private text.
 - [TextEditor](texteditor.md): A view that can display and edit long-form text.
+- [TextFieldLink](textfieldlink.md): A control that requests text input from the user when pressed.
 
 ### Selecting text
 
@@ -66,6 +67,7 @@ For design guidance, see [Typography](https://developer.apple.com/design/human-i
 - [TextVariantPreference](textvariantpreference.md): A protocol for controlling the size variant of text views.
 - [FixedTextVariant](fixedtextvariant.md): The default text variant preference that chooses the largest available variant.
 - [SizeDependentTextVariant](sizedependenttextvariant.md): The size dependent variant preference allows the text to take the available space into account when choosing the variant to display.
+- [ContentSizeCategory](contentsizecategory.md): Deprecated. The sizes that you can specify for content.
 
 ### Controlling text style
 
@@ -165,10 +167,6 @@ For design guidance, see [Typography](https://developer.apple.com/design/human-i
 - [locale](environmentvalues/locale.md): The current locale that views should use.
 - [typesettingLanguage(\_:isEnabled:)](view/typesettinglanguage%28__isenabled_%29.md): Specifies the language for typesetting.
 - [TypesettingLanguage](typesettinglanguage.md): Defines how typesetting language is determined for text.
-
-### Deprecated types
-
-- [ContentSizeCategory](contentsizecategory.md): Deprecated. The sizes that you can specify for content.
 
 ## See Also
 

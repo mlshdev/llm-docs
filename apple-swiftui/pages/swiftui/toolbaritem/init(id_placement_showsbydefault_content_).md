@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/toolbaritem/init(id:placement:showsbydefault:content:)
 
 # init(id:placement:showsByDefault:content:)
 
 **Framework:** SwiftUI  
 **Kind:** Initializer  
-**Availability:** iOS 14.0+ (deprecated in 27.2) · iPadOS 14.0+ (deprecated in 27.2) · Mac Catalyst 14.0+ (deprecated in 27.2) · macOS 11.0+ (deprecated in 27.2) · tvOS 14.0+ (deprecated in 27.2) · visionOS 1.0+ · watchOS 7.0+ (deprecated in 27.2)
+**Availability:** iOS 14.0+ (deprecated in 27.3) · iPadOS 14.0+ (deprecated in 27.3) · Mac Catalyst 14.0+ (deprecated in 27.3) · macOS 11.0+ (deprecated in 27.3) · tvOS 14.0+ (deprecated in 27.3) · visionOS 1.0+ · watchOS 7.0+ (deprecated in 27.3)
 
 Creates a toolbar item with the specified placement and content, which allows for user customization.
 

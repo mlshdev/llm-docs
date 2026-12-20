@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/tabviewstyle(_:)
 
 # tabViewStyle(\_:)
@@ -29,3 +29,4 @@ nonisolated func tabViewStyle<S>(_ style: S) -> some View where S : TabViewStyle
 - [Tab](../tab.md): The content for a tab and the tab’s associated tab item in a tab view.
 - [TabRole](../tabrole.md): A value that defines the purpose of the tab.
 - [TabSection](../tabsection.md): A container that you can use to add hierarchy within a tab view.
+- [tabItem(\_:)](tabitem%28__%29.md): Deprecated. Sets the tab bar item associated with this view.

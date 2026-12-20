@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/linearprogressviewstyle
 
 # LinearProgressViewStyle
@@ -26,9 +26,6 @@ Use [linear](progressviewstyle/linear.md) to construct this style.
 ### Creating the progress view style
 
 - [init()](linearprogressviewstyle/init%28%29.md): Creates a linear progress view style.
-
-### Deprecated initializers
-
 - [init(tint:)](linearprogressviewstyle/init%28tint_%29.md): Deprecated. Creates a linear progress view style with a tint color.
 
 ## Relationships

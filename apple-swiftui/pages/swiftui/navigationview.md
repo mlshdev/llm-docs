@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/navigationview
 
 # NavigationView
 
 **Framework:** SwiftUI  
 **Kind:** Structure  
-**Availability:** iOS 13.0+ (deprecated in 27.2) · iPadOS 13.0+ (deprecated in 27.2) · Mac Catalyst 13.0+ (deprecated in 27.2) · macOS 10.15+ (deprecated in 27.2) · tvOS 13.0+ (deprecated in 27.2) · visionOS 1.0+ (deprecated in 27.2) · watchOS 7.0+ (deprecated in 27.2)
+**Availability:** iOS 13.0+ (deprecated in 27.3) · iPadOS 13.0+ (deprecated in 27.3) · Mac Catalyst 13.0+ (deprecated in 27.3) · macOS 10.15+ (deprecated in 27.3) · tvOS 13.0+ (deprecated in 27.3) · visionOS 1.0+ (deprecated in 27.3) · watchOS 7.0+ (deprecated in 27.3)
 
 A view for presenting a stack of views that represents a visible path in a navigation hierarchy.
 
@@ -62,6 +62,13 @@ Style a navigation view by modifying it with the [navigationViewStyle(\_:)](view
 
 ## See Also
 
-### Deprecated Types
+### Presenting views in columns
 
-- [tabItem(\_:)](view/tabitem%28__%29.md): Deprecated. Sets the tab bar item associated with this view.
+- [Bringing robust navigation structure to your SwiftUI app](bringing-robust-navigation-structure-to-your-swiftui-app.md): Use navigation links, stacks, destinations, and paths to provide a streamlined experience for all platforms, as well as behaviors such as deep linking and state restoration.
+- [Migrating to new navigation types](migrating-to-new-navigation-types.md): Improve navigation behavior in your app by replacing navigation views with navigation stacks and navigation split views.
+- [NavigationSplitView](navigationsplitview.md): A view that presents views in two or three columns, where selections in leading columns control presentations in subsequent columns.
+- [navigationSplitViewStyle(\_:)](view/navigationsplitviewstyle%28__%29.md): Sets the style for navigation split views within this view.
+- [navigationSplitViewColumnWidth(\_:)](view/navigationsplitviewcolumnwidth%28__%29.md): Sets a fixed, preferred width for the column containing this view.
+- [navigationSplitViewColumnWidth(min:ideal:max:)](view/navigationsplitviewcolumnwidth%28min_ideal_max_%29.md): Sets a flexible, preferred width for the column containing this view.
+- [NavigationSplitViewVisibility](navigationsplitviewvisibility.md): The visibility of the leading columns in a navigation split view.
+- [NavigationLink](navigationlink.md): A view that controls a navigation presentation.

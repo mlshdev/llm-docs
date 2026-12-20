@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/accessible-appearance
 
 # Accessible appearance
@@ -34,10 +34,10 @@ For design guidance, see [Accessibility](https://developer.apple.com/design/huma
 
 ### Improving legibility
 
-- [accessibilityShowButtonShapes](environmentvalues/accessibilityshowbuttonshapes.md): Deprecated. Whether the system preference for Show Button Shapes is enabled.
 - [accessibilityReduceTransparency](environmentvalues/accessibilityreducetransparency.md): Whether the system preference for Reduce Transparency is enabled.
 - [legibilityWeight](environmentvalues/legibilityweight.md): The font weight to apply to text.
 - [LegibilityWeight](legibilityweight.md): The Accessibility Bold Text user setting options.
+- [accessibilityShowButtonShapes](environmentvalues/accessibilityshowbuttonshapes.md): Deprecated. Whether the system preference for Show Button Shapes is enabled.
 
 ### Minimizing motion
 

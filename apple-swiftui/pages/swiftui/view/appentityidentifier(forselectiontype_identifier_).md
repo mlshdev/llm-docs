@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/appentityidentifier(forselectiontype:identifier:)
 
 # appEntityIdentifier(forSelectionType:identifier:)
@@ -41,7 +41,7 @@ struct BookListView: View {
  }
 ```
 
-For more information, refer to doc:providing-contextual-cues-to-Apple-Intelligence-and-Siri and [App Intents](https://developer.apple.com/documentation/appintents).
+For more information, refer to [Providing contextual cues to Apple Intelligence and Siri](https://developer.apple.com/documentation/appintents/providing-contextual-cues-to-apple-intelligence-and-siri) and [App Intents](https://developer.apple.com/documentation/appintents).
 
 ## See Also
 

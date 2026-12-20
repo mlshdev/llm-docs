@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/duration/formatted(_:)
 
 # formatted(\_:)
@@ -40,7 +40,7 @@ let style = Duration.TimeFormatStyle(pattern: .hourMinuteSecond(padHourToLength:
 let formatted = duration.formatted(style) // "00:00:02".
 ```
 
-Instead of explicitly initializing styles, you can use `Swift/Duration/TimeFormatStyle/time(pattern:)` or `Swift/Duration/UnitsFormatStyle/units(allowed:width:maximumUnitCount:zeroValueUnits:valueLength:fractionalPart:)` in any call that expects a [FormatStyle](https://developer.apple.com/documentation/foundation/formatstyle) whose input type is [Duration](../duration.md). This allows you to rewrite the above example as follows:
+Instead of explicitly initializing styles, you can use [time(pattern:)](https://developer.apple.com/documentation/foundation/formatstyle/time%28pattern:%29) or [units(allowed:width:maximumUnitCount:zeroValueUnits:valueLength:fractionalPart:)](https://developer.apple.com/documentation/foundation/formatstyle/units%28allowed:width:maximumunitcount:zerovalueunits:valuelength:fractionalpart:%29) in any call that expects a [FormatStyle](https://developer.apple.com/documentation/foundation/formatstyle) whose input type is [Duration](../duration.md). This allows you to rewrite the above example as follows:
 
 ```swift
 let duration = Duration.seconds(2)

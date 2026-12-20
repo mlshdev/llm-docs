@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-fa66c05ab1f1; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/corenfc/creating-nfc-tags-from-your-iphone
 
 # Creating NFC Tags from Your iPhone (Swift)
 
 **Framework:** Core NFC  
 **Kind:** Sample Code  
-**Availability:** iOS 14.0+ · iPadOS 14.0+ · Mac Catalyst 14.0+ · Xcode 12.0+
+**Availability:** iOS 17.0+ · iPadOS 17.0+ · Mac Catalyst 17.0+ · Xcode 27.0+
 
 Save data to tags, and interact with them using native tag protocols.
 
@@ -33,7 +33,7 @@ Save data to tags, and interact with them using native tag protocols.
 
 **Framework:** Core NFC  
 **Kind:** Sample Code  
-**Availability:** iOS 14.0+ · iPadOS 14.0+ · Mac Catalyst 14.0+ · Xcode 12.0+
+**Availability:** iOS 17.0+ · iPadOS 17.0+ · Mac Catalyst 17.0+ · Xcode 27.0+
 
 Save data to tags, and interact with them using native tag protocols.
 

@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/listrowplattercolor(_:)
 
 # listRowPlatterColor(\_:)
 
 **Framework:** SwiftUI  
 **Kind:** Instance Method  
-**Availability:** watchOS 6.0+ (deprecated in 27.2)
+**Availability:** watchOS 6.0+ (deprecated in 27.3)
 
 Sets the color that the system applies to the row background when this view is placed in a list.
 

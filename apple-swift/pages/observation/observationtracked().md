@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/observation/observationtracked()
 
 # ObservationTracked()
@@ -20,3 +20,9 @@ Synthesizes a property for accessors.
 ## Overview
 
 The [Observation](../observation.md) module uses this macro. Its use outside of the framework isn’t necessary.
+
+## See Also
+
+### Fine-tuning
+
+- [ObservationIgnored()](observationignored%28%29.md): Disables observation tracking of a property.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/windowgroup
 
 # WindowGroup
@@ -213,16 +213,6 @@ The dismiss action doesn’t close the window if you call it from a modal — li
 
 ## Topics
 
-### Creating a window group
-
-- [init(content:)](windowgroup/init%28content_%29.md): Deprecated. Creates a window group.
-- [init(\_:content:)](windowgroup/init%28__content_%29.md): Deprecated. Creates a window group with a text view title.
-
-### Identifying a window group
-
-- [init(id:content:)](windowgroup/init%28id_content_%29.md): Deprecated. Creates a window group with an identifier.
-- [init(\_:id:content:)](windowgroup/init%28__id_content_%29.md): Deprecated. Creates a window group with a text view title and an identifier.
-
 ### Creating a data-driven window group
 
 - [init(for:content:)](windowgroup/init%28for_content_%29.md): Conforms when `Content` conforms to `View`. Creates a data-presenting window group.
@@ -246,6 +236,13 @@ The dismiss action doesn’t close the window if you call it from a modal — li
 ### Supporting types
 
 - [PresentedWindowContent](presentedwindowcontent.md): A view that represents the content of a presented window.
+
+### Deprecated
+
+- [init(content:)](windowgroup/init%28content_%29.md): Deprecated. Creates a window group.
+- [init(\_:content:)](windowgroup/init%28__content_%29.md): Deprecated. Creates a window group with a text view title.
+- [init(id:content:)](windowgroup/init%28id_content_%29.md): Deprecated. Creates a window group with an identifier.
+- [init(\_:id:content:)](windowgroup/init%28__id_content_%29.md): Deprecated. Creates a window group with a text view title and an identifier.
 
 ### Initializers
 

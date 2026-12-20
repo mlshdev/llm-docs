@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/pointerstyle/rowresize(directions:)
 
 # rowResize(directions:)
@@ -22,6 +22,14 @@ static func rowResize(directions: VerticalDirection.Set) -> PointerStyle
 <a id="discussion"></a>
 
 ## Discussion
+
+The following table shows the pointer style for each set of directions:
+
+| Directions | Pointer |
+| --- | --- |
+| `.up` | ![A horizontal bar with an arrow pointing up.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-rowResize-up@2x.png) |
+| `.down` | ![A horizontal bar with an arrow pointing down.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-rowResize-down@2x.png) |
+| `.all` | ![A horizontal bar with arrows pointing up and down.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-rowResize@2x.png) |
 
 You may apply this pointer style to a single view or a view hierarchy using the [pointerStyle(\_:)](../view/pointerstyle%28__%29.md) modifier.
 

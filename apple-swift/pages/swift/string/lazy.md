@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/string/lazy
 
 # lazy
@@ -24,3 +24,4 @@ var lazy: LazySequence<Self> { get }
 - [flatMap(\_:)](flatmap%28__%29-6chuq.md): Deprecated.
 - [reduce(\_:\_:)](reduce%28____%29.md): Returns the result of combining the elements of the sequence using the given closure.
 - [reduce(into:\_:)](reduce%28into___%29.md): Returns the result of combining the elements of the sequence using the given closure.
+- [withMutableCharacters(\_:)](withmutablecharacters%28__%29.md): Applies the given closure to a mutable view of the string’s characters.

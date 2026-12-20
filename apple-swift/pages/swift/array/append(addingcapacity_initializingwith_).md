@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/array/append(addingcapacity:initializingwith:)
 
 # append(addingCapacity:initializingWith:)
@@ -31,3 +31,14 @@ mutating func append<E>(addingCapacity uninitializedCount: Int, initializingWith
 Inside the closure, initialize elements by appending to `span`. It ensures safety by keeping track of the initialization state of the memory At the end of the closure, `span`’s `count` elements will have been appended to the array.
 
 If the closure throws an error, the items appended until that point will remain in the array.
+
+## See Also
+
+### Adding Elements
+
+- [append(\_:)](append%28__%29.md): Adds a new element at the end of the array.
+- [insert(\_:at:)](insert%28__at_%29.md): Inserts a new element at the specified position.
+- [insert(contentsOf:at:)](insert%28contentsof_at_%29.md): Inserts the elements of a sequence into the collection at the specified position.
+- [replaceSubrange(\_:with:)](replacesubrange%28__with_%29.md): Replaces a range of elements with the elements in the specified collection.
+- [replaceSubrange(\_:with:)](replacesubrange%28__with_%29-7293p.md): Replaces the specified subrange of elements with the given collection.
+- [reserveCapacity(\_:)](reservecapacity%28__%29.md): Reserves enough space to store the specified number of elements.

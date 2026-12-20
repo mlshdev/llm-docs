@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/continuousclock
 
 # ContinuousClock
@@ -25,21 +25,15 @@ This clock is suitable for high resolution measurements of execution.
 
 ## Topics
 
-### Structures
-
-- [ContinuousClock.Instant](continuousclock/instant.md): A continuous point in time used for `ContinuousClock`.
-
-### Initializers
+### Creating a Continuous Clock
 
 - [init()](continuousclock/init%28%29.md)
 
-### Instance Properties
-
-- [systemEpoch](continuousclock/systemepoch.md)
-
-### Type Properties
+### Accessing Points in Time
 
 - [now](continuousclock/now-swift.type.property.md): The current continuous instant.
+- [systemEpoch](continuousclock/systemepoch.md)
+- [ContinuousClock.Instant](continuousclock/instant.md): A continuous point in time used for `ContinuousClock`.
 
 ### Default Implementations
 

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/navigationsplitview
 
 # NavigationSplitView
@@ -107,7 +107,7 @@ At narrow size classes, such as on iPhone or Apple Watch, a navigation split vie
 
 For custom navigation experiences, you can provide more information to help SwiftUI choose the right column. Create a `State` value of type [NavigationSplitViewColumn](navigationsplitviewcolumn.md). Then pass a `Binding` to that state to the appropriate initializer, such as [init(preferredCompactColumn:sidebar:detail:)](navigationsplitview/init%28preferredcompactcolumn_sidebar_detail_%29.md) or [init(preferredCompactColumn:sidebar:content:detail:)](navigationsplitview/init%28preferredcompactcolumn_sidebar_content_detail_%29.md).
 
-The following code shows the blue detail view when run on iPhone. When the person using the app taps the back button, they’ll see the yellow view. The value of `preferredPreferredCompactColumn` will change from `.detail` to `.sidebar`:
+The following code shows the blue detail view when run on iPhone. When the person using the app taps the back button, they’ll see the yellow view. The value of `preferredCompactColumn` will change from `.detail` to `.sidebar`:
 
 ```swift
 @State private var preferredColumn =
@@ -171,3 +171,4 @@ On some platforms, `NavigationSplitView` adds a [sidebarToggle](toolbardefaultit
 - [navigationSplitViewColumnWidth(min:ideal:max:)](view/navigationsplitviewcolumnwidth%28min_ideal_max_%29.md): Sets a flexible, preferred width for the column containing this view.
 - [NavigationSplitViewVisibility](navigationsplitviewvisibility.md): The visibility of the leading columns in a navigation split view.
 - [NavigationLink](navigationlink.md): A view that controls a navigation presentation.
+- [NavigationView](navigationview.md): Deprecated. A view for presenting a stack of views that represents a visible path in a navigation hierarchy.

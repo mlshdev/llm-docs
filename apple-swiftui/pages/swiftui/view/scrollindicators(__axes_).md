@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/scrollindicators(_:axes:)
 
 # scrollIndicators(\_:axes:)
@@ -31,7 +31,7 @@ A view with the specified scroll indicator visibility.
 
 ## Discussion
 
-Use this modifier to hide or show scroll indicators on scrollable content in views like a [ScrollView](../scrollview.md), [List](../list.md), or [TextEditor](../texteditor.md). This modifier applies the preferred visibility to any scrollable content within a view hierarchy.
+Use this modifier to hide or show scroll indicators on scrollable content in views like a [ScrollView](../scrollview.md), [List](../list.md), or [TextEditor](../texteditor.md). This modifier applies the preferred visibility to scrollable content within a view hierarchy. A scroll view doesn’t pass the visibility for the axes it scrolls along to the scroll views nested inside it; nested scroll views inherit the visibility only for the other axes.
 
 ```swift
 ScrollView {
@@ -53,5 +53,5 @@ Use the [hidden](../scrollindicatorvisibility/hidden.md) value to indicate that 
 - [scrollIndicatorsFlash(onAppear:)](scrollindicatorsflash%28onappear_%29.md): Flashes the scroll indicators of a scrollable view when it appears.
 - [scrollIndicatorsFlash(trigger:)](scrollindicatorsflash%28trigger_%29.md): Flashes the scroll indicators of scrollable views when a value changes.
 - [horizontalScrollIndicatorVisibility](../environmentvalues/horizontalscrollindicatorvisibility.md): The visibility to apply to scroll indicators of any horizontally scrollable content.
-- [verticalScrollIndicatorVisibility](../environmentvalues/verticalscrollindicatorvisibility.md): The visiblity to apply to scroll indicators of any vertically scrollable content.
+- [verticalScrollIndicatorVisibility](../environmentvalues/verticalscrollindicatorvisibility.md): The visibility to apply to scroll indicators of any vertically scrollable content.
 - [ScrollIndicatorVisibility](../scrollindicatorvisibility.md): The visibility of scroll indicators of a UI element.

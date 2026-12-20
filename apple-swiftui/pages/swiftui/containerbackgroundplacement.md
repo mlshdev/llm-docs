@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/containerbackgroundplacement
 
 # ContainerBackgroundPlacement
@@ -37,6 +37,7 @@ This method controls where to place a background that you specify with the [cont
 
 ### Type Properties
 
+- [cardSnippet](containerbackgroundplacement/cardsnippet.md): A container background placement for a card snippet, the card shown for an app entity snippet or a snippet-intent result.
 - [navigationSplitView](containerbackgroundplacement/navigationsplitview.md): A background placement behind the content of a [NavigationSplitView](navigationsplitview.md).
 - [window](containerbackgroundplacement/window.md): A background placement inside a [Window](window.md) or [WindowGroup](windowgroup.md)
 

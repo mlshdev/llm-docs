@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/buttonrepeatbehavior(_:)
 
 # buttonRepeatBehavior(\_:)
@@ -35,7 +35,7 @@ Button {
 .buttonRepeatBehavior(.enabled)
 ```
 
-This affects all system button styles, as well as automatically affects custom `ButtonStyle` conforming types. This does not automatically apply to custom `PrimitiveButtonStyle` conforming types, and the `EnvironmentValues.buttonRepeatBehavior` value should be used to adjust their custom gestures as appropriate.
+This affects all system button styles, as well as automatically affects custom `ButtonStyle` conforming types. This does not automatically apply to custom `PrimitiveButtonStyle` conforming types, and the [buttonRepeatBehavior](../environmentvalues/buttonrepeatbehavior.md) value should be used to adjust their custom gestures as appropriate.
 
 ## See Also
 

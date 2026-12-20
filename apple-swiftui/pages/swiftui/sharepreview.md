@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/sharepreview
 
 # SharePreview
@@ -92,5 +92,4 @@ The system may reuse a single preview representation for multiple previews, and 
 
 - [Link](link.md): A control for navigating to a URL.
 - [ShareLink](sharelink.md): A view that controls a sharing presentation.
-- [TextFieldLink](textfieldlink.md): A control that requests text input from the user when pressed.
 - [HelpLink](helplink.md): A button with a standard appearance that opens app-specific help documentation.

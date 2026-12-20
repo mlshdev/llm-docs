@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view-technology-modifiers
 
 # Technology-specific modifiers
@@ -87,6 +87,9 @@ For more information, see [Technology-specific views](technology-specific-views.
 
 - [LocationButton](https://developer.apple.com/documentation/corelocationui/locationbutton): A SwiftUI button that grants one-time location authorization.
 - [Map](https://developer.apple.com/documentation/mapkit/map): A view that displays an embedded map interface.
+- [deviceMotionAnchor(manager:isEnabled:)](view/devicemotionanchor%28manager_isenabled_%29.md): Specifies this view as the reference body for the motion manager’s device-motion calculations.
+- [locationHeadingAnchor(manager:isEnabled:)](view/locationheadinganchor%28manager_isenabled_%29.md): Specifies this view as the reference body for the location manager’s heading calculations.
+- [nearbyInteractionOriginAnchor(session:isEnabled:)](view/nearbyinteractionoriginanchor%28session_isenabled_%29.md): Specifies this view as the reference body for the nearby interaction session’s angle calculations.
 - [mapStyle(\_:)](view/mapstyle%28__%29.md): Specifies the map style to be used.
 - [mapScope(\_:)](view/mapscope%28__%29.md): Creates a mapScope that SwiftUI uses to connect map controls to an associated map.
 - [mapFeatureSelectionDisabled(\_:)](view/mapfeatureselectiondisabled%28__%29.md): Specifies which map features should have selection disabled.
@@ -125,18 +128,27 @@ For more information, see [Technology-specific views](technology-specific-views.
 - [photosPicker(isPresented:selection:matching:preferredItemEncoding:photoLibrary:)](view/photospicker%28ispresented_selection_matching_preferreditemencoding_photolibrary_%29.md): Presents a Photos picker that selects a `PhotosPickerItem` from a given photo library.
 - [photosPicker(isPresented:selection:maxSelectionCount:selectionBehavior:matching:preferredItemEncoding:)](view/photospicker%28ispresented_selection_maxselectioncount_selectionbehavior_matching_preferreditemencoding_%29.md): Presents a Photos picker that selects a collection of `PhotosPickerItem`.
 - [photosPicker(isPresented:selection:maxSelectionCount:selectionBehavior:matching:preferredItemEncoding:photoLibrary:)](view/photospicker%28ispresented_selection_maxselectioncount_selectionbehavior_matching_preferreditemencoding_photolibrary_%29.md): Presents a Photos picker that selects a collection of `PhotosPickerItem` from a given photo library.
+- [photosPicker(isPresented:selection:selectionRange:selectionBehavior:matching:preferredItemEncoding:)](view/photospicker%28ispresented_selection_selectionrange_selectionbehavior_matching_preferreditemencoding_%29.md): Presents a Photos picker that selects a collection of `PhotosPickerItem`, constrained to a range of selection counts.
+- [photosPicker(isPresented:selection:selectionRange:selectionBehavior:matching:preferredItemEncoding:photoLibrary:)](view/photospicker%28ispresented_selection_selectionrange_selectionbehavior_matching_preferreditemencoding_photolibrary_%29.md): Presents a Photos picker that selects a collection of `PhotosPickerItem` from a given photo library, constrained to a range of selection counts.
 - [photosPickerAccessoryVisibility(\_:edges:)](view/photospickeraccessoryvisibility%28__edges_%29.md): Sets the accessory visibility of the Photos picker. Accessories include anything between the content and the edge, like the navigation bar or the sidebar.
+- [photosPickerAutomaticDismissDisabled(\_:)](view/photospickerautomaticdismissdisabled%28__%29.md): Conditionally prevents automatic dismissal of the Photos picker.
+- [photosPickerButtonType(primary:secondary:)](view/photospickerbuttontype%28primary_secondary_%29.md): Sets the primary and secondary button types of the Photos picker.
+- [photosPickerContainerIdentifier(\_:)](view/photospickercontaineridentifier%28__%29.md): Limits the Photos picker to only show items in the specified container.
 - [photosPickerDisabledCapabilities(\_:)](view/photospickerdisabledcapabilities%28__%29.md): Disables capabilities of the Photos picker.
+- [photosPickerMetadataOptions(\_:)](view/photospickermetadataoptions%28__%29.md): Sets metadata options for the Photos picker.
+- [photosPickerOnPrimaryAction(\_:)](view/photospickeronprimaryaction%28__%29.md): Sets the primary action handler for the Photos picker.
+- [photosPickerOnSecondaryAction(\_:)](view/photospickeronsecondaryaction%28__%29.md): Sets the secondary action handler for the Photos picker.
+- [photosPickerPrompt(\_:)](view/photospickerprompt%28__%29.md): Sets the prompt of the Photos picker.
 - [photosPickerSearchText(\_:)](view/photospickersearchtext%28__%29.md): Sets search text of the Photos picker.
 - [photosPickerStyle(\_:)](view/photospickerstyle%28__%29.md): Sets the mode of the Photos picker.
-- [photosPickerMetadataOptions(\_:)](view/photospickermetadataoptions%28__%29.md): Sets metadata options for the Photos picker.
+- [photosPickerTitle(\_:)](view/photospickertitle%28__%29.md): Overrides the title of the Photos picker.
 - [photosSharedAlbumCreationSheet(isPresented:defaultTitle:defaultSharingPolicy:photoLibrary:onCompletion:)](view/photossharedalbumcreationsheet%28ispresented_defaulttitle_defaultsharingpolicy_photolibrary_oncompletion_%29.md): Presents a view for allowing the user to create a new shared album.
 - [photosSharedAlbumCustomizationSheet(isPresented:albumIdentifier:photoLibrary:onCompletion:)](view/photossharedalbumcustomizationsheet%28ispresented_albumidentifier_photolibrary_oncompletion_%29.md): Presents a view for allowing the user to customize a specified shared album.
 - [photosSharedAlbumPostingSheet(isPresented:items:defaultAlbumIdentifier:photoLibrary:completion:)](view/photossharedalbumpostingsheet%28ispresented_items_defaultalbumidentifier_photolibrary_completion_%29.md): Presents an “Add to Shared Album” sheet that allows the user to post the given items to a shared album.
-- [photosReferenceImageViewer(asset:onProcessingCompletion:)](view/photosreferenceimageviewer%28asset_onprocessingcompletion_%29.md): Presents an image viewer for an asset in a photo library that contains Apple Reference Image data when `isPresented` is set to true.
+- [photosReferenceImageViewer(asset:onProcessingCompletion:)](view/photosreferenceimageviewer%28asset_onprocessingcompletion_%29.md): Presents an image viewer for an asset in a photo library that contains Apple Reference Image data when `asset` is set.
 - [photosReferenceImageViewer(fileURL:onProcessingCompletion:)](view/photosreferenceimageviewer%28fileurl_onprocessingcompletion_%29.md): Presents an image viewer for a given image file containing Apple Reference Image data when `fileURL` is set.
-- [photosReferenceImageViewer(pickerItem:onProcessingCompletion:)](view/photosreferenceimageviewer%28pickeritem_onprocessingcompletion_%29.md): Presents an image viewer for an image containing Apple Reference Image data selected from the Photos picker when `isPresented` is set to true.
-- [photosReferenceImageViewer(pickerResult:onProcessingCompletion:)](view/photosreferenceimageviewer%28pickerresult_onprocessingcompletion_%29.md): Presents an image viewer for the resulting image containing Apple Reference Image data from `PHPickerViewController` when `isPresented` is set to true.
+- [photosReferenceImageViewer(pickerItem:onProcessingCompletion:)](view/photosreferenceimageviewer%28pickeritem_onprocessingcompletion_%29.md): Presents an image viewer for an image containing Apple Reference Image data selected from the Photos picker when `pickerItem` is set.
+- [photosReferenceImageViewer(pickerResult:onProcessingCompletion:)](view/photosreferenceimageviewer%28pickerresult_onprocessingcompletion_%29.md): Presents an image viewer for the resulting image containing Apple Reference Image data from `PHPickerViewController` when `pickerResult` is set.
 
 ### Generating images
 
@@ -171,14 +183,17 @@ For more information, see [Technology-specific views](technology-specific-views.
 ### Interacting with the App Store and Apple Music
 
 - [appStoreOverlay(isPresented:configuration:)](view/appstoreoverlay%28ispresented_configuration_%29.md): Presents a StoreKit overlay when a given condition is true.
-- [manageSubscriptionsSheet(isPresented:)](view/managesubscriptionssheet%28ispresented_%29.md)
+- [manageSubscriptionsSheet(isPresented:)](view/managesubscriptionssheet%28ispresented_%29.md): Presents the App Store sheet for managing subscriptions.
 - [refundRequestSheet(for:isPresented:onDismiss:)](view/refundrequestsheet%28for_ispresented_ondismiss_%29.md): Display the refund request sheet for the given transaction.
 - [offerCodeRedemption(options:isPresented:onCompletion:)](view/offercoderedemption%28options_ispresented_oncompletion_%29.md): Presents a sheet that enables customers to redeem offer codes that you configure in App Store Connect.
 - [musicPicker(isPresented:title:selection:)](view/musicpicker%28ispresented_title_selection_%29.md): Presents a music picker to select items from the Apple Music catalog and the user’s music library.
 - [musicSubscriptionOffer(isPresented:options:onLoadCompletion:)](view/musicsubscriptionoffer%28ispresented_options_onloadcompletion_%29.md): Initiates the process of presenting a sheet with subscription offers for Apple Music when the `isPresented` binding is `true`.
 - [currentEntitlementTask(for:priority:action:)](view/currententitlementtask%28for_priority_action_%29.md): Declares the view as dependent on the entitlement of an In-App Purchase product, and returns a modified view.
 - [inAppPurchaseOptions(\_:)](view/inapppurchaseoptions%28__%29.md): Add a function to call before initiating a purchase from StoreKit view within this view, providing a set of options for the purchase.
-- [manageSubscriptionsSheet(isPresented:subscriptionGroupID:)](view/managesubscriptionssheet%28ispresented_subscriptiongroupid_%29.md)
+- [manageSubscriptionsSheet(isPresented:subscriptionGroupID:)](view/managesubscriptionssheet%28ispresented_subscriptiongroupid_%29.md): Presents the App Store sheet for managing subscriptions for a subscription group.
+- [multiSeatDataSharingConsentSheet(isPresented:originalTransactionID:onCompletion:)](view/multiseatdatasharingconsentsheet%28ispresented_originaltransactionid_oncompletion_%29.md): Presents the data sharing consent sheet, where a subscriber decides whether to share account-level data with you.
+- [multiSeatInvitationBehavior(\_:)](view/multiseatinvitationbehavior%28__%29.md): Sets the behavior of the Apple-owned invitation sheet that appears after a customer purchases a multi-seat subscription from a StoreKit view.
+- [multiSeatInvitationSheet(isPresented:originalTransactionID:onCompletion:)](view/multiseatinvitationsheet%28ispresented_originaltransactionid_oncompletion_%29.md): Presents the Apple-owned multi-seat invitation sheet, allowing the subscriber to invite others to join their multi-seat subscription.
 - [onInAppPurchaseCompletion(perform:)](view/oninapppurchasecompletion%28perform_%29.md): Add an action to perform when a purchase initiated from a StoreKit view within this view completes.
 - [onInAppPurchaseStart(perform:)](view/oninapppurchasestart%28perform_%29.md): Add an action to perform when a user triggers the purchase button on a StoreKit view within this view.
 - [productIconBorder()](view/producticonborder%28%29.md): Adds a standard border to an in-app purchase product’s icon .
@@ -271,3 +286,7 @@ For more information, see [Technology-specific views](technology-specific-views.
 ### Interacting with transactions
 
 - [transactionPicker(isPresented:selection:)](view/transactionpicker%28ispresented_selection_%29.md): Presents a picker that selects a collection of transactions.
+
+### Configuring destinations for Home extensions
+
+- [homeEmbeddedNavigationDestination(for:destination:)](view/homeembeddednavigationdestination%28for_destination_%29.md): Defines the view to display when your extension pushes a value of the given type.

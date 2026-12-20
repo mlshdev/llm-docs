@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/warning(_:)
 
 # warning(\_:)
@@ -14,6 +14,10 @@ Produces the given warning message during compilation.
 ```swift
 @freestanding(declaration) macro warning(_ message: String)
 ```
+
+## Parameters
+
+- `message`: The diagnostic message.
 
 <a id="overview"></a>
 

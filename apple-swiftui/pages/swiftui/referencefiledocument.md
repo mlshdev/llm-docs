@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/referencefiledocument
 
 # ReferenceFileDocument
 
 **Framework:** SwiftUI  
 **Kind:** Protocol  
-**Availability:** iOS 14.0+ (deprecated in 27.2) · iPadOS 14.0+ (deprecated in 27.2) · Mac Catalyst 14.0+ (deprecated in 27.2) · macOS 11.0+ (deprecated in 27.2) · visionOS 1.0+
+**Availability:** iOS 14.0+ (deprecated in 27.3) · iPadOS 14.0+ (deprecated in 27.3) · Mac Catalyst 14.0+ (deprecated in 27.3) · macOS 11.0+ (deprecated in 27.3) · visionOS 1.0+
 
 A type that you use to serialize reference type documents to and from file.
 
@@ -90,10 +90,6 @@ final class PDFDocument: ReferenceFileDocument {
 
 ## See Also
 
-### Deprecated
+### Deprecated protocols
 
 - [FileDocument](filedocument.md): Deprecated. A type that you use to serialize documents to and from file.
-- [FileDocumentConfiguration](filedocumentconfiguration.md): Deprecated. The properties of an open file document.
-- [FileDocumentReadConfiguration](filedocumentreadconfiguration.md): Deprecated. The configuration for reading file contents.
-- [FileDocumentWriteConfiguration](filedocumentwriteconfiguration.md): Deprecated. The configuration for serializing file contents.
-- [ReferenceFileDocumentConfiguration](referencefiledocumentconfiguration.md): Deprecated. The properties of an open reference file document.

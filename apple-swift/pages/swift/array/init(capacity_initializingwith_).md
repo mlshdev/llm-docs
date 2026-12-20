@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/array/init(capacity:initializingwith:)
 
 # init(capacity:initializingWith:)
@@ -33,3 +33,13 @@ Inside the closure, initialize elements by appending to the `OutputSpan`. The `O
 > **Note**
 
 > While the resulting array may have a capacity larger than the requested amount, the `OutputSpan` passed to the closure will cover exactly the number of elements requested.
+
+## See Also
+
+### Creating an Array
+
+- [init()](init%28%29.md): Creates a new, empty array.
+- [init(\_:)](init%28__%29-1ip9h.md): Creates a new instance of a collection containing the elements of a sequence.
+- [init(\_:)](init%28__%29-236cl.md): Creates an array containing the elements of a sequence.
+- [init(repeating:count:)](init%28repeating_count_%29.md): Creates a new array containing the specified number of a single, repeated value.
+- [init(unsafeUninitializedCapacity:initializingWith:)](init%28unsafeuninitializedcapacity_initializingwith_%29.md): Creates an array with the specified capacity, and then calls the given closure with a buffer covering the array’s uninitialized memory.

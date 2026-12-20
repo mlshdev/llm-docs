@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/bool
 
 # Bool
@@ -109,6 +109,10 @@ The C `bool` and `Boolean` types and the Objective-C `BOOL` type are all bridged
 - [init(from:)](bool/init%28from_%29.md): Creates a new instance by decoding from the given decoder.
 - [encode(to:)](bool/encode%28to_%29.md): Encodes this value into the given encoder.
 
+### Using a Boolean as a Data Value
+
+- [init(from:)](bool/init%28from_%29.md): Creates a new instance by decoding from the given decoder.
+
 ### Infrequently Used Intializers
 
 - [init()](bool/init%28%29.md): Creates an instance initialized to `false`.
@@ -122,6 +126,10 @@ The C `bool` and `Boolean` types and the Objective-C `BOOL` type are all bridged
 ### Structures
 
 - [Bool.IntentDisplayName](bool/intentdisplayname.md)
+
+### Initializers
+
+- [init(fromCxx:)](bool/init%28fromcxx_%29.md)
 
 ### Type Aliases
 

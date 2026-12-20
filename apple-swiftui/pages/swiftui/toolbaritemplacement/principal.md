@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/toolbaritemplacement/principal
 
 # principal
@@ -23,7 +23,7 @@ Principal actions are key units of functionality that receive prominent placemen
 
 In macOS and in Mac Catalyst apps, the system places the principal item in the center of the toolbar.
 
-In iOS, iPadOS, and tvOS, the system places the principal item in the center of the navigation bar. This item takes precedent over a title specified through `View/navigationTitle`.
+In iOS, iPadOS, and tvOS, the system places the principal item in the center of the navigation bar. This item takes precedent over a title specified through [navigationTitle(\_:)](../view/navigationtitle%28__%29.md).
 
 ## See Also
 

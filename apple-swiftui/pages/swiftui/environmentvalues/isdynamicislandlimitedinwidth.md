@@ -1,13 +1,13 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/environmentvalues/isdynamicislandlimitedinwidth
 
 # isDynamicIslandLimitedInWidth
 
 **Framework:** SwiftUI  
 **Kind:** Instance Property  
-**Availability:** iOS 27.0+ · iPadOS 27.0+ · Mac Catalyst 27.0+
+**Availability:** iOS 27.0+ · iPadOS 27.0+ · Mac Catalyst 27.3+ · macOS 27.3+
 
-A Boolean value that indicates whether the Dynamic Island view displays with a limited width.
+A Boolean value that indicates whether the Dynamic Island appears with reduced width.
 
 ## Declaration
 
@@ -19,4 +19,20 @@ var isDynamicIslandLimitedInWidth: Bool { get }
 
 ## Discussion
 
-This applies to `compactLeading`, `compactTrailing`, and `minimal` Live Activity DynamicIsland views.
+Sometimes the system renders compact and minimal Live Activities with a limited width, for example, on iPhone in landscape orientation, on iPhone Duo, or on iPhone 18 Pro with two or more active Live Activities. Use the `isDynamicIslandLimitedInWidth` environment value to adapt your views to the reduced width of the Dynamic Island as shown in the following example:
+
+```swift
+struct CompactLeadingView: View {
+    @Environment(\.isDynamicIslandLimitedInWidth) var isDynamicIslandLimitedInWidth
+
+    var body: some View {
+        if isDynamicIslandLimitedInWidth {
+            Text("Ltd")
+        } else {
+            Text("Full")
+        }
+    }
+}
+```
+
+To avoid truncated text, adapt your compact presentation to the limited width; for example by using a short abbreviation or graphic representation instead of a full text string. If you can’t find a solution to display views for leading and trailing compact presentations with limited width, provide a compact leading presentation that best represents your Live Activity, such as the view you use for the minimal presentation, and an empty view for the trailing compact presentation. The system hides the empty trailing view automatically.

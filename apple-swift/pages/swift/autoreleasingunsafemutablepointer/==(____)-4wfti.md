@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/autoreleasingunsafemutablepointer/==(_:_:)-4wfti
 
 # ==(\_:\_:)
@@ -20,3 +20,10 @@ static func == (x: Self, y: Self) -> Bool
 ## Discussion
 
 Equality is the inverse of inequality. For any values `a` and `b`, `a == b` implies that `a != b` is `false`.
+
+## See Also
+
+### Comparing Pointers
+
+- [!=(\_:\_:)](!=%28____%29-9vqnj.md): Returns a Boolean value indicating whether two values are not equal.
+- [!=(\_:\_:)](!=%28____%29-48qvt.md): Returns a Boolean value indicating whether two pointers represent different memory addresses.

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/toolbaritemplacement/title
 
 # title
@@ -19,7 +19,7 @@ A placement for items in the title area of the navigation bar.
 
 ## Discussion
 
-The view appears when the navigation bar renders its title inline, and takes precedence over the value provided to the `View.navigationTitle(_:)` modifier.
+The view appears when the navigation bar renders its title inline, and takes precedence over the value provided to the [navigationTitle(\_:)](../view/navigationtitle%28__%29.md) modifier.
 
 ```swift
 struct ContentView: View {

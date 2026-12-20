@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/landmarks-building-an-app-with-liquid-glass
 
 # Landmarks: Building an app with Liquid Glass (Swift)
 
 **Framework:** SwiftUI  
 **Kind:** Sample Code  
-**Availability:** iOS 26.0+ · iPadOS 26.0+ · Mac Catalyst 26.0+ · macOS 26.0+ · Xcode 26.0+
+**Availability:** iOS 27.0+ · iPadOS 27.0+ · Mac Catalyst 27.0+ · macOS 27.0+ · Xcode 27.0+
 
 Enhance your app experience with system-provided and custom Liquid Glass.
 
@@ -117,7 +117,7 @@ For design guidance, see Human Interface Guidelines \>  [App icons](https://deve
 
 **Framework:** SwiftUI  
 **Kind:** Sample Code  
-**Availability:** iOS 26.0+ · iPadOS 26.0+ · Mac Catalyst 26.0+ · macOS 26.0+ · Xcode 26.0+
+**Availability:** iOS 27.0+ · iPadOS 27.0+ · Mac Catalyst 27.0+ · macOS 27.0+ · Xcode 27.0+
 
 Enhance your app experience with system-provided and custom Liquid Glass.
 

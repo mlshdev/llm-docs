@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/alert(_:item:actions:message:)
 
 # alert(\_:item:actions:message:)
@@ -43,6 +43,9 @@ struct SaveButton: View {
 
     var body: some View {
         Button("Save") {
+            // If saving fails, this call sets `didError` to
+            // `true`, so the system presents the alert. The call
+            // also returns the details that the alert displays.
             details = model.save(didError: $didError)
         }
         .alert(

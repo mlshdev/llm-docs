@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/float
 
 # Float
@@ -152,6 +152,7 @@ These initializers result in `nil` if the value passed can’t be represented wi
 
 ### Creating a Range
 
+- [..\<(\_:\_:)](float/'.._%28____%29.md): Returns a half-open range that contains its lower bound but not its upper bound.
 - [...(\_:\_:)](float/'...%28____%29.md): Returns a closed range that contains both of its bounds.
 
 ### Describing a Float

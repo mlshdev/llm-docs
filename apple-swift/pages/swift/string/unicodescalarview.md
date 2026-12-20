@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/string/unicodescalarview
 
 # String.UnicodeScalarView
@@ -107,7 +107,9 @@ if let i = favemoji.unicodeScalars.firstIndex(where: { $0.value >= 128 }) {
 - [Substring](../substring.md): A slice of a string.
 - [StringProtocol](../stringprotocol.md): A type that can represent a string as a collection of characters.
 - [String.Index](index.md): A position of a character or code unit in a string.
+- [String.CharacterView](characterview.md): A view of a string’s contents as a collection of characters.
 - [String.UTF16View](utf16view.md): A view of a string’s contents as a collection of UTF-16 code units.
 - [String.UTF8View](utf8view.md): A view of a string’s contents as a collection of UTF-8 code units.
 - [String.Iterator](iterator.md): A type that provides the collection’s iteration interface and encapsulates its iteration state.
+- [String.Output](output.md)
 - [String.Encoding](encoding.md)

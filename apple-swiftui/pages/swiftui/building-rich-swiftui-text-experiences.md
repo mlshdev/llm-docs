@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/building-rich-swiftui-text-experiences
 
 # Building rich SwiftUI text experiences (Swift)
@@ -38,6 +38,7 @@ To configure the sample code project, do the following in Xcode:
 - [textFieldStyle(\_:)](view/textfieldstyle%28__%29.md): Sets the style for text fields within this view.
 - [SecureField](securefield.md): A control into which people securely enter private text.
 - [TextEditor](texteditor.md): A view that can display and edit long-form text.
+- [TextFieldLink](textfieldlink.md): A control that requests text input from the user when pressed.
 
 # Building rich SwiftUI text experiences (Objective-C)
 

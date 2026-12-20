@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/textfieldlink
 
 # TextFieldLink
@@ -36,9 +36,10 @@ A `TextFieldLink` should be used to request text input from the user through a b
 
 ## See Also
 
-### Linking to other content
+### Getting text input
 
-- [Link](link.md): A control for navigating to a URL.
-- [ShareLink](sharelink.md): A view that controls a sharing presentation.
-- [SharePreview](sharepreview.md): A representation of a type to display in a share preview.
-- [HelpLink](helplink.md): A button with a standard appearance that opens app-specific help documentation.
+- [Building rich SwiftUI text experiences](building-rich-swiftui-text-experiences.md): Build an editor for formatted text using SwiftUI text editor views and attributed strings.
+- [TextField](textfield.md): A control that displays an editable text interface.
+- [textFieldStyle(\_:)](view/textfieldstyle%28__%29.md): Sets the style for text fields within this view.
+- [SecureField](securefield.md): A control into which people securely enter private text.
+- [TextEditor](texteditor.md): A view that can display and edit long-form text.

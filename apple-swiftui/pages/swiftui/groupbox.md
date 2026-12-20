@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/groupbox
 
 # GroupBox
@@ -49,14 +49,11 @@ var body: some View {
 - [init(content:)](groupbox/init%28content_%29.md): Conforms when `Label` is `EmptyView` and `Content` conforms to `View`. Creates an unlabeled group box with the provided view content.
 - [init(content:label:)](groupbox/init%28content_label_%29.md): Creates a group box with the provided label and view content.
 - [init(\_:content:)](groupbox/init%28__content_%29.md): Conforms when `Label` is `Text` and `Content` conforms to `View`. Creates a group box with the provided view content and title.
+- [init(label:content:)](groupbox/init%28label_content_%29.md): Deprecated. Conforms when `Label` conforms to `View` and `Content` conforms to `View`.
 
 ### Creating a group box from a configuration
 
 - [init(\_:)](groupbox/init%28__%29.md): Conforms when `Label` is `GroupBoxStyleConfiguration.Label` and `Content` is `GroupBoxStyleConfiguration.Content`. Creates a group box based on a style configuration.
-
-### Deprecated initializers
-
-- [init(label:content:)](groupbox/init%28label_content_%29.md): Deprecated. Conforms when `Label` conforms to `View` and `Content` conforms to `View`.
 
 ## Relationships
 

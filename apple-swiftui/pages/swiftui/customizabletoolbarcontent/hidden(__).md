@@ -1,11 +1,11 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/customizabletoolbarcontent/hidden(_:)
 
 # hidden(\_:)
 
 **Framework:** SwiftUI  
 **Kind:** Instance Method  
-**Availability:** iOS 26.4+ · iPadOS 26.4+ · Mac Catalyst 26.4+ · macOS 15.0+ · tvOS 27.2+ beta · visionOS 26.4+ · watchOS 27.2+ beta
+**Availability:** iOS 26.4+ · iPadOS 26.4+ · Mac Catalyst 26.4+ · macOS 15.0+ · tvOS 27.2+ · visionOS 26.4+ · watchOS 27.2+
 
 Hides a toolbar item within its toolbar.
 

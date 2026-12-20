@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/regexbuilder/alternationbuilder
 
 # AlternationBuilder
@@ -107,4 +107,5 @@ When you use a `ChoiceOf` initializer, the initializer’s closure parameter has
 
 ### Builders
 
+- [RegexComponent](../swift/regexcomponent.md): A type that represents a regular expression.
 - [RegexComponentBuilder](regexcomponentbuilder.md): A custom parameter attribute that constructs regular expressions from closures.

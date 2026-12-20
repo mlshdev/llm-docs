@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/slider
 
 # Slider
@@ -99,7 +99,7 @@ The slider also uses the `step` to increase or decrease the value when a VoiceOv
 - [TupleSliderTickContent](tupleslidertickcontent.md): Slider content created from a Swift tuple of slider content.
 - [SliderTickContent](slidertickcontent.md): A type that provides content for a `SliderTickBuilder`.
 
-### Deprecated initializers
+### Deprecated
 
 - [init(value:in:onEditingChanged:label:)](slider/init%28value_in_oneditingchanged_label_%29.md): Deprecated. Conforms when `Label` conforms to `View` and `ValueLabel` is `EmptyView`. Creates a slider to select a value from a given range, which displays the provided label.
 - [init(value:in:step:onEditingChanged:label:)](slider/init%28value_in_step_oneditingchanged_label_%29.md): Deprecated. Conforms when `Label` conforms to `View` and `ValueLabel` is `EmptyView`. Creates a slider to select a value from a given range, subject to a step increment, which displays the provided label.

@@ -6,10 +6,10 @@
   "title": "Apple Xcode and developer tools",
   "homepage": "https://developer.apple.com/documentation/xcode",
   "catalog": "xcode",
-  "tag": "snapshot-4800061331f8",
-  "snapshotDigest": "4800061331f89f70c4745fad460691846630dd337a9c0767209d0c75422d17c5",
-  "contentDigest": "013214b5e455b341e6c735ce7867c983e6d8af85923a7e56b8e0a66c7207fcec",
-  "capturedAt": "2026-12-14T08:26:20.450Z",
+  "tag": "snapshot-18151e573321",
+  "snapshotDigest": "18151e573321b829d8570461bd39a5c4b1f2e400ec7090ed07dc3d6b42941bbb",
+  "contentDigest": "81c8520aa3f736de7a8f8fc4787b94344846dc05230d5a50c3f9aa03c53e5cbf",
+  "capturedAt": "2026-12-20T22:02:35.340Z",
   "documentCount": 3347,
   "indexComplete": false,
   "corpusVolumes": [
@@ -17,25 +17,25 @@
       "name": "llms-full.txt",
       "byteLength": 723,
       "documentCount": 0,
-      "sha256": "d3ec202ef7f2b8a52b7787fb984d8584958a2ba28e0476962efa96cfbe550dd9"
+      "sha256": "dc90de9c51dd06fddd1ba1fb7c432fa0db503da6313402627fb4e56218c38eb7"
     },
     {
       "name": "llms-full.001.txt",
-      "byteLength": 8370974,
+      "byteLength": 8372136,
       "documentCount": 1992,
-      "sha256": "0cc34aca0693b505111a009b05b83315e9a3be8256a035fd919348d11431bd11"
+      "sha256": "bdc79a8ef542913006fc353d5391de0646dedbcad783fc2cd137fee4d318f6d1"
     },
     {
       "name": "llms-full.002.txt",
       "byteLength": 5039312,
       "documentCount": 1355,
-      "sha256": "5357dd6121929101af17be3348b74f3130887bcb60f8880ce810be0391d656a8"
+      "sha256": "ee8094782ff28f222a8ea16f129bab606f16b685f1d6c30fbeb01f5a928dde40"
     }
   ],
-  "outputDigest": "aece8ae04a47fa25a9ecd21c9612ab2ff1893dce93257cf6db3320a0bad8d84a",
+  "outputDigest": "4546b2dd5691de0af7af3158162c6318701862f58ad25e83c1ba3645eee75486",
   "notes": [
     "Generated from Apple's public DocC endpoints: the framework index under /tutorials/data/index and the render JSON under /tutorials/data/documentation.",
-    "21 frameworks in this catalog, captured at 2026-12-14T08:26:20.450Z.",
+    "21 frameworks in this catalog, captured at 2026-12-20T22:02:35.340Z.",
     "Apple publishes continuously and exposes no release tag, so the pin is a digest of the catalog inventory plus a digest of every render payload this snapshot was converted from, rather than a source commit; a rebuild reproduces this snapshot only while Apple still serves those bytes.",
     "Weekly reconciliation rechecks the catalog inventory only. A prose-only edit that leaves the inventory unchanged is detected by an explicit full rebuild, not by the inexpensive weekly check.",
     "Documentation content remains Apple Inc.'s copyrighted material, redistributed here under the developer.apple.com terms of use recorded in LICENSE.upstream."

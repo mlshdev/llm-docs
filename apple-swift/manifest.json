@@ -1,53 +1,53 @@
 {
   "schemaVersion": 2,
   "generatorVersion": 3,
-  "generatorDigest": "49104766a0640dc41819f01ac0b013701e87719823cb5f7bf8fa1add3776472a",
+  "generatorDigest": "5d77a930eedc5f0ab7a56975b9ee84bebc07b53c080ad948ad1cd99f8de84111",
   "project": "apple-swift",
   "title": "Apple Swift",
   "homepage": "https://developer.apple.com/documentation/swift",
   "catalog": "swift",
-  "tag": "snapshot-3cd4d1098779",
-  "snapshotDigest": "3cd4d1098779f6b6fc16e524bcbb296cd3ca44b5de1a8f9d83171d61b7b63adb",
-  "contentDigest": "cb3ffbf838cd5f0be6ae77f16fdae59481730abbd878246936617c12df1785d3",
-  "capturedAt": "2026-10-04T18:39:02.454Z",
-  "documentCount": 19694,
+  "tag": "snapshot-a337880801c0",
+  "snapshotDigest": "a337880801c083133dee2d0f71bd4ae986748807cc1988db4d55589e82e2867e",
+  "contentDigest": "a70083c06f79d631c9e931478b925b9f0ebfe4fa30ca765d65ee5d31e175197d",
+  "capturedAt": "2026-12-20T22:02:35.304Z",
+  "documentCount": 19717,
   "indexComplete": false,
   "corpusVolumes": [
     {
       "name": "llms-full.txt",
       "byteLength": 983,
       "documentCount": 0,
-      "sha256": "41e23c14ac8854e82e43e76dd08d35dfcb1a25790d67b31aeaf026b8285821d7"
+      "sha256": "2e96711ac2f221440c318a55279c3276c84930e40a8088d95a1c62bc3eb53680"
     },
     {
       "name": "llms-full.001.txt",
-      "byteLength": 8387751,
-      "documentCount": 5204,
-      "sha256": "06806f59274901c9b053b4c66e87e75cdab66c17faf81fe1fd9550dde2be3edb"
+      "byteLength": 8383048,
+      "documentCount": 5165,
+      "sha256": "57f3edb16096527d02b540efd1fe4e90ed46aed4aec048220a747ba5ad6e775c"
     },
     {
       "name": "llms-full.002.txt",
-      "byteLength": 8388442,
-      "documentCount": 5550,
-      "sha256": "7b792e7e12304b1833d19ca30a829038b2c8fa97e0432e79f02158891216b95c"
+      "byteLength": 8382871,
+      "documentCount": 5508,
+      "sha256": "6a44a514c02828b5130e5ef4b840252a8a33756156d2f888938ad4063e25f038"
     },
     {
       "name": "llms-full.003.txt",
-      "byteLength": 8387692,
-      "documentCount": 6810,
-      "sha256": "54ddee0a58bc4a40c93fad10fe3d9f615d369ecab3f19741b9fbc969e47f7f7b"
+      "byteLength": 8387367,
+      "documentCount": 6721,
+      "sha256": "7abdf08e318686e6d03f08bde4d55391499e408afaa6c56b4f4df7be43e457b4"
     },
     {
       "name": "llms-full.004.txt",
-      "byteLength": 3265330,
-      "documentCount": 2130,
-      "sha256": "7337331cfd09a895f82cf46692280c04b8b333af91ac4e56e3daf918a8f4edaa"
+      "byteLength": 3539001,
+      "documentCount": 2323,
+      "sha256": "6afbf99e25de9bdd268bdcf3996e52a4989d8186c6b82c395bdc5be7ce20a757"
     }
   ],
-  "outputDigest": "249cfd85f2f5172eaa8e2e09556be4b4030a52918481b2cb005fb55da5283721",
+  "outputDigest": "bb2a6eba08d588cac64f503a3a2ce081df388ee87b6691f5f2dc049402939f40",
   "notes": [
     "Generated from Apple's public DocC endpoints: the framework index under /tutorials/data/index and the render JSON under /tutorials/data/documentation.",
-    "6 frameworks in this catalog, captured at 2026-10-04T18:39:02.454Z.",
+    "6 frameworks in this catalog, captured at 2026-12-20T22:02:35.304Z.",
     "Apple publishes continuously and exposes no release tag, so the pin is a digest of the catalog inventory plus a digest of every render payload this snapshot was converted from, rather than a source commit; a rebuild reproduces this snapshot only while Apple still serves those bytes.",
     "Weekly reconciliation rechecks the catalog inventory only. A prose-only edit that leaves the inventory unchanged is detected by an explicit full rebuild, not by the inexpensive weekly check.",
     "Documentation content remains Apple Inc.'s copyrighted material, redistributed here under the developer.apple.com terms of use recorded in LICENSE.upstream."

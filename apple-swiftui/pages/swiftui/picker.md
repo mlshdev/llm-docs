@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/picker
 
 # Picker
@@ -162,6 +162,7 @@ VStack {
 
 - [init(\_:selection:content:)](picker/init%28__selection_content_%29.md): Conforms when `Label` is `Text`, `SelectionValue` conforms to `Hashable`, and `Content` conforms to `View`. Creates a picker that generates its label from a localized string resource.
 - [init(selection:content:label:)](picker/init%28selection_content_label_%29.md): Conforms when `Label` conforms to `View`, `SelectionValue` conforms to `Hashable`, and `Content` conforms to `View`. Creates a picker that displays a custom label.
+- [init(selection:label:content:)](picker/init%28selection_label_content_%29.md): Deprecated. Conforms when `Label` conforms to `View`, `SelectionValue` conforms to `Hashable`, and `Content` conforms to `View`. Creates a picker that displays a custom label.
 
 ### Creating a picker for a collection
 
@@ -174,10 +175,6 @@ VStack {
 - [init(\_:image:sources:selection:content:)](picker/init%28__image_sources_selection_content_%29.md): Conforms when `Label` is `Label<Text, Image>`, `SelectionValue` conforms to `Hashable`, and `Content` conforms to `View`. Creates a picker that generates its label from a localized string resource and image resource.
 - [init(\_:systemImage:selection:content:)](picker/init%28__systemimage_selection_content_%29.md): Conforms when `Label` is `Label<Text, Image>`, `SelectionValue` conforms to `Hashable`, and `Content` conforms to `View`. Creates a picker that generates its label from a localized string key and system image.
 - [init(\_:systemImage:sources:selection:content:)](picker/init%28__systemimage_sources_selection_content_%29.md): Conforms when `Label` is `Label<Text, Image>`, `SelectionValue` conforms to `Hashable`, and `Content` conforms to `View`. Creates a picker bound to a collection of bindings that generates its label from a string.
-
-### Deprecated initializers
-
-- [init(selection:label:content:)](picker/init%28selection_label_content_%29.md): Deprecated. Conforms when `Label` conforms to `View`, `SelectionValue` conforms to `Hashable`, and `Content` conforms to `View`. Creates a picker that displays a custom label.
 
 ### Initializers
 

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/modifiedcontent
 
 # ModifiedContent
@@ -23,19 +23,12 @@ A value with a modifier applied to it.
 - [content](modifiedcontent/content.md): The content that the modifier transforms into a new view or new view modifier.
 - [modifier](modifiedcontent/modifier.md): The view modifier.
 
+### Deprecated
+
+- [Deprecated symbols](modifiedcontent-deprecated.md): Review symbols that are no longer in active development, and their recommended replacements.
+
 ### Instance Methods
 
-- [accessibility(activationPoint:)](modifiedcontent/accessibility%28activationpoint_%29.md): Deprecated. Conforms when `Modifier` is `AccessibilityAttachmentModifier`. Specifies the point where activations occur in the view.
-- [accessibility(addTraits:)](modifiedcontent/accessibility%28addtraits_%29.md): Deprecated. Conforms when `Modifier` is `AccessibilityAttachmentModifier`. Adds the given traits to the view.
-- [accessibility(hidden:)](modifiedcontent/accessibility%28hidden_%29.md): Deprecated. Conforms when `Modifier` is `AccessibilityAttachmentModifier`. Specifies whether to hide this view from system accessibility features.
-- [accessibility(hint:)](modifiedcontent/accessibility%28hint_%29.md): Deprecated. Conforms when `Modifier` is `AccessibilityAttachmentModifier`. Communicates to the user what happens after performing the view’s action.
-- [accessibility(identifier:)](modifiedcontent/accessibility%28identifier_%29.md): Deprecated. Conforms when `Modifier` is `AccessibilityAttachmentModifier`. Uses the specified string to identify the view.
-- [accessibility(inputLabels:)](modifiedcontent/accessibility%28inputlabels_%29.md): Deprecated. Conforms when `Modifier` is `AccessibilityAttachmentModifier`. Sets alternate input labels with which users identify a view.
-- [accessibility(label:)](modifiedcontent/accessibility%28label_%29.md): Deprecated. Conforms when `Modifier` is `AccessibilityAttachmentModifier`. Adds a label to the view that describes its contents.
-- [accessibility(removeTraits:)](modifiedcontent/accessibility%28removetraits_%29.md): Deprecated. Conforms when `Modifier` is `AccessibilityAttachmentModifier`. Removes the given traits from this view.
-- [accessibility(selectionIdentifier:)](modifiedcontent/accessibility%28selectionidentifier_%29.md): Deprecated. Conforms when `Modifier` is `AccessibilityAttachmentModifier`. Sets a selection identifier for this view’s accessibility element.
-- [accessibility(sortPriority:)](modifiedcontent/accessibility%28sortpriority_%29.md): Deprecated. Conforms when `Modifier` is `AccessibilityAttachmentModifier`. Sets the sort priority order for this view’s accessibility element, relative to other elements at the same level.
-- [accessibility(value:)](modifiedcontent/accessibility%28value_%29.md): Deprecated. Conforms when `Modifier` is `AccessibilityAttachmentModifier`. Adds a textual description of the value that the view contains.
 - [accessibilityAction(\_:\_:)](modifiedcontent/accessibilityaction%28____%29.md): Conforms when `Modifier` is `AccessibilityAttachmentModifier`. Adds an accessibility action to the view. Actions allow assistive technologies, such as the VoiceOver, to interact with the view by invoking the action.
 - [accessibilityAction(\_:intent:)](modifiedcontent/accessibilityaction%28__intent_%29.md): Conforms when `Modifier` is `AccessibilityAttachmentModifier`. Adds an accessibility action representing `actionKind` to the view. Actions allow assistive technologies, such as the VoiceOver, to interact with the view by invoking the action. When the action is performed, the `intent` will be invoked.
 - [accessibilityAction(named:\_:)](modifiedcontent/accessibilityaction%28named___%29.md): Conforms when `Modifier` is `AccessibilityAttachmentModifier`. Adds an accessibility action to the view. Actions allow assistive technologies, such as the VoiceOver, to interact with the view by invoking the action.

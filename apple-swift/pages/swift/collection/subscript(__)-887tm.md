@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/collection/subscript(_:)-887tm
 
 # subscript(\_:)
@@ -45,6 +45,14 @@ You can subscript a collection with any valid index other than the collection’
 - [subscript(\_:)](subscript%28__%29-593m9.md)
 - [subscript(\_:)](subscript%28__%29-6dbv1.md): Accesses a view of this collection with the elements at the given indices.
 - [subscript(\_:)](subscript%28__%29-6nizk.md): Conforms when `SubSequence` is `Slice<Self>`. Accesses a contiguous subrange of the collection’s elements.
+
+### CxxMutableRandomAccessCollection Implementations
+
+- [subscript(\_:)](https://developer.apple.com/documentation/cxx/cxxmutablerandomaccesscollection/subscript%28_:%29): A C++ implementation of the subscript might be more performant. This overload should only be used if the C++ type does not define `operator[]`.
+
+### CxxRandomAccessCollection Implementations
+
+- [subscript(\_:)](https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection/subscript%28_:%29): A C++ implementation of the subscript might be more performant. This overload should only be used if the C++ type does not define `operator[]`.
 
 ### MutableCollection Implementations
 

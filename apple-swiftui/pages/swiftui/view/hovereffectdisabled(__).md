@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/hovereffectdisabled(_:)
 
 # hoverEffectDisabled(\_:)
@@ -45,7 +45,6 @@ HStack {
 ### Responding to hover events
 
 - [onHover(perform:)](onhover%28perform_%29.md): Adds an action to perform when the user moves the pointer over or away from the view’s frame.
-- [onContinuousHover(coordinateSpace:perform:)](oncontinuoushover%28coordinatespace_perform_%29.md): Adds an action to perform when the pointer enters, moves within, and exits the view’s bounds.
 - [hoverEffect(\_:isEnabled:)](hovereffect%28__isenabled_%29.md): Applies a hover effect to this view.
 - [defaultHoverEffect(\_:)](defaulthovereffect%28__%29.md): Sets the default hover effect to use for views within this view.
 - [isHoverEffectEnabled](../environmentvalues/ishovereffectenabled.md): A Boolean value that indicates whether the view associated with this environment allows hover effects to be displayed.
@@ -53,3 +52,4 @@ HStack {
 - [HoverEffectPhaseOverride](../hovereffectphaseoverride.md): Options for overriding a hover effect’s current phase.
 - [OrnamentHoverContentEffect](../ornamenthovercontenteffect.md): Presents an ornament on hover using a custom effect.
 - [OrnamentHoverEffect](../ornamenthovereffect.md): Presents an ornament on hover.
+- [onContinuousHover(coordinateSpace:perform:)](oncontinuoushover%28coordinatespace_perform_%29.md): Adds an action to perform when the pointer enters, moves within, and exits the view’s bounds.

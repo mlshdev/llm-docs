@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-9082c97cb632; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple iOS and iPadOS snapshot-fa66c05ab1f1; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/ios-ipados-release-notes
 
 # iOS & iPadOS Release Notes
@@ -23,7 +23,8 @@ When writing your report, please include the full version number in the title an
 
 ### iOS & iPadOS 27
 
-- [iOS & iPadOS 27.3 RC Release Notes](ios-ipados-release-notes/ios-ipados-27_3-release-notes.md): Update your apps to use new features, and test your apps against API changes.
+- [iOS & iPadOS 27.4 Beta Release Notes](ios-ipados-release-notes/ios-ipados-27_4-release-notes.md): Update your apps to use new features, and test your apps against API changes.
+- [iOS & iPadOS 27.3 Release Notes](ios-ipados-release-notes/ios-ipados-27_3-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [iOS & iPadOS 27.2 Release Notes](ios-ipados-release-notes/ios-ipados-27_2-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 - [iOS & iPadOS 27 Release Notes](ios-ipados-release-notes/ios-ipados-27-release-notes.md): Update your apps to use new features, and test your apps against API changes.
 

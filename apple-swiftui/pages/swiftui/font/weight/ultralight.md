@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/font/weight/ultralight
 
 # ultraLight
@@ -17,11 +17,11 @@ static let ultraLight: Font.Weight
 
 ### Getting font weights
 
-- [black](black.md)
+- [thin](thin.md)
+- [light](light.md)
+- [regular](regular.md)
+- [medium](medium.md)
+- [semibold](semibold.md)
 - [bold](bold.md)
 - [heavy](heavy.md)
-- [light](light.md)
-- [medium](medium.md)
-- [regular](regular.md)
-- [semibold](semibold.md)
-- [thin](thin.md)
+- [black](black.md)

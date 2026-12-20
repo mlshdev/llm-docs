@@ -1,13 +1,13 @@
-# Apple Swift snapshot-3cd4d1098779: full documentation
+# Apple Swift snapshot-a337880801c0: full documentation
 
 Source: https://developer.apple.com/documentation/swift
-Catalog snapshot: 3cd4d1098779f6b6fc16e524bcbb296cd3ca44b5de1a8f9d83171d61b7b63adb
-Content digest: cb3ffbf838cd5f0be6ae77f16fdae59481730abbd878246936617c12df1785d3
-Captured at: 2026-10-04T18:39:02.454Z
+Catalog snapshot: a337880801c083133dee2d0f71bd4ae986748807cc1988db4d55589e82e2867e
+Content digest: a70083c06f79d631c9e931478b925b9f0ebfe4fa30ca765d65ee5d31e175197d
+Captured at: 2026-12-20T22:02:35.304Z
 
 This corpus is published as 4 retrieval-sized volumes. Read the volumes in order for the complete corpus.
 
-- [Volume 1](llms-full.001.txt): 5204 documents, 8387751 bytes, SHA-256 `06806f59274901c9b053b4c66e87e75cdab66c17faf81fe1fd9550dde2be3edb`.
-- [Volume 2](llms-full.002.txt): 5550 documents, 8388442 bytes, SHA-256 `7b792e7e12304b1833d19ca30a829038b2c8fa97e0432e79f02158891216b95c`.
-- [Volume 3](llms-full.003.txt): 6810 documents, 8387692 bytes, SHA-256 `54ddee0a58bc4a40c93fad10fe3d9f615d369ecab3f19741b9fbc969e47f7f7b`.
-- [Volume 4](llms-full.004.txt): 2130 documents, 3265330 bytes, SHA-256 `7337331cfd09a895f82cf46692280c04b8b333af91ac4e56e3daf918a8f4edaa`.
+- [Volume 1](llms-full.001.txt): 5165 documents, 8383048 bytes, SHA-256 `57f3edb16096527d02b540efd1fe4e90ed46aed4aec048220a747ba5ad6e775c`.
+- [Volume 2](llms-full.002.txt): 5508 documents, 8382871 bytes, SHA-256 `6a44a514c02828b5130e5ef4b840252a8a33756156d2f888938ad4063e25f038`.
+- [Volume 3](llms-full.003.txt): 6721 documents, 8387367 bytes, SHA-256 `7abdf08e318686e6d03f08bde4d55391499e408afaa6c56b4f4df7be43e457b4`.
+- [Volume 4](llms-full.004.txt): 2323 documents, 3539001 bytes, SHA-256 `6afbf99e25de9bdd268bdcf3996e52a4989d8186c6b82c395bdc5be7ce20a757`.

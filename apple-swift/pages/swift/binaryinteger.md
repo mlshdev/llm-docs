@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/binaryinteger
 
 # BinaryInteger
@@ -197,19 +197,6 @@ if z > x {
 - [trailingZeroBitCount](binaryinteger/trailingzerobitcount.md): The number of trailing zeros in this value’s binary representation.
 - [words](binaryinteger/words-swift.property.md): A collection containing the words of this value’s binary representation, in order from the least significant to most significant.
 - [Words](binaryinteger/words-swift.associatedtype.md): A type that represents the words of a binary integer.
-
-### Operators
-
-- [%(\_:\_:)](binaryinteger/_%28____%29-30ngi.md): Returns the remainder of dividing the first value by the second.
-- [^(\_:\_:)](binaryinteger/_%28____%29-3qw5d.md): Returns the result of performing a bitwise XOR operation on the two given values.
-- [|(\_:\_:)](binaryinteger/_%28____%29-6qhsw.md): Returns the result of performing a bitwise OR operation on the two given values.
-- [^=(\_:\_:)](binaryinteger/_=%28____%29-1fatv.md): Stores the result of performing a bitwise XOR operation on the two given values in the left-hand-side variable.
-- [|=(\_:\_:)](binaryinteger/_=%28____%29-4vfmj.md): Stores the result of performing a bitwise OR operation on the two given values in the left-hand-side variable.
-- [%=(\_:\_:)](binaryinteger/_=%28____%29-79wgi.md): Divides the first value by the second and stores the remainder in the left-hand-side variable.
-- [\<\<(\_:\_:)](binaryinteger/__%28____%29-28lmu.md): Returns the result of shifting a value’s binary representation the specified number of digits to the left.
-- [\>\>(\_:\_:)](binaryinteger/__%28____%29-4vnij.md): Returns the result of shifting a value’s binary representation the specified number of digits to the right.
-- [\>\>=(\_:\_:)](binaryinteger/__=%28____%29-5lhky.md): Stores the result of shifting a value’s binary representation the specified number of digits to the right in the left-hand-side variable.
-- [\<\<=(\_:\_:)](binaryinteger/__=%28____%29-9pzpp.md): Stores the result of shifting a value’s binary representation the specified number of digits to the left in the left-hand-side variable.
 
 ### Initializers
 

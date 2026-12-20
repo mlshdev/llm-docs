@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/scene/onchange(of:perform:)
 
 # onChange(of:perform:)
@@ -68,3 +68,10 @@ The system may call the action closure on the main actor, so avoid long-running 
 ```
 
 The system passes the new value into the closure. If you need the old value, capture it in the closure.
+
+## See Also
+
+### Watching for changes
+
+- [onChange(of:initial:\_:)](onchange%28of_initial___%29.md): Adds an action to perform when the given value changes.
+- [handlesExternalEvents(matching:)](handlesexternalevents%28matching_%29.md): Specifies the external events for which SwiftUI opens a new instance of the modified scene.

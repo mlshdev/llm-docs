@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/maintaining-state-in-your-apps
 
 # Maintaining State in Your Apps
@@ -56,6 +56,6 @@ Using this approach is prone to mistakes for a few reasons, in ways that can lea
 
 ## See Also
 
-### Data Flow and Control Flow
+### Data flow and control flow
 
 - [Preventing Timing Problems When Using Closures](preventing-timing-problems-when-using-closures.md): Understand how different API calls to your closures can affect your app.

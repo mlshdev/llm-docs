@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/floatingpoint/isnormal
 
 # isNormal
@@ -20,3 +20,15 @@ var isNormal: Bool { get }
 ## Discussion
 
 A *normal* value is a finite number that uses the full precision available to values of a type. Zero is neither a normal nor a subnormal number.
+
+## See Also
+
+### Querying a floating point value’s state
+
+- [isCanonical](iscanonical.md): A Boolean value indicating whether the instance’s representation is in its canonical form.
+- [isFinite](isfinite.md): A Boolean value indicating whether this instance is finite.
+- [isInfinite](isinfinite.md): A Boolean value indicating whether the instance is infinite.
+- [isNaN](isnan.md): A Boolean value indicating whether the instance is NaN (“not a number”).
+- [isSignalingNaN](issignalingnan.md): A Boolean value indicating whether the instance is a signaling NaN.
+- [isSubnormal](issubnormal.md): A Boolean value indicating whether the instance is subnormal.
+- [isZero](iszero.md): A Boolean value indicating whether the instance is equal to zero.

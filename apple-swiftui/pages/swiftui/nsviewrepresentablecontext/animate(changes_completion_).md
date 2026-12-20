@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/nsviewrepresentablecontext/animate(changes:completion:)
 
 # animate(changes:completion:)
@@ -25,7 +25,7 @@ Animates changes using the animation in the current transaction.
 
 ## Discussion
 
-This combines doc://com.apple.documentation/documentation/appkit/nsanimationcontext/4433144-animate with the current transaction’s animation. When you start a SwiftUI animation using [withAnimation(\_:\_:)](../withanimation%28____%29.md) and have a mutated SwiftUI state that causes the representable object to update, use this method to animate changes in the representable object using the same `Animation` timing.
+This combines [animate(\_:changes:completion:)](https://developer.apple.com/documentation/appkit/nsanimationcontext/animate%28_:changes:completion:%29) with the current transaction’s animation. When you start a SwiftUI animation using [withAnimation(\_:\_:)](../withanimation%28____%29.md) and have a mutated SwiftUI state that causes the representable object to update, use this method to animate changes in the representable object using the same `Animation` timing.
 
 ```swift
 struct ContentView: View {

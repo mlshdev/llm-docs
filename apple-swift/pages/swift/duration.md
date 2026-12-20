@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/duration
 
 # Duration
@@ -42,6 +42,9 @@ Typical construction of `Duration` values should be created via the static metho
 - [milliseconds(\_:)](duration/milliseconds%28__%29-7ledy.md): Construct a `Duration` given a number of seconds milliseconds as a `Double` by converting the value into the closest attosecond scale value.
 - [microseconds(\_:)](duration/microseconds%28__%29-1zzcc.md): Construct a `Duration` given a number of seconds microseconds as a `Double` by converting the value into the closest attosecond scale value.
 - [microseconds(\_:)](duration/microseconds%28__%29-2majo.md): Construct a `Duration` given a number of microseconds represented as a `BinaryInteger`.
+- [nanoseconds(\_:)](duration/nanoseconds%28__%29-8nsaz.md): Construct a `Duration` given a number of nanoseconds represented as a `BinaryInteger`.
+- [nanoseconds(\_:)](duration/nanoseconds%28__%29-1cg32.md): Construct a `Duration` given a number of nanoseconds as a `Double` by converting the value into the closest attosecond scale value.
+- [init(attoseconds:)](duration/init%28attoseconds_%29.md): Construct a `Duration` from the given number of attoseconds.
 
 ### Accessing a duration’s components
 
@@ -55,20 +58,16 @@ Typical construction of `Duration` values should be created via the static metho
 - [/=(\_:\_:)](duration/_=%28____%29-10rgx.md)
 - [/=(\_:\_:)](duration/_=%28____%29-1qfv3.md)
 
+### Converting a duration
+
+- [attoseconds](duration/attoseconds.md): The number of attoseconds represented by this `Duration`.
+
 ### Formatting a duration
 
 - [formatted()](duration/formatted%28%29.md): Formats the string using a localized hour-minute-second time pattern.
 - [formatted(\_:)](duration/formatted%28__%29.md): Formats the duration, using the provided format style.
 - [Duration.TimeFormatStyle](duration/timeformatstyle.md): A format style that shows durations in a compact, localized format with separators.
 - [Duration.UnitsFormatStyle](duration/unitsformatstyle.md): A format style that shows durations with localized labeled components
-
-### Initializers
-
-- [init(attoseconds:)](duration/init%28attoseconds_%29.md): Construct a `Duration` from the given number of attoseconds.
-
-### Instance Properties
-
-- [attoseconds](duration/attoseconds.md): The number of attoseconds represented by this `Duration`.
 
 ### Type Aliases
 
@@ -79,11 +78,6 @@ Typical construction of `Duration` values should be created via the static metho
 ### Type Properties
 
 - [defaultResolverSpecification](duration/defaultresolverspecification.md)
-
-### Type Methods
-
-- [nanoseconds(\_:)](duration/nanoseconds%28__%29-1cg32.md): Construct a `Duration` given a number of nanoseconds as a `Double` by converting the value into the closest attosecond scale value.
-- [nanoseconds(\_:)](duration/nanoseconds%28__%29-8nsaz.md): Construct a `Duration` given a number of nanoseconds represented as a `BinaryInteger`.
 
 ### Default Implementations
 

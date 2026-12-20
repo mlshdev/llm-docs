@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/textfieldstyle(_:)
 
 # textFieldStyle(\_:)
@@ -24,3 +24,4 @@ nonisolated func textFieldStyle<S>(_ style: S) -> some View where S : TextFieldS
 - [TextField](../textfield.md): A control that displays an editable text interface.
 - [SecureField](../securefield.md): A control into which people securely enter private text.
 - [TextEditor](../texteditor.md): A view that can display and edit long-form text.
+- [TextFieldLink](../textfieldlink.md): A control that requests text input from the user when pressed.

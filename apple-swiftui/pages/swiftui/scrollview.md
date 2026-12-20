@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/scrollview
 
 # ScrollView
@@ -75,8 +75,8 @@ To perform programmatic scrolling, wrap one or more scroll views with a [ScrollV
 
 ### Creating a scroll view
 
-- [init(\_:showsIndicators:content:)](scrollview/init%28__showsindicators_content_%29.md): Deprecated. Creates a new instance that’s scrollable in the direction of the given axis and can show indicators while scrolling.
 - [init(\_:content:)](scrollview/init%28__content_%29.md): Conforms when `Content` conforms to `View`. Creates a new instance that’s scrollable in the direction of the given axis and can show indicators while scrolling.
+- [init(\_:showsIndicators:content:)](scrollview/init%28__showsindicators_content_%29.md): Deprecated. Creates a new instance that’s scrollable in the direction of the given axis and can show indicators while scrolling.
 
 ### Configuring a scroll view
 

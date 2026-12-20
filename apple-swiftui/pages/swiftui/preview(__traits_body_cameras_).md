@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/preview(_:traits:body:cameras:)
 
 # Preview(\_:traits:body:cameras:)
@@ -41,7 +41,7 @@ If you use one of the preview macros that doesn’t include a `cameras` closure,
 
 > **Note**
 
-> In addition to using fixed camera perspectives, you can also interactively alter the viewpoint of a preview in the canvas using controls like those that Simulator provides. For more information, see [Interacting with your visionOS app in Device Hub](https://developer.apple.com/documentation/xcode/interacting-with-your-visionos-app-in-device-hub).
+> In addition to using fixed camera perspectives, you can also interactively alter the viewpoint of a preview in the canvas using controls like those that Simulator provides. For more information, see [Interacting with your app in Device Hub](https://developer.apple.com/documentation/xcode/interacting-with-your-app-in-device-hub).
 
 Other preview macros provide different customization options. For example, if you want to preview the view as it would appear in a particular kind of scene, you can use [Preview(\_:immersionStyle:traits:body:cameras:)](preview%28__immersionstyle_traits_body_cameras_%29.md) or [Preview(\_:windowStyle:traits:body:cameras:)](preview%28__windowstyle_traits_body_cameras_%29.md).
 

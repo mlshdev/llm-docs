@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/array
 
 # Array
@@ -252,6 +252,7 @@ In addition to using an array literal, you can also create an array using these 
 - [init(\_:)](array/init%28__%29-1ip9h.md): Creates a new instance of a collection containing the elements of a sequence.
 - [init(\_:)](array/init%28__%29-236cl.md): Creates an array containing the elements of a sequence.
 - [init(repeating:count:)](array/init%28repeating_count_%29.md): Creates a new array containing the specified number of a single, repeated value.
+- [init(capacity:initializingWith:)](array/init%28capacity_initializingwith_%29.md): Creates an array with the specified capacity, and then calls the given closure with an output span covering the array’s uninitialized memory.
 - [init(unsafeUninitializedCapacity:initializingWith:)](array/init%28unsafeuninitializedcapacity_initializingwith_%29.md): Creates an array with the specified capacity, and then calls the given closure with a buffer covering the array’s uninitialized memory.
 
 ### Inspecting an Array
@@ -280,6 +281,7 @@ In addition to using an array literal, you can also create an array using these 
 - [replaceSubrange(\_:with:)](array/replacesubrange%28__with_%29.md): Replaces a range of elements with the elements in the specified collection.
 - [replaceSubrange(\_:with:)](array/replacesubrange%28__with_%29-7293p.md): Replaces the specified subrange of elements with the given collection.
 - [reserveCapacity(\_:)](array/reservecapacity%28__%29.md): Reserves enough space to store the specified number of elements.
+- [append(addingCapacity:initializingWith:)](array/append%28addingcapacity_initializingwith_%29.md): Grows the array to have enough capacity for the specified number of elements, then calls the closure with an output span covering the array’s uninitialized memory.
 
 ### Combining Arrays
 
@@ -393,6 +395,7 @@ In addition to using an array literal, you can also create an array using these 
 - [starts(with:by:)](array/starts%28with_by_%29.md): Returns a Boolean value indicating whether the initial elements of the sequence are equivalent to the elements in another sequence, using the given predicate as the equivalence test.
 - [lexicographicallyPrecedes(\_:)](array/lexicographicallyprecedes%28__%29.md): Conforms when `Element` conforms to `Comparable`. Returns a Boolean value indicating whether the sequence precedes another sequence in a lexicographical (dictionary) ordering, using the less-than operator (`<`) to compare elements.
 - [lexicographicallyPrecedes(\_:by:)](array/lexicographicallyprecedes%28__by_%29.md): Returns a Boolean value indicating whether the sequence precedes another sequence in a lexicographical (dictionary) ordering, using the given predicate to compare elements.
+- [isTriviallyIdentical(to:)](array/istriviallyidentical%28to_%29.md): Returns a boolean value indicating whether this array is identical to `other`.
 
 ### Manipulating Indices
 
@@ -433,6 +436,7 @@ In addition to using an array literal, you can also create an array using these 
 
 - [init(\_:)](array/init%28__%29-2ln1a.md): Conforms when `Element` conforms to `MLDataValueConvertible`. Constructs an Array with the elements of a DataColumn.
 - [init(\_:)](array/init%28__%29-86ka8.md): Conforms when `Element` is `MLDataValue`. Constructs an Array with the elements of an MLUntypedColumn.
+- [init(from:)](array/init%28from_%29.md): Conforms when `Element` conforms to `Decodable`. Creates a new array by decoding from the given decoder.
 
 ### Related Array Types
 
@@ -454,6 +458,11 @@ Use bridged reference types when you need reference semantics or Foundation-spec
 - [Array.ArrayLiteralElement](array/arrayliteralelement.md): The type of the elements of an array literal.
 - [Array.SubSequence](array/subsequence.md): A collection representing a contiguous subrange of this collection’s elements. The subsequence shares indices with the original collection.
 
+### Working with Spans
+
+- [span](array/span.md): A span over the elements of this array.
+- [mutableSpan](array/mutablespan.md): A mutable span over the elements of this array.
+
 ### Infrequently Used Functionality
 
 - [init(arrayLiteral:)](array/init%28arrayliteral_%29.md): Creates an array from the given array literal.
@@ -461,7 +470,6 @@ Use bridged reference types when you need reference semantics or Foundation-spec
 
 ### Initializers
 
-- [init(capacity:initializingWith:)](array/init%28capacity_initializingwith_%29.md): Creates an array with the specified capacity, and then calls the given closure with an output span covering the array’s uninitialized memory.
 - [init(fromSplitComplex:scale:count:)](array/init%28fromsplitcomplex_scale_count_%29-5eirc.md): Conforms when `Element` is `Float`. Creates a new array of single-precision values from a `DSPSplitComplex` structure.
 - [init(fromSplitComplex:scale:count:)](array/init%28fromsplitcomplex_scale_count_%29-5kgr3.md): Conforms when `Element` is `Double`. Creates a new array of single-precision values from a `DSPDoubleSplitComplex` structure.
 
@@ -470,13 +478,9 @@ Use bridged reference types when you need reference semantics or Foundation-spec
 - [byStateReportingDomain](array/bystatereportingdomain-7plu4.md): Conforms when `Element` is `MetricReport.IntervalEntry`. All states from all interval entries grouped by their StateReporting domain.
 - [byStateReportingDomain](array/bystatereportingdomain-8k1ux.md): Conforms when `Element` is `MetricReport.StateEntry`. State entries grouped by their StateReporting domain.
 - [fullDayEntry](array/fulldayentry.md): Conforms when `Element` is `MetricReport.IntervalEntry`. The full day interval entry spanning the entire report collection period.
-- [mutableSpan](array/mutablespan.md): A mutable span over the elements of this array.
-- [span](array/span.md): A span over the elements of this array.
 
 ### Instance Methods
 
-- [append(addingCapacity:initializingWith:)](array/append%28addingcapacity_initializingwith_%29.md): Grows the array to have enough capacity for the specified number of elements, then calls the closure with an output span covering the array’s uninitialized memory.
-- [isTriviallyIdentical(to:)](array/istriviallyidentical%28to_%29.md): Returns a boolean value indicating whether this array is identical to `other`.
 - [makeSamples(\_:targetCount:sessionProvider:validator:)](array/makesamples%28__targetcount_sessionprovider_validator_%29-5j7t0.md): Generates synthetic data based on this dataset and returns a stream of new samples.
 - [makeSamples(\_:targetCount:sessionProvider:validator:)](array/makesamples%28__targetcount_sessionprovider_validator_%29-5s9y1.md): Conforms when `Element` conforms to `ModelSampleProtocol` and `Generable`. Generates synthetic data based on this dataset and returns a stream of new samples.
 - [toDictionary(with:)](array/todictionary%28with_%29.md)
@@ -530,6 +534,7 @@ Use bridged reference types when you need reference semantics or Foundation-spec
 
 - [AccelerateBuffer](https://developer.apple.com/documentation/accelerate/acceleratebuffer)
 - [AccelerateMutableBuffer](https://developer.apple.com/documentation/accelerate/acceleratemutablebuffer)
+- [AppEntityCollectionValue](https://developer.apple.com/documentation/appintents/appentitycollectionvalue)
 - [AppExtensionScene](https://developer.apple.com/documentation/extensionkit/appextensionscene)
 - [Attachable](https://developer.apple.com/documentation/testing/attachable)
 - [BNNSGraph.Builder.OperationParameter](https://developer.apple.com/documentation/accelerate/bnnsgraph/builder/operationparameter)
@@ -557,6 +562,7 @@ Use bridged reference types when you need reference semantics or Foundation-spec
 - [ExpressibleByArrayLiteral](expressiblebyarrayliteral.md)
 - [Generable](https://developer.apple.com/documentation/foundationmodels/generable)
 - [Hashable](hashable.md)
+- [HomeContent](https://developer.apple.com/documentation/homeextensions/homecontent)
 - [InstructionsRepresentable](https://developer.apple.com/documentation/foundationmodels/instructionsrepresentable)
 - [IntentValueConvertible](https://developer.apple.com/documentation/appintents/intentvalueconvertible)
 - [IntentValueExpressing](https://developer.apple.com/documentation/appintents/intentvalueexpressing)
@@ -577,10 +583,7 @@ Use bridged reference types when you need reference semantics or Foundation-spec
 
 ## See Also
 
-### Standard Library
+### Arrays and Dictionaries
 
-- [Int](int.md): A signed integer value type.
-- [Double](double.md): A double-precision (64-bit), floating-point value type.
-- [String](string.md): A Unicode string value that is a collection of characters.
 - [Dictionary](dictionary.md): A collection whose elements are key-value pairs.
-- [Swift Standard Library](swift-standard-library.md): Solve complex problems and write high-performance, readable code.
+- [InlineArray](inlinearray.md): A fixed-size array.

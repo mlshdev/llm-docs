@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/animation(_:body:)
 
 # animation(\_:body:)
@@ -35,5 +35,5 @@ MyView(isActive: isActive)
 
 ### Adding state-based animation to a view
 
-- [animation(\_:)](animation%28__%29.md): Conforms when `Self` conforms to `Equatable`. Applies the given animation to this view when this view changes.
 - [animation(\_:value:)](animation%28__value_%29.md): Applies the given animation to this view when the specified value changes.
+- [animation(\_:)](animation%28__%29.md): Conforms when `Self` conforms to `Equatable`. Applies the given animation to this view when this view changes.

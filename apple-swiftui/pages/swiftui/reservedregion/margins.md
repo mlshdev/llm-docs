@@ -1,13 +1,13 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/reservedregion/margins
 
 # margins
 
 **Framework:** SwiftUI  
 **Kind:** Instance Property  
-**Availability:** iOS 27.1+ beta · iPadOS 27.1+ beta · Mac Catalyst 27.1+ · macOS 27.1+ · tvOS 27.1+ · visionOS 27.1+ · watchOS 27.1+
+**Availability:** iOS 27.1+ · iPadOS 27.1+ · Mac Catalyst 27.1+ · macOS 27.1+ · tvOS 27.1+ · visionOS 27.1+ · watchOS 27.1+
 
-The margins included in the frame around the rect for interactive content.
+The extra space around the reserved area that keeps interactive content clear of it.
 
 ## Declaration
 
@@ -15,13 +15,14 @@ The margins included in the frame around the rect for interactive content.
 var margins: EdgeInsets { get }
 ```
 
+<a id="discussion"></a>
+
+## Discussion
+
+The region’s [frame](frame.md) already includes these margins.
+
 ## See Also
 
-### Getting region details
+### Getting the region’s geometry
 
-- [id](id-swift.property.md): The identifier of the region.
-- [ReservedRegion.ID](id-swift.struct.md): An identifier for a reserved region.
-- [frame](frame.md): The rect of the region in the view’s coordinate space, including the margins.
-- [isActive](isactive.md): Whether the region is active.
-- [kind](kind-swift.property.md): The kind of the region.
-- [ReservedRegion.Kind](kind-swift.struct.md): A kind of reserved region.
+- [frame](frame.md): The rectangle that describes the region within your view.

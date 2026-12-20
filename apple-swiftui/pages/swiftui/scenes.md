@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/scenes
 
 # Scenes
@@ -56,7 +56,7 @@ You configure scenes using modifiers, similar to how you configure views. For ex
 ### Presenting content on an external display
 
 - [sceneAccessory(content:)](view/sceneaccessory%28content_%29.md): Defines any scene accessories associated with `self`.
-- [CameraCaptureAccessory](cameracaptureaccessory.md): Beta. A scene accessory that presents content during camera capture.
+- [CameraCaptureAccessory](cameracaptureaccessory.md): A scene accessory that presents content during camera capture.
 - [SceneAccessoryContent](sceneaccessorycontent.md): Conforming types represent items which define content for scene accessories.
 - [ExternalNonInteractiveAccessory](externalnoninteractiveaccessory.md): A scene accessory that presents non-interactive content on an external display.
 

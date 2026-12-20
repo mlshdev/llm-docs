@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/view/alert(_:ispresented:actions:)
 
 # alert(\_:isPresented:actions:)
@@ -19,7 +19,7 @@ Presents an alert when a given condition is true, using a localized string resou
 ## Parameters
 
 - `titleResource`: Text resource for the localized string that describes the title of the alert.
-- `isPresented`: A binding to a Boolean value that determines whether to present the alert. When the user presses or taps one of the alert’s actions, the system sets this value to `false` and dismisses.
+- `isPresented`: A binding to a Boolean value that determines whether to present the alert. The system presents the alert when the value is `true`. When a person presses or taps one of the alert’s actions, the system sets this value to `false` and dismisses the alert.
 - `actions`: A [ContentBuilder](../contentbuilder.md) returning the alert’s actions.
 
 <a id="discussion"></a>

@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/customizabletoolbarcontent/defaultcustomization(_:options:)
 
 # defaultCustomization(\_:options:)
@@ -56,3 +56,9 @@ ContentView()
         .defaultCustomization(options: .alwaysAvailable)
     }
 ```
+
+## See Also
+
+### Using default options
+
+- [defaultCustomization()](defaultcustomization%28%29.md): Deprecated. Configures customizable toolbar content with the default visibility and options.

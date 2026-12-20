@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/windowgroup/init(_:content:)
 
 # init(\_:content:)
@@ -34,6 +34,8 @@ The window group uses the given view as a template to form the content of each w
 
 ## See Also
 
-### Creating a window group
+### Deprecated
 
 - [init(content:)](init%28content_%29.md): Deprecated. Creates a window group.
+- [init(id:content:)](init%28id_content_%29.md): Deprecated. Creates a window group with an identifier.
+- [init(\_:id:content:)](init%28__id_content_%29.md): Deprecated. Creates a window group with a text view title and an identifier.

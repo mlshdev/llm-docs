@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/collection/count
 
 # count
@@ -30,3 +30,7 @@ To check whether a collection is empty, use its `isEmpty` property instead of co
 ### Collection Implementations
 
 - [count](count-34z72.md): The number of elements in the collection.
+
+### CxxRandomAccessCollection Implementations
+
+- [count](https://developer.apple.com/documentation/cxx/cxxrandomaccesscollection/count)

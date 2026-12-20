@@ -1,10 +1,10 @@
-> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-4800061331f8; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Xcode and developer tools snapshot-18151e573321; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/xcode/autosizing-views-for-localization-in-ios
 
 # Autosizing views for localization in iOS
 
 **Kind:** Sample Code  
-**Availability:** iOS 12.0+ · iPadOS 12.0+ · Mac Catalyst 12.0+ · Xcode 12.0+
+**Availability:** iOS 17.0+ · iPadOS 17.0+ · Mac Catalyst 17.0+ · Xcode 27.0+
 
 Add auto layout constraints to your app to achieve localizable views.
 

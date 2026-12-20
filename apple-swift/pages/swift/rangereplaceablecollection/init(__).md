@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/rangereplaceablecollection/init(_:)
 
 # init(\_:)
@@ -23,4 +23,5 @@ init<S>(_ elements: S) where S : Sequence, Self.Element == S.Element
 
 ### RangeReplaceableCollection Implementations
 
+- [init(\_:)](init%28__%29-22529.md): Creates a collection containing the elements of a C++ container.
 - [init(\_:)](init%28__%29-2c3y1.md): Creates a new instance of a collection containing the elements of a sequence.

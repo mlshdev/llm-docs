@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/string/init(cstring:encoding:)-3qgzd
 
 # init(cString:encoding:)
@@ -28,3 +28,5 @@ init?(cString: UnsafePointer<CChar>, encoding enc: String.Encoding)
 - [init(cString:encoding:)](init%28cstring_encoding_%29-3h7bc.md): Produces a string by copying the null-terminated bytes in a given array, interpreted according to a given encoding.
 - [init(decodingCString:as:)](init%28decodingcstring_as_%29-8way7.md): Deprecated. Creates a new string by copying the null-terminated sequence of code units referenced by the given array.
 - [decodeCString(\_:as:repairingInvalidCodeUnits:)](decodecstring%28__as_repairinginvalidcodeunits_%29-46n2p.md): Creates a new string by copying the null-terminated data referenced by the given pointer using the specified encoding.
+- [init(cString:)](init%28cstring_%29-472zs.md): Deprecated. Creates a new string by copying the null-terminated UTF-8 data referenced by the given array.
+- [init(cString:)](init%28cstring_%29-54awj.md): Deprecated. Creates a new string by copying the null-terminated UTF-8 data referenced by the given array.

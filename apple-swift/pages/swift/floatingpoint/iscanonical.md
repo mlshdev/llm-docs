@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/floatingpoint/iscanonical
 
 # isCanonical
@@ -24,3 +24,15 @@ The [IEEE 754 specification](http://ieeexplore.ieee.org/servlet/opac?punumber=46
 - On platforms that flush subnormal numbers to zero (such as armv7 with the default floating-point environment), Swift interprets subnormal `Float` and `Double` values as non-canonical zeros. (In Swift 5.1 and earlier, `isCanonical` is `true` for these values, which is the incorrect value.)
 - On i386 and x86_64, `Float80` has a number of non-canonical encodings. “Pseudo-NaNs”, “pseudo-infinities”, and “unnormals” are interpreted as non-canonical NaN encodings. “Pseudo-denormals” are interpreted as non-canonical encodings of subnormal values.
 - Decimal floating-point types admit a large number of non-canonical encodings. Consult the IEEE 754 standard for additional details.
+
+## See Also
+
+### Querying a floating point value’s state
+
+- [isFinite](isfinite.md): A Boolean value indicating whether this instance is finite.
+- [isInfinite](isinfinite.md): A Boolean value indicating whether the instance is infinite.
+- [isNaN](isnan.md): A Boolean value indicating whether the instance is NaN (“not a number”).
+- [isNormal](isnormal.md): A Boolean value indicating whether this instance is normal.
+- [isSignalingNaN](issignalingnan.md): A Boolean value indicating whether the instance is a signaling NaN.
+- [isSubnormal](issubnormal.md): A Boolean value indicating whether the instance is subnormal.
+- [isZero](iszero.md): A Boolean value indicating whether the instance is equal to zero.

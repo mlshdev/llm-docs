@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple Swift snapshot-3cd4d1098779; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple Swift snapshot-a337880801c0; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swift/floatingpoint/round()
 
 # round()
@@ -12,3 +12,11 @@
 ```swift
 mutating func round()
 ```
+
+## See Also
+
+### Rounding
+
+- [round(\_:)](round%28__%29.md): Rounds the value to an integral value using the specified rounding rule.
+- [rounded()](rounded%28%29.md)
+- [rounded(\_:)](rounded%28__%29.md): Returns this value rounded to an integral value using the specified rounding rule.

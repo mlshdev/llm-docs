@@ -1,4 +1,4 @@
-> Snapshot-pinned source payload for Apple SwiftUI snapshot-8247613c923d; integrity is recorded in the provenance manifest.
+> Snapshot-pinned source payload for Apple SwiftUI snapshot-60aa4980b862; integrity is recorded in the provenance manifest.
 > Canonical documentation: https://developer.apple.com/documentation/swiftui/pointerstyle/default
 
 # default
@@ -20,6 +20,10 @@ static let `default`: PointerStyle
 ## Discussion
 
 This is the default pointer style for interacting with content and UI elements if no other pointer style is more appropriate. This pointer style displays an arrow in macOS and a circle in iPadOS and visionOS.
+
+The following image shows the default pointer in macOS:
+
+![An arrow pointer.](https://developer.apple.com/images/com.apple.SwiftUI/PointerStyle-default@2x.png)
 
 You might want to set this pointer style explicitly using the [pointerStyle(\_:)](../view/pointerstyle%28__%29.md) modifier to override another style in the environment.
 
