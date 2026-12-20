@@ -1,4 +1,4 @@
-> Pinned source for SearXNG master: [docs/src/searx.search.rst](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/docs/src/searx.search.rst)
+> Pinned source for SearXNG master: [docs/src/searx.search.rst](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/docs/src/searx.search.rst)
 
 <a id="searx-search"></a>
 

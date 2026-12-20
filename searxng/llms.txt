@@ -1,6 +1,6 @@
 # SearXNG master
 
-> Documentation generated from the latest `master` branch commit of [searxng/searxng](https://github.com/searxng/searxng) and pinned to immutable source commit `d370bd309721f54f4548c93c13fc2161153c4634`.
+> Documentation generated from the latest `master` branch commit of [searxng/searxng](https://github.com/searxng/searxng) and pinned to immutable source commit `7338ddb4683a620c534c4803b7c29dc091949131`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for SearXNG master.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -114,6 +114,7 @@
 - [Odysee](pages/docs/dev/engines/online/odysee.md): Static Python API reference (automodule). (111 bytes)
 - [OpenAlex](pages/docs/dev/engines/online/openalex.md): Static Python API reference (automodule). (117 bytes)
 - [Open Library](pages/docs/dev/engines/online/openlibrary.md): Static Python API reference (automodule). (127 bytes)
+- [Parallel API Engine](pages/docs/dev/engines/online/parallelapi.md): Static Python API reference (automodule). (134 bytes)
 - [Peertube Engines](pages/docs/dev/engines/online/peertube.md): Static Python API reference (automodule). (307 bytes)
 - [Piped](pages/docs/dev/engines/online/piped.md): Static Python API reference (automodule). (108 bytes)
 - [PubMed](pages/docs/dev/engines/online/pubmed.md): Static Python API reference (automodule). (111 bytes)
@@ -172,7 +173,7 @@
 - [Suggestion Results](pages/docs/dev/result_types/suggestion.md): The area suggestions results shows the user alternative search terms. (1058 bytes)
 - [Search API](pages/docs/dev/search_api.md): SearXNG supports querying via a simple HTTP API. Two endpoints, / and /search, are supported for both GET and POST methods. The GET method expects parameters as URL query parameters, while the POST method expects parame… (3192 bytes)
 - [Tooling box searxngextra](pages/docs/dev/searxng_extra/index.md): In the folder searxng\extra/ we maintain some tools useful for CI and developers. (291 bytes)
-- [searxngextra/update/](pages/docs/dev/searxng_extra/update.md): [\[source\]](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/searxngextra/update/init.py) (3033 bytes)
+- [searxngextra/update/](pages/docs/dev/searxng_extra/update.md): [\[source\]](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/searxngextra/update/init.py) (3033 bytes)
 - [Simple Theme Templates](pages/docs/dev/templates.md): The simple template is complex, it consists of many different elements and also uses macros and include statements. The following is a rough overview that we would like to give the developer at hand, details must still… (11903 bytes)
 - [Translation](pages/docs/dev/translation.md): Translation takes place on translate.codeberg.org\. (3352 bytes)
 

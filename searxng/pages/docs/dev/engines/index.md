@@ -1,4 +1,4 @@
-> Pinned source for SearXNG master: [docs/dev/engines/index.rst](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/docs/dev/engines/index.rst)
+> Pinned source for SearXNG master: [docs/dev/engines/index.rst](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/docs/dev/engines/index.rst)
 
 <a id="engine-implementations"></a>
 
@@ -41,7 +41,7 @@ determines which [search processor](https://docs.searxng.org/src/searx.search.pr
 the engine.
 
 In this section a list of the engines that are documented is given, a complete
-list of the engines can be found in the source under: [searx/engines](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/searx/engines).
+list of the engines can be found in the source under: [searx/engines](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/searx/engines).
 
 <a id="online-engines"></a>
 

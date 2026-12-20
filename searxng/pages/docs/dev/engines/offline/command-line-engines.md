@@ -1,4 +1,4 @@
-> Pinned source for SearXNG master: [docs/dev/engines/offline/command-line-engines.rst](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/docs/dev/engines/offline/command-line-engines.rst)
+> Pinned source for SearXNG master: [docs/dev/engines/offline/command-line-engines.rst](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/docs/dev/engines/offline/command-line-engines.rst)
 
 <a id="engine-command"></a>
 
@@ -6,7 +6,7 @@
 
 ### info
 
-- [command.py](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/searx/engines/command.py)
+- [command.py](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/searx/engines/command.py)
 - [offline engines](https://docs.searxng.org/dev/engines/index.html#offline-engines)
 
 ### info

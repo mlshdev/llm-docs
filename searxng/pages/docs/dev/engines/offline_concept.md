@@ -1,4 +1,4 @@
-> Pinned source for SearXNG master: [docs/dev/engines/offline_concept.rst](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/docs/dev/engines/offline_concept.rst)
+> Pinned source for SearXNG master: [docs/dev/engines/offline_concept.rst](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/docs/dev/engines/offline_concept.rst)
 
 # Offline Concept
 
@@ -15,8 +15,8 @@ introduced.  An offline engine is an engine which does not need Internet
 connection to perform a search and does not use HTTP to communicate.
 
 Offline engines can be configured, by adding those to the `engines` list of
-[settings.yml](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/searx/settings.yml).  An example skeleton for offline
-engines can be found in [demo offline engine](https://docs.searxng.org/dev/engines/demo/demo_offline.html#demo-offline-engine) ([demo\_offline.py](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/searx/engines/demo_offline.py)).
+[settings.yml](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/searx/settings.yml).  An example skeleton for offline
+engines can be found in [demo offline engine](https://docs.searxng.org/dev/engines/demo/demo_offline.html#demo-offline-engine) ([demo\_offline.py](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/searx/engines/demo_offline.py)).
 
 # Programming Interface
 

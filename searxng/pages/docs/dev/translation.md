@@ -1,4 +1,4 @@
-> Pinned source for SearXNG master: [docs/dev/translation.rst](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/docs/dev/translation.rst)
+> Pinned source for SearXNG master: [docs/dev/translation.rst](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/docs/dev/translation.rst)
 
 <a id="translation"></a>
 
@@ -39,18 +39,18 @@ only the
 
 <a id="searxng-weblate-workflow"></a>
 
-![](https://raw.githubusercontent.com/searxng/searxng/d370bd309721f54f4548c93c13fc2161153c4634/docs/dev/translation.svg)
+![](https://raw.githubusercontent.com/searxng/searxng/7338ddb4683a620c534c4803b7c29dc091949131/docs/dev/translation.svg)
 
 *SearXNG's PR workflow to be in sync with Weblate*
 
 **Sync from *origin* to *weblate*: using `make weblate.push.translations`**
 
 For each commit on the `master` branch of SearXNG *origin* the GitHub job
-[babel / Update translations branch](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/.github/workflows/integration.yml) checks for updated translations.
+[babel / Update translations branch](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/.github/workflows/integration.yml) checks for updated translations.
 
 **Sync from *weblate* to *origin*: using `make weblate.translations.commit`**
 
-Every Friday, the GitHub workflow [babel / create PR for additions from weblate](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/.github/workflows/translations-update.yml) creates a PR with the
+Every Friday, the GitHub workflow [babel / create PR for additions from weblate](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/.github/workflows/translations-update.yml) creates a PR with the
 updated translation files:
 
 - `translation/messages.pot`,

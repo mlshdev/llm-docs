@@ -1,4 +1,4 @@
-> Pinned source for SearXNG master: [docs/admin/settings/settings_search.rst](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/docs/admin/settings/settings_search.rst)
+> Pinned source for SearXNG master: [docs/admin/settings/settings_search.rst](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/docs/admin/settings/settings_search.rst)
 
 <a id="settings-search"></a>
 
@@ -65,12 +65,12 @@ favicons before reading the [Favicons documentation](https://docs.searxng.org/ad
 **`default_lang`:**
 
 Default search language - leave blank to detect from browser information or
-use codes from [searx/sxng\_locales.py](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/searx/sxng_locales.py).
+use codes from [searx/sxng\_locales.py](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/searx/sxng_locales.py).
 
 **`languages`:**
 
 List of available languages - leave unset to use all codes from
-[searx/sxng\_locales.py](https://github.com/searxng/searxng/blob/d370bd309721f54f4548c93c13fc2161153c4634/searx/sxng_locales.py).  Otherwise list codes of available languages.
+[searx/sxng\_locales.py](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/searx/sxng_locales.py).  Otherwise list codes of available languages.
 The `all` value is shown as the `Default language` in the user interface
 (in most cases, it is meant to send the query without a language parameter ;
 in some cases, it means the English language) Example:

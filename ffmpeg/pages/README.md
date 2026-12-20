@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [README.md](https://github.com/FFmpeg/FFmpeg/blob/27f3844ea15e790a4cafab4cf1016b8d94927d42/README.md)
+> Pinned source for FFmpeg master: [README.md](https://github.com/FFmpeg/FFmpeg/blob/59baff1e805c018cbb1461113820b37300639ee0/README.md)
 
 # FFmpeg README
 

@@ -87,10 +87,10 @@
     "ffmpeg": {
       "tag": "master",
       "branch": "master",
-      "sourceCommit": "27f3844ea15e790a4cafab4cf1016b8d94927d42",
-      "sourceCommittedAt": "2026-11-16T06:14:57Z",
-      "observedCommit": "27f3844ea15e790a4cafab4cf1016b8d94927d42",
-      "documentationDigest": "f19c2898a39b3734fb96523ec6c604dbbd0d4a36bcd8dbeec89b0eff5ed201e1"
+      "sourceCommit": "59baff1e805c018cbb1461113820b37300639ee0",
+      "sourceCommittedAt": "2026-12-19T20:16:06Z",
+      "observedCommit": "59baff1e805c018cbb1461113820b37300639ee0",
+      "documentationDigest": "b329c110568c2a19bb98f1abc2e27fe1d227f8e8a57ea7d10f814a02066a715b"
     },
     "yt-dlp": {
       "tag": "2026.12.12",
@@ -101,10 +101,10 @@
     "searxng": {
       "tag": "master",
       "branch": "master",
-      "sourceCommit": "d370bd309721f54f4548c93c13fc2161153c4634",
-      "sourceCommittedAt": "2026-12-18T18:17:51Z",
-      "observedCommit": "d32e8c0b9d3457cb8fac222ab7696fe0dd1a7504",
-      "documentationDigest": "be7e9c5dd001e052d05f66b92888c721e9d79d4e8d6ed63399d0dfa26f094487"
+      "sourceCommit": "7338ddb4683a620c534c4803b7c29dc091949131",
+      "sourceCommittedAt": "2026-12-20T16:03:55Z",
+      "observedCommit": "7338ddb4683a620c534c4803b7c29dc091949131",
+      "documentationDigest": "db10f0fa25cd429ec2daf1aa8d9c78df589c9e7e0f57969c24cfd581476ae068"
     },
     "bun": {
       "tag": "bun-v1.4.5",

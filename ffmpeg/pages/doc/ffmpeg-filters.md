@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/27f3844ea15e790a4cafab4cf1016b8d94927d42/doc/ffmpeg-filters.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/59baff1e805c018cbb1461113820b37300639ee0/doc/ffmpeg-filters.texi)
 
 # Description
 
@@ -14188,7 +14188,8 @@ The filter accepts the following variables:
 - X
 
 - Y
-  The coordinates of the current sample.
+  The coordinates of the current sample. `X=1` is the horizontal Nyquist
+  component and `Y=1` the vertical one.
 
 - W
 
@@ -15128,8 +15129,6 @@ Possible values:
   DirectX 12
 - vulkan
   Vulkan
-- opencl
-  OpenCL
 
 Example:
 
