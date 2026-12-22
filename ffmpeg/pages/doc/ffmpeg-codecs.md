@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/59baff1e805c018cbb1461113820b37300639ee0/doc/ffmpeg-codecs.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/ec9f725bd4cca8df985ee93288e91cff09b330d5/doc/ffmpeg-codecs.texi)
 
 # Description
 
@@ -1430,6 +1430,18 @@ the undocumented RealAudio 3 (a.k.a. dnet).
   - drc\_scale > 1
     DRC enabled. Applies drc\_scale asymmetrically.
     Loud sounds are fully compressed.  Soft sounds are enhanced.
+
+## alac
+
+Apple Lossless Audio Codec decoder.
+
+### ALAC Decoder options
+
+- -rice\_history\_bug *boolean*
+  Some files written by older FFmpeg ALAC encoders use an incorrect Rice history
+  update after a run of zeros. To decode an affected file, set
+  `-rice_history_bug 1` before `-i`. Leave this option disabled
+  (the default) for correctly encoded files.
 
 ## dca
 

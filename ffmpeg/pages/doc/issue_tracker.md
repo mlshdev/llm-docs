@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/issue_tracker.txt](https://github.com/FFmpeg/FFmpeg/blob/59baff1e805c018cbb1461113820b37300639ee0/doc/issue_tracker.txt)
+> Pinned source for FFmpeg master: [doc/issue_tracker.txt](https://github.com/FFmpeg/FFmpeg/blob/ec9f725bd4cca8df985ee93288e91cff09b330d5/doc/issue_tracker.txt)
 
 # FFmpeg's bug/feature request tracker manual
 

@@ -87,10 +87,10 @@
     "ffmpeg": {
       "tag": "master",
       "branch": "master",
-      "sourceCommit": "59baff1e805c018cbb1461113820b37300639ee0",
-      "sourceCommittedAt": "2026-12-19T20:16:06Z",
-      "observedCommit": "59baff1e805c018cbb1461113820b37300639ee0",
-      "documentationDigest": "b329c110568c2a19bb98f1abc2e27fe1d227f8e8a57ea7d10f814a02066a715b"
+      "sourceCommit": "ec9f725bd4cca8df985ee93288e91cff09b330d5",
+      "sourceCommittedAt": "2026-12-13T10:19:51Z",
+      "observedCommit": "ec9f725bd4cca8df985ee93288e91cff09b330d5",
+      "documentationDigest": "bb07ee0877ef164c62233ae13f9b6eafb150b99a1f9a3c76c0ffdad2f51dfced"
     },
     "yt-dlp": {
       "tag": "2026.12.12",

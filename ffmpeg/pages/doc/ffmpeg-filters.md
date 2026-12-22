@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/59baff1e805c018cbb1461113820b37300639ee0/doc/ffmpeg-filters.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/ec9f725bd4cca8df985ee93288e91cff09b330d5/doc/ffmpeg-filters.texi)
 
 # Description
 
@@ -26943,6 +26943,21 @@ The accepted values for in\_trc and out\_trc are:
 - arib-std-b67
   ARIB\_STD\_B67
 
+- tonemap
+  Tone mapping applied when HDR input is converted to SDR output. By default the
+  AMF runtime decides.
+  - copy
+    Copy without tone mapping.
+
+  - amd
+    AMD tone mapping.
+
+  - gamma
+    Gamma.
+
+  - reinhard
+    Reinhard.
+
 - in\_primaries
   Override input color primaries.
 
@@ -27402,6 +27417,8 @@ The filter accepts the following options:
 - offset
   Set cross fade start relative to first input stream in seconds.
   Default offset is 0.
+  If the first input ends before the transition starts, the second input
+  follows it without a transition.
 
 - expr
   Set expression for custom transition effect.

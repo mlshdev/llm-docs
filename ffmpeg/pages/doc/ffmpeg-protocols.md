@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-protocols.texi](https://github.com/FFmpeg/FFmpeg/blob/59baff1e805c018cbb1461113820b37300639ee0/doc/ffmpeg-protocols.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-protocols.texi](https://github.com/FFmpeg/FFmpeg/blob/ec9f725bd4cca8df985ee93288e91cff09b330d5/doc/ffmpeg-protocols.texi)
 
 # Description
 
@@ -418,16 +418,24 @@ The Gopher protocol with TLS encapsulation.
 
 Windows handle access protocol.
 
-The accepted syntax is:
+The URL is `handle:`. With `ffmpeg`, place `-handle`
+before the input or output it applies to. The following example reads
+from an inherited handle.
 
 ```text
-handle: -handle *handle*
+-handle *input_handle* -i handle:
 ```
 
-If `handle` is not specified, by default the output handle will be
-used for writing, input handle for reading. This protocol is only available
-on Windows. It has seek support if the handle corresponds to a regular file.
-It doesn't support passing the handle via URL.
+To write to an inherited handle, specify the output format explicitly.
+
+```text
+-f *format* -handle *output_handle* handle:
+```
+
+If `-handle` is omitted, the protocol reads from standard input
+or writes to standard output. This protocol is only available on Windows.
+It supports seeking if the handle corresponds to a regular file.
+The handle cannot be passed in the URL.
 
 This protocol accepts the following options:
 

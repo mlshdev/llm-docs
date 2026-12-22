@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/general.texi](https://github.com/FFmpeg/FFmpeg/blob/59baff1e805c018cbb1461113820b37300639ee0/doc/general.texi)
+> Pinned source for FFmpeg master: [doc/general.texi](https://github.com/FFmpeg/FFmpeg/blob/ec9f725bd4cca8df985ee93288e91cff09b330d5/doc/general.texi)
 
 # External libraries
 
@@ -590,6 +590,8 @@ library:
 - Delphine Software International CIN  |     |  X
   \|  Multimedia format used by Delphine Software games.
 - Digital Speech Standard (DSS)  |     |  X
+- Digital Speech Standard Pro (DS2)  |     |  X
+  \|  Olympus dictation format; SP (12000 Hz) and QP (16000 Hz) CELP modes.
 - CD+G                       |     |  X
   \|  Video format used by CD+G karaoke disks
 - Phantom Cine               |     |  X
@@ -750,6 +752,7 @@ library:
 - raw DFPWM                  |  X  |  X
 - raw Dirac                  |  X  |  X
 - raw DNxHD                  |  X  |  X
+- raw DRA (Dynamic Resolution Adaptation)  |   |  X
 - raw DTS                    |  X  |  X
 - raw DTS-HD                 |     |  X
 - raw E-AC-3                 |  X  |  X
@@ -1409,6 +1412,9 @@ following image formats are supported:
   \|  Codec used in Delphine Software International games.
 - DFPWM                   |   X   |   X
 - Digital Speech Standard - Standard Play mode (DSS SP)  |       |   X
+  \|  Olympus, Philips and Grundig SP and variable rate SP. Decodes at 12000 Hz.
+- Digital Speech Standard Pro (DS2)  |       |   X
+  \|  QP and QP7 (16000 Hz) modes.
 - Discworld II BMV Audio  |       |   X
 - COOK                    |       |   X
   \|  All versions except 5.1 are supported.
