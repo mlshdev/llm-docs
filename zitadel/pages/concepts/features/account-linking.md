@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.22.1: [apps/docs/content/concepts/features/account-linking.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/concepts/features/account-linking.mdx)
+> Pinned source for ZITADEL v4.23.2: [apps/docs/content/concepts/features/account-linking.mdx](https://github.com/zitadel/zitadel/blob/b1aad4be89f27701400946460578f998db486d6e/apps/docs/content/concepts/features/account-linking.mdx)
 > Canonical documentation: https://zitadel.com/docs/concepts/features/account-linking
 
 ZITADEL supports linking user accounts from different external identity providers, such as social logins or enterprise IdPs, to a single ZITADEL user profile. This enables users to be recognized as the same user in your applications, regardless of which external account they use to log in.

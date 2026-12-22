@@ -1,6 +1,6 @@
 # SearXNG master
 
-> Documentation generated from the latest `master` branch commit of [searxng/searxng](https://github.com/searxng/searxng) and pinned to immutable source commit `7338ddb4683a620c534c4803b7c29dc091949131`.
+> Documentation generated from the latest `master` branch commit of [searxng/searxng](https://github.com/searxng/searxng) and pinned to immutable source commit `3d7dbb6a3d56a70ee3126750a152168a9baca078`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for SearXNG master.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -73,11 +73,10 @@
 - [Engine Implementations](pages/docs/dev/engines/index.md): Base class of all result lists (abstract). (2458 bytes)
 - [JSON Engine](pages/docs/dev/engines/json_engine.md): Static Python API reference (automodule). (126 bytes)
 - [MediaWiki Engine](pages/docs/dev/engines/mediawiki.md): Static Python API reference (automodule). (127 bytes)
-- [Command Line Engines](pages/docs/dev/engines/offline/command-line-engines.md): Initial sponsored by Search and Discovery Fund \ of NLnet Foundation. (478 bytes)
 - [NoSQL databases](pages/docs/dev/engines/offline/nosql-engines.md): Initial sponsored by Search and Discovery Fund \ of NLnet Foundation. (2993 bytes)
 - [Local Search APIs](pages/docs/dev/engines/offline/search-indexer-engines.md): Initial sponsored by Search and Discovery Fund \ of NLnet Foundation. (1433 bytes)
 - [SQL Engines](pages/docs/dev/engines/offline/sql-engines.md): Initial sponsored by Search and Discovery Fund \ of NLnet Foundation. (4529 bytes)
-- [Offline Concept](pages/docs/dev/engines/offline_concept.md): To extend the functionality of SearXNG, offline engines are going to be introduced. An offline engine is an engine which does not need Internet connection to perform a search and does not use HTTP to communicate. (3149 bytes)
+- [Offline Concept](pages/docs/dev/engines/offline_concept.md): To extend the functionality of SearXNG, offline engines are going to be introduced. An offline engine is an engine which does not need Internet connection to perform a search and does not use HTTP to communicate. (3043 bytes)
 - [500px](pages/docs/dev/engines/online/500px.md): Static Python API reference (automodule). (108 bytes)
 - [Alpine Linux Packages](pages/docs/dev/engines/online/alpinelinux.md): Static Python API reference (automodule). (136 bytes)
 - [Anna's Archive](pages/docs/dev/engines/online/annas_archive.md): Static Python API reference (automodule). (133 bytes)
@@ -173,7 +172,7 @@
 - [Suggestion Results](pages/docs/dev/result_types/suggestion.md): The area suggestions results shows the user alternative search terms. (1058 bytes)
 - [Search API](pages/docs/dev/search_api.md): SearXNG supports querying via a simple HTTP API. Two endpoints, / and /search, are supported for both GET and POST methods. The GET method expects parameters as URL query parameters, while the POST method expects parame… (3192 bytes)
 - [Tooling box searxngextra](pages/docs/dev/searxng_extra/index.md): In the folder searxng\extra/ we maintain some tools useful for CI and developers. (291 bytes)
-- [searxngextra/update/](pages/docs/dev/searxng_extra/update.md): [\[source\]](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/searxngextra/update/init.py) (3033 bytes)
+- [searxngextra/update/](pages/docs/dev/searxng_extra/update.md): [\[source\]](https://github.com/searxng/searxng/blob/3d7dbb6a3d56a70ee3126750a152168a9baca078/searxngextra/update/init.py) (3033 bytes)
 - [Simple Theme Templates](pages/docs/dev/templates.md): The simple template is complex, it consists of many different elements and also uses macros and include statements. The following is a rough overview that we would like to give the developer at hand, details must still… (11903 bytes)
 - [Translation](pages/docs/dev/translation.md): Translation takes place on translate.codeberg.org\. (3352 bytes)
 

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/alerting/alerting-rules/link-alert-rules-to-panels.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/alerting-rules/link-alert-rules-to-panels.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/alerting/alerting-rules/link-alert-rules-to-panels.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/alerting/alerting-rules/link-alert-rules-to-panels.md)
 
 # Create and link alert rules to panels
 
@@ -32,8 +32,8 @@ By default, notification messages include a link to the dashboard panel. Additio
 To streamline alert creation, you can create an alert rule directly from a panel.
 
 1. Navigate to a dashboard in the **Dashboards** section.
-2. Hover over any part of a panel to display the actions tooltip.
-3. Click the **More actions** menu icon and select **More...** > **New alert rule**.
+2. Hover over the top-right corner of a panel and click the panel menu icon.
+3. From the dropdown menu, select **More...** > **New alert rule**.
 4. This opens the **Edit rule** form and pre-fills some values:
    - Sets the annotations to the corresponding dashboard and panel.
    - Sets the alert rule query using the panel query.
@@ -51,8 +51,8 @@ By default, notification messages include a link to the dashboard panel. Additio
 
 This option is available only in [time series panels](https://grafana.com/docs/grafana/v13.4/visualizations/panels-visualizations/visualizations/time-series/). To access alert rules associated to a time series panel, complete the following steps.
 
-1. Hover over any part of the panel to display the actions tooltip.
-2. Click the **Edit visualization** icon.
+1. Hover over the top-right corner of the panel and click the panel menu icon.
+2. Click **Edit**.
 3. Click the **Alert** tab to view existing alert rules or create a new one.
 
 > **Tip**

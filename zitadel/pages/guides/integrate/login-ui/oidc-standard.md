@@ -1,11 +1,11 @@
-> Pinned source for ZITADEL v4.22.1: [apps/docs/content/guides/integrate/login-ui/oidc-standard.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/guides/integrate/login-ui/oidc-standard.mdx)
+> Pinned source for ZITADEL v4.23.2: [apps/docs/content/guides/integrate/login-ui/oidc-standard.mdx](https://github.com/zitadel/zitadel/blob/b1aad4be89f27701400946460578f998db486d6e/apps/docs/content/guides/integrate/login-ui/oidc-standard.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/login-ui/oidc-standard
 
 To build your own login ui for your own application it is not necessary to have the OIDC standard included or any additional work that has to be done.
 However, it might make sense, if you want to connect your login to different applications especially if they are not in your control and they rely on the standard.
 
 The following flow shows you the different components you need to enable OIDC for your login.
-![](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/login-ui/oidc-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/login-ui/oidc-flow.png)
 
 1. Your application makes an authorization request to your login UI
 2. The login UI proxies the request to the ZITADEL API.
@@ -127,6 +127,16 @@ Example Response:
 	"callbackUrl": "https://myapp.example.com/auth/callback?code=k98NBLrdjVbwQQI-oM_rR_cYHv0k3dqpkqlQX8UXTWVnYSQL9g&state=testd"
 }
 ```
+
+#### Only continue a request from a mail link in the browser that requested the mail
+
+Anyone can start an auth request and make your login UI send a genuine mail that carries its ID, for example through the `url_template` of a password reset.
+If your login UI finishes that request for whoever opens the link, the sign-in of that user goes to whoever started the request.
+Only continue with a request ID from a mail link in the browser that requested the mail:
+give every mail a random value, put it into the link and remember it in that browser when it requests the mail, for example in an HttpOnly cookie, and check it when the link is opened.
+Remembering the request ID alone is not enough: the browser must accept only the mails it requested itself, not any mail that carries the same request.
+Keep in mind that a `url_template` is limited to 200 characters.
+Otherwise continue without the request, for example to your default redirect.
 
 ### OIDC Endpoints
 

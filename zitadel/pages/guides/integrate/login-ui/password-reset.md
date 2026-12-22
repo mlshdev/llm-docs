@@ -1,11 +1,11 @@
-> Pinned source for ZITADEL v4.22.1: [apps/docs/content/guides/integrate/login-ui/password-reset.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/guides/integrate/login-ui/password-reset.mdx)
+> Pinned source for ZITADEL v4.23.2: [apps/docs/content/guides/integrate/login-ui/password-reset.mdx](https://github.com/zitadel/zitadel/blob/b1aad4be89f27701400946460578f998db486d6e/apps/docs/content/guides/integrate/login-ui/password-reset.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/login-ui/password-reset
 
 When a user is on the password screen and has forgotten the password you will probably want them to be able to reset it by themselves.
 
 ## Flow
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/login-ui/password-reset-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/login-ui/password-reset-flow.png)
 
 ## Request Password Reset
 
@@ -22,6 +22,9 @@ When you want ZITADEL to send the verification code you can define the notificat
 Per default the verification code will be sent to the email address of the user.
 
 Make sure to also include the URL Template to customize the reset link in the email sent to the user.
+
+If the link carries the ID of an auth or SAML request, so the user returns to the application after the reset, only continue with that request in the browser that requested the mail.
+See [Finalize Auth Request](https://zitadel.com/docs/guides/integrate/login-ui/oidc-standard#only-continue-a-request-from-a-mail-link-in-the-browser-that-requested-the-mail).
 
 ### Request
 

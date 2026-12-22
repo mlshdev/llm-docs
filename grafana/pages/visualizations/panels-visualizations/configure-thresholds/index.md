@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/configure-thresholds/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/configure-thresholds/index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/visualizations/panels-visualizations/configure-thresholds/index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/visualizations/panels-visualizations/configure-thresholds/index.md)
 
 # Configure thresholds
 
@@ -120,8 +120,8 @@ Set if and how thresholds are shown with the following options.
 You can add as many thresholds to a visualization as you want. Grafana automatically sorts thresholds values from highest to lowest.
 
 1. Navigate to the panel you want to update.
-2. Hover over any part of the panel you want to work on to display the actions tooltip.
-3. Click the **Edit visualization** icon.
+2. Hover over any part of the panel you want to work on to display the menu on the top right corner.
+3. Click the menu and select **Edit**.
 4. Scroll to the **Thresholds** section or enter `thresholds` in the search bar at the top of the panel edit pane.
 5. Click **+ Add threshold**.
 6. Enter a new threshold value or use the up and down arrows at the right side of the field to increase or decrease the value incrementally.

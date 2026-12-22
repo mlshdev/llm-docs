@@ -1,12 +1,10 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-controls.md)
 
 # Dashboard controls
 
 In the **Dashboard controls** section of the sidebar, you can add variables, annotation queries, dashboard links, and controls to filter and group data, without leaving the dashboard.
 
 ![Dashboard controls in the Dashboard options sidebar view](https://grafana.com/media/docs/grafana/dashboards/screenshot-dashboard-controls-v13.1.png)
-
-When you add a filter, variable, annotation query, or link, the sidebar opens with the configuration options for the new control.
 
 ## Add filters and group by controls
 
@@ -1123,9 +1121,9 @@ Click the icon next to the panel title to see available panel links.
 
 ### Add a panel link
 
-1. Hover over any part of the panel to which you want to add the link to display the actions tooltip.
+1. Hover over any part of the panel to which you want to add the link to display the actions menu on the top right corner.
 
-2. Click the **Edit visualization** icon.
+2. Click the menu and select **Edit**.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -1155,9 +1153,9 @@ Click the icon next to the panel title to see available panel links.
 
 ### Update a panel link
 
-1. Hover over any part of the panel to display the actions tooltip.
+1. Hover over any part of the panel to display the actions menu on the top right corner.
 
-2. Click the **Edit visualization** icon.
+2. Click the menu and select **Edit**.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -1181,9 +1179,9 @@ Click the icon next to the panel title to see available panel links.
 
 ### Delete a panel link
 
-1. Hover over any part of the panel to display the actions tooltip.
+1. Hover over any part of the panel to display the actions menu on the top right corner.
 
-2. Click the **Edit visualization** icon.
+2. Click the menu and select **Edit**.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -1372,9 +1370,9 @@ Click the icon next to the panel title to see available panel links.
 
 ### Add a panel link
 
-1. Hover over any part of the panel to which you want to add the link to display the actions tooltip.
+1. Hover over any part of the panel to which you want to add the link to display the actions menu on the top right corner.
 
-2. Click the **Edit visualization** icon.
+2. Click the menu and select **Edit**.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -1404,9 +1402,9 @@ Click the icon next to the panel title to see available panel links.
 
 ### Update a panel link
 
-1. Hover over any part of the panel to display the actions tooltip.
+1. Hover over any part of the panel to display the actions menu on the top right corner.
 
-2. Click the **Edit visualization** icon.
+2. Click the menu and select **Edit**.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -1430,9 +1428,9 @@ Click the icon next to the panel title to see available panel links.
 
 ### Delete a panel link
 
-1. Hover over any part of the panel to display the actions tooltip.
+1. Hover over any part of the panel to display the actions menu on the top right corner.
 
-2. Click the **Edit visualization** icon.
+2. Click the menu and select **Edit**.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -1461,10 +1459,7 @@ Click the icon next to the panel title to see available panel links.
 ## Manage dashboard controls
 
 After you add dashboard controls, you can manage them from the dashboard options.
-You can also hover your cursor over a control on the dashboard to display the actions tooltip, and then click the settings icon, for example **Variable settings**, to open that control in the sidebar.
-The tooltip also appears when keyboard focus moves onto the control.
-
-In the dashboard options view, the sidebar includes collapsible sections for filters, variables, annotations, and links, including hidden controls that aren't otherwise visible on the dashboard:
+In this view, the sidebar includes collapsible sections for filters, variables, annotations, and links, including hidden controls that aren't otherwise visible on the dashboard:
 
 ![Dashboard controls in the Dashboard options sidebar view](https://grafana.com/media/docs/grafana/dashboards/screenshot-dashboard-controls-mgmt-v13.1.png)
 

@@ -1,10 +1,10 @@
-> Pinned source for SearXNG master: [docs/utils/index.rst](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/docs/utils/index.rst)
+> Pinned source for SearXNG master: [docs/utils/index.rst](https://github.com/searxng/searxng/blob/3d7dbb6a3d56a70ee3126750a152168a9baca078/docs/utils/index.rst)
 
 <a id="searx-utils"></a> <a id="toolboxing"></a>
 
 # DevOps tooling box
 
-In the folder [utils/](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/utils/) we maintain some tools useful for administrators
+In the folder [utils/](https://github.com/searxng/searxng/blob/3d7dbb6a3d56a70ee3126750a152168a9baca078/utils/) we maintain some tools useful for administrators
 and developers.
 
 - [searxng.sh](https://docs.searxng.org/searxng.sh.html)

@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#post /api/v0/team/invite](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/api-reference/openapi.yaml%23post%20/api/v0/team/invite)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#post /api/v0/team/invite](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/api-reference/openapi.yaml%23post%20/api/v0/team/invite)
 > Canonical documentation: https://docs.vast.ai/api-reference/team/invite-team-member
 
 # invite team member

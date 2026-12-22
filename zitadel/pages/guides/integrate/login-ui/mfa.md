@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.22.1: [apps/docs/content/guides/integrate/login-ui/mfa.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/guides/integrate/login-ui/mfa.mdx)
+> Pinned source for ZITADEL v4.23.2: [apps/docs/content/guides/integrate/login-ui/mfa.mdx](https://github.com/zitadel/zitadel/blob/b1aad4be89f27701400946460578f998db486d6e/apps/docs/content/guides/integrate/login-ui/mfa.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/login-ui/mfa
 
 Multi-factor authentication (MFA) is a multi-step account authentication which requires to user to enter more than only the password.
@@ -21,7 +21,7 @@ ZITADEL supports different Methods:
 
 ### Flow
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/login-ui/register-totp-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/login-ui/register-totp-flow.png)
 
 ### List the Possible Methods
 
@@ -130,7 +130,7 @@ curl --request POST \
 
 ### Flow
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/login-ui/authenticate-totp-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/login-ui/authenticate-totp-flow.png)
 
 ### Check User
 
@@ -197,7 +197,7 @@ curl --request PATCH \
 
 ### Flow
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/login-ui/register-phone-otp-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/login-ui/register-phone-otp-flow.png)
 
 ### List the Possible Methods
 
@@ -315,7 +315,7 @@ curl --request POST \
 
 ### Flow
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/login-ui/authenticate-phone-otp-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/login-ui/authenticate-phone-otp-flow.png)
 
 ### Check User
 
@@ -373,7 +373,7 @@ curl --request PATCH \
 
 ### Flow
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/login-ui/register-email-otp-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/login-ui/register-email-otp-flow.png)
 
 ### List the Possible Methods
 
@@ -449,7 +449,7 @@ curl --request POST \
 
 ### Flow
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/login-ui/authenticate-email-otp-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/login-ui/authenticate-email-otp-flow.png)
 
 ### Check User
 
@@ -507,7 +507,7 @@ curl --request PATCH \
 
 ### Flow
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/login-ui/register-u2f-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/login-ui/register-u2f-flow.png)
 
 ### List the Possible Methods
 
@@ -675,7 +675,7 @@ You have successfully registered a new U2F to the user.
 
 ### Flow
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/login-ui/authenticate-u2f-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/login-ui/authenticate-u2f-flow.png)
 
 ### Check User
 

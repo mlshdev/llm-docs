@@ -1,10 +1,10 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/datasources/prometheus/query-editor/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/prometheus/query-editor/_index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/datasources/prometheus/query-editor/_index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/datasources/prometheus/query-editor/_index.md)
 
 # Prometheus query editor
 
 The Prometheus query editor lets you write PromQL queries against your Prometheus-compatible data sources. It includes a visual query builder for constructing queries without writing PromQL, a code editor with autocomplete and syntax highlighting, and configurable output formats for different visualization types.
 
-You can access the query editor from the [Explore page](https://grafana.com/docs/grafana/v13.4/explore/) or from any dashboard panel by hovering over the panel and clicking the **Edit visualization** icon in the actions tooltip. For general documentation on querying data sources in Grafana, refer to [Query and transform data](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/). For more information about PromQL, refer to [Querying Prometheus](https://prometheus.io/docs/prometheus/latest/querying/basics/).
+You can access the query editor from the [Explore page](https://grafana.com/docs/grafana/v13.4/explore/) or from any dashboard panel by clicking the panel title and selecting **Edit**. For general documentation on querying data sources in Grafana, refer to [Query and transform data](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/). For more information about PromQL, refer to [Querying Prometheus](https://prometheus.io/docs/prometheus/latest/querying/basics/).
 
 The query editor has two modes:
 

@@ -1,4 +1,4 @@
-> Pinned source for SearXNG master: [docs/dev/result_types/correction.rst](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/docs/dev/result_types/correction.rst)
+> Pinned source for SearXNG master: [docs/dev/result_types/correction.rst](https://github.com/searxng/searxng/blob/3d7dbb6a3d56a70ee3126750a152168a9baca078/docs/dev/result_types/correction.rst)
 
 <a id="result-types-corrections"></a>
 
@@ -23,7 +23,7 @@ From this simple dict another dict is build up:
 {"url" : "!bang lorem ipsum ..", "title": "lorem ipsum .." }
 ```
 
-and used in the template [corrections.html](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/searx/templates/simple/elements/corrections.html):
+and used in the template [corrections.html](https://github.com/searxng/searxng/blob/3d7dbb6a3d56a70ee3126750a152168a9baca078/searx/templates/simple/elements/corrections.html):
 
 **title : `str`**
 

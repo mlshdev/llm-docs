@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/as-code/terraform/cloud-products/terraform-fleet-management.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/terraform/cloud-products/terraform-fleet-management.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/as-code/terraform/cloud-products/terraform-fleet-management.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/as-code/terraform/cloud-products/terraform-fleet-management.md)
 
 # Manage Fleet Management in Grafana Cloud using Terraform
 

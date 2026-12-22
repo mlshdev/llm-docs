@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.22.1: [apps/docs/content/guides/manage/console/organizations-overview.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/guides/manage/console/organizations-overview.mdx)
+> Pinned source for ZITADEL v4.23.2: [apps/docs/content/guides/manage/console/organizations-overview.mdx](https://github.com/zitadel/zitadel/blob/b1aad4be89f27701400946460578f998db486d6e/apps/docs/content/guides/manage/console/organizations-overview.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/manage/console/organizations-overview
 
 ## Overview
@@ -13,7 +13,7 @@ Key characteristics of Organizations in ZITADEL include:
 
 In a B2B use case, an organization typically represents a business partner who requires their own branding, specific access settings, or distinct federated login providers.
 
-![Overview ZITADEL Organizations](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/concepts/objects/organization.png)
+![Overview ZITADEL Organizations](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/concepts/objects/organization.png)
 
 ## Structure and Delegation
 
@@ -27,7 +27,7 @@ ZITADEL allows you to give *other* organizations permission to manage certain as
 
 For example, you could set up a project with roles that define access to your software, but allow a partner organization to allocate those roles to their own users independently. As a service provider, this allows you to establish a self-service culture for your business customers.
 
-![Project Grant](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/concepts/objects/project_grants.png)
+![Project Grant](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/concepts/objects/project_grants.png)
 
 ## Managing Organizations
 
@@ -40,7 +40,7 @@ You have two options regarding the initial administrator:
 1. **Current User:** Create the organization with your currently logged-in user as the organization manager. A membership for the new organization will be added to your account.
 2. **New Account:** Directly create a new account to manage the organization.
 
-![Select Organization](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/console_org_select.png)
+![Select Organization](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/console_org_select.png)
 
 ### Self-Service Registration
 
@@ -49,7 +49,11 @@ If you want to enable your customers to create organizations themselves, ZITADEL
 
 The customer simply fills in the organization name and contact details to get started.
 
-![Register new organization](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/console_org_register.png)
+> **Warning**
+>
+> New instances disable this form by default. To enable it, go to **Default settings** > [**Login Behavior and Security**](https://zitadel.com/docs/guides/manage/console/default-settings#login-behavior-and-security), select **Organization Registration allowed** and save. When the form is enabled, anyone who can reach the URL can create an organization. Read more in [Feature Restrictions](https://zitadel.com/docs/guides/manage/customize/restrictions).
+
+![Register new organization](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/console_org_register.png)
 
 ### Default Organization
 
@@ -101,17 +105,18 @@ An organization can have multiple domain names, but only one is configured as th
 
 ## Domain Verification Guide
 
-If the **validate Organization Domains** setting in [Domain Settings](https://zitadel.com/docs/guides/manage/console/default-settings#domain-settings) is set to `true`, you must prove ownership of your domain via DNS or HTTP challenge.
+If the **Validate Organization Domains** setting in [Domain Settings](https://zitadel.com/docs/guides/manage/console/default-settings#domain-settings) is enabled (the default for new instances), you must prove ownership of your domain via DNS or HTTP challenge.
 
-> **Note**
+> **Warning**
 >
-> You can disable domain verification requirements in the [default settings](https://zitadel.com/docs/guides/manage/console/default-settings#domain-settings) if you are running a self-hosted instance and do not require strict validation.
+> You can disable domain verification in the [default settings](https://zitadel.com/docs/guides/manage/console/default-settings#validate-organization-domains), but only do so if you trust every organization owner of your instance.
+> Without verification, any organization owner can claim any domain and take over the login names of users in other organizations.
 
 1. Navigate to your **Organization Settings**.
 2. Select the menu entry **Organization Domains**.
 3. Click on the domain name you wish to verify. A dialog will appear offering DNS or HTTP challenge methods.
 
-![Verify Domain Dialog](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/console_verify_domain.png)
+![Verify Domain Dialog](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/console_verify_domain.png)
 
 4. **DNS Challenge Example:** Create a TXT record with your DNS provider using the value provided by ZITADEL.
    - [Cloudflare Guide](https://www.zoho.com/mail/help/adminconsole/cloudflare.html#alink1)
@@ -126,6 +131,35 @@ If the **validate Organization Domains** setting in [Domain Settings](https://zi
 > **Warning**
 >
 > Do not delete the DNS verification record after success. ZITADEL re-checks domain ownership periodically.
+
+### Add a domain as verified
+
+Instance managers can add a domain to an organization as verified, or mark a pending domain as verified, without a DNS or HTTP challenge.
+This is useful if you already know that the organization owns the domain, for example in B2B setups where your service account provisions the organizations of your customers.
+
+This requires the `org.domain.verify` permission.
+By default, it is granted to the instance roles `IAM_OWNER` and `IAM_ORG_MANAGER`, but not to any organization role.
+The permission applies to all organizations of the instance.
+
+In the Console, the options are only shown if the **validate Organization Domains** setting is enabled, since domains are verified right away otherwise:
+
+- When adding a new domain, select **Add as verified**.
+- For a pending domain, click **Mark as verified** next to the domain.
+
+Over the API, set `is_verified` to `true` when calling [Add Organization Domain](https://zitadel.com/docs/reference/api/org/zitadel.org.v2.OrganizationService.AddOrganizationDomain):
+
+```bash
+curl -L -X POST "https://${CUSTOM_DOMAIN}/v2/organizations/${ORGANIZATION_ID}/domains" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer ${TOKEN}" \
+  --data-raw '{
+    "domain": "acme.ch",
+    "isVerified": true
+  }'
+```
+
+If the domain was already added to the organization but is not verified yet, the same request marks it as verified.
+As with any verified domain, users of other organizations whose username ends with the domain get a new username and receive the [Domain Claim](https://zitadel.com/docs/guides/manage/console/default-settings#message-texts) message.
 
 ## Organization Settings
 

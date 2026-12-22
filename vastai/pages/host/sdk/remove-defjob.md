@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [host/sdk/remove-defjob.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/host/sdk/remove-defjob.mdx)
+> Pinned source for Vast.ai main: [host/sdk/remove-defjob.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/host/sdk/remove-defjob.mdx)
 > Canonical documentation: https://docs.vast.ai/host/sdk/remove-defjob
 
 # VastAI.remove_defjob

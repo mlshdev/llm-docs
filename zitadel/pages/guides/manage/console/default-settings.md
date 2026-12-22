@@ -1,11 +1,11 @@
-> Pinned source for ZITADEL v4.22.1: [apps/docs/content/guides/manage/console/default-settings.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/guides/manage/console/default-settings.mdx)
+> Pinned source for ZITADEL v4.23.2: [apps/docs/content/guides/manage/console/default-settings.mdx](https://github.com/zitadel/zitadel/blob/b1aad4be89f27701400946460578f998db486d6e/apps/docs/content/guides/manage/console/default-settings.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/manage/console/default-settings
 
 Default settings work as default or fallback settings for your organizational settings. Most of the time you only have to set default settings for the cases where you don't need specific behavior in the organizations themselves or you only have one organization.
 
 To access default settings, use the settings page at `{instanceDomain}/ui/console/settings` or click at the default settings button on the **top-right** of the page and then navigate to settings in the navigation.
 
-![Instance Button](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console/instancebutton.png)
+![Instance Button](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/console/instancebutton.png)
 
 When you configure your default settings, you can set the following:
 
@@ -32,7 +32,7 @@ Feature Settings let you try out new features before they become generally avail
 The Page lets you choose between the settings `Enabled`, `Disabled` or `Inherit`.
 If a feature is set to `Inherit`, it becomes available once its enabled per default.
 
-![Feature page](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/console_feature_settings.png)
+![Feature page](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/console_feature_settings.png)
 
 Features can range from UI changes in the management console, to new APIs or performance improvements.
 
@@ -44,7 +44,7 @@ Features can range from UI changes in the management console, to new APIs or per
 
 We recommend setting your Branding and SMTP settings initially as it will comfort your customers having a familiar UI for login and receiving notifications from your domain and mail addresses.
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/console_private_labeling.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/console_private_labeling.png)
 
 In the Branding settings, you can upload you Logo for the login interface, set your own colors for buttons, background, links, and choose between multiple behaviors. You don't need to be an expert as those settings can all be set without any knowledge of CSS.
 
@@ -69,7 +69,7 @@ At the moment Twilio is available as SMS provider.
 
 You can configure on which changes the users will be notified. The text of the message can be changed in the [Message texts](#message-texts)
 
-![Notification](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console/notification.png)
+![Notification](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/console/notification.png)
 
 ### SMTP
 
@@ -99,22 +99,22 @@ To configure your custom SMTP please fill the following fields:
 - User
 - SMTP Password
 
-![SMTP](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console/smtp.png)
+![SMTP](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/console/smtp.png)
 
 While you create/update a SMTP provider you have the chance to test your SMTP settings
 
-![SMTP](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console/smtp_test.png)
+![SMTP](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/console/smtp_test.png)
 
 In the SMTP providers table you can hover on a provider row to show buttons that allow you to activate/deactivate a provider, test your smtp settings and delete a provider
 
-![SMTP](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console/smtp_table.png)
+![SMTP](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/console/smtp_table.png)
 
 ### SMS
 
 No default provider is configured to send some SMS to your users. If you like to validate the phone numbers of your users make sure to add your twilio settings by adding your Sid, Token and either a Sender Number or a Verification Service Sid.
 Setting a Verification Service Sid allows using the Twilio Verify Service instead of the Messages Service for verification.
 
-![Twilio](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console/twilio.png)
+![Twilio](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/console/twilio.png)
 
 ## Login Behavior and Security
 
@@ -131,7 +131,7 @@ The Login Policy defines how the login process should look like and which authen
 | Disable login with email address | By default users can additionally [login with the email attribute](https://zitadel.com/docs/guides/solution-scenarios/configurations#use-an-email-address-as-username) of their user. Check this option to disable.                                                                                                                                                                                                                                      |
 | Disable login with phone number  | By default users can additionally [login with the phonenumber attribute](https://zitadel.com/docs/guides/solution-scenarios/configurations#use-a-phone-number-as-username) of their user. Check this option to disable.                                                                                                                                                                                                                                  |
 
-![Login Behavior and Access](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console/loginpolicy.png)
+![Login Behavior and Access](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/console/loginpolicy.png)
 
 ### Default Redirect URI
 
@@ -149,7 +149,7 @@ We recommend setting your own default redirect URI, if you do not want end users
 
 Change default redirect url of instance: `https://${CUSTOM_DOMAIN}/ui/console/instance?id=login`
 
-![Login Policy Advanced Setting: Default Redirect URL](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/solution-scenarios/console-default-redirect.png)
+![Login Policy Advanced Setting: Default Redirect URL](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/solution-scenarios/console-default-redirect.png)
 
 ### Passkeys
 
@@ -210,7 +210,7 @@ The following properties can be set:
 - Has Number
 - Has Symbol (Everything that is not a number or letter)
 
-![Password Complexity](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console/complexity.png)
+![Password Complexity](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/console/complexity.png)
 
 ## Password Expiry
 
@@ -224,7 +224,7 @@ The following properties can be set:
 - Maximum validity in days
 - Expiration warning after days
 
-![Password Expiry Policy](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console/expiry.png)
+![Password Expiry Policy](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/console/expiry.png)
 
 ## Lockout
 
@@ -237,7 +237,7 @@ The following settings are available:
 
 If an account is locked, the administrator has to unlock it in the ZITADEL Management Console
 
-![Lockout](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console/lockout.png)
+![Lockout](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/console/lockout.png)
 
 ### Response delay after failed attempts
 
@@ -275,10 +275,32 @@ If you enable this setting, all loginnames will be suffixed with the Organizatio
 
 ### Validate Organization Domains
 
-If this is enabled all created domains on an organization must be verified per dns/acme challenge.
+If this setting is enabled, an organization owner must prove control of every domain they add to their organization via DNS or HTTP challenge before the domain is verified.
+Learn how to verify a domain in the [domain verification guide](https://zitadel.com/docs/guides/manage/console/organizations-overview#domain-verification-guide).
 
-More about how to verify a domain [here](https://zitadel.com/docs/guides/manage/console/organizations-overview#domain-verification-guide).
-If it is set to false, all registered domain will automatically be created as verified and the users will be able to use the domain for login.
+This setting is enabled by default for new instances.
+
+If this setting is disabled, every domain an organization owner adds is verified immediately, without any proof.
+Verifying a domain claims it for the organization: users of **other** organizations whose username ends in `@<domain>` are renamed to a temporary username and lose their login name, which can then be used by users of the claiming organization.
+Organizations with [Add Organization Domain as suffix to loginnames](#add-organization-domain-as-suffix-to-loginnames) enabled are not affected.
+
+> **Warning**
+>
+> Disable this setting only if you trust every organization owner of your instance.
+> With self-registration of organizations, anyone can become an organization owner.
+
+If you run ZITADEL as a B2B provider and add your customers' domains on their behalf, keep this setting enabled and let your own instance-level automation add the domains instead.
+A service user with the permission `org.domain.verify` (included in the `IAM_OWNER` and `IAM_ORG_MANAGER` roles) can add a domain as verified without a challenge by setting `isVerified: true` when adding the domain, or `org.isDomainVerified: true` when setting up an organization with the Admin API.
+In the Console, users with this permission get the option to add a domain as verified, and can mark a pending domain as verified.
+Organization owners don't have this permission.
+
+Instances created before this default changed keep their stored setting; upgrading ZITADEL doesn't change it.
+To enable it on an existing instance, turn on **Validate Organization Domains** in the default settings.
+To use the API instead, read the current settings with `GET /admin/v1/policies/domain` and send all of them back with `PUT /admin/v1/policies/domain`, changing only `validateOrgDomains` to `true`.
+The update replaces all domain settings: a field you leave out is reset to `false`, which would, for example, turn off [Add Organization Domain as suffix to loginnames](#add-organization-domain-as-suffix-to-loginnames) and change the login names of your users.
+Organizations with custom domain settings override the instance default: enable the setting there as well (`GET` and `PUT /admin/v1/orgs/{org_id}/policies/domain`, again with all fields), or reset them to the instance default.
+Domains that are already verified stay verified.
+Self-hosted installations configure the default for new instances with `ZITADEL_DEFAULTINSTANCE_DOMAINPOLICY_VALIDATEORGDOMAINS`.
 
 ### SMTP Sender Address matches Custom Domain
 
@@ -308,11 +330,11 @@ When focused on an input field you can see the language attribute, which can the
 Example:
 `https://demo.com/tos-{{.Lang}}`
 
-![External Links](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console/external_links_1.png)
+![External Links](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/console/external_links_1.png)
 
 Also you can set the link associated to the Documentation button in the console. Set an empty text if you don't want to show a Documentation button in your console. If you need a custom button to be shown in the management console you can set the button text and the link associated to the button (if the button text is button no text will be shown).
 
-![Custom button](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console/external_links_2.png)
+![Custom button](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/console/external_links_2.png)
 
 ## Message texts
 
@@ -329,13 +351,13 @@ These are the texts for your notification mails. Available for change are:
 
 You can set the locale of the translations on the right.
 
-![Message texts](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console/messagetexts.png)
+![Message texts](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/console/messagetexts.png)
 
 ## Login interface texts
 
 These are the texts for the login. Just like for message texts, you can select the locale on the right.
 
-![Login texts](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console/logintexts.png)
+![Login texts](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/console/logintexts.png)
 
 ## Languages
 
@@ -343,7 +365,7 @@ Drag allowed languages to the left column. Languages in the right column are not
 
 Choose a default language which acts as a fallback, if no language header is set.
 
-![Languages](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/console_languages.png)
+![Languages](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/console_languages.png)
 
 ## OIDC token lifetimes and expiration
 
@@ -355,7 +377,7 @@ You can set the following times:
 - Refresh Token Expiration
 - Refresh Token Idle Expiration
 
-![OIDC Token Lifetimes](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console/oidcsettings.png)
+![OIDC Token Lifetimes](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/console/oidcsettings.png)
 
 ## Secret generator
 
@@ -373,6 +395,6 @@ The following secrets can be specified:
 - One Time Password (OTP) - Email
 - Invite Code
 
-![Secret generator](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/console/secretappearance.png)
+![Secret generator](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/console/secretappearance.png)
 
 If your done with your default settings, you can proceed setting up your organizations. Again, make sure you get an understanding on how your project is structured and then continue.

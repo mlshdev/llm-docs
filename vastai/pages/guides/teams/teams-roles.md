@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/teams/teams-roles.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/guides/teams/teams-roles.mdx)
+> Pinned source for Vast.ai main: [guides/teams/teams-roles.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/guides/teams/teams-roles.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/teams/teams-roles
 
 # Teams Roles
@@ -25,11 +25,11 @@ For more information on Permission Groups and what they allow access to, [click 
 
 You can create roles either in the Vast CLI or on your team dashbaord if you have permission to create roles within your team (team\_write).
 
-![](https://raw.githubusercontent.com/vast-ai/docs/27daefd93eb934382d022e85810a0e0d95c49531/images/teams-roles.webp)
+![](https://raw.githubusercontent.com/vast-ai/docs/0915f9d70308cc48e7d15fffee10fb99d78c7bac/images/teams-roles.webp)
 
 You can easily edit any roles on your team using the team dashboard. When editing a role you should see the same series of checkboxes and categories as before.
 
-![](https://raw.githubusercontent.com/vast-ai/docs/27daefd93eb934382d022e85810a0e0d95c49531/images/teams-roles-2.webp)
+![](https://raw.githubusercontent.com/vast-ai/docs/0915f9d70308cc48e7d15fffee10fb99d78c7bac/images/teams-roles-2.webp)
 
 ### Role Syntax
 

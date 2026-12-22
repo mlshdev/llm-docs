@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/instances/overview.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/guides/instances/overview.mdx)
+> Pinned source for Vast.ai main: [guides/instances/overview.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/guides/instances/overview.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/instances/overview
 
 # Overview

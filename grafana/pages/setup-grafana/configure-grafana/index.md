@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/setup-grafana/configure-grafana/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/setup-grafana/configure-grafana/_index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/setup-grafana/configure-grafana/_index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/setup-grafana/configure-grafana/_index.md)
 
 # Configure Grafana
 
@@ -1018,10 +1018,6 @@ List of allowed headers to be set by the user. Suggested to use for if authentic
 #### `csrf_always_check`
 
 Set to `true` to execute the CSRF check even if the login cookie is not in a request (default `false`).
-
-#### `enable_frontend_sandbox_for_plugins`
-
-Comma-separated list of plugins IDs to load inside the frontend sandbox.
 
 ### `[snapshots]`
 

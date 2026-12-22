@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.22.1: [apps/docs/content/guides/integrate/login-ui/external-login.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/guides/integrate/login-ui/external-login.mdx)
+> Pinned source for ZITADEL v4.23.2: [apps/docs/content/guides/integrate/login-ui/external-login.mdx](https://github.com/zitadel/zitadel/blob/b1aad4be89f27701400946460578f998db486d6e/apps/docs/content/guides/integrate/login-ui/external-login.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/login-ui/external-login
 
 ## Flow
@@ -6,7 +6,7 @@
 The prerequisite for adding an external login (social and enterprise) to your user account is a registered identity provider on your ZITADEL instance or the organization of the user.
 If you haven’t added a provider yet, have a look at the following guide first: [Identity Providers](https://zitadel.com/docs/guides/integrate/identity-providers/introduction)
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/login-ui/external-login-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/login-ui/external-login-flow.png)
 
 ## Start the Provider Flow
 
@@ -17,6 +17,12 @@ Send the following two URLs in the request body:
 
 1. SuccessURL: Page that should be shown when the login was successful
 2. ErrorURL: Page that should be shown when an error happens during the authentication
+
+If the caller has the `session.write` permission on the instance, as a login UI with the `IAM_LOGIN_CLIENT` role does, the URLs can be any URL, including the custom scheme or app link of a native app.
+The intent token is sent to the success URL, so make sure it belongs to your application, for example by checking it against the redirect URIs of the app the user signs in to.
+
+For all other callers, both URLs must be relative, or `http` or `https` URLs on a domain of your instance or on one of its trusted domains.
+Otherwise the request is rejected.
 
 In the response, you will get an authentication URL of the provider you like.
 [Start Identity Provider Intent Documentation](https://zitadel.com/docs/reference/api/user/zitadel.user.v2.UserService.StartIdentityProviderIntent)

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/explore/get-started-with-explore.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/explore/get-started-with-explore.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/visualizations/explore/get-started-with-explore.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/visualizations/explore/get-started-with-explore.md)
 
 # Get started with Explore
 
@@ -113,9 +113,9 @@ To access Explore:
 
 1. Click on **Explore** in the left side menu.
 
-   To start with an existing query from a dashboard panel, hover over the panel to display the actions tooltip, and then click the **Explore** icon. This opens an Explore page with the panel's query, enabling you to tweak or iterate the query outside your dashboard.
+   To start with an existing query from a dashboard panel, select the Explore option from the Panel menu in the upper right. This opens an Explore page with the panel's query, enabling you to tweak or iterate the query outside your dashboard.
 
-![](https://grafana.com/media/docs/grafana/explore/screenshot-panel-menu-v13.4.png)
+![](https://grafana.com/media/docs/grafana/panels-visualizations/screenshot-panel-menu-10.1.png)
 
 *Panel menu with Explore option*
 

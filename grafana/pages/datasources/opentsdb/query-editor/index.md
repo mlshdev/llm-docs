@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/datasources/opentsdb/query-editor/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/opentsdb/query-editor/index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/datasources/opentsdb/query-editor/index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/datasources/opentsdb/query-editor/index.md)
 
 # OpenTSDB query editor
 
@@ -6,7 +6,7 @@ The query editor allows you to build OpenTSDB queries visually. The available op
 
 ## Access the query editor
 
-The OpenTSDB query editor is located on the [Explore](https://grafana.com/docs/grafana/v13.4/explore/) page. You can also access the OpenTSDB query editor from a dashboard panel. Hover over the panel and click the **Edit visualization** icon in the actions tooltip.
+The OpenTSDB query editor is located on the [Explore](https://grafana.com/docs/grafana/v13.4/explore/) page. You can also access the OpenTSDB query editor from a dashboard panel. Click the ellipsis in the upper right of the panel and select **Edit**.
 
 ## Create a query
 

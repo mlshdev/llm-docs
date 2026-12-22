@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [image-generation.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/image-generation.mdx)
+> Pinned source for Vast.ai main: [image-generation.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/image-generation.mdx)
 > Canonical documentation: https://docs.vast.ai/image-generation
 
 # Image Generation

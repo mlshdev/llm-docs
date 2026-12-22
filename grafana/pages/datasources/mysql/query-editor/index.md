@@ -1,10 +1,10 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/datasources/mysql/query-editor/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/mysql/query-editor/_index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/datasources/mysql/query-editor/_index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/datasources/mysql/query-editor/_index.md)
 
 # MySQL query editor
 
 Grafana’s query editors are unique for each data source. For general information on Grafana query editors, refer to [Query editors](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/#query-editors). For general information on querying data sources in Grafana, refer to [Query and transform data](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/).
 
-The MySQL query editor is located on the [Explore page](https://grafana.com/docs/grafana/v13.4/explore/). You can also access the MySQL query editor from a dashboard panel. Hover over the panel and click the **Edit visualization** icon in the actions tooltip.
+The MySQL query editor is located on the [Explore page](https://grafana.com/docs/grafana/v13.4/explore/). You can also access the MySQL query editor from a dashboard panel. Click the ellipsis in the upper right of the panel and select **Edit**.
 
 > **Note**
 >

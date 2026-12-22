@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/share-dashboards-panels/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/share-dashboards-panels/_index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/visualizations/dashboards/share-dashboards-panels/_index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/visualizations/dashboards/share-dashboards-panels/_index.md)
 
 # Share dashboards and panels
 
@@ -263,9 +263,9 @@ You can share a panels in the following ways:
 
 To share a personalized, direct link to your panel within your organization, follow these steps:
 
-1. Hover over any part of the panel you want to share to display the actions tooltip.
+1. Hover over any part of the panel you want to share to display the actions menu on the top right corner.
 
-2. Click the **More actions** menu icon and select **Share link**.
+2. Click the menu and select **Share link**.
 
 3. (Optional) In the **Link settings** drawer that opens, set the following options:
    - **Lock time range** - Change the current relative time range to an absolute time range. This option is enabled by default.
@@ -327,9 +327,9 @@ You can share a panel by embedding it on another website using an iframe. Users 
 
 To create a panel that can be embedded, follow these steps:
 
-1. Hover over any part of the panel you want to share to display the actions tooltip.
+1. Hover over any part of the panel you want to share to display the actions menu on the top-right corner.
 
-2. Click the **More actions** menu icon and select **Share embed**.
+2. Click the menu and select **Share embed**.
 
    The **Share embed** drawer opens.
 
@@ -372,9 +372,9 @@ To see the other snapshots shared from your organization, navigate to **Dashboar
 
 To share your panel with anyone as a snapshot, follow these steps:
 
-1. Hover over any part of the panel you want to share to display the actions tooltip.
+1. Hover over any part of the panel you want to share to display the actions menu on the top-right corner.
 
-2. Click the **More actions** menu icon and select **Share snapshot**.
+2. Click the menu and select **Share snapshot**.
 
 3. In the **Share snapshot** drawer that opens, enter a descriptive title for the snapshot in the **Snapshot name** field.
 

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-email.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-email.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-email.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/alerting/configure-notifications/manage-contact-points/integrations/configure-email.md)
 
 # Configure email for alert notifications
 
@@ -8,51 +8,9 @@ You can customize the [subject and main section of the email body](#optional-set
 
 ## Before you begin
 
-In Grafana OSS, you must configure SMTP settings before you can enable email notifications.
+In Grafana OSS, you must [configure SMTP settings](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/configure-smtp/) before you can enable email notifications.
 
-> **Note**
->
-> In Grafana Cloud, SMTP configuration is not required. To send email through your own SMTP server, refer to [Configure SMTP settings in Grafana Cloud](#configure-smtp-settings-in-grafana-cloud).
-
-1. Open the [configuration file](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/). The file is typically named `grafana.ini` or `custom.ini` and located in the `conf` directory of your Grafana installation.
-
-2. Configure the [SMTP settings](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-grafana/#smtp) for your email server in the `[smtp]` section.
-
-3. Save your changes and restart Grafana.
-
-4. Test email notifications by creating a contact point.
-
-## Configure SMTP settings in Grafana Cloud
-
-By default, Grafana Cloud sends alert emails through a shared SMTP server with a default sender. To send them through your own SMTP server and with your own sender, use the SMTP settings page.
-
-> **Note**
->
-> These settings only apply to emails sent by Grafana-managed alerts. They don't affect emails sent by the Mimir Alertmanager, which handles data source-managed alerts.
-
-To configure your SMTP settings:
-
-1. Navigate to **Administration** -> **General** -> **SMTP settings**.
-2. Fill in the [SMTP settings](#smtp-settings).
-3. Click **Save**.
-
-To go back to the Grafana Cloud defaults, click **Reset to default values**. This removes all the settings saved on the page, including the password.
-
-### SMTP settings
-
-| Option       | Description                                                                                                                                                               |
-| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Enable SMTP  | Turns email sending on or off for Grafana-managed alerts. When enabled, **Host** and **From address** are required.                                                       |
-| Host         | The address of your SMTP server in the format `hostname:port`, or `[ipv6]:port` for IPv6 addresses, with a port between 1 and 65535. For example, `smtp.example.com:587`. |
-| User         | The username used to authenticate with your SMTP server.                                                                                                                  |
-| Password     | The password used to authenticate with your SMTP server.                                                                                                                  |
-| From address | The email address that appears as the sender of the notifications.                                                                                                        |
-| From name    | The name that appears as the sender of the notifications.                                                                                                                 |
-
-The following rules apply when you save your settings:
-
-- To set a custom **From address** or **From name**, you must also set a custom **Host**. Emails sent through the Grafana Cloud SMTP server always use the default sender.
-- A custom **Host** requires a **User** and **Password** set on this page.
+In Grafana Cloud, SMTP configuration is not required. To send email through your own SMTP server, refer to [Configure SMTP settings in Grafana Cloud](https://grafana.com/docs/grafana-cloud/security-and-account-management/configure-smtp-settings/).
 
 ## Configure Email for a contact point
 

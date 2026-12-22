@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#put /api/v0/machines/{machine_id}/cancel_maint](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/api-reference/openapi.yaml%23put%20/api/v0/machines/%7Bmachine_id%7D/cancel_maint)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#put /api/v0/machines/{machine_id}/cancel_maint](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/api-reference/openapi.yaml%23put%20/api/v0/machines/%7Bmachine_id%7D/cancel_maint)
 > Canonical documentation: https://docs.vast.ai/api-reference/machines/cancel-maint
 
 # cancel maint

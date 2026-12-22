@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/hello-world.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/api-reference/hello-world.mdx)
+> Pinned source for Vast.ai main: [api-reference/hello-world.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/api-reference/hello-world.mdx)
 > Canonical documentation: https://docs.vast.ai/api-reference/hello-world
 
 # API Hello World

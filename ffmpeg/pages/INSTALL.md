@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [INSTALL.md](https://github.com/FFmpeg/FFmpeg/blob/ec9f725bd4cca8df985ee93288e91cff09b330d5/INSTALL.md)
+> Pinned source for FFmpeg master: [INSTALL.md](https://github.com/FFmpeg/FFmpeg/blob/3c0cce2ed21c2b36ac48cae882cdeb6a9700ef7e/INSTALL.md)
 
 # Installing FFmpeg
 

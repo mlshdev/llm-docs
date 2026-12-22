@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/build-dashboards/manage-dashboard-links/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/build-dashboards/manage-dashboard-links/index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/visualizations/dashboards/build-dashboards/manage-dashboard-links/index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/visualizations/dashboards/build-dashboards/manage-dashboard-links/index.md)
 
 # Manage dashboard links
 
@@ -150,9 +150,9 @@ Click the icon next to the panel title to see available panel links.
 
 ### Add a panel link
 
-1. Hover over any part of the panel to which you want to add the link to display the actions tooltip.
+1. Hover over any part of the panel to which you want to add the link to display the actions menu on the top right corner.
 
-2. Click the **Edit visualization** icon.
+2. Click the menu and select **Edit**.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -182,9 +182,9 @@ Click the icon next to the panel title to see available panel links.
 
 ### Update a panel link
 
-1. Hover over any part of the panel to display the actions tooltip.
+1. Hover over any part of the panel to display the actions menu on the top right corner.
 
-2. Click the **Edit visualization** icon.
+2. Click the menu and select **Edit**.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 
@@ -208,9 +208,9 @@ Click the icon next to the panel title to see available panel links.
 
 ### Delete a panel link
 
-1. Hover over any part of the panel to display the actions tooltip.
+1. Hover over any part of the panel to display the actions menu on the top right corner.
 
-2. Click the **Edit visualization** icon.
+2. Click the menu and select **Edit**.
 
    To use a keyboard shortcut to open the panel, hover over the panel and press `e`.
 

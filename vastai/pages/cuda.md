@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [cuda.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/cuda.mdx)
+> Pinned source for Vast.ai main: [cuda.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/cuda.mdx)
 > Canonical documentation: https://docs.vast.ai/cuda
 
 # CUDA

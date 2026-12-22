@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.22.1: [apps/docs/content/guides/integrate/zitadel-apis/event-api.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/guides/integrate/zitadel-apis/event-api.mdx)
+> Pinned source for ZITADEL v4.23.2: [apps/docs/content/guides/integrate/zitadel-apis/event-api.mdx](https://github.com/zitadel/zitadel/blob/b1aad4be89f27701400946460578f998db486d6e/apps/docs/content/guides/integrate/zitadel-apis/event-api.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/zitadel-apis/event-api
 
 ZITADEL leverages the power of eventsourcing, meaning every action and change within the system generates a corresponding event that is stored in the database.

@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/ec9f725bd4cca8df985ee93288e91cff09b330d5/doc/ffmpeg-filters.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/3c0cce2ed21c2b36ac48cae882cdeb6a9700ef7e/doc/ffmpeg-filters.texi)
 
 # Description
 
@@ -26801,8 +26801,14 @@ ffmpeg -i ref.mpg -vf vmafmotion -f null -
 Scale (resize) and convert colorspace, transfer characteristics or color primaries for the input video, using AMD Advanced Media Framework library for hardware acceleration.
 Setting the output width and height works in the same way as for the scale filter.
 
-The filter applies the cropping of the input frames. AMF may round an exact
-crop of a subsampled surface to chroma-aligned dimensions.
+The filter applies the crop margins of the input frames. If any margin is
+set, it rounds the crop origin and size down independently on both axes to
+the input chroma grid. This includes margins set by crop with
+`exact=1` on hardware frames. On software frames, crop changes
+the frame size directly. Frames without crop margins are not rounded.
+The filter rejects a crop if either rounded dimension is zero.
+Rounding changes the region scaled to the configured output size, not the
+output size itself.
 
 The filter accepts the following options:
 
@@ -26834,6 +26840,33 @@ This is the default.
 
 - reset\_sar
   Works the same as the identical scale filter option.
+
+- transpose
+  Rotate the video. The output size given by `w` and `h` is the
+  size before the rotation. Requires a runtime that supports rotation.
+  Deinterlace before a quarter turn: it turns the fields into columns, and
+  the output is then marked as progressive.
+  The output link negotiates an unspecified chroma sample location. Individual
+  frames can still carry the rotated location when no resampling is needed.
+  Rotation updates side-by-side and top-and-bottom stereo packing. After
+  alignment to the chroma grid, a crop must keep both views and leave their
+  boundary at the midpoint of the cropped picture. When resizing packed stereo,
+  choose dimensions that split both luma and chroma planes evenly between views.
+  Stereo metadata for line-interleaved, column-interleaved, checkerboard and
+  side-by-side quincunx packing is discarded.
+  On individual frames, a quarter turn clears the horizontal disparity adjustment
+  and horizontal field of view. A half-turn negates the adjustment and preserves
+  the field of view unless the aligned crop removes columns, in which case it
+  clears both. The stream-level stereo metadata of the output loses both values
+  for every rotation, since the crop can differ between frames.
+  - clock
+    Rotate by 90 degrees clockwise.
+
+  - cclock
+    Rotate by 90 degrees counterclockwise.
+
+  - reversal
+    Rotate by 180 degrees.
 
 - in\_color\_range
   Override input color range.

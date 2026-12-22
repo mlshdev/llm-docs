@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/configure-data-links/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/configure-data-links/index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/visualizations/panels-visualizations/configure-data-links/index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/visualizations/panels-visualizations/configure-data-links/index.md)
 
 # Configure data links and actions
 
@@ -179,9 +179,9 @@ To add a data link, follow these steps:
 
 1. Navigate to the panel to which you want to add the data link.
 
-2. Hover over any part of the panel to display the actions tooltip.
+2. Hover over any part of the panel to display the menu icon in the upper-right corner.
 
-3. Click the **Edit visualization** icon to open the panel editor.
+3. Click the menu icon and select **Edit** to open the panel editor.
 
 4. Scroll down to the **Data links and actions** section and expand it.
 
@@ -221,9 +221,9 @@ To add a data link, follow these steps:
 
     1. Navigate to the panel to which you want to add the action.
 
-    2. Hover over any part of the panel to display the actions tooltip.
+    2. Hover over any part of the panel to display the menu icon in the upper-right corner.
 
-    3. Click the **Edit visualization** icon to open the panel editor.
+    3. Click the menu icon and select **Edit** to open the panel editor.
 
     4. Scroll down to the **Data links and actions** section and expand it.
 

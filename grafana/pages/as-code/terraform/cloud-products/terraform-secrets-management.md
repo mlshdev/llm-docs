@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/as-code/terraform/cloud-products/terraform-secrets-management.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/as-code/terraform/cloud-products/terraform-secrets-management.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/as-code/terraform/cloud-products/terraform-secrets-management.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/as-code/terraform/cloud-products/terraform-secrets-management.md)
 
 # Manage secrets in Grafana Cloud using Terraform
 
@@ -163,11 +163,11 @@ The following tables describe the fields you use for secure values.
 
 The `metadata` block contains the following fields:
 
-| Field                                   | Required | Description                                                                   |
-| --------------------------------------- | -------- | ----------------------------------------------------------------------------- |
-| `uid`                                   | Yes      | The secure value's name. Up to 253 characters, DNS-compatible, and immutable. |
-| `folder_uid`                            | No       | Not used for secure values. Leave it unset.                                   |
-| `uuid`, `version`, `url`, `annotations` | No       | Read-only. Grafana populates these fields.                                    |
+| Field                                   | Required | Description                                                              |
+| --------------------------------------- | -------- | ------------------------------------------------------------------------ |
+| `uid`                                   | Yes      | The immutable, DNS-compatible name. Use up to 40 characters at creation. |
+| `folder_uid`                            | No       | Not used for secure values. Leave it unset.                              |
+| `uuid`, `version`, `url`, `annotations` | No       | Read-only. Grafana populates these fields.                               |
 
 The `spec` block contains the following fields:
 

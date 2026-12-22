@@ -1,8 +1,10 @@
-> Pinned source for ZITADEL v4.22.1: [apps/docs/content/guides/manage/customize/restrictions.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/guides/manage/customize/restrictions.mdx)
+> Pinned source for ZITADEL v4.23.2: [apps/docs/content/guides/manage/customize/restrictions.mdx](https://github.com/zitadel/zitadel/blob/b1aad4be89f27701400946460578f998db486d6e/apps/docs/content/guides/manage/customize/restrictions.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/manage/customize/restrictions
 
-New self-hosted and [ZITADEL Cloud instances](https://zitadel.com/admin) are unrestricted by default.
-Self-hosters can change this default using the DefaultInstance.Restrictions settings section.
+New instances disallow public organization registrations by default. All supported languages are allowed.
+Instances that were created with an earlier ZITADEL version keep their current setting. If the restriction was never set on such an instance, public organization registrations stay allowed until a user with the role IAM\_OWNER disallows them.
+Self-hosters can change the default for new instances using the DefaultInstance.Restrictions settings section.
+If the key is missing or has no value, public organization registrations are disallowed. Set `DisallowPublicOrgRegistration` to `false` to allow public organization registrations on new instances.
 Users with the role IAM\_OWNER can change the restrictions of their instance using the [Feature Restrictions Admin API](https://zitadel.com/docs/reference/api/admin).
 Currently, the following restrictions are available:
 

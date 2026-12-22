@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/alerting/set-up/provision-alerting-resources/terraform-provisioning/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/set-up/provision-alerting-resources/terraform-provisioning/index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/alerting/set-up/provision-alerting-resources/terraform-provisioning/index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/alerting/set-up/provision-alerting-resources/terraform-provisioning/index.md)
 
 # Use Terraform to provision alerting resources
 

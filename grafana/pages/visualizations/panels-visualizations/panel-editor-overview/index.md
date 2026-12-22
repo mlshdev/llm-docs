@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/panel-editor-overview/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/panel-editor-overview/index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/visualizations/panels-visualizations/panel-editor-overview/index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/visualizations/panels-visualizations/panel-editor-overview/index.md)
 
 # Panel editor
 
@@ -99,10 +99,10 @@ To copy and paste a panel style, follow these steps:
 1. Navigate to the dashboard you want to update.
 2. Select **Editing** in the dashboard mode drop-down list.
 3. Navigate to the panel with the style you want to copy.
-4. Hover over any part of the panel you want to work on to display the actions tooltip.
-5. Click the **More actions** menu icon and select **Styles > Copy styles**.
+4. Hover over any part of the panel you want to work on to display the menu on the top right corner.
+5. Click the menu and select **Styles > Copy styles**.
 6. Navigate to the panel on which you want to copy the style.
-7. Hover over the panel, click the **More actions** menu icon, and select **Styles > Paste styles**.
+7. Click the panel menu and select **Styles > Paste styles**.
 8. Save your changes.
 
 > **Note**

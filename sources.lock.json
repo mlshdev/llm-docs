@@ -43,10 +43,10 @@
       "documentationDigest": "76476316122882b99a3aec367017aed2c9cb3548148ef953abf9b995fb792d9b"
     },
     "grafana": {
-      "tag": "v13.4.0",
-      "releaseId": 473940594,
-      "releasePublishedAt": "2026-12-08T15:30:18Z",
-      "sourceCommit": "4382f47d9e675888cc1d547a3c6dd559b255a358"
+      "tag": "v13.4.1",
+      "releaseId": 492995391,
+      "releasePublishedAt": "2026-12-22T14:37:00Z",
+      "sourceCommit": "fe71560c5b99cec28dd57b2ebd72aae7bdd6212b"
     },
     "victoriametrics": {
       "tag": "v1.157.0",
@@ -79,18 +79,18 @@
       "sourceCommit": "4ab6e5d25e2b503affadf86b4b24a5948d2133aa"
     },
     "zitadel": {
-      "tag": "v4.22.1",
-      "releaseId": 484474801,
-      "releasePublishedAt": "2026-12-16T08:31:15Z",
-      "sourceCommit": "1b27e35f3973b17da0ce04e6bbef114264401837"
+      "tag": "v4.23.2",
+      "releaseId": 493214254,
+      "releasePublishedAt": "2026-12-22T17:02:57Z",
+      "sourceCommit": "b1aad4be89f27701400946460578f998db486d6e"
     },
     "ffmpeg": {
       "tag": "master",
       "branch": "master",
-      "sourceCommit": "ec9f725bd4cca8df985ee93288e91cff09b330d5",
-      "sourceCommittedAt": "2026-12-13T10:19:51Z",
-      "observedCommit": "ec9f725bd4cca8df985ee93288e91cff09b330d5",
-      "documentationDigest": "bb07ee0877ef164c62233ae13f9b6eafb150b99a1f9a3c76c0ffdad2f51dfced"
+      "sourceCommit": "3c0cce2ed21c2b36ac48cae882cdeb6a9700ef7e",
+      "sourceCommittedAt": "2026-12-21T23:11:27Z",
+      "observedCommit": "3c0cce2ed21c2b36ac48cae882cdeb6a9700ef7e",
+      "documentationDigest": "a691e4668893931d1cf021101ec27ae0666b5a4b1b33ce7b138d64fe6dc05512"
     },
     "yt-dlp": {
       "tag": "2026.12.12",
@@ -101,10 +101,10 @@
     "searxng": {
       "tag": "master",
       "branch": "master",
-      "sourceCommit": "7338ddb4683a620c534c4803b7c29dc091949131",
-      "sourceCommittedAt": "2026-12-20T16:03:55Z",
-      "observedCommit": "7338ddb4683a620c534c4803b7c29dc091949131",
-      "documentationDigest": "db10f0fa25cd429ec2daf1aa8d9c78df589c9e7e0f57969c24cfd581476ae068"
+      "sourceCommit": "3d7dbb6a3d56a70ee3126750a152168a9baca078",
+      "sourceCommittedAt": "2026-12-22T08:01:39Z",
+      "observedCommit": "3d7dbb6a3d56a70ee3126750a152168a9baca078",
+      "documentationDigest": "e84637e8e11059bb9ec897a367b22fbb1a22cef8ac0057ba835d9449ba3f1695"
     },
     "bun": {
       "tag": "bun-v1.4.5",
@@ -132,10 +132,10 @@
     "vastai": {
       "tag": "main",
       "branch": "main",
-      "sourceCommit": "27daefd93eb934382d022e85810a0e0d95c49531",
-      "sourceCommittedAt": "2026-12-11T20:19:54Z",
-      "observedCommit": "27daefd93eb934382d022e85810a0e0d95c49531",
-      "documentationDigest": "5a12a6f108858cd7ccd3bf0f17743bbb683d6d7eb1a00c93ead585ff2961e731"
+      "sourceCommit": "0915f9d70308cc48e7d15fffee10fb99d78c7bac",
+      "sourceCommittedAt": "2026-12-22T23:08:44Z",
+      "observedCommit": "0915f9d70308cc48e7d15fffee10fb99d78c7bac",
+      "documentationDigest": "b536695eb6a75bf7ecb0225fbf65ffa6fd92bf56be476433b7224556681be785"
     },
     "runpod": {
       "tag": "main",

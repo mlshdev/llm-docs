@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.22.1: [apps/docs/content/self-hosting/manage/configure/configure.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/self-hosting/manage/configure/configure.mdx)
+> Pinned source for ZITADEL v4.23.2: [apps/docs/content/self-hosting/manage/configure/configure.mdx](https://github.com/zitadel/zitadel/blob/b1aad4be89f27701400946460578f998db486d6e/apps/docs/content/self-hosting/manage/configure/configure.mdx)
 > Canonical documentation: https://zitadel.com/docs/self-hosting/manage/configure/configure
 
 This guide assumes you are familiar with [running ZITADEL using the least amount of configuration possible](https://zitadel.com/docs/self-hosting/deploy/overview).
@@ -1351,7 +1351,9 @@ DefaultInstance:
     MaxAgeDays: 0 # ZITADEL_DEFAULTINSTANCE_PASSWORDAGEPOLICY_MAXAGEDAYS
   DomainPolicy:
     UserLoginMustBeDomain: false # ZITADEL_DEFAULTINSTANCE_DOMAINPOLICY_USERLOGINMUSTBEDOMAIN
-    ValidateOrgDomains: false # ZITADEL_DEFAULTINSTANCE_DOMAINPOLICY_VALIDATEORGDOMAINS
+    # Requires organization owners to prove control of a domain (DNS or HTTP challenge) before it is verified.
+    # Disable only if every organization owner is trusted: an unverified claim renames users of other organizations whose username ends in @<domain>.
+    ValidateOrgDomains: true # ZITADEL_DEFAULTINSTANCE_DOMAINPOLICY_VALIDATEORGDOMAINS
     SMTPSenderAddressMatchesInstanceDomain: false # ZITADEL_DEFAULTINSTANCE_DOMAINPOLICY_SMTPSENDERADDRESSMATCHESINSTANCEDOMAIN
   LoginPolicy:
     AllowUsernamePassword: true # ZITADEL_DEFAULTINSTANCE_LOGINPOLICY_ALLOWUSERNAMEPASSWORD
@@ -1568,7 +1570,8 @@ DefaultInstance:
   Restrictions:
     # DisallowPublicOrgRegistration defines if ZITADEL should expose the endpoint /ui/login/register/org
     # If it is true, the endpoint returns the HTTP status 404 on GET requests, and 409 on POST requests.
-    DisallowPublicOrgRegistration: # ZITADEL_DEFAULTINSTANCE_RESTRICTIONS_DISALLOWPUBLICORGREGISTRATION
+    # If the key is missing or has no value, it is treated as true. Only false exposes the endpoint.
+    DisallowPublicOrgRegistration: true # ZITADEL_DEFAULTINSTANCE_RESTRICTIONS_DISALLOWPUBLICORGREGISTRATION
     # AllowedLanguages restricts the languages that can be used.
     # If the list is empty, all supported languages are allowed.
     AllowedLanguages: # ZITADEL_DEFAULTINSTANCE_RESTRICTIONS_ALLOWEDLANGUAGES
@@ -1721,6 +1724,7 @@ InternalAuthZ:
         - "org.create"
         - "org.write"
         - "org.delete"
+        - "org.domain.verify"
         - "org.member.read"
         - "org.member.write"
         - "org.member.delete"
@@ -1828,6 +1832,7 @@ InternalAuthZ:
         - "org.create"
         - "org.write"
         - "org.delete"
+        - "org.domain.verify"
         - "org.member.read"
         - "org.member.write"
         - "org.member.delete"
@@ -2287,6 +2292,7 @@ SystemAuthZ:
         - "org.create"
         - "org.write"
         - "org.delete"
+        - "org.domain.verify"
         - "org.member.read"
         - "org.member.write"
         - "org.member.delete"
@@ -2394,6 +2400,7 @@ SystemAuthZ:
         - "org.create"
         - "org.write"
         - "org.delete"
+        - "org.domain.verify"
         - "org.member.read"
         - "org.member.write"
         - "org.member.delete"

@@ -1,4 +1,4 @@
-> Pinned source for SearXNG master: [docs/dev/result_types/index.rst](https://github.com/searxng/searxng/blob/7338ddb4683a620c534c4803b7c29dc091949131/docs/dev/result_types/index.rst)
+> Pinned source for SearXNG master: [docs/dev/result_types/index.rst](https://github.com/searxng/searxng/blob/3d7dbb6a3d56a70ee3126750a152168a9baca078/docs/dev/result_types/index.rst)
 
 <a id="result-types"></a>
 

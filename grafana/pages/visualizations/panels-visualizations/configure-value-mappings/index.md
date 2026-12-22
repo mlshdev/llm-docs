@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/configure-value-mappings/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/configure-value-mappings/index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/visualizations/panels-visualizations/configure-value-mappings/index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/visualizations/panels-visualizations/configure-value-mappings/index.md)
 
 # Configure value mappings
 
@@ -108,9 +108,9 @@ ERROR[\s\S]*
 
 1. Navigate to the panel you want to update.
 
-2. Hover over any part of the panel you want to work on to display the actions tooltip.
+2. Hover over any part of the panel you want to work on to display the menu on the top right corner.
 
-3. Click the **Edit visualization** icon.
+3. Click the menu and select **Edit**.
 
 4. Scroll to the **Value mappings** section and expand it.
 

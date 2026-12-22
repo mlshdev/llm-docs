@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/administration/data-source-management/teamlbac/configure-teamlbac-for-tempo/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/data-source-management/teamlbac/configure-teamlbac-for-tempo/index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/administration/data-source-management/teamlbac/configure-teamlbac-for-tempo/index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/administration/data-source-management/teamlbac/configure-teamlbac-for-tempo/index.md)
 
 # Configure LBAC for Tempo or Cloud Traces
 
@@ -12,7 +12,7 @@ Grafana uses LBAC as an umbrella term for label-based access control across all 
 
 > **Note**
 >
-> LBAC for traces is available only on Grafana Cloud. It isn't available in Grafana Enterprise. It applies only to the Cloud-provisioned Tempo or Cloud Traces data source that Grafana hosts, not to self-managed data sources.
+> LBAC for traces requires Grafana Cloud Traces as the trace backend. It works when Grafana Cloud or Grafana Enterprise v12.3 and later connects to Grafana Cloud Traces. It doesn't work with self-managed Tempo or Grafana Enterprise Traces.
 >
 > Unlike logs and metrics, which also support data source-level LBAC through cloud access policies, traces LBAC is available only at the team level.
 

@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/alerting/guides/provisioning-rate-limits.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/alerting/guides/provisioning-rate-limits.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/alerting/guides/provisioning-rate-limits.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/alerting/guides/provisioning-rate-limits.md)
 
 # Avoid API rate limits when provisioning alerting resources
 

@@ -1,8 +1,8 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/datasources/azure-monitor/query-editor/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/datasources/azure-monitor/query-editor/index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/datasources/azure-monitor/query-editor/index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/datasources/azure-monitor/query-editor/index.md)
 
 # Azure Monitor query editor
 
-Grafana provides a query editor for the Azure Monitor data source, which is located on the [Explore page](https://grafana.com/docs/grafana/v13.4/explore/). You can also access the Azure Monitor query editor from a dashboard panel. Hover over the panel and click the **Edit visualization** icon in the actions tooltip.
+Grafana provides a query editor for the Azure Monitor data source, which is located on the [Explore page](https://grafana.com/docs/grafana/v13.4/explore/). You can also access the Azure Monitor query editor from a dashboard panel. Click the menu in the upper right of the panel and select **Edit**.
 
 This document explains querying specific to the Azure Monitor data source.
 For general documentation on querying data sources in Grafana, refer to [Query and transform data](https://grafana.com/docs/grafana/v13.4/panels-visualizations/query-transform-data/).

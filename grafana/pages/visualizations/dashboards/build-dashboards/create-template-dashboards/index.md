@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/build-dashboards/create-template-dashboards/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/build-dashboards/create-template-dashboards/_index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/visualizations/dashboards/build-dashboards/create-template-dashboards/_index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/visualizations/dashboards/build-dashboards/create-template-dashboards/_index.md)
 
 # Create dashboards from templates and suggestions
 
@@ -99,7 +99,7 @@ To create a dashboard from a template using the template dialog box, follow thes
 
 6. Make any other edits to the dashboard to most effectively display your data.
 
-7. When you've made all of your changes, hover your cursor over the banner panel to display the actions tooltip, and then click the **Remove** icon to remove the panel.
+7. If you used a Grafana-provisioned template, when you've made all of your changes, hover the cursor over the top-right corner of the banner panel to open the panel edit menu; then click **Remove** to remove the panel.
 
 ![Removing the sample data banner panel](https://grafana.com/media/docs/grafana/dashboards/screenshot-remove-banner-v13.4.png)
 

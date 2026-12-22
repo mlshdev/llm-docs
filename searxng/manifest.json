@@ -8,20 +8,20 @@
   "repository": "searxng/searxng",
   "tag": "master",
   "branch": "master",
-  "sourceCommittedAt": "2026-12-20T16:03:55Z",
-  "documentationDigest": "db10f0fa25cd429ec2daf1aa8d9c78df589c9e7e0f57969c24cfd581476ae068",
-  "sourceCommit": "7338ddb4683a620c534c4803b7c29dc091949131",
-  "documentCount": 179,
+  "sourceCommittedAt": "2026-12-22T08:01:39Z",
+  "documentationDigest": "e84637e8e11059bb9ec897a367b22fbb1a22cef8ac0057ba835d9449ba3f1695",
+  "sourceCommit": "3d7dbb6a3d56a70ee3126750a152168a9baca078",
+  "documentCount": 178,
   "indexComplete": true,
   "corpusVolumes": [
     {
       "name": "llms-full.txt",
-      "byteLength": 361757,
-      "documentCount": 179,
-      "sha256": "f2fdb2ced90fff1cd11ad764f72fb87ab051cc75cd2311666008b2f4761715c0"
+      "byteLength": 360688,
+      "documentCount": 178,
+      "sha256": "3abd18ad09475ceb77e1de5e6f19b8fb04ca26ce13c16721b3e18dd24200f76a"
     }
   ],
-  "outputDigest": "d87af36347460bcc2faf7e517f4d655f304e40ad4bea668191281d5f687eaafe",
+  "outputDigest": "ed33df68d9f3ca92aa29a5363b2e2979782e10e6d87b1d17af3e17f71ff986ea",
   "notes": [
     "SearXNG tracks master because the repository publishes neither GitHub releases nor release tags.",
     "Checked-in RST and Markdown includes are expanded without executing Sphinx, Jinja, or imported Python modules.",

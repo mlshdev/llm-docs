@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.22.1: [apps/docs/content/sdk-examples/expressjs.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/sdk-examples/expressjs.mdx)
+> Pinned source for ZITADEL v4.23.2: [apps/docs/content/sdk-examples/expressjs.mdx](https://github.com/zitadel/zitadel/blob/b1aad4be89f27701400946460578f998db486d6e/apps/docs/content/sdk-examples/expressjs.mdx)
 > Canonical documentation: https://zitadel.com/docs/sdk-examples/expressjs
 
 ## Overview

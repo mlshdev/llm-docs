@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/administration/roles-and-permissions/access-control/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/roles-and-permissions/access-control/_index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/administration/roles-and-permissions/access-control/_index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/administration/roles-and-permissions/access-control/_index.md)
 
 # Role-based access control (RBAC) overview
 
@@ -13,6 +13,8 @@ You can use RBAC to:
 - Modify existing basic roles: for example, enable an editor to create reports.
 - Assign fixed roles to users and teams: for example, grant an engineering team the ability to create data sources.
 - Create custom roles: for example, a role that allows users to create and edit dashboards, but not delete them.
+
+RBAC works alongside other access controls, such as authentication, teams, and folder and data source permissions. To plan how they fit together, refer to the [access management planning guide](https://grafana.com/docs/grafana/v13.4/setup-grafana/configure-access/).
 
 ## RBAC roles and permissions
 

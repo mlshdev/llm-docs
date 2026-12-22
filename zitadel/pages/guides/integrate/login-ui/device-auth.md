@@ -1,11 +1,11 @@
-> Pinned source for ZITADEL v4.22.1: [apps/docs/content/guides/integrate/login-ui/device-auth.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/guides/integrate/login-ui/device-auth.mdx)
+> Pinned source for ZITADEL v4.23.2: [apps/docs/content/guides/integrate/login-ui/device-auth.mdx](https://github.com/zitadel/zitadel/blob/b1aad4be89f27701400946460578f998db486d6e/apps/docs/content/guides/integrate/login-ui/device-auth.mdx)
 > Canonical documentation: https://zitadel.com/docs/guides/integrate/login-ui/device-auth
 
 In case one of your applications requires the [OAuth2 Device Authorization Grant](https://zitadel.com/docs/guides/integrate/login/oidc/device-authorization) this guide will show you how to implement
 this in your application as well as the custom login UI.
 
 The following flow shows you the different components you need to enable OAuth2 Device Authorization Grant for your login.
-![](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/guides/login-ui/device-auth-flow.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/guides/login-ui/device-auth-flow.png)
 
 1. Your application makes a device authorization request to your login UI
 2. The login UI proxies the request to ZITADEL.

@@ -1,6 +1,6 @@
 # Vast.ai main
 
-> Documentation generated from the latest `main` branch commit of [vast-ai/docs](https://github.com/vast-ai/docs) and pinned to immutable source commit `27daefd93eb934382d022e85810a0e0d95c49531`.
+> Documentation generated from the latest `main` branch commit of [vast-ai/docs](https://github.com/vast-ai/docs) and pinned to immutable source commit `0915f9d70308cc48e7d15fffee10fb99d78c7bac`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for Vast.ai main.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -454,7 +454,7 @@
 - [VMs](pages/host/vms.md): Vast now supports VM instances running on Kernel Virtual Machine (KVM) in addition to Docker container based instances. VM support is currently an optional feature for hosts as it usually requires additional configurati… (5291 bytes)
 - [Set a Maintenance Window](pages/host/set-maintenance-window.md): Schedule a maintenance window on one machine or on many at once from the Machines page, so renters are warned before you take hardware down. (7429 bytes)
 - [Upgrade the Kernel](pages/host/upgrade-kernel.md): Check whether your host machine's kernel is up to date, install the update, and confirm the machine came back online. (15951 bytes)
-- [Upgrade the NVIDIA Driver](pages/host/upgrade-nvidia-driver.md): Bring a host machine up to the minimum NVIDIA driver version Vast asks for, built by DKMS and held at that version. (12447 bytes)
+- [Upgrade the NVIDIA Driver](pages/host/upgrade-nvidia-driver.md): Update your host’s NVIDIA driver with DKMS and keep it at the selected version. (13718 bytes)
 - [Upgrade Docker and System Packages](pages/host/upgrade-docker-and-packages.md): Safely upgrade Docker, containerd, the NVIDIA stack, and other system packages on a Vast.ai host machine without disrupting clients. (15346 bytes)
 - [Disable SSH Password Login](pages/host/disable-ssh-password-login.md): Turn off SSH password login to protect your machine. (5167 bytes)
 - [Check SSD Health](pages/host/ssd-health.md): Read the SMART data on your machine's drives, tell a worn drive from a failing one, and replace one before it takes instances down with it. (29480 bytes)
@@ -640,12 +640,12 @@
 - [show invoices](pages/api-reference/billing/show-invoices.md): GET /api/v1/invoices (5224 bytes)
 - [show ipaddrs](pages/api-reference/accounts/show-ipaddrs.md): GET /api/v0/users/{userid}/ipaddrs (1404 bytes)
 - [show machines](pages/api-reference/machines/show-machines.md): GET /api/v0/machines (693 bytes)
-- [show subaccounts](pages/api-reference/accounts/show-subaccounts.md): GET /api/v0/subaccounts (1205 bytes)
+- [show subaccounts](pages/api-reference/accounts/show-subaccounts.md): GET /api/v0/subaccounts (2009 bytes)
 - [show team members](pages/api-reference/team/show-team-members.md): GET /api/v0/team/members (1156 bytes)
 - [show team roles](pages/api-reference/team/show-team-roles.md): GET /api/v0/team/roles-full (1121 bytes)
 - [show user](pages/api-reference/accounts/show-user.md): GET /api/v0/users/current (1100 bytes)
 - [start deployment](pages/api-reference/serverless/start-deployment.md): POST /api/v0/deployment/{id}/start (1143 bytes)
 - [stop deployment](pages/api-reference/serverless/stop-deployment.md): POST /api/v0/deployment/{id}/stop (1135 bytes)
-- [transfer credit](pages/api-reference/accounts/transfer-credit.md): PUT /api/v0/commands/transfercredit (1655 bytes)
+- [transfer credit](pages/api-reference/accounts/transfer-credit.md): PUT /api/v0/commands/transfercredit (3632 bytes)
 - [unlist machine](pages/api-reference/machines/unlist-machine.md): DELETE /api/v0/machines/{machineid}/asks (1153 bytes)
 - [unlist volume](pages/api-reference/volumes/unlist-volume.md): POST /api/v0/volumes/unlist (1093 bytes)

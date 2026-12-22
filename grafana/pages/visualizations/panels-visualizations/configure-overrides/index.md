@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/configure-overrides/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/configure-overrides/index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/visualizations/panels-visualizations/configure-overrides/index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/visualizations/panels-visualizations/configure-overrides/index.md)
 
 # Configure field overrides
 
@@ -134,8 +134,8 @@ The temperature fields are displaying correctly, but the humidity has incorrect 
 To add a field override, follow these steps:
 
 1. Navigate to the panel to which you want to add the data link.
-2. Hover over any part of the panel to display the actions tooltip.
-3. Click the **Edit visualization** icon to open the panel editor.
+2. Hover over any part of the panel to display the menu icon in the upper-right corner.
+3. Click the menu icon and select **Edit** to open the panel editor.
 4. At the bottom of the panel editor pane, click **Add field override**.
 5. Select the fields to which the override will be applied:
    - **Fields with name**
@@ -157,8 +157,8 @@ To add a field override, follow these steps:
 To edit a field override, follow these steps:
 
 1. Navigate to the panel to which you want to add the data link.
-2. Hover over any part of the panel to display the actions tooltip.
-3. Click the **Edit visualization** icon to open the panel editor.
+2. Hover over any part of the panel to display the menu icon in the upper-right corner.
+3. Click the menu icon and select **Edit** to open the panel editor.
 4. In the panel editor pane, click the **Overrides** tab.
 5. Locate the override you want to change.
 6. Perform any of the following tasks:

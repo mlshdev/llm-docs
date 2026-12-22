@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [examples/mcp/dr-tulu.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/examples/mcp/dr-tulu.mdx)
+> Pinned source for Vast.ai main: [examples/mcp/dr-tulu.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/examples/mcp/dr-tulu.mdx)
 > Canonical documentation: https://docs.vast.ai/examples/mcp/dr-tulu
 
 # DR-Tulu Research Agent

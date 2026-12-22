@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [rtx-5-series.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/rtx-5-series.mdx)
+> Pinned source for Vast.ai main: [rtx-5-series.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/rtx-5-series.mdx)
 > Canonical documentation: https://docs.vast.ai/rtx-5-series
 
 # RTX 5 Series
@@ -23,12 +23,12 @@ Templates configured with the `[Automatic]` tag will pull the most recent & supp
 2. **Select a Recommended template with "\[Automatic]" set as the Version Tag (this is the default option).**
    To check this, click the 'pencil' icon on the template card to open the template editor, you can view the image tag.
 
-   ![](https://raw.githubusercontent.com/vast-ai/docs/27daefd93eb934382d022e85810a0e0d95c49531/images/rtx-5-series.webp)
+   ![](https://raw.githubusercontent.com/vast-ai/docs/0915f9d70308cc48e7d15fffee10fb99d78c7bac/images/rtx-5-series.webp)
 
 3. **Select the 5 series GPU from search filters**
    In the GPU drop down menu select the specific 5 series card you want to rent or select the whole category.
 
-   ![](https://raw.githubusercontent.com/vast-ai/docs/27daefd93eb934382d022e85810a0e0d95c49531/images/rtx-5-series-2.webp)
+   ![](https://raw.githubusercontent.com/vast-ai/docs/0915f9d70308cc48e7d15fffee10fb99d78c7bac/images/rtx-5-series-2.webp)
 
 4. **Review and customize**
    Set your storage and further refine your search filters (e.g., secure cloud, location, system RAM, CPU, etc.). ⚠️ Do **not** change the Docker image because you need to maintain CUDA 12.8 and the dev version of PyTorch. If you switch to an incompatible Docker image, you may lose 5 series compatibility.

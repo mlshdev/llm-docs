@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/serverless/deployments/configuration.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/guides/serverless/deployments/configuration.mdx)
+> Pinned source for Vast.ai main: [guides/serverless/deployments/configuration.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/guides/serverless/deployments/configuration.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/serverless/deployments/configuration
 
 # Configuring Deployments

@@ -1,4 +1,4 @@
-> Pinned source for ZITADEL v4.22.1: [apps/docs/content/concepts/architecture/software.mdx](https://github.com/zitadel/zitadel/blob/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/content/concepts/architecture/software.mdx)
+> Pinned source for ZITADEL v4.23.2: [apps/docs/content/concepts/architecture/software.mdx](https://github.com/zitadel/zitadel/blob/b1aad4be89f27701400946460578f998db486d6e/apps/docs/content/concepts/architecture/software.mdx)
 > Canonical documentation: https://zitadel.com/docs/concepts/architecture/software
 
 Zitadel is built with two essential patterns. Event Sourcing (ES) and Command and Query Responsibility Segregation (CQRS).
@@ -18,7 +18,7 @@ This All in One (AiO) approach makes operating Zitadel simple.
 Zitadel's software architecture is built around multiple components at different levels.
 This chapter should give you an idea of the components as well as the different layers.
 
-![](https://raw.githubusercontent.com/zitadel/zitadel/1b27e35f3973b17da0ce04e6bbef114264401837/apps/docs/public/img/zitadel_software_architecture.png)
+![](https://raw.githubusercontent.com/zitadel/zitadel/b1aad4be89f27701400946460578f998db486d6e/apps/docs/public/img/zitadel_software_architecture.png)
 
 ### Service Layer
 

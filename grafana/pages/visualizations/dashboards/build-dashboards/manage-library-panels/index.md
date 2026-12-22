@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/build-dashboards/manage-library-panels/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/build-dashboards/manage-library-panels/index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/visualizations/dashboards/build-dashboards/manage-library-panels/index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/visualizations/dashboards/build-dashboards/manage-library-panels/index.md)
 
 # Manage library panels
 
@@ -17,8 +17,8 @@ Library panels can be reused in different dashboards throughout Grafana. When yo
 To create a library panel, follow these steps:
 
 1. Select **Editing** in the dashboard mode drop-down list.
-2. Hover over any part of the panel you want to share to display the actions tooltip.
-3. Click the **More actions** menu icon and select **More > New library panel**.
+2. Hover over any part of the panel you want to share to display the actions menu on the top right corner.
+3. Click **More > New library panel**.
 4. In the **Library panel name** field, enter the name.
 5. In the **Save in folder** drop-down list, select the folder in which to save the library panel. By default, the root level is selected.
 6. Click **Create library panel** to save your changes.
@@ -68,8 +68,8 @@ To unlink a library panel, follow these steps:
 5. In the dialog box, select the dashboard from which you want to unlink the panel.
 6. Click **View panel in \<dashboard name>**.
 7. Select **Editing** in the dashboard mode drop-down list.
-8. Hover over any part of the panel you want to unlink to display the actions tooltip.
-9. Click the **More actions** menu icon and select **More > Unlink library panel**.
+8. Hover over any part of the panel you want to unlink to display the menu icon on the top-right corner.
+9. Click the menu icon and select **More > Unlink library panel**.
 10. Click **Yes, unlink**.
 11. Click **Save**.
 12. (Optional) Enter a description of the changes you've made.
@@ -88,8 +88,8 @@ To replace a library panel with a different one, follow these steps:
 5. In the dialog box, select the dashboard from which you want to unlink the panel.
 6. Click **View panel in \<dashboard name>**.
 7. Select **Editing** in the dashboard mode drop-down list.
-8. Hover over any part of the panel you want to unlink to display the actions tooltip.
-9. Click the **More actions** menu icon and select **More > Replace library panel**.
+8. Hover over any part of the panel you want to unlink to display the menu icon on the top-right corner.
+9. Click the menu icon and select **More > Replace library panel**.
 10. Select the replacement library panel.
 11. Click **Save**.
 12. (Optional) Enter a description of the changes you've made.

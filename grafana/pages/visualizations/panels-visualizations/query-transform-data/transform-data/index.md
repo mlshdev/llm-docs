@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/query-transform-data/transform-data/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/query-transform-data/transform-data/index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/visualizations/panels-visualizations/query-transform-data/transform-data/index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/visualizations/panels-visualizations/query-transform-data/transform-data/index.md)
 
 # Transform data
 
@@ -46,8 +46,8 @@ For an example, refer to [Use a dashboard variable](#use-a-dashboard-variable) i
 The following steps guide you in adding a transformation to data. This documentation does not include steps for each type of transformation. For a complete list of transformations, refer to [Transformation functions](#transformation-functions).
 
 1. Navigate to the panel where you want to add one or more transformations.
-2. Hover over any part of the panel to display the actions tooltip.
-3. Click the **Edit visualization** icon.
+2. Hover over any part of the panel to display the actions menu on the top right corner.
+3. Click the menu and select **Edit**.
 4. In the query editor sidebar, click the plus icon next to **Transformations**.
 5. In the editor pane, search for or browse to a transformation and click it.
    The transformation appears as a card in the sidebar, and its options open in the editor pane. For more information about how to configure a transformation, refer to [Transformation functions](#transformation-functions).

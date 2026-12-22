@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [cli/reference/set-defjob.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/cli/reference/set-defjob.mdx)
+> Pinned source for Vast.ai main: [cli/reference/set-defjob.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/cli/reference/set-defjob.mdx)
 > Canonical documentation: https://docs.vast.ai/cli/reference/set-defjob
 
 # vastai set defjob

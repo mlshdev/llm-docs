@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/notebooks/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/notebooks/_index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/visualizations/notebooks/_index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/visualizations/notebooks/_index.md)
 
 # Notebooks
 
@@ -248,7 +248,7 @@ However, you don't need to be in edit mode or have permission to edit the dashbo
 To add a panel from a dashboard to a notebook, follow these steps:
 
 1. Navigate to the dashboard that contains the panel you want to add.
-2. Hover your cursor over the panel to display the actions tooltip, and click the **More actions** menu icon.
+2. Hover your cursor over the panel and click the panel menu icon that appears in the top-right corner.
 3. Select **Add to notebook**.
 4. In the **Add panel to notebook** dialog box, configure the options described in [Add panel to notebook options](#add-panel-to-notebook-options).
 5. Click **Add to notebook**.

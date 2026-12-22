@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/panels-visualizations/query-transform-data/sql-expressions/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/panels-visualizations/query-transform-data/sql-expressions/index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/visualizations/panels-visualizations/query-transform-data/sql-expressions/index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/visualizations/panels-visualizations/query-transform-data/sql-expressions/index.md)
 
 # SQL expressions
 
@@ -71,8 +71,8 @@ The following are compatible data sources:
 To create a SQL expression, complete the following steps:
 
 1. Navigate to **Dashboards** in the left-side menu.
-2. Select a dashboard and hover over a panel to display the actions tooltip.
-3. Click the **Edit visualization** icon.
+2. Select a dashboard and open a dashboard panel.
+3. Click the ellipsis in the upper right and select **Edit**.
 4. In the query editor sidebar, click the plus icon next to **Queries & Expressions** and select **Add expression**.
 5. In the editor pane, select **SQL**.
 

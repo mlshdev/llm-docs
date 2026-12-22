@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [host/market-metrics.mdx](https://github.com/vast-ai/docs/blob/27daefd93eb934382d022e85810a0e0d95c49531/host/market-metrics.mdx)
+> Pinned source for Vast.ai main: [host/market-metrics.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/host/market-metrics.mdx)
 > Canonical documentation: https://docs.vast.ai/host/market-metrics
 
 # GPU Market Metrics

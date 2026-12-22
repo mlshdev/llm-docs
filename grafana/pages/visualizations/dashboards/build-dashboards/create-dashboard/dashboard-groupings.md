@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-groupings.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-groupings.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-groupings.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/visualizations/dashboards/build-dashboards/create-dashboard/dashboard-groupings.md)
 
 # Dashboard panel groupings
 
@@ -36,8 +36,6 @@ Inside of those first-level groupings however, you have the freedom to add diffe
 Also, you can have different panel layouts in within a row or tab. In this dashboard, one tab contains two rows that have two different layouts.
 
 In addition to the option to add groupings from the sidebar, when you hover your cursor over relevant parts of the dashboard, **+ Add panel**, **+ New row**, **+ New tab**, **Group panels**, and ungroup buttons are visible.
-When you hover your cursor over a row header or a tab in edit mode, the actions tooltip is also displayed, which lets you open the grouping settings in the sidebar or copy, duplicate, or delete the grouping.
-For more information, refer to [Edit, copy, duplicate, or delete a grouping](#edit-copy-duplicate-or-delete-a-grouping).
 
 To see a repeating row in action, explore this demo dashboard on Grafana Play:
 
@@ -48,7 +46,6 @@ The following sections describe:
 - [Grouping configuration options](#grouping-configuration-options)
 - [Grouping layouts](#grouping-layouts)
 - [How to group panels](#group-panels)
-- [How to edit, copy, duplicate, or delete a grouping](#edit-copy-duplicate-or-delete-a-grouping)
 - [How to ungroup panels](#ungroup-panels)
 
 ## Grouping configuration options
@@ -100,8 +97,7 @@ To group all the panels on a dashboard, follow these steps:
    - Under a panel or group of panels, hover your mouse to reveal the **Group panels** button, click it and select **Group into row** or **Group into tab**.
 
    All the panels are moved into the grouping, and a dotted blue line surrounds the row or tab.
-   If the sidebar is already open, it displays the grouping options.
-   Otherwise, hover your cursor over the row header or tab and click **Row settings** or **Tab settings** in the actions tooltip to open the sidebar.
+   The sidebar opens, displaying the relevant options.
 
    > **Tip**
    >
@@ -177,8 +173,7 @@ To add a nested grouping, follow these steps:
 ![Adding a nested grouping](https://grafana.com/media/docs/grafana/dashboards/screenshot-nest-group-v13.0.png)
 
 The new grouping is added inside the first grouping, and the panels are moved into the nested grouping.
-If the sidebar is already open, it displays the configuration options.
-Otherwise, hover your cursor over the nested row header or tab and click **Row settings** or **Tab settings** in the actions tooltip to open the sidebar.
+The sidebar opens displaying the relevant configuration options.
 
 1. Set the configuration options for the nested grouping.
 2. Click **Save**.
@@ -187,48 +182,6 @@ Otherwise, hover your cursor over the nested row header or tab and click **Row s
 5. Select **Viewing** in the dashboard mode drop-down list.
 
 You can add more one more level of grouping if needed.
-
-## Edit, copy, duplicate, or delete a grouping
-
-When you hover your cursor over a row header or a tab in edit mode, the actions tooltip is displayed.
-The tooltip also appears when keyboard focus moves onto the row header or tab, and you can close it by pressing `Escape`.
-Use the tooltip to manage a grouping without leaving the dashboard.
-
-The tooltip includes the following options:
-
-- **Row settings** or **Tab settings**: Opens the [grouping configuration options](#grouping-configuration-options) in the sidebar.
-- **Copy to clipboard**: Copies the grouping, including its panels, so you can paste it elsewhere on the dashboard.
-- **Duplicate**: Adds a copy of the grouping next to the original.
-- **Delete**: Deletes the grouping and all the panels it contains. If the grouping contains panels, Grafana asks you to confirm. If it's empty, Grafana deletes it immediately.
-
-For repeated instances of a row or tab, **Copy to clipboard**, **Duplicate**, and **Delete** are disabled.
-Use them on the original row or tab instead.
-
-To manage a grouping, follow these steps:
-
-1. Navigate to the dashboard you want to update.
-
-2. Select **Editing** in the dashboard mode drop-down list.
-
-3. (Optional) Click the **Content outline** icon to quickly navigate to the grouping you want to update.
-
-4. Hover your cursor over the row header or tab to display the actions tooltip.
-
-5. Click **Row settings**, **Tab settings**, **Copy to clipboard**, **Duplicate**, or **Delete**.
-   - If you selected **Row settings** or **Tab settings**, update the options in the sidebar.
-   - If you selected **Copy to clipboard**, navigate to the part of the dashboard where you want to add the copied grouping and click **Paste row** or **Paste tab**.
-
-6. Click **Save**.
-
-7. (Optional) Enter a description of the changes you've made.
-
-8. Click **Save**.
-
-9. Select **Viewing** in the dashboard mode drop-down list.
-
-> **Caution**
->
-> Deleting a grouping also deletes its panels. To remove a grouping and keep its panels, refer to [Ungroup panels](#ungroup-panels).
 
 ## Ungroup panels
 

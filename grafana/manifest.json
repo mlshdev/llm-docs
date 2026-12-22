@@ -6,33 +6,33 @@
   "title": "Grafana",
   "homepage": "https://grafana.com/docs/grafana/latest/",
   "repository": "grafana/grafana",
-  "tag": "v13.4.0",
-  "releaseId": 473940594,
-  "releasePublishedAt": "2026-12-08T15:30:18Z",
-  "sourceCommit": "4382f47d9e675888cc1d547a3c6dd559b255a358",
-  "documentCount": 701,
+  "tag": "v13.4.1",
+  "releaseId": 492995391,
+  "releasePublishedAt": "2026-12-22T14:37:00Z",
+  "sourceCommit": "fe71560c5b99cec28dd57b2ebd72aae7bdd6212b",
+  "documentCount": 705,
   "indexComplete": true,
   "corpusVolumes": [
     {
       "name": "llms-full.txt",
       "byteLength": 555,
       "documentCount": 0,
-      "sha256": "1a99944f722e4a3642eeccb5cec5bc18497794f1158cccb8844f444e7f6aadb6"
+      "sha256": "34087dd8a63008045830c785c0582119e98835280db05090736ebbb7b4ed34d6"
     },
     {
       "name": "llms-full.001.txt",
-      "byteLength": 8382204,
-      "documentCount": 648,
-      "sha256": "b92fd73c7462ecb07eccd45002ae6e3dfb444b35d67bbdb1a89808b9be748e68"
+      "byteLength": 8382894,
+      "documentCount": 651,
+      "sha256": "7c4e60bd0ba0749549dbccb629db36cc0a8dd8ca280ef44397e16f5445073ab5"
     },
     {
       "name": "llms-full.002.txt",
-      "byteLength": 1012420,
-      "documentCount": 53,
-      "sha256": "6569ce0379a127b0d18e2f4a6cc3bd4209e90f2c050a6b7593496e80f333d041"
+      "byteLength": 1023262,
+      "documentCount": 54,
+      "sha256": "7841c957cde94d705f66b56587559996e92f3472cd22e0c33e55d739b1712006"
     }
   ],
-  "outputDigest": "e6c356d785fc4d6084b0bacc64159ad5241a1a3f482fa88d2e0ae34d2fc1bdd1",
+  "outputDigest": "175cb0c77b77dccee86c8bb54e7154f9a3da1b18f58d47ed83454a596ed64aee",
   "notes": [
     "Page order, sections, and cross-references follow the Hugo weights of docs/sources at the release tag, resolved against https://grafana.com/docs/grafana/v13.4/.",
     "Shared fragments referenced by `docs/shared` and `shared-snippet` are inlined into the pages that render them and are not published separately.",

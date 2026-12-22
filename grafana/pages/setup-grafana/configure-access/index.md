@@ -1,8 +1,12 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/setup-grafana/configure-access/_index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/setup-grafana/configure-access/_index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/setup-grafana/configure-access/_index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/setup-grafana/configure-access/_index.md)
 
 # Plan your IAM integration strategy
 
 This section describes the decisions you should make when using an Identity and Access Management (IAM) provider to manage access to Grafana. IAM ensures that users have secure access to sensitive data and [other resources](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/), simplifying user management and authentication.
+
+> **Note**
+>
+> If you use Grafana Cloud, refer to [Plan access management for Grafana Cloud](https://grafana.com/docs/grafana-cloud/platform/security-and-account-management/security-and-access/authentication-and-permissions/plan-access-management/). It explains how Cloud Portal roles, RBAC, service accounts, access policies, and label-based access control relate to each other, and helps you choose a setup for your identity provider.
 
 ## Benefits of integrating with an IAM provider
 

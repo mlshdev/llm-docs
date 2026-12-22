@@ -1,4 +1,4 @@
-> Pinned source for Grafana v13.4.0: [docs/sources/administration/data-source-management/teamlbac/create-teamlbac-rules/index.md](https://github.com/grafana/grafana/blob/4382f47d9e675888cc1d547a3c6dd559b255a358/docs/sources/administration/data-source-management/teamlbac/create-teamlbac-rules/index.md)
+> Pinned source for Grafana v13.4.1: [docs/sources/administration/data-source-management/teamlbac/create-teamlbac-rules/index.md](https://github.com/grafana/grafana/blob/fe71560c5b99cec28dd57b2ebd72aae7bdd6212b/docs/sources/administration/data-source-management/teamlbac/create-teamlbac-rules/index.md)
 
 # Create LBAC for data sources rules
 
@@ -46,7 +46,7 @@ For Tempo and Cloud Traces, rules use attribute selectors rather than LogQL labe
 { resource.service.name="checkout", resource.env="prod" }
 ```
 
-The same logic applies as for logs and metrics: comma-separated conditions in one rule combine with **AND**, and multiple rules across a team combine with **OR**. For more information, refer to [Configure team LBAC for Tempo or Cloud Traces](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/configure-teamlbac-for-tempo/).
+The same logic applies for logs and metrics. Comma separated conditions in one rule combine with **AND**, and multiple rules across a team combine with **OR**. For more information, refer to [Configure LBAC for Tempo or Cloud Traces](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/configure-teamlbac-for-tempo/).
 
 ### Best practices
 
@@ -151,4 +151,4 @@ Set up LBAC for data sources for your data source:
 
 - [Configure LBAC for data sources for Loki](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/configure-teamlbac-for-loki/)
 - [Configure LBAC for data sources for Prometheus](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/configure-teamlbac-for-prometheus/)
-- [Configure team LBAC for Tempo or Cloud Traces](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/configure-teamlbac-for-tempo/)
+- [Configure LBAC for Tempo or Cloud Traces](https://grafana.com/docs/grafana/v13.4/administration/data-source-management/teamlbac/configure-teamlbac-for-tempo/)
