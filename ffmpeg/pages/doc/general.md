@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/general.texi](https://github.com/FFmpeg/FFmpeg/blob/3c0cce2ed21c2b36ac48cae882cdeb6a9700ef7e/doc/general.texi)
+> Pinned source for FFmpeg master: [doc/general.texi](https://github.com/FFmpeg/FFmpeg/blob/821dc6cc2b2a5175f537d0ff06f528e26d9c980a/doc/general.texi)
 
 # External libraries
 

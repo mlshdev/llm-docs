@@ -1,6 +1,6 @@
 # Vast.ai main
 
-> Documentation generated from the latest `main` branch commit of [vast-ai/docs](https://github.com/vast-ai/docs) and pinned to immutable source commit `0915f9d70308cc48e7d15fffee10fb99d78c7bac`.
+> Documentation generated from the latest `main` branch commit of [vast-ai/docs](https://github.com/vast-ai/docs) and pinned to immutable source commit `47e077a738c87be15563ec4fcf4ea3ca81a0e0e1`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for Vast.ai main.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -532,7 +532,7 @@
 
 ## Virtual desktops & VMs
 
-- [Linux Virtual Desktop](pages/linux-virtual-desktop.md): This guide will help you set up and use a Linux Virtual Desktop environment on Vast.ai using the Ubuntu Desktop (VM) template. (6237 bytes)
+- [Linux Virtual Desktop](pages/linux-virtual-desktop.md): This guide will help you set up and use a Linux Virtual Desktop environment on Vast.ai using the Ubuntu Desktop (VM) template. (6744 bytes)
 - [Linux Virtual Machines](pages/linux-virtual-machines.md): Vast.ai provides virtual machine (VM) capabilities alongside its Docker-based instance rentals. This guide walks you through everything you need to know about running VMs on machines with GPUs found at Vast. (8327 bytes)
 
 ## Graphics & GPU programming

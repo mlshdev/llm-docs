@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [linux-virtual-desktop.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/linux-virtual-desktop.mdx)
+> Pinned source for Vast.ai main: [linux-virtual-desktop.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/linux-virtual-desktop.mdx)
 > Canonical documentation: https://docs.vast.ai/linux-virtual-desktop
 
 # Linux Virtual Desktop
@@ -41,11 +41,17 @@ After launching your instance, you have several ways to connect:
   - Click the 'Open' button on your instance card to launch the Instance Portal
   - Choose between two browser-based viewers:
     - Selkies WebRTC: More responsive, better performance
-    - NoVNC: Alternative option if WebRTC isn't working well
+    - Guacamole: Alternative option if WebRTC isn't working well
 - **VNC Client**
-  - Connect using any VNC client
-  - Address: instance\_ip:5900
-  - Password: Your OPEN\_BUTTON\_TOKEN
+  - This method requires an SSH client and an SSH public key added to your [Vast.ai account](https://cloud.vast.ai/account/) **before creating the VM**. SSH keys cannot be changed on a running VM.
+  - Forward the VNC port over SSH, using the SSH port shown in the Vast.ai console:
+
+```linux Linux
+ssh -p mapped_port root@instance_ip -L 5900:localhost:5900
+```
+
+- Connect any VNC client to localhost:5900 while the SSH session is open
+- Password: Your VNC\_PASSWORD if you set one, otherwise your OPEN\_BUTTON\_TOKEN
 - **SSH Access**
   - Connect via SSH using the command provided in the Vast.ai console
   - For non-root access:&#x20;
@@ -97,7 +103,7 @@ The environment comes with several applications ready to use:
 - Hardware-accelerated graphics
 - Audio support
 
-### NoVNC
+### Guacamole
 
 - Access via port 6200
 - Backup option if WebRTC isn't working
@@ -107,7 +113,7 @@ The environment comes with several applications ready to use:
 
 - Traditional VNC connection
 - Use your preferred VNC client
-- Port: 5900
+- Connect through an SSH tunnel to port 5900, as shown in [Accessing Your Instance](#accessing-your-instance)
 
 ### Advanced Features
 
@@ -143,9 +149,8 @@ The following ports are exposed by default:
 - 22: SSH
 - 1111: Instance Portal
 - 3478: TURN Server
-- 5900: VNC Server
 - 6100: Selkies WebRTC
-- 6200: NoVNC
+- 6200: Guacamole
 - 741641: Tailscale
 
 Consider:
@@ -165,7 +170,7 @@ Consider:
 ## Troubleshooting
 
 - **Connection Issues**
-  - Try different connection methods (WebRTC, NoVNC, VNC)
+  - Try different connection methods (WebRTC, Guacamole, VNC)
   - Check if ports are accessible
   - Verify your authentication credentials
 - **Performance Problems**

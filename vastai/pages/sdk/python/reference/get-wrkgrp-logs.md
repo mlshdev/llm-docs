@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [sdk/python/reference/get-wrkgrp-logs.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/sdk/python/reference/get-wrkgrp-logs.mdx)
+> Pinned source for Vast.ai main: [sdk/python/reference/get-wrkgrp-logs.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/sdk/python/reference/get-wrkgrp-logs.mdx)
 > Canonical documentation: https://docs.vast.ai/sdk/python/reference/get-wrkgrp-logs
 
 # VastAI.get_wrkgrp_logs

@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [sdk/python/reference/show-api-keys.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/sdk/python/reference/show-api-keys.mdx)
+> Pinned source for Vast.ai main: [sdk/python/reference/show-api-keys.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/sdk/python/reference/show-api-keys.mdx)
 > Canonical documentation: https://docs.vast.ai/sdk/python/reference/show-api-keys
 
 # VastAI.show_api_keys

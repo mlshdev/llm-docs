@@ -87,10 +87,10 @@
     "ffmpeg": {
       "tag": "master",
       "branch": "master",
-      "sourceCommit": "3c0cce2ed21c2b36ac48cae882cdeb6a9700ef7e",
-      "sourceCommittedAt": "2026-12-21T23:11:27Z",
-      "observedCommit": "3c0cce2ed21c2b36ac48cae882cdeb6a9700ef7e",
-      "documentationDigest": "a691e4668893931d1cf021101ec27ae0666b5a4b1b33ce7b138d64fe6dc05512"
+      "sourceCommit": "821dc6cc2b2a5175f537d0ff06f528e26d9c980a",
+      "sourceCommittedAt": "2026-12-23T14:26:43Z",
+      "observedCommit": "821dc6cc2b2a5175f537d0ff06f528e26d9c980a",
+      "documentationDigest": "ea5f0374f1f8e202eb2a5e1f1e8ba3da0d4febfa7967243e949d9deeff14bbdf"
     },
     "yt-dlp": {
       "tag": "2026.12.12",
@@ -103,7 +103,7 @@
       "branch": "master",
       "sourceCommit": "3d7dbb6a3d56a70ee3126750a152168a9baca078",
       "sourceCommittedAt": "2026-12-22T08:01:39Z",
-      "observedCommit": "3d7dbb6a3d56a70ee3126750a152168a9baca078",
+      "observedCommit": "83df62b08fba75f8bc54de31e44a105291cbd125",
       "documentationDigest": "e84637e8e11059bb9ec897a367b22fbb1a22cef8ac0057ba835d9449ba3f1695"
     },
     "bun": {
@@ -132,10 +132,10 @@
     "vastai": {
       "tag": "main",
       "branch": "main",
-      "sourceCommit": "0915f9d70308cc48e7d15fffee10fb99d78c7bac",
-      "sourceCommittedAt": "2026-12-22T23:08:44Z",
-      "observedCommit": "0915f9d70308cc48e7d15fffee10fb99d78c7bac",
-      "documentationDigest": "b536695eb6a75bf7ecb0225fbf65ffa6fd92bf56be476433b7224556681be785"
+      "sourceCommit": "47e077a738c87be15563ec4fcf4ea3ca81a0e0e1",
+      "sourceCommittedAt": "2026-12-23T17:12:04Z",
+      "observedCommit": "47e077a738c87be15563ec4fcf4ea3ca81a0e0e1",
+      "documentationDigest": "765b5fe1f1db79ea9eb6af0941ef6373ca6529ca3bf9124d88d763c401716157"
     },
     "runpod": {
       "tag": "main",

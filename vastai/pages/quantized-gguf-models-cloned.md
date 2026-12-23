@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [quantized-gguf-models-cloned.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/quantized-gguf-models-cloned.mdx)
+> Pinned source for Vast.ai main: [quantized-gguf-models-cloned.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/quantized-gguf-models-cloned.mdx)
 > Canonical documentation: https://docs.vast.ai/quantized-gguf-models-cloned
 
 # Quantized GGUF models (cloned)

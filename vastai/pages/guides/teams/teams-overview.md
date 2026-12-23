@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/teams/teams-overview.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/guides/teams/teams-overview.mdx)
+> Pinned source for Vast.ai main: [guides/teams/teams-overview.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/guides/teams/teams-overview.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/teams/teams-overview
 
 # Teams Overview

@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#put /api/v0/workergroups/{id}](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/api-reference/openapi.yaml%23put%20/api/v0/workergroups/%7Bid%7D)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#put /api/v0/workergroups/{id}](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/api-reference/openapi.yaml%23put%20/api/v0/workergroups/%7Bid%7D)
 > Canonical documentation: https://docs.vast.ai/api-reference/serverless/update-workergroup
 
 # update workergroup

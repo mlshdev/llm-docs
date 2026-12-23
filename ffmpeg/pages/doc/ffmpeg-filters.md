@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/3c0cce2ed21c2b36ac48cae882cdeb6a9700ef7e/doc/ffmpeg-filters.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/821dc6cc2b2a5175f537d0ff06f528e26d9c980a/doc/ffmpeg-filters.texi)
 
 # Description
 
@@ -26832,6 +26832,10 @@ This is the default.
 - format
   Controls the output pixel format. By default, or if none is specified, the input
   pixel format is used.
+  The AMF runtime converts the primaries and transfer characteristics only
+  between P010 and another format. `vpp_amf` rejects such a conversion from
+  P010 to P010 and between two other formats. For P010 input, select
+  `format=nv12`, and for other input `format=p010`.
 
 - force\_original\_aspect\_ratio
 
@@ -26925,6 +26929,7 @@ Supported output pixel formats: bgra, rgba, argb, rgbaf16
 
 - out\_trc
   Specify output transfer characteristics.
+  See `format` for the supported format combinations.
 
 The accepted values for in\_trc and out\_trc are:
 
@@ -26996,6 +27001,10 @@ The accepted values for in\_trc and out\_trc are:
 
 - out\_primaries
   Specify output color primaries.
+  Setting `out_trc` or `out_primaries` without the corresponding
+  input option drops color-dependent stream side data even when the output
+  value matches the input frame tags. For passthrough, omit these output
+  options or set each input and output pair to the same value.
 
 The accepted values for in\_primaries and out\_primaries are:
 
@@ -27054,10 +27063,11 @@ vpp_amf=4096:2160:color_profile=bt2020
 
 -
 
-Override input primaries and input transfer characteristics, change both to bt709.
+Override input primaries and input transfer characteristics, change both and the
+color profile to bt709, and output NV12.
 
 ```text
-vpp_amf=color_profile=bt2020:in_trc=smpte2084:in_primaries=bt2020:out_trc=bt709:out_primaries=bt709
+vpp_amf=color_profile=bt709:in_trc=smpte2084:in_primaries=bt2020:out_trc=bt709:out_primaries=bt709:format=nv12
 ```
 
 <a id="vstack"></a>

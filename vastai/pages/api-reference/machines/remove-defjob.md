@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#delete /api/v0/machines/{machine_id}/defjob](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/api-reference/openapi.yaml%23delete%20/api/v0/machines/%7Bmachine_id%7D/defjob)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#delete /api/v0/machines/{machine_id}/defjob](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/api-reference/openapi.yaml%23delete%20/api/v0/machines/%7Bmachine_id%7D/defjob)
 > Canonical documentation: https://docs.vast.ai/api-reference/machines/remove-defjob
 
 # remove defjob

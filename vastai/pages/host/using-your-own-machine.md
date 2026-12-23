@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [host/using-your-own-machine.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/host/using-your-own-machine.mdx)
+> Pinned source for Vast.ai main: [host/using-your-own-machine.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/host/using-your-own-machine.mdx)
 > Canonical documentation: https://docs.vast.ai/host/using-your-own-machine
 
 # Using Your Own Machine

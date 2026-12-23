@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#post /get_endpoint_logs](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/api-reference/openapi.yaml%23post%20/get_endpoint_logs)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#post /get_endpoint_logs](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/api-reference/openapi.yaml%23post%20/get_endpoint_logs)
 > Canonical documentation: https://docs.vast.ai/api-reference/serverless/get-endpoint-logs
 
 # get endpoint logs

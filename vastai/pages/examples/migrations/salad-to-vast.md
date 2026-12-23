@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [examples/migrations/salad-to-vast.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/examples/migrations/salad-to-vast.mdx)
+> Pinned source for Vast.ai main: [examples/migrations/salad-to-vast.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/examples/migrations/salad-to-vast.mdx)
 > Canonical documentation: https://docs.vast.ai/examples/migrations/salad-to-vast
 
 # Migrate from Salad Cloud to Vast.ai

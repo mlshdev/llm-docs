@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [examples/ai-ml-frameworks/axolotl-fine-tuning.mdx](https://github.com/vast-ai/docs/blob/0915f9d70308cc48e7d15fffee10fb99d78c7bac/examples/ai-ml-frameworks/axolotl-fine-tuning.mdx)
+> Pinned source for Vast.ai main: [examples/ai-ml-frameworks/axolotl-fine-tuning.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/examples/ai-ml-frameworks/axolotl-fine-tuning.mdx)
 > Canonical documentation: https://docs.vast.ai/examples/ai-ml-frameworks/axolotl-fine-tuning
 
 # Fine-Tune LLMs with Axolotl
