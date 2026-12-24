@@ -1,10 +1,10 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/reverse-proxy/authentication.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/reverse-proxy/authentication.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/reverse-proxy/authentication.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/reverse-proxy/authentication.mdx)
 
 # Reverse Proxy Authentication and Access Restrictions
 
 NetBird Reverse Proxy supports multiple authentication methods and connection-level access restrictions to control who can access your exposed services. You can enable one or more methods on each service, leave a service completely public, or choose a different authentication action for an individual HTTP target path. Authentication and access restrictions are configured when creating or editing a service.
 
-![Authentication tab showing all available authentication methods](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/authentication/reverse-proxy-add-service-auth.png)
+![Authentication tab showing all available authentication methods](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/authentication/reverse-proxy-add-service-auth.png)
 
 ## Authentication methods
 
@@ -25,14 +25,14 @@ NetBird-Only Access restricts the service to peers running inside your own NetBi
 
 > **Note**
 >
-> NetBird supplies authorized peers with private DNS records pointing service hostnames to the proxy's NetBird address. Browsers using a separate DNS-over-HTTPS resolver can receive the public address instead and display `403 Forbidden`, even while the device is connected. See [403 Forbidden with NetBird-Only Access](https://docs.netbird.io/manage/reverse-proxy/troubleshooting#issue-5-403-forbidden-with-net-bird-only-access) for DNS checks and browser settings.
+> NetBird supplies authorized peers with private DNS records pointing service hostnames to the proxy's NetBird address. Browsers using a separate DNS-over-HTTPS resolver can receive the public address instead and display **Service Not Found** (`404`), even while the device is connected. See [NetBird-Only service refuses requests](https://docs.netbird.io/manage/reverse-proxy/troubleshooting#issue-5-net-bird-only-service-refuses-requests) for DNS checks, browser settings, and what each refusal status means.
 
-![NetBird-Only Access configuration modal with access group selection](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/authentication/auth-netbird-only-modal.png)
+![NetBird-Only Access configuration modal with access group selection](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/authentication/auth-netbird-only-modal.png)
 
 **How it works:**
 
 1. The proxy receives an inbound HTTP request and resolves the source address back to a NetBird peer using its embedded `netbird proxy` client. Requests with no peer-of-origin are rejected.
-2. The calling peer's groups are checked against the service's **access groups**. If none match, the request is rejected with `403`. If the peer has a user owner, that user must also belong to the service's account and must not be blocked or pending approval.
+2. The calling peer's groups are checked against the service's **access groups**. If the peer has a user owner, that user must also belong to the service's account and must not be blocked or pending approval. A refused request gets `404`, `403`, or `401` depending on the caller, or `503` when the proxy cannot reach the management service to validate the peer; see [refusal status codes](https://docs.netbird.io/manage/reverse-proxy/troubleshooting#issue-5-net-bird-only-service-refuses-requests). Proxies older than v0.84.0 return `403` for every refusal.
 3. The request is forwarded to the backend with the available identity headers — see [Identity headers stamped on upstream requests](#identity-headers-stamped-on-upstream-requests).
 
 By default the proxy reaches the backend over the encrypted WireGuard tunnel through a NetBird peer — the service is reachable only from inside your NetBird network, and access is gated by group membership:
@@ -41,7 +41,8 @@ By default the proxy reaches the backend over the encrypted WireGuard tunnel thr
 flowchart LR
     Client["Client peer"] -->|WireGuard| Proxy["Proxy cluster"]
     Proxy -.->|Validate peer and group membership| Management["Management service"]
-    Proxy -->|Denied| Denied["403"]
+    Proxy -->|Denied| Denied["404 / 403 / 401"]
+    Proxy -->|Management unreachable| Unavailable["503"]
     Proxy -->|Allowed over WireGuard| Peer["Backend NetBird peer"]
     Peer --> Backend["Backend service"]
 ```
@@ -90,7 +91,7 @@ SSO authentication requires users to authenticate through your identity provider
 
 You can optionally restrict access to specific **distribution groups** from your IdP. When groups are configured, only users who belong to at least one of the selected groups are allowed through after authenticating.
 
-![SSO configuration modal with group selection](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/authentication/auth-sso-modal.png)
+![SSO configuration modal with group selection](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/authentication/auth-sso-modal.png)
 
 **Key details:**
 
@@ -163,7 +164,7 @@ When no authentication method is enabled, clients do not need proxy credentials.
 >
 > When you save a service with neither authentication nor access restrictions configured, the dashboard displays **No Protection Configured** and asks you to confirm public access. Configuring access restrictions suppresses this confirmation even when authentication is disabled.
 
-![Service row showing No Auth and No Rules](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/authentication/auth-no-auth-warning.png)
+![Service row showing No Auth and No Rules](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/authentication/auth-no-auth-warning.png)
 
 **Best for:** Public-facing websites, APIs that handle their own authentication internally, or services that are intentionally open to the internet.
 
@@ -171,13 +172,13 @@ When no authentication method is enabled, clients do not need proxy credentials.
 
 HTTP targets can override the service authentication behavior for their matching path. Open or add a target, expand **Optional Settings**, and choose **Access**:
 
-| Action                         | Behavior                                                                                                                              |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| **Use service authentication** | Apply the authentication configured on the service. This is the default.                                                              |
-| **Bypass authentication**      | Skip SSO, password, PIN, and header authentication for requests routed to this target. Service-level access restrictions still apply. |
-| **Block access**               | Return `403` for requests routed to this target without contacting its backend.                                                       |
+| Action                         | Behavior                                                                                                                                                                                                                    |
+| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Use service authentication** | Apply the authentication configured on the service. This is the default.                                                                                                                                                    |
+| **Bypass authentication**      | Skip SSO, password, PIN, and header authentication for requests routed to this target. Service-level access restrictions still apply.                                                                                       |
+| **Block access**               | Return `403` for requests routed to this target without contacting its backend. On a NetBird-Only service, callers that are not peers of the account get `404` (since v0.84.0; older proxies return `403` to every caller). |
 
-![Edit Target modal with Optional Settings expanded, showing the Access dropdown and its three options: Use service authentication, Bypass authentication, and Block access](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/authentication/target-access-setting.png)
+![Edit Target modal with Optional Settings expanded, showing the Access dropdown and its three options: Use service authentication, Bypass authentication, and Block access](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/authentication/target-access-setting.png)
 
 For example, a service can require SSO on its `/` target, use **Bypass authentication** for `/public/`, and use **Block access** for `/admin/`. Target selection uses the longest matching, case-sensitive literal prefix. It does not support glob patterns or regular expressions. See [Path-based routing](https://docs.netbird.io/manage/reverse-proxy#path-based-routing) for matching examples and forwarding behavior.
 
@@ -185,7 +186,7 @@ The action only controls reverse proxy authentication for the selected target. *
 
 Targets that override the default are marked in target lists. Hover the access indicator to see its action.
 
-![Services list with a service expanded to show its three targets: / with no indicator, /public/ with an open-lock indicator whose tooltip reads Bypass authentication, and /admin/ with a red shield indicator for Block access](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/authentication/target-access-badges.png)
+![Services list with a service expanded to show its three targets: / with no indicator, /public/ with an open-lock indicator whose tooltip reads Bypass authentication, and /admin/ with a red shield indicator for Block access](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/authentication/target-access-badges.png)
 
 ### When to use per-target access actions
 
@@ -244,7 +245,7 @@ Access restrictions are evaluated **before** authentication. If a connection is 
 
 These restrictions also apply to targets set to **Bypass authentication**. A target action cannot relax a service-level CIDR, country, or CrowdSec denial.
 
-![Authentication tab showing all available authentication methods](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/authentication/access-restrictions-geo-ip.png)
+![Authentication tab showing all available authentication methods](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/authentication/access-restrictions-geo-ip.png)
 
 ### IP CIDR restrictions
 
@@ -312,11 +313,11 @@ With **Any**, a US client is allowed even if it is not in the CIDR, and a client
 
 CrowdSec operates in one of three modes per service:
 
-| Mode        | Behavior                                                                                                                                                                                                                                                                                                                                                                          |
-| ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Off**     | CrowdSec checks are disabled for this service (default).                                                                                                                                                                                                                                                                                                                          |
-| **Enforce** | Connections from flagged IPs are denied immediately. If the CrowdSec bouncer has not completed its initial sync, all connections are denied (fail-closed).                                                                                                                                                                                                                        |
-| **Observe** | Connections from flagged IPs are logged in [access logs](https://docs.netbird.io/manage/reverse-proxy/access-logs) with an observe-mode badge but not blocked. Use this to evaluate the impact before switching to enforce. See [Reviewing observe-mode verdicts](https://docs.netbird.io/selfhosted/maintenance/crowdsec#reviewing-observe-mode-verdicts) for how to audit them. |
+| Mode        | Behavior                                                                                                                                                                                                                                                                                                                                                                                                       |
+| ----------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Off**     | CrowdSec checks are disabled for this service (default).                                                                                                                                                                                                                                                                                                                                                       |
+| **Enforce** | Connections from flagged IPs are denied immediately. If the CrowdSec bouncer has not completed its initial sync, all connections are denied (fail-closed).                                                                                                                                                                                                                                                     |
+| **Observe** | Connections from flagged IPs are not blocked, and the CrowdSec verdict is recorded in the metadata of their [access log](https://docs.netbird.io/manage/reverse-proxy/access-logs) entries. Use this to evaluate the impact before switching to enforce. See [Reviewing observe-mode verdicts](https://docs.netbird.io/selfhosted/maintenance/crowdsec#reviewing-observe-mode-verdicts) for how to audit them. |
 
 CrowdSec decisions include different remediation types (ban, captcha, throttle). The proxy treats all types as connection denials in enforce mode: there is no captcha challenge or rate limiting. The specific decision type is recorded in the [access logs](https://docs.netbird.io/manage/reverse-proxy/access-logs) so you can distinguish between them when reviewing traffic.
 
@@ -342,7 +343,7 @@ Authentication and access control are configured in separate tabs of the service
 - **Authentication** tab (HTTP services only): NetBird-Only Access, SSO, password, PIN, and header authentication
 - **Access Control** tab (all service modes): IP CIDR and country restrictions
 
-![Authentication tab showing all available authentication methods](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/reverse-proxy-auth-modal.png)
+![Authentication tab showing all available authentication methods](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/reverse-proxy-auth-modal.png)
 
 ### Setting up NetBird-Only Access (private services)
 

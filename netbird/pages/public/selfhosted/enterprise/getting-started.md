@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/selfhosted/enterprise/getting-started.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/selfhosted/enterprise/getting-started.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/selfhosted/enterprise/getting-started.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/selfhosted/enterprise/getting-started.mdx)
 
 # Getting Started with NetBird Enterprise Commercial License
 
@@ -8,6 +8,8 @@ Two scripts deploy enterprise self-hosted NetBird:
 - **Migration** from an existing community combined-server deployment with `migrate-to-enterprise.sh`.
 
 The scripts generate the Compose files, configuration, secrets, and Postgres setup — plus optional traffic-flow services — so there's no manual YAML to write.
+
+To run NetBird Enterprise on Kubernetes instead of Docker Compose, see [Run NetBird Enterprise on Kubernetes with Helm](https://docs.netbird.io/selfhosted/enterprise/helm).
 
 Both run the **embedded identity provider**, so no external OIDC provider is required. On a fresh install, you create the owner account from the dashboard on first login; you can connect an external provider later.
 
@@ -95,7 +97,7 @@ The combined stack:
 
 | Service          | Image                                           | Notes                                                   |
 | ---------------- | ----------------------------------------------- | ------------------------------------------------------- |
-| `traefik`        | `traefik:v3.7.18`                               | TLS termination, reverse proxy, HTTP→HTTPS redirect     |
+| `traefik`        | `traefik:v3.7.23`                               | TLS termination, reverse proxy, HTTP→HTTPS redirect     |
 | `dashboard`      | `ghcr.io/netbirdio/dashboard-cloud:latest`      | UI                                                      |
 | `postgres`       | `postgres:17`                                   | Datastore for management, embedded IdP, traffic events  |
 | `netbird-server` | `ghcr.io/netbirdio/netbird-server-cloud:latest` | Management + signal + relay + embedded STUN on UDP/3478 |

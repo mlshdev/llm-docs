@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/reverse-proxy/custom-domains.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/reverse-proxy/custom-domains.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/reverse-proxy/custom-domains.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/reverse-proxy/custom-domains.mdx)
 
 # Custom Domains
 
@@ -13,10 +13,10 @@ NetBird Cloud provides built-in domains without additional DNS configuration. Se
 Cloud accounts receive free domains in the format:
 
 ```
-{subdomain}.{nonce}.{cluster}.proxy.netbird.io
+{subdomain}.{cluster-address}
 ```
 
-For example: `myapp.abc123.eu.proxy.netbird.io` where `myapp` is your chosen subdomain, `abc123` is a nonce unique to your account, and `eu` is the proxy cluster region.
+For example: `myapp.eu1.netbird.services` where `myapp` is your chosen subdomain and `eu1.netbird.services` is the address of a proxy cluster. A subdomain on a free domain can belong to only one NetBird Cloud account: if another account already uses the same address, creating the service fails with `domain already taken`.
 
 NetBird operates multiple proxy clusters in different regions, and your available free domains correspond to these clusters. In the domain selector, free domains appear with a **Free** badge.
 
@@ -30,7 +30,7 @@ Self-hosted deployments provide cluster domains in the format:
 
 For example: `myapp.proxy.mycompany.com` where `myapp` is your chosen subdomain and `proxy.mycompany.com` is the domain configured on your proxy instance(s) via the `NB_PROXY_DOMAIN` environment variable.
 
-There is no nonce in self-hosted domains. In the domain selector, shared clusters have a **Shared** badge and account-specific clusters have an **Account** badge.
+In the domain selector, shared clusters have a **Shared** badge and account-specific clusters have an **Account** badge.
 
 ### How built-in domains are derived
 
@@ -56,7 +56,7 @@ Follow these steps to add a custom domain to your account:
 
 NetBird stores new domain names in lowercase and converts internationalized names to ASCII (punycode). A trailing dot is removed. Equivalent spellings, such as `App.Example.com.` and `app.example.com`, refer to the same registration. Invalid names and wildcard registrations such as `*.example.com` are rejected; enter the domain without the wildcard prefix.
 
-![Add Domain modal showing domain name and proxy cluster fields](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/custom-domains/custom-domains-add.png)
+![Add Domain modal showing domain name and proxy cluster fields](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/custom-domains/custom-domains-add.png)
 
 After saving, the domain appears in your list with a **Pending Verification** status. You must complete CNAME verification before you can use the domain with a service.
 
@@ -136,11 +136,11 @@ Empty output from the parent queries alone does not rule out CAA restrictions at
 
 After creating the DNS record, return to the **Networking** > **Reverse Proxy** > **Custom Domains** page and click **Verify Domain** next to the domain.
 
-![Domain verification modal showing CNAME record details](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/custom-domains/custom-domains-verification.png)
+![Domain verification modal showing CNAME record details](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/custom-domains/custom-domains-verification.png)
 
 Confirm that the dialog reflects the CNAME record you added to your DNS provider and click **Start Verification**.
 
-![Start Verification Dialog](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/custom-domains/custom-domains-start-verification.png)
+![Start Verification Dialog](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/custom-domains/custom-domains-start-verification.png)
 
 NetBird performs a CNAME lookup on `validation.<your-domain>` and checks that the resulting hostname matches the proxy cluster selected for the registration. The wildcard CNAME normally answers this lookup. Once verification succeeds, the domain status changes to **Active** and it becomes available in the domain selector when creating or editing services.
 
@@ -176,7 +176,9 @@ To remove a custom domain, click the delete action next to the domain in the lis
 
 > **Note**
 >
-> NetBird blocks deletion while any services in your account use the domain or its subdomains, including disabled services. Delete those services or move them to another domain before retrying. Deleting the registration does not remove DNS records from your provider.
+> NetBird blocks deletion while any services in your account use the domain or its subdomains, including disabled services. For example, a service using `app.proxy.example.com` blocks deleting `proxy.example.com`. Delete those services or move them to another domain before retrying. Deleting the registration does not remove DNS records from your provider.
+
+If services still depend on the domain, the API returns `412 Precondition Failed`. The domain and its services stay unchanged, and no deletion event is recorded.
 
 ## Using domains with services
 
@@ -213,7 +215,26 @@ The CNAME lookup must return the cluster selected when the domain was added. Poi
 
 ### Certificate is not issued after verification
 
-An **Active** domain has passed the CNAME check, but certificate issuance can still fail. Check the service's certificate status and, on self-hosted proxies, the proxy logs. If the error identifies CAA, follow [Check your CAA records](#check-your-caa-records) for the service hostname and authorize the proxy's certificate authority in the applicable record set. Also check DNS resolution and the proxy's [TLS challenge requirements](https://docs.netbird.io/manage/reverse-proxy#tls-alpn-01-requirements).
+An **Active** domain has passed the CNAME check, but certificate issuance can still fail. Check the service's certificate status and, on self-hosted proxies, the proxy logs. If the error identifies CAA, follow [Check your CAA records](#check-your-caa-records) for the service hostname and authorize the proxy's certificate authority in the applicable record set. Also check the proxy's [TLS challenge requirements](https://docs.netbird.io/manage/reverse-proxy#tls-alpn-01-requirements) and these two DNS causes.
+
+**The wildcard does not cover the service hostname.** A wildcard record is ignored for any name that already exists in DNS, including one that only has a record below it, such as `_validation.dashboard.proxy.example.com`. Check the service hostname:
+
+```bash
+dig CNAME dashboard.proxy.example.com +short
+```
+
+If the result is not your proxy cluster, add a `CNAME` record for that hostname pointing to the cluster, or delete the conflicting record if nothing uses it. A `CNAME` cannot share a name with other records, so if another record must stay at that exact hostname, use a different subdomain for the service.
+
+**DNSSEC validation fails for the custom domain.** If your domain uses DNSSEC, query the service hostname and the custom domain itself through a validating resolver:
+
+```bash
+dig CAA dashboard.proxy.example.com @9.9.9.9
+dig CAA proxy.example.com @9.9.9.9
+```
+
+`status: NOERROR` is fine, even with an empty answer. `SERVFAIL` can block certificate issuance. If only the custom domain fails and it has no records besides the wildcard, some DNS providers return an invalid DNSSEC answer for it. To work around this, add a `TXT` record with any value at `proxy.example.com` and keep it in place. If `SERVFAIL` remains, ask your DNS provider to check the DNSSEC setup of your domain.
+
+After fixing the DNS record, wait for the change to propagate, then save the service again to retry.
 
 ### Domain already in use
 

@@ -1,8 +1,8 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/selfhosted/maintenance/crowdsec.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/selfhosted/maintenance/crowdsec.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/selfhosted/maintenance/crowdsec.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/selfhosted/maintenance/crowdsec.mdx)
 
 # CrowdSec IP Reputation
 
-![CrowdSec IP Reputation Overview](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/selfhosted/maintenance/crowdsec-overview.png)
+![CrowdSec IP Reputation Overview](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/selfhosted/maintenance/crowdsec-overview.png)
 
 [CrowdSec](https://www.crowdsec.net) is an open-source security engine that combines local detection with a crowdsourced threat feed. Agents installed across the CrowdSec community share decisions about malicious IPs, and that shared intelligence is redistributed as blocklists that any CrowdSec instance can consume. NetBird Proxy integrates with CrowdSec to check every incoming client IP against a local decision cache and block connections from flagged addresses before they reach your services. For background on the wider CrowdSec platform, see the [CrowdSec documentation](https://docs.crowdsec.net).
 
@@ -48,9 +48,9 @@ CrowdSec decisions include several remediation types (ban, captcha, throttle). T
 
 ### Reviewing observe-mode verdicts
 
-Observe-mode verdicts are recorded in the NetBird proxy access logs, not in the CrowdSec Console. When a service is in observe mode and CrowdSec flags an IP, the connection is allowed and the verdict is attached to the log entry as metadata (`crowdsec_mode` and `crowdsec_verdict`), with no deny reason contributed by CrowdSec. In the dashboard's reverse proxy event log, these entries render with an observe-mode badge on the reason cell and show the decision type (ban, captcha, throttle, unavailable) so you can audit what would have been blocked before switching the service to enforce. The CrowdSec Console shows the aggregate view of community decisions and scenarios but does not know which of your proxy requests the bouncer was consulted on.
+Observe-mode verdicts are recorded in the NetBird proxy access logs, not in the CrowdSec Console. When a service is in observe mode and CrowdSec flags an IP, the connection is allowed and the verdict is attached to the log entry as metadata (`crowdsec_mode` and `crowdsec_verdict`), with no deny reason contributed by CrowdSec. In the dashboard's [Access Logs](https://docs.netbird.io/manage/reverse-proxy/access-logs#viewing-access-logs), click an entry to see both keys under **Other metadata**, so you can audit what would have been blocked before switching the service to enforce. To review many entries at once, page through [`GET /api/events/proxy`](https://docs.netbird.io/ipa/resources/events) with `page` and `page_size` (at most 100 entries per page), narrow the time range with `start_date` and `end_date` (RFC 3339 times), and keep the entries that have `metadata.crowdsec_mode`: only observe-mode requests that CrowdSec flagged carry that key, and the API does not filter on it. The CrowdSec Console shows the aggregate view of community decisions and scenarios but does not know which of your proxy requests the bouncer was consulted on.
 
-![CrowdSec observe-mode badge in proxy event logs](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/selfhosted/maintenance/crowdsec-observe-badge.png)
+![Expanded Access Logs entry showing the CrowdSec observe-mode verdict under Other metadata](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/selfhosted/maintenance/crowdsec-observe-metadata.png)
 
 Access restrictions are evaluated in a fixed order: CIDR, then country, then CrowdSec. A denial at any earlier layer short-circuits the rest, and CrowdSec can never relax a CIDR or country decision. See the [restriction evaluation order](https://docs.netbird.io/manage/reverse-proxy/authentication#restriction-evaluation-order) reference for the full precedence table and worked examples.
 
@@ -67,7 +67,7 @@ Enrollment is optional. The bouncer continues to sync the community blocklist wi
 
 ## Configuring services
 
-Once CrowdSec is enabled on the proxy, the **CrowdSec IP Reputation** dropdown appears in the Access Control tab of each reverse proxy service. Set it to **Enforce** or **Observe** per service. See [reverse proxy authentication](https://docs.netbird.io/manage/reverse-proxy/authentication#crowdsec-ip-reputation) for configuration steps and [access logs](https://docs.netbird.io/manage/reverse-proxy/access-logs) for the verdict fields that appear in event logs.
+Once CrowdSec is enabled on the proxy, the **CrowdSec IP Reputation** dropdown appears in the Access Control tab of each reverse proxy service. Set it to **Enforce** or **Observe** per service. See [reverse proxy authentication](https://docs.netbird.io/manage/reverse-proxy/authentication#crowdsec-ip-reputation) for configuration steps and [access logs](https://docs.netbird.io/manage/reverse-proxy/access-logs) for the verdict fields a flagged entry records.
 
 ## Testing the integration
 
@@ -128,7 +128,7 @@ To verify end-to-end enforcement without waiting for a real malicious IP to hit 
 docker compose exec crowdsec cscli decisions add --ip <your-public-ip> --duration 5m --reason "netbird test"
 ```
 
-With a service set to **enforce**, the connection from `<your-ip>` is rejected with a `403` within roughly 10 seconds (the bouncer poll interval), and the access log entry carries `crowdsec_ban` in its `auth_method_used` and `metadata.crowdsec_verdict` fields. With a service set to **observe**, the connection succeeds and the verdict appears on the event entry with an observe-mode badge. The decision expires automatically after 5 minutes, or you can remove it earlier with `cscli decisions delete --ip <your-ip>`.
+With a service set to **enforce**, the connection from `<your-ip>` is rejected with a `403` within roughly 10 seconds (the bouncer poll interval), and the access log entry carries `crowdsec_ban` in its `auth_method_used` and `metadata.crowdsec_verdict` fields. With a service set to **observe**, the connection succeeds and the access log entry carries `observe` in `metadata.crowdsec_mode` and `crowdsec_ban` in `metadata.crowdsec_verdict`. The decision expires automatically after 5 minutes, or you can remove it earlier with `cscli decisions delete --ip <your-ip>`.
 
 > **Note**
 >

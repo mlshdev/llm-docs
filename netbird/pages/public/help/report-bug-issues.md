@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/help/report-bug-issues.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/help/report-bug-issues.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/help/report-bug-issues.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/help/report-bug-issues.mdx)
 
 # Report bugs and issues
 
@@ -7,4 +7,4 @@ NetBird offers two ways to get help, depending on what you are running. Pick the
 ### Where to report
 
 - **Id:** where-to-report
-- **Items:** \[Community Support]\(/help/community-support) - Free, for everyone. The NetBird client, open source self-hosted deployments, and general questions, on Slack, Discord, or GitHub Discussions.; \[NetBird Support]\(/help/netbird-support) - Mainly for paying NetBird Cloud customers and commercial-license self-hosted deployments: the dashboard, control plane, billing, and subscriptions.
+- **Items:** \[Community Support]\(/help/community-support) - Free, for everyone. The NetBird client, open source self-hosted deployments, and general questions, on Discord or GitHub Discussions.; \[NetBird Support]\(/help/netbird-support) - Mainly for paying NetBird Cloud customers and commercial-license self-hosted deployments: the dashboard, control plane, billing, and subscriptions.

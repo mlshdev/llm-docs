@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/selfhosted/observability/index.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/selfhosted/observability/index.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/selfhosted/observability/index.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/selfhosted/observability/index.mdx)
 
 # Observability
 
@@ -31,8 +31,8 @@ In the combined container (the default for new installations via `getting-starte
 In the older multi-container setup, each service runs its own metrics server. To avoid port collisions when colocating services on a single host, override `--metrics-port` per container, for example:
 
 ```bash
-netbird-mgmt --metrics-port 9090
-netbird-signal --metrics-port 9091
+netbird-mgmt management --metrics-port 9090
+netbird-signal run --metrics-port 9091
 netbird-relay --metrics-port 9092
 ```
 

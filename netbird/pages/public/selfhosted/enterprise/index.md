@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/selfhosted/enterprise/index.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/selfhosted/enterprise/index.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/selfhosted/enterprise/index.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/selfhosted/enterprise/index.mdx)
 
 # NetBird Enterprise Commercial License
 
@@ -24,16 +24,16 @@ To obtain a license, contact the NetBird team through the [on-prem pricing page]
 
 The core connectivity, access control, and routing features are the same in the open source Community Edition and the commercial build. The commercial license adds the capabilities most teams need in production:
 
-| Capability                                                              | Community Edition (open source)    | Enterprise Commercial License |
-| ----------------------------------------------------------------------- | ---------------------------------- | ----------------------------- |
-| Core networking, access control, and routing                            | Yes                                | Yes                           |
-| Active-active high availability (Management + Signal)                   | No                                 | Yes                           |
-| SCIM user and group provisioning                                        | No                                 | Yes                           |
-| EDR and MDM integrations (CrowdStrike, SentinelOne, Intune, and others) | No                                 | Yes                           |
-| Traffic-flow event logging and streaming                                | No                                 | Yes                           |
-| Peer approval                                                           | No                                 | Yes                           |
-| Audit event streaming and notifications                                 | No                                 | Yes                           |
-| Support                                                                 | Community (Slack, Discord, GitHub) | Standard support included     |
+| Capability                                                              | Community Edition (open source) | Enterprise Commercial License |
+| ----------------------------------------------------------------------- | ------------------------------- | ----------------------------- |
+| Core networking, access control, and routing                            | Yes                             | Yes                           |
+| Active-active high availability (Management + Signal)                   | No                              | Yes                           |
+| SCIM user and group provisioning                                        | No                              | Yes                           |
+| EDR and MDM integrations (CrowdStrike, SentinelOne, Intune, and others) | No                              | Yes                           |
+| Traffic-flow event logging and streaming                                | No                              | Yes                           |
+| Peer approval                                                           | No                              | Yes                           |
+| Audit event streaming and notifications                                 | No                              | Yes                           |
+| Support                                                                 | Community (Discord, GitHub)     | Standard support included     |
 
 ## Frequently asked questions
 

@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/ipa/resources/groups.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/ipa/resources/groups.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/ipa/resources/groups.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/ipa/resources/groups.mdx)
 
 ## List all Groups   (GET /api/groups)
 
@@ -180,7 +180,7 @@ echo $response;
     "resources": [
       {
         "id": "chacdk86lnnboviihd7g",
-        "type": "host"
+        "type": "peer"
       }
     ]
   }
@@ -237,9 +237,9 @@ List of peers ids
 
 ID of the resource
 
-**type (type: string; required; values: host, subnet, domain, peer)**
+**type (type: string; required; values: host, subnet, domain, peer, exit\_node)**
 
-Network resource type based of the address
+Type of a policy rule resource. host, subnet and domain are network resource types
 
 **POST /api/groups Request**
 
@@ -258,7 +258,7 @@ curl -X POST https://api.netbird.io/api/groups \
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 }'
@@ -274,7 +274,7 @@ let data = JSON.stringify({
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 });
@@ -312,7 +312,7 @@ payload = json.dumps({
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 })
@@ -350,7 +350,7 @@ func main() {
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 }`)
@@ -407,7 +407,7 @@ request.body = JSON.dump({
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 })
@@ -427,7 +427,7 @@ RequestBody body = RequestBody.create(mediaType, '{
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 }');
@@ -463,7 +463,7 @@ curl_setopt_array($curl, array(
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 }',
@@ -500,7 +500,7 @@ echo $response;
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 }
@@ -711,7 +711,7 @@ echo $response;
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 }
@@ -771,9 +771,9 @@ List of peers ids
 
 ID of the resource
 
-**type (type: string; required; values: host, subnet, domain, peer)**
+**type (type: string; required; values: host, subnet, domain, peer, exit\_node)**
 
-Network resource type based of the address
+Type of a policy rule resource. host, subnet and domain are network resource types
 
 **PUT /api/groups/{groupId} Request**
 
@@ -792,7 +792,7 @@ curl -X PUT https://api.netbird.io/api/groups/{groupId} \
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 }'
@@ -808,7 +808,7 @@ let data = JSON.stringify({
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 });
@@ -846,7 +846,7 @@ payload = json.dumps({
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 })
@@ -884,7 +884,7 @@ func main() {
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 }`)
@@ -941,7 +941,7 @@ request.body = JSON.dump({
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 })
@@ -961,7 +961,7 @@ RequestBody body = RequestBody.create(mediaType, '{
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 }');
@@ -997,7 +997,7 @@ curl_setopt_array($curl, array(
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 }',
@@ -1034,7 +1034,7 @@ echo $response;
   "resources": [
     {
       "id": "chacdk86lnnboviihd7g",
-      "type": "host"
+      "type": "peer"
     }
   ]
 }

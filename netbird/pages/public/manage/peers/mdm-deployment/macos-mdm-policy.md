@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/peers/mdm-deployment/macos-mdm-policy.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/peers/mdm-deployment/macos-mdm-policy.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/peers/mdm-deployment/macos-mdm-policy.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/peers/mdm-deployment/macos-mdm-policy.mdx)
 
 # Enforce NetBird Settings on macOS
 
@@ -82,7 +82,7 @@ The script writes `/Library/Managed Preferences/io.netbird.client.plist`, owned 
 
 > **Note**
 >
-> **From a configuration profile, every user on the Mac can read the policy file.** macOS writes it as a binary plist owned by `root:wheel` with mode `644`, so a `preSharedKey` or `debugBundleUploadURL` in it is visible to anyone who can sign in. The shell script above writes it with mode `600`, readable by root only. Only root can change it either way. The client refuses to read a policy file that any user can write to, and then enforces no policy at all, so never loosen the file's permissions.
+> **From a configuration profile, every user on the Mac can read the policy file.** macOS writes it as a binary plist owned by `root:wheel` with mode `644`, so a `setupKey`, `preSharedKey`, or `debugBundleUploadURL` in it is visible to anyone who can sign in. The shell script above writes it with mode `600`, readable by root only. Only root can change it either way. The client refuses to read a policy file that any user can write to, and then enforces no policy at all, so never loosen the file's permissions.
 
 ## Verify
 
@@ -113,6 +113,9 @@ Check the file's permissions with `ls -l "/Library/Managed Preferences/io.netbir
 
 **A boolean key does not do what you set.**
 Check the value. A boolean the client cannot read, such as the string `maybe`, never applies as you meant it. A key that closes a door, such as `blockInbound`, is pinned to its restrictive value, with a warning such as `MDM blockInbound has an unreadable value; enforcing the restrictive value true` in the client log. Any other boolean is ignored as if the key were not set, and users can still change the setting. See [A value the client cannot use](https://docs.netbird.io/client/mdm-integration#a-value-the-client-cannot-use). On an older client, also check that the boolean is `<true/>` or `<false/>`: those clients lock an `<integer>` boolean without applying it.
+
+**`mlkemEnabled` is set, but the app shows no ML-KEM setting.**
+The desktop app has no ML-KEM switch. The **Enable Rosenpass** toggle under **Settings → Security** (named **Enable Quantum-Resistance** up to v0.85) controls Rosenpass only. While the policy sets `rosenpassEnabled`, the app hides that toggle, whether or not ML-KEM runs. Check the client instead: `netbird status` shows `Quantum resistance mechanism: ML-KEM permissive`, or `ML-KEM strict` with `mlkemStrict`. See [Post-quantum key exchange](https://docs.netbird.io/client/post-quantum-key-exchange).
 
 For problems that look the same on every platform, see [Troubleshooting](https://docs.netbird.io/client/mdm-integration#troubleshooting) on the MDM Integration page.
 

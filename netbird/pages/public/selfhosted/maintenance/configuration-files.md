@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/selfhosted/maintenance/configuration-files.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/selfhosted/maintenance/configuration-files.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/selfhosted/maintenance/configuration-files.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/selfhosted/maintenance/configuration-files.mdx)
 
 # Self-Hosted Deployment Configuration Files Reference
 
@@ -42,7 +42,7 @@ The Docker Compose file defines all NetBird services, their dependencies, networ
 
 | Service          | Image                      | Internal Port | External (Exposed)     | Description                                                                                                                                                                                   |
 | ---------------- | -------------------------- | ------------- | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `traefik`        | `traefik:v3.7.18`          | 80, 443       | 80:80, 443:443         | Handles TLS termination via Let's Encrypt and routes incoming HTTPS requests to the appropriate NetBird services. Only included when using the built-in Traefik option (option 0).            |
+| `traefik`        | `traefik:v3.7.23`          | 80, 443       | 80:80, 443:443         | Handles TLS termination via Let's Encrypt and routes incoming HTTPS requests to the appropriate NetBird services. Only included when using the built-in Traefik option (option 0).            |
 | `dashboard`      | `netbirdio/dashboard`      | 80            | 8080:80                | The web-based management console where administrators configure networks, manage peers, create access policies, and view activity logs. Includes an embedded nginx server for serving the UI. |
 | `netbird-server` | `netbirdio/netbird-server` | 80, 3478/udp  | 8081:80, 3478:3478/udp | Combined server that includes management, signal, relay, and embedded STUN in a single container. Configured via `config.yaml`.                                                               |
 
@@ -60,7 +60,7 @@ The Traefik service is only present when using the built-in reverse proxy option
 
 ```yaml
 traefik:
-  image: traefik:v3.7.18
+  image: traefik:v3.7.23
   container_name: netbird-traefik
   restart: unless-stopped
   networks: [netbird]

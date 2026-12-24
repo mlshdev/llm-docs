@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/settings/delete-account.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/settings/delete-account.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/settings/delete-account.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/settings/delete-account.mdx)
 
 # Delete your NetBird account
 
@@ -12,11 +12,11 @@ To delete your NetBird organization account, you must be a user with the [owner 
 
 Go to **Settings → Danger zone**. Review the message and click on the `Delete Account` button.
 
-![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/settings/account-settings-danger-zone.png)
+![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/settings/account-settings-danger-zone.png)
 
 To confirm, click on the `Delete` button.
 
-![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/settings/account-settings-delete-account-confirm.png)
+![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/settings/account-settings-delete-account-confirm.png)
 
 After you delete your account, your session will end, and you will be redirected to the login page.
 
@@ -30,5 +30,5 @@ After you delete your account, your session will end, and you will be redirected
 
 - Make sure to [star us on GitHub](https://github.com/netbirdio/netbird)
 - Follow us [on X](https://x.com/netbird)
-- Join our Slack Channel or Discord server
+- Join our Discord server
 - NetBird [latest release](https://github.com/netbirdio/netbird/releases) on GitHub

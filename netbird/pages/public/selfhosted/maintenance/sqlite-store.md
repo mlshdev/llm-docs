@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/selfhosted/maintenance/sqlite-store.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/selfhosted/maintenance/sqlite-store.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/selfhosted/maintenance/sqlite-store.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/selfhosted/maintenance/sqlite-store.mdx)
 
 # Management SQLite store
 
@@ -12,7 +12,7 @@ SQLite is the default storage engine for NetBird Management. It requires no exte
 
 For a high-level overview of the SQLite schema, refer to the Entity Relationship Diagram (ERD) below:
 
-![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/selfhosted/sqlite-erd.png)
+![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/selfhosted/sqlite-erd.png)
 
 ## Configuration
 

@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/network-routes/use-cases/site-to-site.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/network-routes/use-cases/site-to-site.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/network-routes/use-cases/site-to-site.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/network-routes/use-cases/site-to-site.mdx)
 
 # Site-to-Site
 
@@ -112,7 +112,7 @@ Once a peer at the other site is reachable, make it permanent. The method depend
 ls /etc/netplan/
 ```
 
-Follow **only one** of the two methods below — the one that matches what `ls` showed. They're alternatives, not consecutive steps: if you see `.yaml` files use Netplan (most Ubuntu hosts); if the directory is empty or missing use systemd-networkd (Debian, minimal installs). Don't mix them — on Netplan hosts, systemd-networkd config you add by hand is silently ignored.
+Follow **only one** of the two methods below, the one that matches what `ls` showed. They're alternatives, not consecutive steps: if you see `.yaml` files use Netplan (most Ubuntu hosts); if the directory is empty or missing use systemd-networkd (Debian, minimal installs). Don't mix them. On Netplan hosts, a systemd-networkd `.network` file you add by hand for an interface Netplan manages is silently ignored when Netplan's generated `10-netplan-<IFACE>.network` sorts first.
 
 Both methods need your LAN interface name — find it with `ip -br addr` (look for the connection carrying the device's local IP, e.g. `eth0` or `ens18`). Substitute it wherever the steps below show `<IFACE>`.
 
@@ -145,11 +145,11 @@ sudo netplan apply
 >
 > Recent Netplan needs `0600` permissions on files under `/etc/netplan/`. Run `sudo chmod 0600 /etc/netplan/*.yaml` if `netplan apply` warns.
 
-**Option B — systemd-networkd** (the `/etc/netplan/` directory was empty) — create a drop-in for your interface. Replace both `<IFACE>` below with your interface name, then paste the block — it creates the file and reloads in one go:
+**Option B (systemd-networkd)** (the `/etc/netplan/` directory was empty). Create a drop-in for your interface's `.network` file (check the `Network File:` line of `networkctl status <IFACE>`, e.g. `10-lan0.network`). Replace both `<NETWORK_FILE>` below with that file name, then paste the block. It creates the file and reloads in one go:
 
 ```bash
-sudo mkdir -p /etc/systemd/network/<IFACE>.network.d
-sudo tee /etc/systemd/network/<IFACE>.network.d/100-netbird.conf > /dev/null <<'EOF'
+sudo mkdir -p /etc/systemd/network/<NETWORK_FILE>.d
+sudo tee /etc/systemd/network/<NETWORK_FILE>.d/100-netbird.conf > /dev/null <<'EOF'
 [Route]
 Destination=10.1.0.0/24
 Gateway=10.0.0.50

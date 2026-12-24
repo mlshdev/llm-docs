@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/peers/add-machines-to-your-network.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/peers/add-machines-to-your-network.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/peers/add-machines-to-your-network.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/peers/add-machines-to-your-network.mdx)
 
 # Add peers to your NetBird network
 
@@ -23,7 +23,7 @@ To add a new peer to your network follow these steps:
 2. Click `Add Peer`.
 3. Follow the installation instructions for your operating system.
 
-![Install NetBird dialog with operating system choices and installation instructions](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/add-machines-to-your-network/add-new-peer-popup.png)
+![Install NetBird dialog with operating system choices and installation instructions](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/peers/add-machines-to-your-network/add-new-peer-popup.png)
 
 4. Refresh the Peers view and verify that the new machine appears.
 
@@ -40,5 +40,5 @@ Here are a few links that might be handy as you venture further into NetBird:
 
 - Make sure to [star us on GitHub](https://github.com/netbirdio/netbird)
 - Follow us [on X](https://x.com/netbird)
-- Join our Slack Channel or Discord server
+- Join our Discord server
 - NetBird [latest release](https://github.com/netbirdio/netbird/releases) on GitHub

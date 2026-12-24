@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/reverse-proxy/service-configuration.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/reverse-proxy/service-configuration.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/reverse-proxy/service-configuration.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/reverse-proxy/service-configuration.mdx)
 
 # Backend Service Configuration
 
@@ -68,7 +68,7 @@ http:
 
 If you use the [NetBird add-on](https://github.com/netbirdio/addon-netbird), check the source reported by Home Assistant before choosing a trusted proxy entry. It may be the add-on's container address; follow the [Docker bridge guidance](#docker-bridge-networks) above.
 
-[![Add NetBird add-on repository](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/service-configuration/ha_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fnetbirdio%2Faddon-netbird)
+[![Add NetBird add-on repository](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/service-configuration/ha_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fnetbirdio%2Faddon-netbird)
 
 Home Assistant rejects proxied requests unless forwarded headers are enabled and the connection source matches a trusted proxy entry. For a full setup walkthrough, see our [Home Assistant guide](https://netbird.io/knowledge-hub/home-assistant-access).
 

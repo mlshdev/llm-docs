@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/network-routes/advanced-configuration.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/network-routes/advanced-configuration.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/network-routes/advanced-configuration.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/network-routes/advanced-configuration.mdx)
 
 # Advanced Configuration
 
@@ -43,9 +43,9 @@ See [Masquerade](https://docs.netbird.io/manage/networks/masquerade) for persist
 | ----------------------- | -------------------------------------------- | -------------------------------------------- |
 | Supported scenarios     | All (VPN-to-Site, Site-to-VPN, Site-to-Site) | All (VPN-to-Site, Site-to-VPN, Site-to-Site) |
 | Access control          | Per-resource policies                        | Per-route with ACL Groups                    |
-| Masquerade              | Always enabled                               | Configurable                                 |
+| Masquerade              | Configurable                                 | Configurable                                 |
 | Setup complexity        | Simpler                                      | More manual configuration                    |
-| Routing peer redundancy | Built-in                                     | Manual configuration                         |
+| Routing peer redundancy | Built-in                                     | Built-in                                     |
 | Policy requirement      | Resource policies only                       | Routing peer + ACL Group policies            |
 
 ## Troubleshooting
@@ -57,14 +57,10 @@ See [Masquerade](https://docs.netbird.io/manage/networks/masquerade) for persist
 **Causes:**
 
 1. No access policy grants access to the routing peer
-2. Routing peer is offline
-3. ACL Group has no policies granting access
 
 **Solution:**
 
 - Ensure at least one policy connects to the routing peer's group
-- Verify routing peer status in the dashboard
-- Check that ACL Group policies exist
 
 ### Traffic times out
 
@@ -75,12 +71,16 @@ See [Masquerade](https://docs.netbird.io/manage/networks/masquerade) for persist
 1. Routing peer cannot reach the destination network
 2. Masquerade is disabled and no return route exists
 3. Firewall is blocking traffic
+4. ACL Group has no policies granting access
+5. The routing peer is offline
 
 **Solution:**
 
+- Check that the routing peer is connected before testing the destination.
 - Test from the routing peer: `ping <destination>` directly
 - If masquerade is off, verify return routes are configured on the remote network
 - Check the OS firewall on the routing peer: `iptables -L -n` or equivalent
+- Check that ACL Group policies exist
 
 ### Connection works one way
 
@@ -121,9 +121,6 @@ See [Masquerade](https://docs.netbird.io/manage/networks/masquerade) for persist
 ```bash
 # NetBird status
 netbird status
-
-# Active routes
-netbird routes list
 
 # System routes
 ip route show

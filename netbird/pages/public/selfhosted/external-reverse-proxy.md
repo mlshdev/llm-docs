@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/selfhosted/external-reverse-proxy.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/selfhosted/external-reverse-proxy.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/selfhosted/external-reverse-proxy.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/selfhosted/external-reverse-proxy.mdx)
 
 # External Reverse Proxy Setup for Self-Hosted NetBird
 
@@ -75,6 +75,93 @@ If the wait check hangs, see [Installation script issues](https://docs.netbird.i
 ### Existing Deployments
 
 For existing NetBird installations, use the configuration templates in the sections below to manually configure your reverse proxy.
+
+## Post-quantum TLS
+
+An attacker who records TLS traffic today could decrypt it later with a quantum computer. TLS 1.3 answers this with `X25519MLKEM768`, a key exchange that combines X25519 with the post-quantum ML-KEM-768. TLS calls a key exchange method a group. This section calls `X25519MLKEM768` the hybrid group, and older methods such as X25519 classical groups.
+
+The component that terminates TLS for your NetBird domain decides whether the hybrid group is used. That is your reverse proxy, or a CDN or load balancer in front of it, not NetBird. The reverse proxy templates on this page leave key exchange groups at each proxy's defaults, so most deployments need no configuration change: the hybrid group is negotiated when the proxy version supports it and the connecting client (a browser or the NetBird client) offers it. A client that does not offer it still connects with a classical group.
+
+What to do:
+
+1. [Check the negotiated group](#check-the-negotiated-group).
+2. If it negotiates a classical group, [upgrade the reverse proxy](#proxy-versions-that-negotiate-the-hybrid-group) to a version that supports the hybrid group.
+3. Only if you have set `curvePreferences` (Traefik), `curves` (Caddy) or `ssl_ecdh_curve` (Nginx) yourself, read [Custom TLS settings](#custom-tls-settings) before changing that list.
+
+This covers the TLS connection to your reverse proxy. WireGuard tunnels between peers have a separate key exchange; see [Post-quantum key exchange](https://docs.netbird.io/client/post-quantum-key-exchange).
+
+### Check the negotiated group
+
+Use [OpenSSL 3.5 or later](https://docs.openssl.org/3.5/man1/openssl-s_client/) from a machine that can reach your deployment. Replace `netbird.example.com` with your hostname:
+
+```bash
+openssl version
+openssl s_client -connect netbird.example.com:443 \
+  -servername netbird.example.com \
+  -verify_hostname netbird.example.com -verify_return_error \
+  -tls1_3 -brief </dev/null
+```
+
+Without `Verification: OK`, the certificate check failed; resolve that first. Then look for one of these lines:
+
+| Output line                                                    | Meaning                          |
+| -------------------------------------------------------------- | -------------------------------- |
+| `Negotiated TLS1.3 group: X25519MLKEM768`                      | The hybrid group was negotiated  |
+| `Peer Temp Key: X25519, 253 bits` (or another classical group) | A classical group was negotiated |
+
+The command offers the default groups of `openssl`, which include the hybrid group. To test support directly, add `-groups X25519MLKEM768`: only the hybrid group is offered, and the handshake fails if the endpoint does not support it.
+
+The result holds for `openssl` as the client, this endpoint, and TLS over TCP. It does not show what every browser or NetBird client negotiates, and it does not cover HTTP/3 over QUIC. If a CDN or load balancer terminates TLS first, the command checks that component, and its connection to your reverse proxy needs a separate check. With TLS passthrough, the server behind the proxy terminates TLS and decides the group.
+
+### Proxy versions that negotiate the hybrid group
+
+With default TLS settings:
+
+| Reverse proxy       | Negotiates the hybrid group                                                              | Classical groups only                                                                                                             |
+| ------------------- | ---------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Traefik             | `v3.5.0`, `v3.6.0`, and `v3.7.18`                                                        | `v3.4.0`                                                                                                                          |
+| Caddy               | [2.10.0](https://github.com/caddyserver/caddy/releases/tag/v2.10.0) or later             | Before 2.10.0                                                                                                                     |
+| Nginx               | Builds with OpenSSL 3.5: the `nginx:1.28` and `nginx:1.29` images, the Debian 13 package | Builds with OpenSSL 3.0 or 1.1.1: the `nginx:1.26` and `nginx:1.24` images, the Ubuntu 22.04, Ubuntu 24.04 and Debian 12 packages |
+| Nginx Proxy Manager | 2.17.0                                                                                   | 2.11.3 (the releases in between were not tested)                                                                                  |
+
+- **Traefik:** to upgrade, follow the [dependency upgrade guide](https://docs.netbird.io/selfhosted/maintenance/upgrade#upgrading-traefik-and-crowd-sec).
+- **Caddy:** an older installation can still run a pre-2.10 image even when its Compose file uses the floating `caddy` or `caddy:2` tag. Follow [Upgrading legacy Caddy deployments](https://docs.netbird.io/selfhosted/maintenance/upgrade#upgrading-legacy-caddy-deployments).
+- **Nginx:** the OpenSSL version that Nginx runs with decides the result, not the Nginx version: the Debian 13 package is Nginx 1.26 and negotiates the hybrid group, and the `nginx:1.26` image does not. Run `nginx -V` (inside the container if Nginx runs in Docker) to see it. To get the hybrid group, move to a build with OpenSSL 3.5, such as the `nginx:1.28` image or the Debian 13 package.
+- **Other reverse proxies:** support depends on the TLS library, build, and configuration of the component that terminates TLS. Run the check above; the NetBird version does not affect the result.
+
+### Custom TLS settings
+
+Skip this section unless you have set key exchange groups yourself. The templates on this page do not set them, and the proxy defaults are the recommended setting.
+
+If you do keep a list, two rules apply:
+
+- **A list with only classical groups turns the hybrid group off,** even on a proxy version that supports it. Include the hybrid group in the list.
+- **Add the hybrid group only on a proxy version that knows its name.** An older version rejects the name; the last column of the table shows how.
+
+| Reverse proxy       | Setting                                                                                                                                              | Name to include  | Add it only on                                                                                   | On an older version                                                                                                                                                                                              |
+| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- | ------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Traefik             | [`curvePreferences`](https://doc.traefik.io/traefik/reference/routing-configuration/http/tls/tls-options/#curve-preferences) in a dynamic TLS option | `X25519MLKEM768` | [v3.5.0](https://github.com/traefik/traefik/blob/v3.5.0/pkg/tls/certificate.go#L36-L47) or later | [v3.4.0](https://github.com/traefik/traefik/blob/v3.4.0/pkg/tls/certificate.go#L31-L43) logs `invalid CurveID in curvePreferences`, and no TLS handshake completes on any router that uses that TLS option       |
+| Caddy               | [`curves`](https://caddyserver.com/docs/caddyfile/directives/tls#syntax)                                                                             | `x25519mlkem768` | 2.10.0 or later                                                                                  | Caddy 2.9.1 does not start                                                                                                                                                                                       |
+| Nginx               | [`ssl_ecdh_curve`](https://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl_ecdh_curve)                                                           | `X25519MLKEM768` | Builds with OpenSSL 3.5                                                                          | With OpenSSL 3.0 or 1.1.1, Nginx does not start. If Nginx with OpenSSL 3.0 is already running, `nginx -t` and the reload fail, and the old configuration keeps serving; at the next restart Nginx does not start |
+| Nginx Proxy Manager | `ssl_ecdh_curve` in a proxy host's custom Nginx configuration                                                                                        | `X25519MLKEM768` | No effect in 2.17.1: a list set there did not change the negotiated group                        | In 2.11.3, saving the name takes that proxy host offline                                                                                                                                                         |
+
+**Traefik.** Update the TLS option that applies to your hostname, which may be a named option instead of `default`:
+
+```yaml
+tls:
+  options:
+    default:
+      curvePreferences:
+        - X25519MLKEM768
+        - X25519
+        - CurveP256
+```
+
+Traefik is built with Go, and [Go 1.24 and later](https://go.dev/doc/go1.24#crypto/tls) ignore the order of this list, so the hybrid group does not need to be first.
+
+**Caddy.** Keep TLS 1.3 enabled: with TLS 1.3 turned off, the hybrid group cannot be negotiated.
+
+**Nginx.** To apply a list to every site, set `ssl_ecdh_curve` in the `http` block. In a `server` block it takes effect only in the port's default server (the one marked `default_server`): a classical-only list in another `server` block does not change the negotiated group.
 
 ***
 
@@ -222,6 +309,8 @@ volumes:
 
 #### Nginx (Combined)
 
+Each `location` block that sets `proxy_set_header` repeats the forwarding headers because Nginx does not inherit `server`-level `proxy_set_header` directives into a `location` that defines any of its own; see [Reverse Proxy](https://docs.netbird.io/selfhosted/maintenance/mcp-server#reverse-proxy) for forwarded-header and trusted-proxy requirements.
+
 ##### Nginx running in Docker (Combined)
 
 If Nginx runs in Docker on the same network as the NetBird containers, use the container names directly:
@@ -271,6 +360,10 @@ server {
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection "Upgrade";
         proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Host $host;
         proxy_read_timeout 1d;
     }
 
@@ -286,6 +379,10 @@ server {
     location ~ ^/(api|oauth2)/ {
         proxy_pass http://netbird_server;
         proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Host $host;
     }
 
     # Dashboard (catch-all)
@@ -344,6 +441,10 @@ server {
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection "Upgrade";
         proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Host $host;
         proxy_read_timeout 1d;
     }
 
@@ -359,6 +460,10 @@ server {
     location ~ ^/(api|oauth2)/ {
         proxy_pass http://netbird_server;
         proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Host $host;
     }
 
     # Dashboard (catch-all)
@@ -548,6 +653,14 @@ On a deployment migrated with `migrate-to-enterprise.sh`, use `grpc_pass grpc://
 
 To put the NetBird server behind Cloudflare's proxy (the orange cloud), make the changes below, then close the direct path. Cloudflare decrypts the HTTPS it proxies, so it can read dashboard and REST API traffic. Management, Signal and peer traffic stay encrypted with the peers' WireGuard keys.
 
+> **Note**
+>
+> **Expect regular client reconnects, but only while the domain is proxied.** Cloudflare's proxy resets the clients' gRPC streams: Management every two to four minutes, Signal every 10 minutes. Clients reconnect on their own within a few seconds, so these resets do not mean the setup is wrong. Drops about once a minute have a different cause: check your reverse proxy's read timeout, such as [Traefik's](https://docs.netbird.io/selfhosted/helm#2-write-the-values-file).
+>
+> Resets do not interrupt traffic: established peer-to-peer and relayed connections stay up. A policy change made while a client is disconnected from Management applies when it reconnects, usually within two seconds. Until then, the client keeps its previous rules.
+>
+> Client logs show Management resets as `disconnected from the Management service` with `INTERNAL_ERROR` or `job stream disconnected` with `524`, and Signal resets as `disconnected from the Signal service` with `PROTOCOL_ERROR`.
+
 ### Cloudflare settings
 
 - **gRPC on**, under the zone's **Network** settings. While it is off, the dashboard loads but clients fail with `403 (Forbidden)` and `received unexpected content-type "text/html; charset=UTF-8"`.
@@ -564,6 +677,8 @@ server:
   stuns:
     - uri: "stun:stun-us.example.com:3478"   # your external relay's DNS-only name
 ```
+
+**Relayed traffic.** Peers that cannot connect directly use the server's built-in relay on the proxied domain, so their traffic also crosses Cloudflare, which can add latency. To keep relayed traffic off Cloudflare, use an [external relay](https://docs.netbird.io/selfhosted/maintenance/scaling/set-up-external-relays) on a DNS-only name.
 
 **Client IPs.** Until the server trusts Cloudflare's [IP ranges](https://www.cloudflare.com/ips/), every peer's connection IP is a Cloudflare address, and so is the IP recorded on dashboard login audit events. Add them to `trustedHTTPProxies`:
 
@@ -822,7 +937,7 @@ If you don't have Traefik set up yet, here's a complete example:
 ```yaml
 services:
   traefik:
-    image: traefik:v3.7.18
+    image: traefik:v3.7.23
     command:
       - "--api.insecure=true"
       - "--providers.docker=true"
@@ -918,6 +1033,10 @@ server {
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection "Upgrade";
         proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Host $host;
         proxy_read_timeout 1d;
     }
 
@@ -928,6 +1047,10 @@ server {
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection "Upgrade";
         proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Host $host;
         proxy_read_timeout 1d;
     }
 
@@ -943,6 +1066,10 @@ server {
     location /api/ {
         proxy_pass http://netbird_management;
         proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Host $host;
     }
 
     # Management WebSocket
@@ -952,6 +1079,10 @@ server {
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection "Upgrade";
         proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Host $host;
         proxy_read_timeout 1d;
     }
 
@@ -975,6 +1106,10 @@ server {
     location /oauth2/ {
         proxy_pass http://netbird_management;
         proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Host $host;
     }
 
     # Dashboard (catch-all)
@@ -1046,6 +1181,10 @@ server {
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection "Upgrade";
         proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Host $host;
         proxy_read_timeout 1d;
     }
 
@@ -1056,6 +1195,10 @@ server {
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection "Upgrade";
         proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Host $host;
         proxy_read_timeout 1d;
     }
 
@@ -1071,6 +1214,10 @@ server {
     location /api/ {
         proxy_pass http://netbird_management;
         proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Host $host;
     }
 
     # Management WebSocket
@@ -1080,6 +1227,10 @@ server {
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection "Upgrade";
         proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Host $host;
         proxy_read_timeout 1d;
     }
 
@@ -1103,6 +1254,10 @@ server {
     location /oauth2/ {
         proxy_pass http://netbird_management;
         proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Host $host;
     }
 
     # Dashboard (catch-all)
@@ -1576,4 +1731,4 @@ location /management.ProxyService/ {
 - Check that WebSocket routes have proper upgrade handling
 - Ensure coturn (STUN/TURN) is accessible on UDP port 3478
 
-For more help, see the [Troubleshooting guide](https://docs.netbird.io/selfhosted/troubleshooting) or reach out on Slack or Discord.
+For more help, see the [Troubleshooting guide](https://docs.netbird.io/selfhosted/troubleshooting) or reach out on Discord.

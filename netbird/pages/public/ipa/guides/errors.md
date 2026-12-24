@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/ipa/guides/errors.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/ipa/guides/errors.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/ipa/guides/errors.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/ipa/guides/errors.mdx)
 
 # Errors
 
@@ -26,6 +26,6 @@ A 4xx status code indicates a client error - those are mostly related to missing
 
 **5xx**
 
-A 5xx status code indicates a server error - in this case please reach out to us via Slack, Discord, or [GitHub](https://github.com/netbirdio/netbird/issues).
+A 5xx status code indicates a server error - in this case please reach out to us via Discord or [GitHub Discussions](https://github.com/netbirdio/netbird/discussions).
 
 ***

@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/about-netbird/self-hosted-vs-cloud.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/about-netbird/self-hosted-vs-cloud.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/about-netbird/self-hosted-vs-cloud.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/about-netbird/self-hosted-vs-cloud.mdx)
 
 # Self-hosted vs. Cloud-hosted NetBird
 
@@ -98,5 +98,5 @@ your critical network infrastructure.
 - [Self-hosting Quickstart](https://docs.netbird.io/selfhosted/selfhosted-quickstart) - Get started with self-hosted NetBird in 5 minutes
 - Make sure to [star us on GitHub](https://github.com/netbirdio/netbird)
 - Follow us [on X](https://x.com/netbird)
-- Join our Slack Channel or Discord server
+- Join our Discord server
 - NetBird [latest release](https://github.com/netbirdio/netbird/releases) on GitHub

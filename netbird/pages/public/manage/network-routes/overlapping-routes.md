@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/network-routes/overlapping-routes.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/network-routes/overlapping-routes.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/network-routes/overlapping-routes.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/network-routes/overlapping-routes.mdx)
 
 # Resolving Overlapping Routes
 
@@ -23,7 +23,7 @@ netbird routes list
 Example output:
 
 ```
-Available Routes:
+Available Networks:
 
   - ID: aws-vpc-ireland
     Network: 172.17.0.0/16
@@ -61,12 +61,12 @@ netbird routes select -a route3
 
 Open the desktop app, switch to **Advanced** view, and select **Resources**. Use the **Overlapping** filter to narrow the list, then toggle each resource you want to use. You can also search by name and use **Enable all** or **Disable all** for bulk changes.
 
-![Overlapping resource selection in the NetBird desktop app](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/network-routes/overlapping-routes/select-network-routes.png)
+![Overlapping resource selection in the NetBird desktop app](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/network-routes/overlapping-routes/select-network-routes.png)
 
 ### Enabling All Routes
 
-Use `netbird routes select all` in the CLI or the corresponding button in the GUI to select all available routes, including any added in the future. This restores the default behavior.
+Use `netbird routes select all` in the CLI to restore the default selection of all available routes, including future routes. In the GUI, **Enable all** selects only the resources currently shown. The list excludes exit nodes. Routes added later are selected by default. Both the CLI and GUI allow at most one selected exit node, so a new exit node stays deselected while another is selected.
 
 ### Disabling All Routes
 
-Use `netbird routes deselect all` in the CLI or the GUI button to deselect all routes, including any added in the future.
+Use `netbird routes deselect all` in the CLI to deselect all routes, including any added in the future. The **Disable all** button in the GUI only deselects the routes currently listed.

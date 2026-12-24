@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/use-cases/remote-access/clientless-llm-api-access.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/use-cases/remote-access/clientless-llm-api-access.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/use-cases/remote-access/clientless-llm-api-access.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/use-cases/remote-access/clientless-llm-api-access.mdx)
 
 # Clientless Access to LLM APIs via Reverse Proxy
 
@@ -20,7 +20,7 @@ After following this guide, the third party can call the paths under `/v1/` at `
 
 The proxy can reach your API in two ways:
 
-![Reverse proxy traffic flow diagram showing User to Proxy Service (TLS) through WireGuard tunnel to either a NetBird Peer directly or via a Routing Peer to a Network Resource](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/reverse-proxy-diagram.png)
+![Reverse proxy traffic flow diagram showing User to Proxy Service (TLS) through WireGuard tunnel to either a NetBird Peer directly or via a Routing Peer to a Network Resource](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/reverse-proxy-diagram.png)
 
 1. **Via a NetBird peer.** The API host runs the NetBird client. This guide uses this way.
 2. **Via a network resource.** Your API host does not run the NetBird client. A routing peer, a NetBird peer on the same LAN, forwards the traffic to it. Before Step 2, create a [Network](https://docs.netbird.io/manage/networks) with the API host as a resource and that peer as its routing peer.

@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-scaler.texi](https://github.com/FFmpeg/FFmpeg/blob/821dc6cc2b2a5175f537d0ff06f528e26d9c980a/doc/ffmpeg-scaler.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-scaler.texi](https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-scaler.texi)
 
 # Description
 

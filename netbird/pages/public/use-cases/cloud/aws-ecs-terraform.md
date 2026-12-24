@@ -1,10 +1,10 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/use-cases/cloud/aws-ecs-terraform.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/use-cases/cloud/aws-ecs-terraform.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/use-cases/cloud/aws-ecs-terraform.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/use-cases/cloud/aws-ecs-terraform.mdx)
 
 # Examples
 
 ## NetBird Client on AWS ECS (Terraform)
 
-![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/use-cases/examples/wiretrustee-on-aws-ecs.png)
+![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/use-cases/examples/wiretrustee-on-aws-ecs.png)
 
 A common way to run containers in the AWS cloud is to use Elastic Container Service (ECS).
 ECS is a fully managed container orchestration service that makes it easy to deploy, manage, and scale containerized applications.

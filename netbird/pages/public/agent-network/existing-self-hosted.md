@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/agent-network/existing-self-hosted.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/agent-network/existing-self-hosted.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/agent-network/existing-self-hosted.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/agent-network/existing-self-hosted.mdx)
 
 # Enable Agent Network for an Existing Self-Hosted Deployment
 
@@ -125,20 +125,23 @@ curl https://<your-endpoint>/v1/messages \
 ```
 
 The checks below assume one proxy serves both your Reverse Proxy services and the agent network
-endpoint, as set up in this guide. On a separate proxy cluster, skip the first check; the `403`
+endpoint, as set up in this guide. On a separate proxy cluster, skip the first check; the refusal
 results were not verified there, and a request that reaches a different proxy may get a different
 error.
 
 - Open one of your existing Reverse Proxy services. It still works.
 - From a peer in the policy's source group, the request returns `200` with the provider's reply,
   without any provider key on the peer.
-- From a peer outside the source group, or from a machine that is not a NetBird peer, the same
-  request returns `403`.
+- From a peer outside the source groups of every enabled Agent Network policy, the same request
+  returns `401`. A peer in another policy's source group gets past that check and can receive
+  `403` instead, for example when no provider is authorized for it, so pick a test peer that no
+  Agent Network policy covers. From a machine that is not a NetBird peer, the request returns
+  `404`. Proxies older than v0.84.0 return `403` in both cases.
 
 So the endpoint is reachable from the internet, but only to be refused. Its hostname is in public
-DNS, and a request from outside NetBird reaches your server and gets `403`, never a reply from the
-provider. Only peers in the policy's source group get through: NetBird DNS resolves the hostname
-for them to the proxy's NetBird address.
+DNS, and a request from outside NetBird reaches your server and gets `404` (`403` on proxies older
+than v0.84.0), never a reply from the provider. Only peers in the policy's source group get
+through: NetBird DNS resolves the hostname for them to the proxy's NetBird address.
 
 ## Moving to Enterprise Later
 

@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/selfhosted/selfhosted-quickstart.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/selfhosted/selfhosted-quickstart.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/selfhosted/selfhosted-quickstart.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/selfhosted/selfhosted-quickstart.mdx)
 
 # Self-Hosting Quickstart Guide (5 min)
 
@@ -114,7 +114,7 @@ See an example `config.yaml` file in the [NetBird GitHub repository](https://git
 
 The script deploys NetBird **without any users**. Once complete, you'll need to create your first user:
 
-![NetBird setup page](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/selfhosted/quickstart/setup.png)
+![NetBird setup page](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/selfhosted/quickstart/setup.png)
 
 1. Open your browser and navigate to `https://netbird.example.com`
 2. You'll be redirected to the setup page (`/setup`)
@@ -226,7 +226,7 @@ For more troubleshooting help, see the [Troubleshooting guide](https://docs.netb
 
 ## Get In Touch
 
-Feel free to ping us on Slack or Discord if you have any questions.
+Feel free to ping us on Discord if you have any questions.
 
 - NetBird managed version: <https://app.netbird.io>
 - Make sure to [star us on GitHub](https://github.com/netbirdio/netbird)

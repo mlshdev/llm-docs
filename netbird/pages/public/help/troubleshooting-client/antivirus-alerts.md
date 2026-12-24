@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/help/troubleshooting-client/antivirus-alerts.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/help/troubleshooting-client/antivirus-alerts.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/help/troubleshooting-client/antivirus-alerts.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/help/troubleshooting-client/antivirus-alerts.mdx)
 
 # Antivirus and EDR alerts
 
@@ -6,7 +6,7 @@ Antivirus and endpoint detection and response (EDR) products sometimes flag the 
 
 ## Why NetBird gets flagged
 
-A VPN client has to make deep changes to a device. NetBird runs as a privileged service, creates a network interface, changes routes, DNS, and firewall rules, accepts connections from other peers, and can [update itself](https://docs.netbird.io/manage/peers/auto-update). Security products judge software largely by heuristics and machine learning models, and these behaviors match what their models associate with malware. A new release also starts with little reputation, so the same behavior that was trusted yesterday can be flagged today.
+A VPN client has to make deep changes to a device. NetBird runs as a privileged service, creates a network interface, changes routes, DNS, and firewall rules, accepts connections from other peers, and can [update itself](https://docs.netbird.io/manage/peers/auto-update). Security products judge software largely by heuristics and machine learning models, and these behaviors match what their models associate with malware. NetBird is written in Go, and security products often misread Go programs because they see them less often than programs built with other languages. The [Go FAQ](https://go.dev/doc/faq#virus) calls these detections almost always a false positive. A new release also starts with little reputation, so the same behavior that was trusted yesterday can be flagged today.
 
 These detections are the security product's assumptions, not findings in NetBird. Signed, unchanged NetBird builds still get flagged, and no change on our side can fully prevent it. We report the false positives we see to the vendors, and they keep confirming them as false positives, but only the vendor can change its detection. Reports from users can help them do that faster.
 

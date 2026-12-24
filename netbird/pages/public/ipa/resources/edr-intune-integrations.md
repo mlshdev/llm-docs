@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/ipa/resources/edr-intune-integrations.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/ipa/resources/edr-intune-integrations.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/ipa/resources/edr-intune-integrations.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/ipa/resources/edr-intune-integrations.mdx)
 
 ## Create EDR Intune Integration   (POST /api/integrations/edr/intune)
 
@@ -559,7 +559,7 @@ echo $response;
       "resources": [
         {
           "id": "chacdk86lnnboviihd7g",
-          "type": "host"
+          "type": "peer"
         }
       ]
     }
@@ -816,7 +816,7 @@ echo $response;
       "resources": [
         {
           "id": "chacdk86lnnboviihd7g",
-          "type": "host"
+          "type": "peer"
         }
       ]
     }
@@ -1446,7 +1446,7 @@ echo $response;
       "resources": [
         {
           "id": "chacdk86lnnboviihd7g",
-          "type": "host"
+          "type": "peer"
         }
       ]
     }

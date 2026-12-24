@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/selfhosted/migration/enable-reverse-proxy.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/selfhosted/migration/enable-reverse-proxy.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/selfhosted/migration/enable-reverse-proxy.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/selfhosted/migration/enable-reverse-proxy.mdx)
 
 # Migration Guide: Enable Reverse Proxy Feature
 
@@ -389,7 +389,7 @@ Once the proxy connects to the management server:
 1. Open your NetBird dashboard
 2. Navigate to **Networking** > **Reverse Proxy** > **Services**
 3. Click **Add Service**
-4. In the domain selector, you should see your proxy domain (e.g., `proxy.example.com`) with a **Cluster** badge
+4. In the domain selector, you should see your proxy domain (e.g., `proxy.example.com`) with a **Shared** badge
 
 If the domain appears, the proxy is connected and ready. You can now [create your first service](https://docs.netbird.io/manage/reverse-proxy#quick-start).
 
@@ -525,7 +525,7 @@ netbird-proxy  | INFO proxy/internal/crowdsec/bouncer.go:187: CrowdSec bouncer s
 
 The bouncer re-polls the LAPI every 10 seconds. You can confirm from the CrowdSec side with `cscli bouncers list`, which shows a recent **Last API pull** for `netbird-proxy`.
 
-![CrowdSec IP Reputation Overview](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/selfhosted/maintenance/crowdsec-overview.png)
+![CrowdSec IP Reputation Overview](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/selfhosted/maintenance/crowdsec-overview.png)
 
 > **Warning**
 >

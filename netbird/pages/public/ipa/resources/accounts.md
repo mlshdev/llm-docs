@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/ipa/resources/accounts.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/ipa/resources/accounts.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/ipa/resources/accounts.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/ipa/resources/accounts.mdx)
 
 ## List all Accounts   (GET /api/accounts)
 
@@ -199,6 +199,7 @@ echo $response;
       "auto_update_version": "0.51.2",
       "auto_update_always": false,
       "metrics_push_enabled": false,
+      "peer_login_select_account_enabled": false,
       "peer_hostname_collision_rejected": false,
       "pq_mlkem_mode": "permissive",
       "agent_network_only": false,
@@ -264,6 +265,7 @@ echo $response;
       "auto_update_version": "string",
       "auto_update_always": "boolean",
       "metrics_push_enabled": "boolean",
+      "peer_login_select_account_enabled": "boolean",
       "peer_hostname_collision_rejected": "boolean",
       "pq_mlkem_mode": "string",
       "agent_network_only": "boolean",
@@ -565,6 +567,10 @@ When true, updates are installed automatically in the background. When false, up
 
 Enables or disables client metrics push for all peers in the account
 
+**peer\_login\_select\_account\_enabled (type: boolean; optional)**
+
+When enabled, clients show the identity provider's account picker (prompt=select\_account) during SSO login instead of sending a login hint. Use it for identity providers that reject both together, such as Microsoft Entra ID. Applies to clients that support it; older clients keep the default login behavior.
+
 **peer\_hostname\_collision\_rejected (type: boolean; optional)**
 
 When enabled, registering or renaming a peer to a hostname already used by another peer in the account fails instead of receiving an IP-based suffix. Applies to ephemeral peers as well.
@@ -661,6 +667,7 @@ curl -X PUT https://api.netbird.io/api/accounts/{accountId} \
     "auto_update_version": "0.51.2",
     "auto_update_always": false,
     "metrics_push_enabled": false,
+    "peer_login_select_account_enabled": false,
     "peer_hostname_collision_rejected": false,
     "pq_mlkem_mode": "permissive",
     "agent_network_only": false,
@@ -722,6 +729,7 @@ let data = JSON.stringify({
     "auto_update_version": "0.51.2",
     "auto_update_always": false,
     "metrics_push_enabled": false,
+    "peer_login_select_account_enabled": false,
     "peer_hostname_collision_rejected": false,
     "pq_mlkem_mode": "permissive",
     "agent_network_only": false,
@@ -805,6 +813,7 @@ payload = json.dumps({
     "auto_update_version": "0.51.2",
     "auto_update_always": false,
     "metrics_push_enabled": false,
+    "peer_login_select_account_enabled": false,
     "peer_hostname_collision_rejected": false,
     "pq_mlkem_mode": "permissive",
     "agent_network_only": false,
@@ -888,6 +897,7 @@ func main() {
     "auto_update_version": "0.51.2",
     "auto_update_always": false,
     "metrics_push_enabled": false,
+    "peer_login_select_account_enabled": false,
     "peer_hostname_collision_rejected": false,
     "pq_mlkem_mode": "permissive",
     "agent_network_only": false,
@@ -990,6 +1000,7 @@ request.body = JSON.dump({
     "auto_update_version": "0.51.2",
     "auto_update_always": false,
     "metrics_push_enabled": false,
+    "peer_login_select_account_enabled": false,
     "peer_hostname_collision_rejected": false,
     "pq_mlkem_mode": "permissive",
     "agent_network_only": false,
@@ -1055,6 +1066,7 @@ RequestBody body = RequestBody.create(mediaType, '{
     "auto_update_version": "0.51.2",
     "auto_update_always": false,
     "metrics_push_enabled": false,
+    "peer_login_select_account_enabled": false,
     "peer_hostname_collision_rejected": false,
     "pq_mlkem_mode": "permissive",
     "agent_network_only": false,
@@ -1136,6 +1148,7 @@ curl_setopt_array($curl, array(
     "auto_update_version": "0.51.2",
     "auto_update_always": false,
     "metrics_push_enabled": false,
+    "peer_login_select_account_enabled": false,
     "peer_hostname_collision_rejected": false,
     "pq_mlkem_mode": "permissive",
     "agent_network_only": false,
@@ -1212,6 +1225,7 @@ echo $response;
     "auto_update_version": "0.51.2",
     "auto_update_always": false,
     "metrics_push_enabled": false,
+    "peer_login_select_account_enabled": false,
     "peer_hostname_collision_rejected": false,
     "pq_mlkem_mode": "permissive",
     "agent_network_only": false,
@@ -1275,6 +1289,7 @@ echo $response;
     "auto_update_version": "string",
     "auto_update_always": "boolean",
     "metrics_push_enabled": "boolean",
+    "peer_login_select_account_enabled": "boolean",
     "peer_hostname_collision_rejected": "boolean",
     "pq_mlkem_mode": "string",
     "agent_network_only": "boolean",

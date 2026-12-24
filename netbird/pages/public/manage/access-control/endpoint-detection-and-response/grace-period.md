@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/access-control/endpoint-detection-and-response/grace-period.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/access-control/endpoint-detection-and-response/grace-period.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/access-control/endpoint-detection-and-response/grace-period.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/access-control/endpoint-detection-and-response/grace-period.mdx)
 
 # Grace Period for Devices Without a Recent Check-In
 
@@ -138,7 +138,7 @@ them to a device. iOS peers are one example.
 When you connect a new integration, the grace period settings are on the last step of the setup wizard, below the sync
 settings.
 
-![Grace period settings on the last step of the FleetDM setup wizard](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/endpoint-detection-and-response/grace-period/grace-period-setup.png)
+![Grace period settings on the last step of the FleetDM setup wizard](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/endpoint-detection-and-response/grace-period/grace-period-setup.png)
 
 To change them for a connected integration:
 
@@ -149,7 +149,7 @@ To change them for a connected integration:
 5. Optional. Turn on **Include new peers**. See [Grace Period for New Peers](#grace-period-for-new-peers) before you do.
 6. Click **Save Changes**.
 
-![Grace period with Include new peers turned on in the FleetDM integration settings](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/endpoint-detection-and-response/grace-period/grace-period-settings.png)
+![Grace period with Include new peers turned on in the FleetDM integration settings](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/endpoint-detection-and-response/grace-period/grace-period-settings.png)
 
 To turn the grace period off, turn off **Grace Period** and save.
 
@@ -163,7 +163,7 @@ NetBird records these events under **[Audit Events](https://docs.netbird.io/mana
 | `Peer denied by integrated validator`             | NetBird denied a peer. The event shows the reason, such as no recent EDR check-in, not found in EDR, or the failed compliance check. |
 | `Peer approved by integrated validator`           | NetBird approved a peer, for example after its device checked in again.                                                              |
 
-![EDR grace period, denial, and approval events in Audit Events](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/endpoint-detection-and-response/grace-period/grace-period-events.png)
+![EDR grace period, denial, and approval events in Audit Events](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/endpoint-detection-and-response/grace-period/grace-period-events.png)
 
 ## Why a Peer Didn't Get a Grace Period
 

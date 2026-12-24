@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/agent-network/how-it-works.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/agent-network/how-it-works.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/agent-network/how-it-works.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/agent-network/how-it-works.mdx)
 
 # How Agent Network Works
 
@@ -37,7 +37,7 @@ into `metadata.tags` and its identity into the `x-litellm-end-user-id` header, s
 can apply tag budgets and per-user attribution. With agentgateway, NetBird uses the trusted
 `x-netbird-user-id` and `x-netbird-groups` headers for request attribution.
 
-![agent network LLM request path through the NetBird proxy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/how-it-works/agent-network-diagram-llm-apis.png)
+![agent network LLM request path through the NetBird proxy](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/agent-network/how-it-works/agent-network-diagram-llm-apis.png)
 
 - **NetBird client**: the agent's device joins the overlay as a peer. Its requests to
   the endpoint are routed through the WireGuard tunnel, not the public internet.
@@ -71,7 +71,7 @@ flowing straight between the two peers. Because NetBird is a peer-to-peer networ
 also works in reverse, so a resource can reach back to an agent when needed, such as to
 deliver a callback or webhook.
 
-![agent network internal resource request path through WireGuard overlay](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/how-it-works/agent-network-diagram-internal-resources.png)
+![agent network internal resource request path through WireGuard overlay](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/agent-network/how-it-works/agent-network-diagram-internal-resources.png)
 
 ## The Lifecycle of an LLM Request
 
@@ -113,8 +113,12 @@ reverse:
    always recorded; a full access-log entry is written when log collection is on. See
    [Usage and Access Logs](#usage-and-access-logs).
 
-A denial at any gate returns `403` to the client with a machine-readable reason, and the
-request is still recorded so it appears in your logs.
+A peer outside the source groups of every enabled Agent Network policy is refused at the first
+gate with `401`. A denial at a later gate returns `403` with a machine-readable reason. Proxies
+older than v0.84.0 return `403` at every gate. Either way, the request is still recorded so it
+appears in your logs. The first-gate `401` is recorded in the regular
+[reverse proxy access log](https://docs.netbird.io/manage/reverse-proxy/access-logs), not in the Agent Network access
+log, because the proxy refuses the caller before it ties the request to a user or provider.
 
 ## Identity and Authentication
 

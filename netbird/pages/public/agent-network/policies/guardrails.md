@@ -1,11 +1,11 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/agent-network/policies/guardrails.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/agent-network/policies/guardrails.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/agent-network/policies/guardrails.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/agent-network/policies/guardrails.mdx)
 
 # Guardrails
 
 Guardrails are checks you configure on a policy to constrain what its callers can
 do. They are defined per policy and apply only to that policy.
 
-![agent network guardrails on a policy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/policies/agent-network-guardrails.png)
+![agent network guardrails on a policy](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/agent-network/policies/agent-network-guardrails.png)
 
 ## Model Allowlist
 

@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/get-started/cli.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/get-started/cli.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/get-started/cli.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/get-started/cli.mdx)
 
 # NetBird Client command line interface (CLI)
 
@@ -256,7 +256,7 @@ To turn on the embedded VNC server, as root or an administrator, run the followi
 sudo netbird down; sudo netbird up --allow-server-vnc
 ```
 
-Both flags are applied only when you pass them. To turn the server off again, or to turn the approval prompt back on, run `netbird down`, then pass `--allow-server-vnc=false` or `--disable-vnc-approval=false` with `netbird up`. If `NB_ALLOW_SERVER_VNC` or `NB_DISABLE_VNC_APPROVAL` (or the legacy `WT_` form of either) is set in the environment, the variable overrides the flag. Unset it, or set it to `false`, first. On a connected client, `netbird up` prints "Already connected" and ignores these flags. On a device managed by [MDM](https://docs.netbird.io/client/mdm-integration), the `allowServerVNC` and `disableVNCApproval` policy keys win and the change is rejected: change the policy instead.
+Both flags are applied only when you pass them. To turn the server off again, or to turn the approval prompt back on, run `netbird down`, then pass `--allow-server-vnc=false` or `--disable-vnc-approval=false` with `netbird up`. If `NB_ALLOW_SERVER_VNC` or `NB_DISABLE_VNC_APPROVAL` (or the legacy `WT_` form of either) is set in the environment, the variable overrides the flag. Unset it, or set it to `false`, first. On a connected client, `netbird up` prints "Already connected" and ignores these flags. If your [MDM](https://docs.netbird.io/client/mdm-integration) policy sets `allowServerVNC` or `disableVNCApproval`, the policy wins and the change is rejected: change the policy instead. A key the policy does not set is left to the device.
 
 ### login
 
@@ -759,7 +759,7 @@ netbird ssh -R 8080:localhost:3000 user@100.119.230.104
     --enable-ssh-remote-port-forwarding
   ```
 
-![netbird ssh dashboard](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/ssh/ssh-dashboard.png)
+![netbird ssh dashboard](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/peers/ssh/ssh-dashboard.png)
 
 ### expose
 
@@ -1306,7 +1306,7 @@ A deprecated flag still works, but it is hidden from `--help` and prints a depre
 | Flag                                           | Command                                                                | Status                                                                         | Use instead                                                                                                                                                              |
 | ---------------------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `--enable-lazy-connection`                     | `up`                                                                   | Deprecated, has no effect                                                      | The lazy connection setting in the dashboard, or `NB_LAZY_CONN` on the daemon. See [Client Environment Variables](https://docs.netbird.io/client/environment-variables). |
-| `--enable-rosenpass`, `--rosenpass-permissive` | `up`                                                                   | Deprecated. Rosenpass support may be removed in a future release.              | No replacement. See [Post-quantum cryptography](https://docs.netbird.io/client/post-quantum-cryptography).                                                               |
+| `--enable-rosenpass`, `--rosenpass-permissive` | `up`                                                                   | Deprecated. Rosenpass support may be removed in a future release.              | [ML-KEM](https://docs.netbird.io/client/post-quantum-key-exchange#ml-kem), experimental.                                                                                 |
 | `--login`                                      | `ssh`                                                                  | Deprecated                                                                     | `--user`                                                                                                                                                                 |
 | `-i`, `--identity`                             | `ssh`                                                                  | Deprecated. It still loads the key file as an extra SSH authentication method. | No replacement. Keep it while you rely on key authentication.                                                                                                            |
 | `--admin-url`                                  | All commands                                                           | Removed                                                                        | No replacement. The flag had no effect.                                                                                                                                  |

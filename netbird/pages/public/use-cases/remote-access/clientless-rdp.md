@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/use-cases/remote-access/clientless-rdp.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/use-cases/remote-access/clientless-rdp.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/use-cases/remote-access/clientless-rdp.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/use-cases/remote-access/clientless-rdp.mdx)
 
 # Clientless RDP Access for Third Parties
 
@@ -161,7 +161,7 @@ This step is the same for both use cases.
 2. Add an **IP allow rule** for the firm's egress addresses only:
    `203.0.113.40/32`.
 
-![TCP service Access Control tab with an Allow Only rule for the IP address 203.0.113.40/32 and CrowdSec IP Reputation disabled](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/use-cases/clientless-rdp/tcp-service-access-control.png)
+![TCP service Access Control tab with an Allow Only rule for the IP address 203.0.113.40/32 and CrowdSec IP Reputation disabled](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/use-cases/clientless-rdp/tcp-service-access-control.png)
 
 With a strict single-IP allowlist like this one, that rule alone does the
 work. If your allow rules are broader (country rules or wide CIDR ranges),

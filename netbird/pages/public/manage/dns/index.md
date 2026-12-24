@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/dns/index.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/dns/index.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/dns/index.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/dns/index.mdx)
 
 # DNS in NetBird
 
@@ -30,7 +30,7 @@ NetBird gives you centralized control over DNS resolution for all peers in your 
 
 ### Architecture Overview
 
-![NetBird DNS Diagram](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/dns/netbird-dns-diagram.png)
+![NetBird DNS Diagram](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/dns/netbird-dns-diagram.png)
 
 #### NetBird's DHCP Role
 

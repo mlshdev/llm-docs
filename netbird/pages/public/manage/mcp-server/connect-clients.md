@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/mcp-server/connect-clients.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/mcp-server/connect-clients.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/mcp-server/connect-clients.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/mcp-server/connect-clients.mdx)
 
 # Connect AI Clients to NetBird
 
@@ -28,8 +28,9 @@ Then choose how the client signs in:
 - **Personal access token.** For clients without a browser sign-in, for scripts, and for service
   users. [Create a token](https://docs.netbird.io/manage/public-api#creating-an-access-token) and send it in the
   `Authorization` header as `Token nbp_...`. NetBird also accepts `Bearer nbp_...`. A token
-  always carries the full permissions of its user. Users with the `User`, `Agent Network Admin`
-  or `Usage Viewer` role cannot create tokens, so they connect with OAuth.
+  always carries the full permissions of its user. Interactive users with the `User`,
+  `Agent Network Admin`, `Usage Viewer`, `Auditor` or `Billing Admin` role cannot create tokens, so
+  they connect with OAuth.
 
 > **Note**
 >

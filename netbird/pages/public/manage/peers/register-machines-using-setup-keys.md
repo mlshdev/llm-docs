@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/peers/register-machines-using-setup-keys.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/peers/register-machines-using-setup-keys.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/peers/register-machines-using-setup-keys.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/peers/register-machines-using-setup-keys.mdx)
 
 # Automate Deployments and Onboard Machines at Scale with Setup Keys
 
@@ -92,8 +92,8 @@ The defaults are suitable for most cases. For security reasons, we recommend usi
 >
 > You can also generate a setup key while adding a peer. Go to `Peers` → `Add Peer` and click `Generate Key`. This is the most common path when enrolling a new server or routing peer. It creates a one-off key that expires in 24 hours with no auto-assigned groups. To control the key type, expiration, usage limit, or auto-groups, create the key from `Settings` → `Setup Keys` instead.
 
-![Create New Setup Key dialog with name, reusable, usage limit, expiry, ephemeral peers, extra DNS labels and auto-assigned groups settings](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/register-machines-using-setup-keys/add-setup-key.png)
+![Create New Setup Key dialog with name, reusable, usage limit, expiry, ephemeral peers, extra DNS labels and auto-assigned groups settings](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/peers/register-machines-using-setup-keys/add-setup-key.png)
 
 Once the key has been created, copy it and store it in a secure location. The key is shown only once.
 
-![Setup key created dialog showing the new key with a copy button](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/register-machines-using-setup-keys/setup-key-created.png)
+![Setup key created dialog showing the new key with a copy button](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/peers/register-machines-using-setup-keys/setup-key-created.png)

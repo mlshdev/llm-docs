@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/agent-network/policies/index.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/agent-network/policies/index.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/agent-network/policies/index.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/agent-network/policies/index.mdx)
 
 # Policies
 
@@ -6,7 +6,7 @@ Policies connect users and agents (source groups) to AI providers, controlling
 which identities can reach which providers and models, with optional limits and
 guardrails.
 
-![agent network llm policy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/policies/agent-network-create-policy.png)
+![agent network llm policy](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/agent-network/policies/agent-network-create-policy.png)
 
 > **Note**
 >
@@ -48,7 +48,7 @@ curl -vk https://sailcloth.netbird.ai/v1/chat/completions \
   }' | jq
 ```
 
-![agent network log](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/policies/agent-network-access-log.png)
+![agent network log](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/agent-network/policies/agent-network-access-log.png)
 
 ## More
 

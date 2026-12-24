@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/access-control/manage-network-access.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/access-control/manage-network-access.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/access-control/manage-network-access.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/access-control/manage-network-access.mdx)
 
 # Managing Access with NetBird: Groups and Access Policies
 
@@ -89,13 +89,11 @@ You can limit access to specific protocol and ports by selecting the `Protocol` 
 Starting version `0.48` NetBird supports port ranges in policies, allowing you to specify a range of ports in the format `start-end` (e.g., `8000-9000`).
 Set the `Direction` field, then provide a name and description for your policy.
 
-![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/create-rule.png)
+![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/create-rule.png)
 
 If necessary, you can also add a [posture checks](https://docs.netbird.io/manage/access-control/posture-checks) to the policy. Posture checks are used to ensure that the peer meets certain security requirements before allowing it to connect. You can select from predefined posture checks or create custom ones.
 
 Once you have finished configuring the policy, click `Add Policy` to save it. You will then see your new policy in the table.
-
-![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/new-rule-list.png)
 
 > **Note**
 >
@@ -106,7 +104,7 @@ Once you have finished configuring the policy, click `Add Policy` to save it. Yo
 If you create a new group when defining a policy, you will need to add a peer to the group for the policy to take effect.
 You can assign a peer to a group by accessing the `Peers` section. Then, choose the specific peer you want to assign to a group. Click on the `Assigned Groups` select box and select the group(s) you wish to assign to this peer.
 
-![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/associate-peer-groups.png)
+![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/associate-peer-groups.png)
 
 > **Note**
 >
@@ -120,13 +118,9 @@ To update a policy, just click on its name and customize it according to your re
 
 To disable a policy, use the switch in the `Active` column of the table.
 
-![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/disable-rule.png)
-
 ### Deleting Policies
 
-To delete a policy, click on `Delete` in the table, and confirm the message that appears.
-
-![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/delete-rule-menu.png)
+To delete a policy, click the dropdown button (⋮) next to the policy, select `Delete`, and confirm by clicking `Delete` in the confirmation dialog.
 
 ## Managing Groups
 
@@ -141,15 +135,13 @@ When you see a group input field anywhere in the dashboard (e.g. such as when cr
 1. Type your preferred group name into the input field
 2. Press 'Enter' to create the new group
 
-![Create group inline](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/groups/create-group-input.png)
+![Create group inline](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/groups/create-group-input.png)
 
 **From Groups Page**\\
 
 1. Navigate to `Groups`
 2. Click the `Create Group` button
 3. Provide a name for your new group
-
-![Create group from groups page](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/groups/create-group.png)
 
 ### Viewing Groups
 
@@ -161,7 +153,7 @@ Navigate to `Groups` to view all groups in your organization. This page shows:
 - Associated objects (peers, users, policies, etc.)
 - Usage status (used/unused groups)
 
-![Groups overview page](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/groups/view-groups.png)
+![Groups overview page](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/groups/view-groups.png)
 
 **Group Details**\\
 
@@ -175,7 +167,7 @@ Navigate to `Groups` and then click on any group name to view detailed informati
 - **Nameservers**: View nameservers using this group as a distribution group
 - **Setup Keys**: See setup keys with this group as an auto-assigned group
 
-![Group details page](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/groups/view-group-detail.png)
+![Group details page](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/groups/view-group-detail.png)
 
 ### Renaming Groups
 
@@ -187,8 +179,6 @@ Navigate to `Groups` and then click on any group name to view detailed informati
 > **Note**
 >
 > Groups synchronized from Identity Providers (Google Workspace, Entra ID, etc.) cannot be renamed.
-
-![Rename group](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/groups/rename-group.png)
 
 ### Deleting Groups
 
@@ -204,5 +194,3 @@ Navigate to `Groups` and then click on any group name to view detailed informati
 > **Note**
 >
 > Groups with active dependencies cannot be deleted. First remove all dependencies in order to delete the group.
-
-![Delete group](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/groups/delete-group.png)

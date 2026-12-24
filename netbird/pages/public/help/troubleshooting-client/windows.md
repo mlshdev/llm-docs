@@ -1,8 +1,24 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/help/troubleshooting-client/windows.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/help/troubleshooting-client/windows.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/help/troubleshooting-client/windows.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/help/troubleshooting-client/windows.mdx)
 
 # NetBird client on Windows
 
 Windows-specific steps for the NetBird client. For everything cross-platform (client status, the debug bundle, GRPC and ICE debugging, login failures, and reaching resources), start from [Troubleshooting client issues](https://docs.netbird.io/help/troubleshooting-client).
+
+## Cannot reach the daemon after an upgrade
+
+**Symptom.** After a NetBird upgrade, the desktop app shows disconnected or an error, or `netbird status` returns a connection error, even though the NetBird service is running.
+
+**Cause.** NetBird v0.85.0 tightened the permissions on the daemon's Windows named pipe. An older desktop app or CLI asks for pipe access that the newer daemon no longer grants, so the daemon refuses the connection. This happens when the service was upgraded to v0.85.0 or later while an older client is still in use, for example a desktop app that did not update or a second `netbird.exe` left earlier on the `PATH`.
+
+**Fix.** Update every NetBird component on the machine to the same version, v0.85.0 or later, then restart the service. Install from one package so the service and the desktop app move together.
+
+```powershell
+netbird version
+Restart-Service netbird
+netbird status
+```
+
+**Confirm.** `netbird status` reports the connection and the desktop app connects. If `netbird version` and the installed service version differ, an older `netbird.exe` is ahead on the `PATH`. Remove it, or open a new terminal so the upgraded binary is found first.
 
 ## Set the log level permanently
 

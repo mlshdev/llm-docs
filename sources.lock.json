@@ -8,11 +8,11 @@
       "sourceCommit": "c2f95b0c01003af5c1807f2fe7d1ab75948b8de0"
     },
     "netbird": {
-      "tag": "v0.85.0",
-      "releaseId": 472795388,
-      "releasePublishedAt": "2026-12-07T19:39:20Z",
-      "sourceCommit": "1cbd780bbed539a0e8bd2f62b201110f9f81ba8c",
-      "docsCommit": "5cc034de4ba41fd83324c94e3d42432dc77c715e"
+      "tag": "v0.86.0",
+      "releaseId": 495968151,
+      "releasePublishedAt": "2026-12-24T10:39:13Z",
+      "sourceCommit": "238c80ebf915cd3492dd06eac0d2db18592d8590",
+      "docsCommit": "3a7e023c2db8a9c900028314ab001032821c3662"
     },
     "podman": {
       "tag": "v6.2.1",
@@ -87,10 +87,10 @@
     "ffmpeg": {
       "tag": "master",
       "branch": "master",
-      "sourceCommit": "821dc6cc2b2a5175f537d0ff06f528e26d9c980a",
-      "sourceCommittedAt": "2026-12-23T14:26:43Z",
-      "observedCommit": "821dc6cc2b2a5175f537d0ff06f528e26d9c980a",
-      "documentationDigest": "ea5f0374f1f8e202eb2a5e1f1e8ba3da0d4febfa7967243e949d9deeff14bbdf"
+      "sourceCommit": "271954a4f86ea08285c6f3187258d5f5de1b4b8a",
+      "sourceCommittedAt": "2026-12-23T18:19:27Z",
+      "observedCommit": "271954a4f86ea08285c6f3187258d5f5de1b4b8a",
+      "documentationDigest": "0eaa7b8fd04e818a8998a63ae6cb79c600da2c5394e652f99ed9a90cb6c9b270"
     },
     "yt-dlp": {
       "tag": "2026.12.12",

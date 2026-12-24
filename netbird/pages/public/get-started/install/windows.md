@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/get-started/install/windows.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/get-started/install/windows.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/get-started/install/windows.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/get-started/install/windows.mdx)
 
 # Windows Installation
 
@@ -100,6 +100,10 @@ Like the initial install, an upgrade requires an elevated context, so the upgrad
 >
 > The upgrade stops and restarts the NetBird service, so the peer briefly disconnects during the install. This also applies when you push the upgrade over the NetBird tunnel itself: the session drops mid-install and comes back once the service restarts.
 
+> **Warning**
+>
+> **Update the client and the daemon together.** Starting with v0.85.0, the Windows daemon restricts its control pipe, and a desktop app or CLI older than v0.85.0 cannot connect to a v0.85.0 or later daemon. The installer upgrades the bundled desktop app and the service together, so an in-place upgrade stays consistent. For fleet rollouts, ship the client and the daemon in one package and update them in the same job, and do not pair an older standalone `netbird.exe` with an upgraded service. If a client cannot reach the daemon after an upgrade, see [Cannot reach the daemon after an upgrade](https://docs.netbird.io/help/troubleshooting-client/windows#cannot-reach-the-daemon-after-an-upgrade).
+
 > **Note**
 >
 > Alternatively, an administrator can enable [Automatic Updates](https://docs.netbird.io/manage/peers/auto-update) under **Settings » Clients** (requires v0.61.0 or later on the clients and, when self-hosting, on the Management server). Clients then prompt the user to install the configured version and the NetBird service performs the install, with no administrator rights required from the user; the **Force Automatic Updates** toggle (v0.67.0 or later, again on both the clients and the Management server) installs without prompting. If you deploy and hold a specific version with the installer while Automatic Updates is set to **Latest Version**, clients will be prompted, or with Force updated, past the version you are holding, so pin a **Custom Version** instead.
@@ -127,7 +131,7 @@ netbird up
 >
 > It will open your browser and prompt you for your email and password. Follow the instructions.
 
-![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/get-started/netbird-sso-login-cmd.gif)
+![high-level-dia](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/get-started/netbird-sso-login-cmd.gif)
 
 Check connection status:
 

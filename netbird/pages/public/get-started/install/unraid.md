@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/get-started/install/unraid.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/get-started/install/unraid.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/get-started/install/unraid.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/get-started/install/unraid.mdx)
 
 # Install NetBird on Unraid
 
@@ -54,7 +54,7 @@ The plugin installs the NetBird client and its service. A fresh installation sta
 
 4. Open **Peers** in the [NetBird dashboard](https://app.netbird.io/), or your self-hosted dashboard, and confirm that your Unraid server appears as connected.
 
-![NetBird plugin in Unraid showing a running service, its assigned NetBird addresses, and connected management and signal services](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/get-started/unraid/netbird-connected.png)
+![NetBird plugin in Unraid showing a running service, its assigned NetBird addresses, and connected management and signal services](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/get-started/unraid/netbird-connected.png)
 
 The NetBird tab shows the server's connection details. Your addresses and management URL will differ from this example.
 
@@ -83,7 +83,7 @@ Beyond the registration fields, the **Settings** tab provides these options. Cli
 | **Enable NetBird**     | **No** on a fresh installation | Enables the service and automatic startup. Set it to **No** and apply to stop NetBird and keep it disabled.                                                                                                                                                                             |
 | **Manage DNS**         | **Yes**                        | Lets NetBird configure the host's DNS resolver for peer names and nameservers defined in your NetBird account. Set it to **No** to use Unraid's existing DNS configuration.                                                                                                             |
 | **Enable NetBird SSH** | **No**                         | Enables NetBird's built-in SSH server, including root login on Unraid. You must also enable SSH for the peer and configure access policies in the NetBird dashboard. Follow the [SSH access guide](https://docs.netbird.io/manage/peers/ssh) and limit access to the users who need it. |
-| **Enable Rosenpass**   | **No**                         | Adds [post-quantum key exchange](https://docs.netbird.io/client/post-quantum-cryptography) to WireGuard connections. **Yes** requires the other peer to use Rosenpass. **Yes (permissive)** uses it where supported and allows standard WireGuard connections to other peers.           |
+| **Enable Rosenpass**   | **No**                         | Adds [post-quantum key exchange](https://docs.netbird.io/client/post-quantum-key-exchange) to WireGuard connections. **Yes** requires the other peer to use Rosenpass. **Yes (permissive)** uses it where supported and allows standard WireGuard connections to other peers.           |
 | **Pre-shared Key**     | Empty                          | Sets an optional additional WireGuard key for the selected profile. Leave blank unless your peers are configured to use one.                                                                                                                                                            |
 | **Log Level**          | **Info**                       | Controls how much detail NetBird writes to `/var/log/netbird.log`. Use **Debug** or **Trace** when investigating a problem, then return to **Info**.                                                                                                                                    |
 

@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/use-cases/kubernetes/gateway-api.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/use-cases/kubernetes/gateway-api.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/use-cases/kubernetes/gateway-api.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/use-cases/kubernetes/gateway-api.mdx)
 
 # Kubernetes Gateway API Integration **Beta - experimental**
 
@@ -251,5 +251,5 @@ We know the operator is not yet feature complete, but we thought you would like 
 
 - Make sure to [star us on GitHub](https://github.com/netbirdio/netbird)
 - Follow us [on X](https://x.com/netbird)
-- Join our Slack Channel or Discord server
+- Join our Discord server
 - NetBird [latest release](https://github.com/netbirdio/netbird/releases) on GitHub

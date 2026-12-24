@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/821dc6cc2b2a5175f537d0ff06f528e26d9c980a/doc/ffmpeg-filters.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-filters.texi)
 
 # Description
 
@@ -27509,6 +27509,10 @@ The expressions can use the following variables and functions:
 - b3(x, y)
   Return the value of the pixel at location (*x*,*y*) of the
   first/second/third/fourth component of second input.
+
+When slice threading is active, each slice has its own expression state.
+Set `threads=1` on `xfade` if the expression needs a single shared
+state across all pixels.
 
 ### Examples
 

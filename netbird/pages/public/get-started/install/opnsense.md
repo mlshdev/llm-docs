@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/get-started/install/opnsense.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/get-started/install/opnsense.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/get-started/install/opnsense.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/get-started/install/opnsense.mdx)
 
 # OPNsense Installation
 
@@ -44,7 +44,7 @@ Fill out the authentication form with the following values and click `Save`:
 - **Management URL**: Default is `https://api.netbird.io:443`. If self-hosting, enter your custom management server URL.
 - **Setup Key**: Paste the setup key from your NetBird account.
 
-![authentication](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/get-started/opnsense/authentication.png)
+![authentication](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/get-started/opnsense/authentication.png)
 
 ### Verify Connection Status
 
@@ -53,7 +53,7 @@ Access it via `VPN` > `NetBird` > `Status` in the OPNsense menu.
 
 Use this section for diagnostics and troubleshooting common connection or setup issues.
 
-![connection status](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/get-started/opnsense/status.png)
+![connection status](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/get-started/opnsense/status.png)
 
 ### Assign NetBird interface
 
@@ -63,11 +63,11 @@ After installation, a new interface named `wt0` will be available but unassigned
 - **Device**: `wt0`
 - **Description**: `NetBird`
 
-![interfaceAssignment](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/get-started/opnsense/interface_assignment.png)
+![interfaceAssignment](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/get-started/opnsense/interface_assignment.png)
 
 Click `Add` to assign the interface.
 
-![interfaceAssignment](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/get-started/opnsense/new_interface.png)
+![interfaceAssignment](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/get-started/opnsense/new_interface.png)
 
 ### Enable the NetBird interface
 
@@ -77,7 +77,7 @@ the following options and click `Save`, then `Apply changes` to activate the int
 - **Enable**: `✓ Enable Interface`
 - **Lock**: `✓ Prevent interface removal`
 
-![enableInterface](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/get-started/opnsense/enable_interface.png)
+![enableInterface](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/get-started/opnsense/enable_interface.png)
 
 > **Note**
 >
@@ -103,7 +103,7 @@ This ensures traffic flows freely, while NetBird’s own policies (ACLs) govern 
 4. Click `Save`, then `Apply changes`.
 5. Ensure this rule is at the top of the `NetBird` rules list so it isn’t shadowed by other rules.
 
-![firewallRules](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/get-started/opnsense/firewall_rules.png)
+![firewallRules](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/get-started/opnsense/firewall_rules.png)
 
 ### Config for Troubleshooting Relayed Connections
 
@@ -140,5 +140,5 @@ By default, OPNsense uses automatic outbound NAT which randomizes source ports. 
 
 - Make sure to [star us on GitHub](https://github.com/netbirdio/netbird)
 - Follow us [on X](https://x.com/netbird)
-- Join our Slack Channel or Discord server
+- Join our Discord server
 - NetBird [latest release](https://github.com/netbirdio/netbird/releases) on GitHub

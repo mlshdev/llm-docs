@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/peers/bootstrap-via-config-file.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/peers/bootstrap-via-config-file.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/peers/bootstrap-via-config-file.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/peers/bootstrap-via-config-file.mdx)
 
 # Bootstrap peers via config file
 
@@ -14,7 +14,7 @@ For the credentials side — what setup keys are, one-off vs. reusable, ephemera
 
 ## Pre-configure with `default.json`
 
-The NetBird daemon stores its system default profile in a JSON file. If that file already exists when the daemon starts for the first time, it picks up the values you set instead of starting from a blank state. This lets you bake your management URL, interface settings, and feature toggles into a base image.
+The NetBird daemon stores its system default profile in a JSON file. If that file already exists when the daemon starts for the first time, it picks up the values you set instead of starting from a blank state. This lets you bake your management URL, interface settings, and feature toggles into a base image. The [Client Configuration File Reference](https://docs.netbird.io/client/configuration-file) lists every field you can set.
 
 ### File location
 
@@ -31,9 +31,8 @@ A representative `default.json`:
 ```json
 {
   "ManagementURL": { "Scheme": "https", "Host": "api.netbird.io:443" },
-  "AdminURL": { "Scheme": "https", "Host": "app.netbird.io:443" },
   "WgIface": "wt0",
-  "IFaceBlackList": ["docker", "br-", "veth"],
+  "WgPort": 51820,
   "BlockInbound": false,
   "BlockLANAccess": false,
   "RosenpassEnabled": false,
@@ -44,7 +43,7 @@ A representative `default.json`:
 
 > **Warning**
 >
-> `ManagementURL` and `AdminURL` are objects, not strings. Writing `"ManagementURL": "https://api.netbird.io:443"` stops the daemon from starting at all:
+> `ManagementURL` is an object, not a string. Writing `"ManagementURL": "https://api.netbird.io:443"` stops the daemon from starting at all:
 >
 > ```shell
 > FATL failed to start daemon: failed to get config:
@@ -55,9 +54,9 @@ A representative `default.json`:
 
 Notable fields:
 
-- `ManagementURL` and `AdminURL` — only needed when you point at a self-hosted deployment. The cloud defaults are `https://api.netbird.io:443` and `https://app.netbird.io:443`. `Scheme` and `Host` are enough; the client rewrites the object with the remaining URL fields on first start.
+- `ManagementURL` — only needed when you point at a self-hosted deployment. The cloud default is `https://api.netbird.io:443`. `Scheme` and `Host` are enough; the client rewrites the object with the remaining URL fields on first start.
 - `WgIface` — WireGuard interface name (defaults to `wt0`).
-- `IFaceBlackList` — interfaces the client should ignore when listening for connections.
+- `WgPort` — WireGuard listening port. Always include it; `51820` is the default port.
 - `BlockInbound`, `BlockLANAccess`, `RosenpassEnabled`, `ForceRelay` — feature toggles that mirror the [`netbird up` flags](https://docs.netbird.io/get-started/cli#up).
 - `PrivateKey` — **leave empty.** The daemon generates a unique WireGuard private key on first start. Each peer must end up with its own key, so never ship a populated `PrivateKey` in a base image.
 - `PreSharedKey` — **optional.** WireGuard pre-shared keys are not auto-generated. Only set this if your deployment requires PSK authentication; otherwise leave it empty or pass `--preshared-key` at runtime.
@@ -65,6 +64,8 @@ Notable fields:
 > **Note**
 >
 > The fastest way to derive a working template is to bootstrap one peer manually on the exact NetBird version you plan to deploy, copy its `default.json`, clear `PrivateKey`, and use that as your base. The schema can shift between versions, so re-derive the template after major version bumps rather than reusing an old one.
+
+These are the common fields. For every field of the file, with its type, default, and the `netbird up` flag and MDM policy key that set the same setting, see the [Client Configuration File Reference](https://docs.netbird.io/client/configuration-file).
 
 Values from `default.json` sit at the bottom of the [configuration precedence](https://docs.netbird.io/get-started/cli#configuration-precedence): `NB_*` environment variables and CLI flags both override them.
 
@@ -114,8 +115,8 @@ data:
   default.json: |
     {
       "ManagementURL": { "Scheme": "https", "Host": "api.netbird.io:443" },
-      "AdminURL": { "Scheme": "https", "Host": "app.netbird.io:443" },
       "WgIface": "wt0",
+      "WgPort": 51820,
       "BlockInbound": false,
       "BlockLANAccess": false,
       "RosenpassEnabled": false,

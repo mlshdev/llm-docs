@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/about-netbird/ports-and-firewalls.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/about-netbird/ports-and-firewalls.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/about-netbird/ports-and-firewalls.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/about-netbird/ports-and-firewalls.mdx)
 
 # Ports & Firewalls
 
@@ -35,14 +35,14 @@ NetBird usually won't need open ports, but sometimes you or your IT team needs t
 - Management service:
   - **Endpoint**: api.netbird.io
     - **Port**: TCP/443
-    - **IPv4**: 35.186.199.111, 85.9.201.14, 85.9.206.109, 213.163.201.31, 213.163.206.27, 85.9.196.80, 209.151.150.249
-    - **IPv6**: 2600:1901:0:adb3::, 2a04:3542:1000:910:2465:1fff:fe8a:5597, 2a04:3542:1000:910:2465:1fff:fe8a:2f9a, 2a04:3543:1000:2310:2465:1fff:fe8a:5f8d, 2a04:3543:1000:2310:2465:1fff:fe8a:1308, 2605:7380:8000:1000:2465:1fff:fe8a:3b62, 2605:7380:8000:1000:2465:1fff:fe8a:4dcd
+    - **IPv4**: 35.186.199.111, 85.9.201.14, 85.9.206.109, 145.225.98.9, 85.9.206.15, 213.163.201.31, 213.163.206.27, 85.9.196.80, 209.151.150.249
+    - **IPv6**: 2600:1901:0:adb3::, 2a04:3542:1000:910:2465:1fff:fe8a:5597, 2a04:3542:1000:910:2465:1fff:fe8a:2f9a, 2a04:3542:1000:910:2465:1fff:fe8a:266, 2a04:3542:1000:910:2465:1fff:fe8a:4e52, 2a04:3543:1000:2310:2465:1fff:fe8a:5f8d, 2a04:3543:1000:2310:2465:1fff:fe8a:1308, 2605:7380:8000:1000:2465:1fff:fe8a:3b62, 2605:7380:8000:1000:2465:1fff:fe8a:4dcd
 
 - Signal service:
   - **Endpoint**: signal.netbird.io
     - **Port**: TCP/443
-    - **IPv4**: 35.186.199.111, 85.9.201.14, 85.9.206.109, 213.163.201.31, 213.163.206.27, 85.9.196.80, 209.151.150.249
-    - **IPv6**: 2600:1901:0:adb3::, 2a04:3542:1000:910:2465:1fff:fe8a:5597, 2a04:3542:1000:910:2465:1fff:fe8a:2f9a, 2a04:3543:1000:2310:2465:1fff:fe8a:5f8d, 2a04:3543:1000:2310:2465:1fff:fe8a:1308, 2605:7380:8000:1000:2465:1fff:fe8a:3b62, 2605:7380:8000:1000:2465:1fff:fe8a:4dcd
+    - **IPv4**: 35.186.199.111, 85.9.201.14, 85.9.206.109, 145.225.98.9, 85.9.206.15, 213.163.201.31, 213.163.206.27, 85.9.196.80, 209.151.150.249
+    - **IPv6**: 2600:1901:0:adb3::, 2a04:3542:1000:910:2465:1fff:fe8a:5597, 2a04:3542:1000:910:2465:1fff:fe8a:2f9a, 2a04:3542:1000:910:2465:1fff:fe8a:266, 2a04:3542:1000:910:2465:1fff:fe8a:4e52, 2a04:3543:1000:2310:2465:1fff:fe8a:5f8d, 2a04:3543:1000:2310:2465:1fff:fe8a:1308, 2605:7380:8000:1000:2465:1fff:fe8a:3b62, 2605:7380:8000:1000:2465:1fff:fe8a:4dcd
 
 - P2P (STUN) service:
   - **Endpoint**: stun.netbird.io

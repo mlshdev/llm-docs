@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/use-cases/homelab/index.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/use-cases/homelab/index.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/use-cases/homelab/index.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/use-cases/homelab/index.mdx)
 
 # Homelab Use Cases
 
@@ -18,7 +18,7 @@ For connecting entire home networks (accessing devices that don't have NetBird i
 
 ### Guides
 
-- **Items:** \[NetBird on MikroTik Router]\(/get-started/install/mikrotik) - Run NetBird directly on your MikroTik router for whole-network connectivity; \[Access Home Devices]\(/use-cases/remote-access/access-home-devices) - Set up VPN-to-Site access to reach home network devices from anywhere; \[Connect Home Networks]\(/use-cases/remote-access/site-to-site) - Link multiple home networks together using Site-to-Site routing
+- **Items:** \[NetBird on MikroTik Router]\(/get-started/install/mikrotik) - Run NetBird directly on your MikroTik router for whole-network connectivity; \[Access Home Devices]\(/use-cases/remote-access/access-home-devices) - Set up VPN-to-Site access to reach home network devices from anywhere; \[Connect Home Networks]\(/use-cases/remote-access/site-to-site) - Link multiple home networks together using Site-to-Site routing; \[Reverse Proxy to an Internal Domain Name]\(/use-cases/remote-access/expose-internal-domain) - Publish a self-hosted app on a public or NetBird-only URL through the Reverse Proxy
 
 ## Recommended Setup
 

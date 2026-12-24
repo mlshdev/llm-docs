@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/selfhosted/migration/combined-container.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/selfhosted/migration/combined-container.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/selfhosted/migration/combined-container.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/selfhosted/migration/combined-container.mdx)
 
 # Migration Guide: Combined Container Setup
 
@@ -79,7 +79,7 @@ chmod +x migrate.sh
 
 > **Warning**
 >
-> For Caddy-based setups, the migration script currently generates `image: traefik:v3.7.14`. Restrict untrusted traffic during migration, then [upgrade Traefik](https://docs.netbird.io/selfhosted/maintenance/upgrade#upgrading-traefik-and-crowd-sec) to `v3.7.18` or a newer release you have verified before allowing that traffic. The migration script does not perform this upgrade.
+> For embedded Caddy setups, the script starts Traefik automatically. Restrict untrusted traffic during the migration until you [verify the running Traefik version](#step-3-verify-the-migration-caddy-setups). Older copies of `migrate.sh` can install a version affected by [Traefik security advisories](https://docs.netbird.io/selfhosted/maintenance/upgrade#traefik-security-fixes).
 
 If your NetBird installation is in the current directory:
 
@@ -109,11 +109,19 @@ For Caddy-based setups, the script automatically verifies the migration by check
 2. That the OIDC endpoint (`https://your-domain/oauth2/.well-known/openid-configuration`) returns HTTP 200
 3. That the management API (`https://your-domain/api/accounts`) is responding
 
-After the script completes, confirm everything is working:
+After the script completes, check the running Traefik version from your installation directory.
+
+```bash
+cd /opt/netbird  # or your install directory
+docker compose exec traefik traefik version
+```
+
+Before restoring public access, confirm that Traefik is running `v3.7.23` or a later patched release (`v3.8.3` or later on the 3.8 series). If the version is older, [upgrade Traefik in the existing Compose deployment](https://docs.netbird.io/selfhosted/maintenance/upgrade#upgrading-traefik-and-crowd-sec). You do not need to rerun `migrate.sh`.
+
+Check the containers and logs, then open the dashboard.
 
 ```bash
 # Check running containers
-cd /opt/netbird  # or your install directory
 docker compose ps
 
 # Check logs

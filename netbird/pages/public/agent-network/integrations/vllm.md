@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/agent-network/integrations/vllm.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/agent-network/integrations/vllm.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/agent-network/integrations/vllm.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/agent-network/integrations/vllm.mdx)
 
 # vLLM
 
@@ -33,7 +33,7 @@ same network as the proxy so the proxy can reach it directly.
    model name the server serves.
 6. Save the provider.
 
-![connect a self-hosted vLLM provider in NetBird Agent Network](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/integrations/agent-network-connect-vllm.png)
+![connect a self-hosted vLLM provider in NetBird Agent Network](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/agent-network/integrations/agent-network-connect-vllm.png)
 
 ## Create a Policy
 
@@ -47,7 +47,7 @@ before anyone can route through it.
 4. Optionally attach per-user or per-group [token and budget limits](https://docs.netbird.io/agent-network/policies/limits)
    and [guardrails](https://docs.netbird.io/agent-network/policies/guardrails) such as a model allowlist.
 
-![create a NetBird Agent Network policy authorizing vLLM](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/integrations/agent-network-create-policy-vllm.png)
+![create a NetBird Agent Network policy authorizing vLLM](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/agent-network/integrations/agent-network-create-policy-vllm.png)
 
 See [Policies](https://docs.netbird.io/agent-network/policies) for details.
 

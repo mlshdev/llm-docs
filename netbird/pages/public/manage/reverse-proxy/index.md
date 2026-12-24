@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/reverse-proxy/index.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/reverse-proxy/index.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/reverse-proxy/index.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/reverse-proxy/index.mdx)
 
 # Reverse Proxy
 
@@ -12,15 +12,15 @@ NetBird Reverse Proxy lets you expose internal services running on peers or behi
 >
 > **Self-hosted requirement:** Self-hosted deployments **must** use [Traefik](https://docs.netbird.io/selfhosted/external-reverse-proxy) as their external reverse proxy. Traefik is the only supported reverse proxy that provides TLS passthrough, which is required for the Reverse Proxy feature to function correctly.
 
-> **Warning**
+> **Note**
 >
-> The Reverse Proxy feature does not currently support Rosenpass. If your network relies on this feature, reverse proxy services will not function as expected.
+> **Rosenpass:** The Reverse Proxy works with Rosenpass-enabled peers. The proxy runs Rosenpass in permissive mode, establishing a post-quantum-secured tunnel with peers that have Rosenpass enabled and falling back to standard WireGuard for peers that do not. Self-hosted deployments can turn this off with `NB_PROXY_ROSENPASS=false` on the proxy, but then Rosenpass-enabled peers cannot be reached through the proxy.
 
 ## How it works
 
 When you create a reverse proxy service, NetBird provisions a public domain with an automatic TLS certificate. Incoming traffic to that domain is received at the NetBird proxy cluster, then forwarded through an encrypted NetBird tunnel to the target peer or network resource running your application. The target service only needs to be reachable within your NetBird network: it does not need a public IP address or open ports.
 
-![Reverse proxy traffic flow diagram showing User to Proxy Service (TLS) through WireGuard tunnel to either a NetBird Peer directly or via a Routing Peer to a Network Resource](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/reverse-proxy-diagram.png)
+![Reverse proxy traffic flow diagram showing User to Proxy Service (TLS) through WireGuard tunnel to either a NetBird Peer directly or via a Routing Peer to a Network Resource](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/reverse-proxy-diagram.png)
 
 NetBird supports two categories of service:
 
@@ -110,10 +110,10 @@ Every service needs a domain. The available domain types depend on whether you a
 **Cloud deployments** provide free domains in the format:
 
 ```
-{subdomain}.{nonce}.{cluster}.proxy.netbird.io
+{subdomain}.{cluster-address}
 ```
 
-For example: `myapp.abc123.eu.proxy.netbird.io` where `myapp` is your chosen subdomain, `abc123` is a nonce unique to your account, and `eu` is the proxy cluster region. These domains appear in the domain selector with a **Free** badge and are available immediately with no additional configuration.
+For example: `myapp.eu1.netbird.services` where `myapp` is your chosen subdomain and `eu1.netbird.services` is the address of a proxy cluster. These domains appear in the domain selector with a **Free** badge and are available immediately with no additional configuration. A subdomain on a free domain can belong to only one NetBird Cloud account: if another account already uses the same address, creating the service fails with `domain already taken`.
 
 **Self-hosted deployments** provide cluster domains in the format:
 
@@ -125,7 +125,7 @@ For example: `myapp.abc123.eu.proxy.netbird.io` where `myapp` is your chosen sub
 >
 > **DNS records for certificates on self-hosted:** For certificates to work properly, ensure you have the proper records set with your domain name registrar: an **A** record for your NetBird host (e.g. `netbird` → your server IP), plus **CNAME** records for `proxy` and `*.proxy` pointing to that host. See the [self-hosted quickstart](https://docs.netbird.io/selfhosted/selfhosted-quickstart#cname-record-for-proxy-domain) for the full table and setup.
 
-For example: `myapp.proxy.mycompany.com` where `myapp` is your chosen subdomain and `proxy.mycompany.com` is the domain configured on your proxy instance(s) via the `NB_PROXY_DOMAIN` environment variable. These domains appear in the domain selector with a **Cluster** badge.
+For example: `myapp.proxy.mycompany.com` where `myapp` is your chosen subdomain and `proxy.mycompany.com` is the domain configured on your proxy instance(s) via the `NB_PROXY_DOMAIN` environment variable. These domains appear in the domain selector with a **Shared** badge. A domain from a [Bring Your Own Proxy](https://docs.netbird.io/manage/reverse-proxy/bring-your-own-proxy) cluster, on Cloud or self-hosted, has an **Account** badge instead of **Free** or **Shared**.
 
 In both deployment types, the available domains are dynamically derived from the proxy instances currently connected to the management server. They are not pre-provisioned - they reflect whichever proxy servers are actively registered.
 
@@ -255,17 +255,17 @@ In the **Details** tab:
 
 1. Select a **service mode**. Choose **HTTP** for web applications, or **TCP**, **UDP**, or **TLS** for Layer 4 services. See [Service modes](#service-modes) for details on each mode.
 2. Enter a **subdomain** for your service (e.g., `myapp`).
-3. Select a **base domain**. Cloud users see domains with a **Free** badge (e.g., `abc123.eu.proxy.netbird.io`). Self-hosted users see domains with a **Cluster** badge (e.g., `proxy.mycompany.com`, based on their deployed proxy instances). You can also select a custom domain you have already configured.
+3. Select a **base domain**. Cloud users see domains with a **Free** badge (e.g., `eu1.netbird.services`). Self-hosted users see domains with a **Shared** badge (e.g., `proxy.mycompany.com`, based on their deployed proxy instances). A domain from a [Bring Your Own Proxy](https://docs.netbird.io/manage/reverse-proxy/bring-your-own-proxy) cluster, on Cloud or self-hosted, has an **Account** badge instead of **Free** or **Shared**. You can also select a custom domain you have already configured.
 4. For L4 services, set the **listen port** that the proxy will accept connections on. Some clusters auto-assign ports; others allow you to specify one manually.
 5. Click **Add Target** to define where traffic should be sent.
 
-![Add Service modal showing the Details tab](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/reverse-proxy-add-service-details.png)
+![Add Service modal showing the Details tab](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/reverse-proxy-add-service-details.png)
 
 6. In the target configuration, select the **type** (Peer, Host, Domain, Subnet, or Proxy Cluster), then choose the specific peer, resource, or cluster.
 7. For HTTP services, set the **protocol** (HTTP or HTTPS) and **port** for the target. Optionally, enter a **path** for path-based routing. For L4 services, set the target **host/IP** and **port**. For **Proxy Cluster** targets, the host field accepts any hostname or IP the cluster's embedded proxy can resolve from its own host stack — see [Private services](https://docs.netbird.io/manage/reverse-proxy/bring-your-own-proxy#private-services-net-bird-only-access) for details.
 8. For an HTTP target, expand **Optional Settings** and choose an **Access** action if this path should differ from the service default. **Use service authentication** is the default. See [Per-target access actions](https://docs.netbird.io/manage/reverse-proxy/authentication#per-target-access-actions).
 
-![Add Target configuration modal showing the unified Peer / Resource / Proxy Cluster picker](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/reverse-proxy-add-target.png)
+![Add Target configuration modal showing the unified Peer / Resource / Proxy Cluster picker](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/reverse-proxy-add-target.png)
 
 You can add multiple targets. HTTP services support path-based routing across targets.
 
@@ -273,7 +273,7 @@ You can add multiple targets. HTTP services support path-based routing across ta
 
 Switch to the **Authentication** tab to configure how users are authenticated before reaching your service. This tab is only available for HTTP services.
 
-![Add Service modal showing the Authentication tab](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/authentication/reverse-proxy-add-service-auth.png)
+![Add Service modal showing the Authentication tab](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/authentication/reverse-proxy-add-service-auth.png)
 
 - Enable **NetBird-Only Access** to make the service reachable only from peers in the selected NetBird groups (private service). Only appears when the selected base domain is on a cluster that advertises the `Private` capability. Picking this method hides the operator auth options below — the two modes are mutually exclusive.
 - Enable **SSO** to require users to authenticate through your identity provider. Optionally restrict access to specific groups.
@@ -306,11 +306,11 @@ Access restrictions are evaluated before authentication: if a connection is bloc
 
 Switch to the **Settings** tab to adjust advanced proxy behavior. The available settings depend on the service mode.
 
-![Add Service modal showing the Settings tab](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/reverse-proxy-add-service-settings.png)
+![Add Service modal showing the Settings tab](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/reverse-proxy-add-service-settings.png)
 
 The per-service options differ between HTTP and L4 (TCP/UDP/TLS) services and apply at different points along the request path:
 
-![Diagram showing per-service options: HTTP services (Pass Host Header, Rewrite Redirects) and L4 services (PROXY Protocol v2, Session Idle Timeout) and where each applies between the user, proxy service, and backend](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/reverse-proxy/reverse-proxy-service-options-diagram.png)
+![Diagram showing per-service options: HTTP services (Pass Host Header, Rewrite Redirects) and L4 services (PROXY Protocol v2, Session Idle Timeout) and where each applies between the user, proxy service, and backend](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/reverse-proxy/reverse-proxy-service-options-diagram.png)
 
 **HTTP services:**
 
@@ -473,5 +473,5 @@ For devices that run the NetBird client, reach the file servers and domain contr
 
 - Make sure to [star us on GitHub](https://github.com/netbirdio/netbird)
 - Follow us [on X](https://x.com/netbird)
-- Join our Slack Channel or Discord server
+- Join our Discord server
 - NetBird [latest release](https://github.com/netbirdio/netbird/releases) on GitHub

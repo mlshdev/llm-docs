@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/activity/event-streaming/wazuh.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/activity/event-streaming/wazuh.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/activity/event-streaming/wazuh.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/activity/event-streaming/wazuh.mdx)
 
 # Stream Activity Events to Wazuh
 
@@ -26,7 +26,7 @@ In **<https://app.netbird.io>**:
 3. Click **Continue** through **Headers** and **Body Template**, leaving both at their defaults.
 4. Click **Connect**.
 
-![NetBird Generic HTTP integration configuration](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/activity/event-streaming/wazuh/netbird-generic-http-config.png)
+![NetBird Generic HTTP integration configuration](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/activity/event-streaming/wazuh/netbird-generic-http-config.png)
 
 > **Note**
 >

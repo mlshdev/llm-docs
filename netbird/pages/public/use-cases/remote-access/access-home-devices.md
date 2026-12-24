@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/use-cases/remote-access/access-home-devices.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/use-cases/remote-access/access-home-devices.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/use-cases/remote-access/access-home-devices.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/use-cases/remote-access/access-home-devices.mdx)
 
 # Access Home Devices (VPN-to-Site)
 
@@ -37,7 +37,7 @@ If you haven't already, install NetBird on your laptop and connect:
 1. In **Peers** → **User Devices**, select your laptop peer
 2. Under **Assigned Groups**, add a new group: "Home Users"
 
-![Add user group](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/networks/use-cases/access-home-devices/add-user-group.png)
+![Add user group](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/networks/use-cases/access-home-devices/add-user-group.png)
 
 ## Step 3: Find Your Home Subnet
 
@@ -82,7 +82,7 @@ Look for your local subnet, typically something like `192.168.1.0/24` or `192.16
 5. Name it "Home LAN Access" and click **Add Policy**
 6. Click **Add Resource** to save the resource with its policy
 
-![Add policy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/networks/use-cases/access-home-devices/add-policy-home-lan.png)
+![Add policy](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/networks/use-cases/access-home-devices/add-policy-home-lan.png)
 
 ## Step 7: Set Up the Routing Peer
 

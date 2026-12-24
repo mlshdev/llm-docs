@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/agent-network/clusters.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/agent-network/clusters.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/agent-network/clusters.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/agent-network/clusters.mdx)
 
 # Clusters
 
@@ -23,11 +23,11 @@ upstreams, and keep the endpoint available if one goes down.
 Go to **Agent Network → Configuration → Clusters** to see every cluster serving your account, along
 with the number of connected proxies, online status, and the capabilities each proxy reports.
 
-![Agent Network clusters list under Configuration](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/clusters/agent-network-clusters-list.png)
+![Agent Network clusters list under Configuration](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/agent-network/clusters/agent-network-clusters-list.png)
 
 Use **Setup Self-Hosted Cluster** to register a new one. Enter a domain for the cluster and pick a
 **Deployment Method**: run it yourself with Docker, or use one of the **1-click deployments** for
 popular cloud providers to stand up a proxy in a few clicks. The wizard then walks you through the
 DNS records to add and starting the proxy.
 
-![Setup Cluster wizard with domain and deployment method](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/clusters/agent-network-setup-cluster.png)
+![Setup Cluster wizard with domain and deployment method](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/agent-network/clusters/agent-network-setup-cluster.png)

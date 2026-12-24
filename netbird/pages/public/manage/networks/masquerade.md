@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/networks/masquerade.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/networks/masquerade.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/networks/masquerade.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/networks/masquerade.mdx)
 
 # Masquerade
 
@@ -51,7 +51,7 @@ NetBird assigns each account a single `/16` block from inside the `100.64.0.0/10
 Read it off any enrolled peer:
 
 ```bash
-$ netbird status | grep "NetBird IP"
+$ netbird status | grep "NetBird IP:"
 NetBird IP: 100.121.195.4/16
 # → this account's block is 100.121.0.0/16
 ```

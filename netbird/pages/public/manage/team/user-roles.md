@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/team/user-roles.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/team/user-roles.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/team/user-roles.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/team/user-roles.mdx)
 
 # User Roles
 
@@ -26,7 +26,7 @@ Rows are grouped by what a `Network Admin` can do, from full access down to no a
 
 **Legend:** ✅ = Full access · 📖 = Read only · ❌ = No access
 
-1 A `User` can only see the peers they own and peers they're allowed to connect to.
+1 With **Restrict dashboard for regular users** on (the default for new accounts), a `User` sees no peers. With it off, the **Peers** list shows their own peers and the **Accessible Peers** tab on each owned peer shows peers that share an access policy with it in either direction.
 
 2 A `Billing Admin`'s Settings access is limited to **Plans & Billing** and **Invoices**.
 
@@ -69,7 +69,7 @@ An `Auditor` can read every configuration in the account but can't modify anythi
 
 ## User
 
-A `User` has limited access: they can view the peers they own and other peers they're allowed to connect to.
+When **Restrict dashboard for regular users** is off in **Settings** → **Permissions**, the **Peers** list shows only the user’s own peers. The **Accessible Peers** tab on each owned peer’s detail page shows peers that share an access policy with it in either direction. The restriction is on by default for new accounts. With it on, a `User` cannot view any peers in the dashboard.
 
 ## Agent Network Admin
 
@@ -111,9 +111,9 @@ To change a user's role, open **Users** in the sidebar, select the **Users** tab
 
 Select the desired role from the dropdown. `Agent Network Admin` and `Usage Viewer` are under the **Agent Network** tab:
 
-![user role dropdown](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/team/user-update-role.png)
+![user role dropdown](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/team/user-update-role.png)
 
-Click the `Save` button to apply the change.
+Click the `Save Changes` button to apply the change.
 
 > **Note**
 >
@@ -125,5 +125,5 @@ Click the `Save` button to apply the change.
 
 - Make sure to [star us on GitHub](https://github.com/netbirdio/netbird)
 - Follow us [on X](https://x.com/netbird)
-- Join our Slack Channel or Discord server
+- Join our Discord server
 - NetBird [latest release](https://github.com/netbirdio/netbird/releases) on GitHub

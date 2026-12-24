@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/821dc6cc2b2a5175f537d0ff06f528e26d9c980a/doc/ffmpeg-codecs.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-codecs.texi)
 
 # Description
 
@@ -1408,6 +1408,35 @@ Uncompressed 4:2:2 10-bit decoder.
 
 A description of some of the currently available audio decoders
 follows.
+
+## aac
+
+The native AAC, fixed-point AAC and LATM decoders accept the following
+playback gain options. MPEG-4 dynamic range control is applied to Main, LC
+and SSR streams, including HE-AAC. LTP and ER profiles retain their
+existing output gain. Gains sent before the first audio can be lost. When
+switching from HE-AAC to LC, the overlap can have the wrong gain.
+
+- drc\_scale
+  Scale both cuts and boosts signalled by MPEG-4 AAC dynamic range control.
+  The default of 0 disables them, 0.5 halves the change in dB, and 1 applies
+  the full gain.
+
+- target\_level
+  Set the target output level in dBFS from -70 to 0. The default of 0 disables
+  normalization. When a program reference level is present, normalization
+  applies independently of `drc_scale`. For xHE-AAC the decoder uses
+  the signalled loudness metadata.
+
+- dual\_mono\_mode
+  Choose which dual-mono channels to play. The default `auto` follows
+  the channel recommendation in the packet side data when available.
+  Use `main` or `sub` to copy the first or second channel to both
+  output channels. Use `both` to keep the channels separate.
+
+For Japanese ADTS that starts with channel configuration 0 and no program
+configuration element, any explicit choice, including `both`, assumes
+dual mono. The `auto` mode does so only with a channel recommendation.
 
 ## ac3
 

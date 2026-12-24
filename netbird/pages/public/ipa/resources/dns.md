@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/ipa/resources/dns.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/ipa/resources/dns.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/ipa/resources/dns.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/ipa/resources/dns.mdx)
 
 ## List all Nameserver Groups   (GET /api/dns/nameservers)
 
@@ -227,7 +227,7 @@ Name of nameserver group name
 
 Description of the nameserver group
 
-**nameservers (type: object\[]; required; minLen: 1; maxLen: 3)**
+**nameservers (type: object\[]; required; minLen: 1)**
 
 **Nameserver list**
 
@@ -849,7 +849,7 @@ Name of nameserver group name
 
 Description of the nameserver group
 
-**nameservers (type: object\[]; required; minLen: 1; maxLen: 3)**
+**nameservers (type: object\[]; required; minLen: 1)**
 
 **Nameserver list**
 

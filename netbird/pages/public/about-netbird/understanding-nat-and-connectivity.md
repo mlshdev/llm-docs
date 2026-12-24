@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/about-netbird/understanding-nat-and-connectivity.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/about-netbird/understanding-nat-and-connectivity.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/about-netbird/understanding-nat-and-connectivity.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/about-netbird/understanding-nat-and-connectivity.mdx)
 
 # Understanding NAT and Connectivity
 
@@ -126,6 +126,19 @@ The NetBird relay is a lightweight server that forwards encrypted WireGuard traf
 - **WebSocket**: An HTTP-based protocol that works over TCP. This serves as a fallback when UDP is blocked, as it appears as standard HTTPS traffic to firewalls.
 
 When a client connects to a relay server, it races both protocols simultaneously and uses whichever succeeds first. If QUIC (UDP) fails due to network restrictions, WebSocket (TCP) automatically takes over.
+
+### Control Messages over QUIC
+
+A relay connection carries more than relayed packets. The client authenticates when it connects, the relay tells it when a peer comes online or goes offline, and each side tells the other when it is shutting down. These are **control messages**. Losing one costs more than losing a relayed packet: a client that never hears that a peer went offline can keep a connection to a peer that is gone.
+
+QUIC can send data in two ways. A **datagram** is a single packet that is not sent again if it is lost. A **stream** arrives complete and in order for as long as the connection stays up, because QUIC sends lost data again. The relay uses each where it fits:
+
+- **Relayed packets and health checks** are sent as datagrams. Whatever runs inside the tunnel already copes with lost packets, so sending a relayed packet again would only add delay.
+- **Control messages** are sent on one stream per connection, the control stream, so a dropped packet cannot lose them.
+
+The client and the relay agree on the control stream while the connection is set up. If either of them runs a version without it, the connection works as before, with every message sent as a datagram. WebSocket connections are not affected, because TCP already sends lost data again.
+
+There is nothing to configure. If you run your own relay servers, you can turn the control stream off with [`NB_RELAY_DISABLE_QUIC_CTRL_STREAM`](https://docs.netbird.io/selfhosted/environment-variables#relay-server-variables), which is meant for troubleshooting only.
 
 ### Relay Selection
 

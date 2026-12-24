@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/peers/mdm-deployment/android-mdm-policy.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/peers/mdm-deployment/android-mdm-policy.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/peers/mdm-deployment/android-mdm-policy.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/peers/mdm-deployment/android-mdm-policy.mdx)
 
 # Enforce NetBird Settings on Android
 
@@ -31,13 +31,13 @@ The Android app accepts these keys, and the MDM console offers only these:
 
 - **Server and app:** `managementURL`, `disableUpdateSettings`, `disableProfiles`, `disableNetworks`, `disableAdvancedView`.
 - **Device exposure:** `blockInbound`, `allowServerSSH`, `disableServerRoutes`, `disableClientRoutes`.
-- **Encryption:** `preSharedKey`, `rosenpassEnabled`, `rosenpassPermissive`.
+- **Encryption:** `preSharedKey`, `mlkemEnabled`, `mlkemStrict`, `rosenpassEnabled`, `rosenpassPermissive`.
 - **Network:** `disableDNS`, `disableFirewall`, `disableIPv6`, `blockLANAccess`, `mtu`.
 - **Connection tuning:** `wireguardPort`, `lazyConnection`, `extraIFaceBlackList`, `forceRelay`, `disableIPv6Discovery`, `dnsRouteInterval`.
 - **Support:** `allowRemoteJobs`, `debugBundleUploadURL`.
 - **Split tunneling:** `splitTunnelMode` and `splitTunnelApps`, which only Android applies. See below.
 
-The desktop-only keys, such as `disableAutostart`, the desktop app keys, the SSH server options, and `interfaceName`, are not offered.
+The desktop-only keys, such as `setupKey`, `disableAutostart`, the desktop app keys, the SSH server options, and `interfaceName`, are not offered.
 
 ### Split tunneling
 

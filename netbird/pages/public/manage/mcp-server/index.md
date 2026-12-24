@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/mcp-server/index.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/mcp-server/index.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/mcp-server/index.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/mcp-server/index.mdx)
 
 # NetBird MCP Server
 
@@ -107,8 +107,8 @@ What an agent can do through MCP is the intersection of four limits.
 | Revoke                  | Sign out in a client that revokes its tokens, or block or remove the user | Delete the token                                                                                                            |
 
 Service users act only through personal access tokens, with the same access as on the REST API.
-Users with the `User`, `Agent Network Admin` or `Usage Viewer` role cannot create personal access
-tokens, so they connect with OAuth.
+Interactive users with the `User`, `Agent Network Admin`, `Usage Viewer`, `Auditor` or `Billing Admin`
+role cannot create personal access tokens, so they connect with OAuth.
 
 > **Warning**
 >

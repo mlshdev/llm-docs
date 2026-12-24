@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/dns/custom-zones.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/dns/custom-zones.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/dns/custom-zones.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/dns/custom-zones.mdx)
 
 # Custom Zones
 
@@ -12,7 +12,7 @@ This provides complete control over internal DNS without running separate infras
 
 To create a new Custom DNS Zone, navigate to **Networking** > **DNS** > **Zones** in the NetBird Dashboard and click **Add Zone**. Configure the zone settings as described below:
 
-![Add Custom Zone](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/dns/zones/add-zone.png)
+![Add Custom Zone](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/dns/zones/add-zone.png)
 
 **Domain**
 
@@ -46,9 +46,7 @@ Controls whether the zone is active and distributed to peers.
 - When disabled: zone is not distributed, but records are preserved
 - Useful for testing configurations before deployment
 
-Click **Add Zone** to create the zone
-
-![Zone Created Successfully](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/dns/zones/zone-created.png)
+Click **Add Zone** to create the zone.
 
 ### Adding Records to a Zone
 
@@ -70,17 +68,13 @@ The target for this DNS record. For A records, this is an IPv4 address. For CNAM
 
 How long (in seconds) DNS resolvers should cache this record before checking for updates. Lower values mean faster propagation of changes but more DNS queries. Default is 300 seconds (5 minutes).
 
-![Add DNS Record](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/dns/zones/add-record.png)
+![Add DNS Record](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/dns/zones/add-record.png)
 
 Click **Add Record** to create the DNS record.
-
-![DNS Record Created Successfully](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/dns/zones/record-created.png)
 
 ### Updating a Zone
 
 To update zone settings such as distribution groups or search domain configuration, click the three dots next to the zone, select **Edit**, make the necessary changes, and click **Save Changes** to apply them.
-
-![Update DNS Zone](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/dns/zones/update-zone.png)
 
 ### Deleting a Zone
 
@@ -89,8 +83,6 @@ To delete a zone, click the three dots next to the zone, select **Delete**, and 
 > **Note**
 >
 > Deleting a zone will also remove all existing records within that zone. If only a single record needs to be removed, delete the individual record instead of the entire zone.
-
-![Delete DNS Zone](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/dns/zones/delete-zone.png)
 
 ## Behavior
 

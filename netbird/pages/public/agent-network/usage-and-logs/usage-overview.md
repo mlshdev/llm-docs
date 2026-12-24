@@ -1,11 +1,11 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/agent-network/usage-and-logs/usage-overview.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/agent-network/usage-and-logs/usage-overview.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/agent-network/usage-and-logs/usage-overview.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/agent-network/usage-and-logs/usage-overview.mdx)
 
 # Usage Overview
 
 The Usage tab shows account consumption over time as a per-day chart with a
 Tokens / Cost switch, plus a breakdown table.
 
-![agent network usage overview chart and table](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/usage-and-logs/agent-network-usage-overview.png)
+![agent network usage overview chart and table](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/agent-network/usage-and-logs/agent-network-usage-overview.png)
 
 ## Filters
 

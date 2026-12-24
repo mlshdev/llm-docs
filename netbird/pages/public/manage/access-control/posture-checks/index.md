@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/access-control/posture-checks/index.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/access-control/posture-checks/index.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/access-control/posture-checks/index.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/access-control/posture-checks/index.mdx)
 
 # Understanding NetBird Posture Checks
 
@@ -18,11 +18,9 @@ Setting up posture checks in NetBird is straightforward. Follow the guide and ex
 
 Log in to your NetBird dashboard and navigate to `Networking` > `Access Control` > `Posture Checks` in the left menu. Click `Create Posture Check` or edit an existing one.
 
-![NetBird Posture Checks](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/posture-checks/posture-checks-01.png)
-
 A pop-up window will open with two tabs: `Checks` and `Name & Description`.
 
-![Create Posture Check](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/posture-checks/posture-checks-02.png)
+![Create Posture Check](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/posture-checks/posture-checks-02.png)
 
 From here, you can manage access with posture checks based on several aspects:
 
@@ -30,13 +28,13 @@ From here, you can manage access with posture checks based on several aspects:
 
 Restrict access to peers with specific NetBird client versions, thus ensuring that all devices connecting to the network use up-to-date, secure client software.
 
-![NetBird Client Version Posture Check](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/posture-checks/posture-checks-03.png)
+![NetBird Client Version Posture Check](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/posture-checks/posture-checks-03.png)
 
 ### Country and Region
 
 Limit network access based on geographical location, helping comply with data regulations or restrict access from high-risk areas. Note that you have two tabs available for this: `Allow` (green) and `Block` (red), making it easy to set up your preferred access rules.
 
-![Country and Region Posture Check](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/posture-checks/posture-checks-04.png)
+![Country and Region Posture Check](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/posture-checks/posture-checks-04.png)
 
 > **Note**
 >
@@ -46,7 +44,7 @@ Limit network access based on geographical location, helping comply with data re
 
 This posture check lets you precisely control network access by specifying which IP ranges can connect to your network. You can create policies allowing only connections from approved locations, such as office networks or trusted remote work setups. Additionally, you can enhance security by blocking high-risk IP ranges working in tandem with geo-based posture checks. This granular control helps create a more secure network environment by limiting access to known, trusted sources while preventing connections from potentially risky or unauthorized IP addresses.
 
-![Peer Network Range Posture Check](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/posture-checks/posture-checks-05.png)
+![Peer Network Range Posture Check](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/posture-checks/posture-checks-05.png)
 
 The check evaluates a peer against two sources of address information:
 
@@ -69,7 +67,7 @@ A configured range matches when it fully contains one of these, so the same chec
 
 Restrict access based on the connecting device's OS, ensuring only approved and potentially more secure operating systems can connect.
 
-![Operating System Posture Check](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/posture-checks/posture-checks-06.png)
+![Operating System Posture Check](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/posture-checks/posture-checks-06.png)
 
 > **Note**
 >
@@ -94,13 +92,17 @@ Below are some examples of OS versions for each operating system:
 
 Furthermore, this process-based posture check allows you to create specific policies for different user groups or network segments based on their unique security needs. Working in conjunction with other posture checks in NetBird, this setting offers a comprehensive and user-friendly approach to network security.
 
-![Process Posture Check](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/posture-checks/posture-checks-07.png)
+![Process Posture Check](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/posture-checks/posture-checks-07.png)
+
+> **Note**
+>
+> The Process check is evaluated on Windows, macOS and Linux only. iOS and Android peers always fail it, even when the check only sets desktop paths, so they lose the access of every policy that carries it. See [Process Check on Mobile](#process-check-on-mobile).
 
 ### Certificate
 
 Restrict access to peers holding a certificate issued by your own certificate authority. Unlike most other checks, this one is not satisfied by something the device reports: the peer must present a certificate that chains to one of the CAs you paste here, and sign a challenge from the management server with the certificate's private key. A certificate copied to another machine without its key does not pass, and a key that is removed or a certificate that expires fails the check within 4 hours.
 
-![Certificate Posture Check](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/posture-checks/posture-checks-certificate.png)
+![Certificate Posture Check](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/posture-checks/posture-checks-certificate.png)
 
 The client finds certificates where the operating system keeps them: the computer and user stores on Windows, the System and login keychains on macOS, and on Linux a directory of PEM files or a PKCS#11 token, including keys held in a TPM. Which store to use, how to place a certificate on each platform and how to verify the result are covered in [Requiring a device certificate](https://docs.netbird.io/manage/access-control/posture-checks/device-certificates).
 
@@ -112,11 +114,9 @@ The client finds certificates where the operating system keeps them: the compute
 
 After enabling the desired posture check, go to the `Name & Description` tab. Here, enter a descriptive name for your newly created posture check and save it.
 
-![Name your Posture Check](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/posture-checks/posture-checks-08.png)
-
 You'll notice a gray dot to the left of the posture check name, indicating it's inactive. To activate the posture check, you need to link it to an access control policy.
 
-![New Posture Check](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/posture-checks/posture-checks-09.png)
+![New Posture Check](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/posture-checks/posture-checks-09.png)
 
 ## Applying Posture Checks to Access Control Policies
 
@@ -128,15 +128,11 @@ To apply a posture check:
 
 Note that you can add multiple posture checks to a single policy as needed for comprehensive security.
 
-![Add Posture Check to Access Control Policy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/posture-checks/posture-checks-10.png)
+![Add Posture Check to Access Control Policy](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/access-control/posture-checks/posture-checks-10.png)
 
 After adding the posture check, it will appear in the `POSTURE CHECKS` column. For easy management, you can click on it to edit the access control policy, allowing you to add or remove posture checks as needed.
 
-![Access Control Policies Dashboard](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/posture-checks/posture-checks-11.png)
-
 If you revisit the `Posture Checks` dashboard, you'll notice a green dot next to your recently configured posture check. This color shift indicates that the posture check is now active and integrated into your network security framework, actively contributing to your system's protection.
-
-![Posture Checks Dashboard](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/access-control/posture-checks/posture-checks-12.png)
 
 Following these steps, you can effectively implement and manage NetBird's Posture Checks, significantly enhancing your network's security posture.
 
@@ -144,11 +140,11 @@ Following these steps, you can effectively implement and manage NetBird's Postur
 
 NetBird evaluates posture checks when a peer connects or logs in. Checks are also re-evaluated during an active session whenever a peer reports changed system metadata. The management server replays each check against the peer's previous and current metadata, and when a check's verdict flips, it recomputes the network map and distributes the update to the affected peers.
 
-When you add or change a posture check on a policy, the updated configuration is distributed to connected peers immediately. A peer that is already connected is evaluated against the new check on its next connection. There is no periodic redistribution interval; distribution is driven by configuration changes and peer metadata changes, not a timer. The one exception is the Certificate check, whose challenge the management server renews every four hours so a connected peer keeps re-proving possession of its key; see [How the check keeps itself current](https://docs.netbird.io/manage/access-control/posture-checks/device-certificates#how-the-check-keeps-itself-current). For more on how changes reach peers, see [How Policy Changes Are Distributed](https://docs.netbird.io/manage/access-control#how-policy-changes-are-distributed).
+When you add or change a posture check on a policy, the updated configuration is distributed to connected peers immediately, and connected peers are evaluated against it right away: a peer that fails the new check loses the access that policy grants within seconds, without reconnecting. Other policies that allow the same traffic still apply. When you attach or change a Process check, peers that pass it can still lose access for about two seconds first, because the client reports its running processes only after it receives a check that names them. There is no periodic redistribution interval; distribution is driven by configuration changes and peer metadata changes, not a timer. The one exception is the Certificate check, whose challenge the management server renews every four hours so a connected peer keeps re-proving possession of its key; see [How the check keeps itself current](https://docs.netbird.io/manage/access-control/posture-checks/device-certificates#how-the-check-keeps-itself-current). For more on how changes reach peers, see [How Policy Changes Are Distributed](https://docs.netbird.io/manage/access-control#how-policy-changes-are-distributed).
 
 > **Note**
 >
-> Mid-session re-evaluation requires a NetBird management server running [0.74.0](https://github.com/netbirdio/netbird/releases) or newer, and is driven by the peer reporting a metadata change rather than by a continuous poll. A peer that passes a posture check and later changes state during a long-lived session (for example an operating system downgrade or a required process stopping) is re-evaluated on its next metadata sync. On management servers older than 0.74.0, that state change is not picked up until the peer reconnects.
+> Mid-session re-evaluation requires a NetBird management server running [0.74.0](https://github.com/netbirdio/netbird/releases) or newer, and is driven by the peer reporting a metadata change rather than by a continuous poll. A peer that passes a posture check and later changes state during a long-lived session (for example an operating system downgrade) is re-evaluated on its next metadata sync. On management servers older than 0.74.0, that state change is not picked up until the peer reconnects. The client does not re-scan running processes on a timer. A required process that stops mid-session is picked up when the peer reconnects, when the process paths in its posture checks change, or, if the peer also has a Certificate check, when that check's challenge is renewed.
 
 ## Known Limitations
 
@@ -184,11 +180,18 @@ Upgrade the Android client to 0.77.1 or newer. While older Android clients are s
 
 The NetBird iOS and Android apps do not collect certificate proofs, so a mobile peer always fails a Certificate check and is denied the access of every policy that carries it. There is no version of the mobile apps that changes this yet. Keep Certificate checks on policies whose source groups hold desktop and server peers only, and gate mobile devices with the checks they support.
 
+### Process Check on Mobile
+
+iOS and Android do not let apps see other running processes, so a mobile peer always fails a Process check. To give mobile peers access to the same destination, use two policies:
+
+- A policy for desktop and server peers that carries the Process check.
+- A policy for mobile peers without the Process check. Give it an Operating System check that enables only iOS and Android, so desktop peers cannot use it to skip the Process check.
+
 ## Get started with NetBird
 
 [Use NetBird](https://netbird.io/pricing)
 
 - Make sure to [star us on GitHub](https://github.com/netbirdio/netbird)
 - Follow us [on X](https://x.com/netbird)
-- Join our Slack Channel or Discord server
+- Join our Discord server
 - NetBird [latest release](https://github.com/netbirdio/netbird/releases) on GitHub

@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/manage/peers/ssh.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/manage/peers/ssh.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/manage/peers/ssh.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/manage/peers/ssh.mdx)
 
 # SSH Access
 
@@ -86,7 +86,7 @@ On the machine you want to access via SSH, enable the NetBird SSH server.
 > re-enable SSH authentication without privileges. Only the change that could hand out
 > a shell needs them.
 
-![SSH server settings in the NetBird desktop app](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/ssh/ssh-client.png)
+![SSH server settings in the NetBird desktop app](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/peers/ssh/ssh-client.png)
 
 **Using the CLI:**
 
@@ -140,7 +140,7 @@ Create an ACL policy to allow SSH access:
 
 4. Save the policy
 
-![netbird ssh access policy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/ssh/ssh-access-policy.png)
+![netbird ssh access policy](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/peers/ssh/ssh-access-policy.png)
 
 ## Using NetBird SSH
 
@@ -328,7 +328,7 @@ When creating or editing an SSH policy in the Dashboard:
    - Add multiple local users per group as needed (e.g., `ashley`, `root`)
 7. Enable the policy and click **Continue**
 
-![netbird ssh fine grained access policy](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/manage/peers/ssh/ssh-fine-grained-access-policy.png)
+![netbird ssh fine grained access policy](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/manage/peers/ssh/ssh-fine-grained-access-policy.png)
 
 **Example configuration:**
 
@@ -697,5 +697,5 @@ NetBird](https://netbird.io/pricing)
 
 - Make sure to [star us on GitHub](https://github.com/netbirdio/netbird)
 - Follow us [on X](https://x.com/netbird)
-- Join our Slack Channel or Discord server
+- Join our Discord server
 - NetBird [latest release](https://github.com/netbirdio/netbird/releases) on GitHub

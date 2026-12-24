@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/selfhosted/troubleshooting.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/selfhosted/troubleshooting.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/selfhosted/troubleshooting.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/selfhosted/troubleshooting.mdx)
 
 # Troubleshooting
 
@@ -22,5 +22,5 @@ This page helps with issues when self-hosting NetBird. Collect the diagnostics b
 If you're still experiencing issues, see [Report bugs and issues](https://docs.netbird.io/help/report-bug-issues) for the right channel:
 
 1. **Gather evidence first**: `docker compose logs` for all services, your configuration (without secrets), and the steps to reproduce.
-2. **Open source self-hosted and general questions** go to [Community Support](https://docs.netbird.io/help/community-support): Slack or Discord for quick questions, or [GitHub Discussions](https://github.com/netbirdio/netbird/discussions) for a written record.
+2. **Open source self-hosted and general questions** go to [Community Support](https://docs.netbird.io/help/community-support): Discord for quick questions, or [GitHub Discussions](https://github.com/netbirdio/netbird/discussions) for a written record.
 3. **Cloud customers and users, and commercial-license deployments** can reach the team through [NetBird Support](https://docs.netbird.io/help/netbird-support).

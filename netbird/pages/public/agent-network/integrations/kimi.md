@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/agent-network/integrations/kimi.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/agent-network/integrations/kimi.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/agent-network/integrations/kimi.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/agent-network/integrations/kimi.mdx)
 
 # Kimi (Moonshot AI)
 
@@ -35,7 +35,7 @@ calls picks the shape, and NetBird forwards that path through to Moonshot unchan
 5. Save the provider. The key is now held server-side. The next step authorizes who can use
    it.
 
-![Connect the Kimi (Moonshot AI) provider in NetBird Agent Network](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/agent-network/integrations/agent-network-connect-kimi.png)
+![Connect the Kimi (Moonshot AI) provider in NetBird Agent Network](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/agent-network/integrations/agent-network-connect-kimi.png)
 
 > **Note**
 >

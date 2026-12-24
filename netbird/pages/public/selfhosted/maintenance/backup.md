@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/selfhosted/maintenance/backup.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/selfhosted/maintenance/backup.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/selfhosted/maintenance/backup.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/selfhosted/maintenance/backup.mdx)
 
 # Back Up and Restore Your Self-Hosted NetBird Installation
 
@@ -225,7 +225,7 @@ docker compose start management
 
 ## Get In Touch
 
-Feel free to ping us on Slack or Discord if you have any questions.
+Feel free to ping us on Discord if you have any questions.
 
 - NetBird managed version: <https://app.netbird.io>
 - Make sure to [star us on GitHub](https://github.com/netbirdio/netbird)

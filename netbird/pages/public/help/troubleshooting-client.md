@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/help/troubleshooting-client.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/help/troubleshooting-client.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/help/troubleshooting-client.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/help/troubleshooting-client.mdx)
 
 # Troubleshooting client issues
 
@@ -118,7 +118,7 @@ The last time the WireGuard handshake completed, usually refreshed every 2 minut
 
 ### Quantum resistance
 
-`true` or `false`, whether post-quantum key exchange ([Rosenpass](https://docs.netbird.io/client/post-quantum-cryptography)) is active on the connection. A peer with Quantum Resistance enabled only connects to peers that also have it enabled, so a mismatch, where the other side has it off, runs an older client, or is on mobile (unsupported), can keep a peer from connecting or showing up at all. If a peer is missing or stuck, match the setting on both sides, enable [permissive mode](https://docs.netbird.io/client/post-quantum-cryptography#enable-permissive-mode) so non-Rosenpass peers can still connect, or turn it off.
+`true` or `false`, whether post-quantum key exchange ([Rosenpass](https://docs.netbird.io/client/post-quantum-key-exchange)) is active on the connection. A peer with Quantum Resistance enabled only connects to peers that also have it enabled, so a mismatch, where the other side has it off, runs an older client, or is on mobile (unsupported), can keep a peer from connecting or showing up at all. If a peer is missing or stuck, match the setting on both sides, enable [permissive mode](https://docs.netbird.io/client/post-quantum-key-exchange#enable-permissive-mode) so non-Rosenpass peers can still connect, or turn it off.
 
 ### Transfer status (received/sent)
 
@@ -131,8 +131,8 @@ See more details about the status command [here](https://docs.netbird.io/get-sta
 By default, client logs are located in the `/var/log/netbird/client.log` file on macOS and Linux and in the
 `C:\ProgramData\netbird\client.log` file on Windows.
 
-You can analyze the logs to identify the root cause of the problem. If you need help, open
-a [github issue](https://github.com/netbirdio/netbird/issues/new/choose) and attach the logs.
+You can analyze the logs to identify the root cause of the problem. If you need help, start
+a thread in [GitHub Discussions](https://github.com/netbirdio/netbird/discussions) and attach the logs.
 
 ### Log rotation
 
@@ -259,7 +259,7 @@ netbird debug bundle --system-info --upload-bundle
 ```
 
 This will output an `Upload file key`, which is effectively a random filename in our internal storage system
-and can be safely shared with us through public channels such as GitHub Issues, Slack, or Discord.
+and can be safely shared with us through public channels such as GitHub Discussions or Discord.
 Uploading the bundle does not remove the local ZIP from the temporary directory.
 
 ```shell
@@ -289,7 +289,7 @@ Upload file key:
 
 The desktop app can create and optionally upload a debug bundle without using the CLI. Open **Settings → Troubleshoot**.
 
-![Troubleshoot settings in the NetBird desktop app](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/help/troubleshooting-client/ui-settings.png)
+![Troubleshoot settings in the NetBird desktop app](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/help/troubleshooting-client/ui-settings.png)
 
 Choose the data and capture behavior that fits the issue:
 
@@ -301,7 +301,7 @@ Choose the data and capture behavior that fits the issue:
 - **Capture packets** adds a packet capture while collecting new logs. Packet captures are excluded from anonymized bundles because they contain raw packets.
 - **Capture duration** accepts 1–30 minutes.
 
-![Debug bundle capture options in the NetBird desktop app](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/help/troubleshooting-client/ui-bundle-wizard.png)
+![Debug bundle capture options in the NetBird desktop app](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/help/troubleshooting-client/ui-bundle-wizard.png)
 
 Click **Create debug bundle**. You can cancel while logs are being collected. When the operation finishes:
 
@@ -310,7 +310,7 @@ Click **Create debug bundle**. You can cancel while logs are being collected. Wh
 
 In both cases, the ZIP is stored locally in the platform's temporary directory listed above.
 
-![Completed debug bundle uploaded with a key in the NetBird desktop app](https://raw.githubusercontent.com/netbirdio/docs/5cc034de4ba41fd83324c94e3d42432dc77c715e/public/docs-static/img/help/troubleshooting-client/ui-bundle-success.png)
+![Completed debug bundle uploaded with a key in the NetBird desktop app](https://raw.githubusercontent.com/netbirdio/docs/3a7e023c2db8a9c900028314ab001032821c3662/public/docs-static/img/help/troubleshooting-client/ui-bundle-success.png)
 
 If you kept the bundle local, attach the ZIP through the support channel you are using.
 
@@ -363,7 +363,7 @@ Once triggered, the job appears in the **Remote Jobs** section on the peer detai
 - **Created/Updated**: Timestamps for job lifecycle
 - **Output**: Once completed, displays the upload key that you can copy and share with NetBird support
 
-The upload key is automatically copyable by clicking on it. Share this key through GitHub Issues, Slack, Discord, or support channels.
+The upload key is automatically copyable by clicking on it. Share this key through GitHub Discussions, Discord, or support channels.
 
 #### Limitations
 

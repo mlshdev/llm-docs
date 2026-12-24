@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [agent-network/README.md](https://github.com/netbirdio/netbird/blob/1cbd780bbed539a0e8bd2f62b201110f9f81ba8c/agent-network/README.md)
+> Pinned source for NetBird v0.86.0: [agent-network/README.md](https://github.com/netbirdio/netbird/blob/238c80ebf915cd3492dd06eac0d2db18592d8590/agent-network/README.md)
 
 # NetBird Agent Network
 

@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/agent-network/integrations/agentgateway.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/agent-network/integrations/agentgateway.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/agent-network/integrations/agentgateway.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/agent-network/integrations/agentgateway.mdx)
 
 # agentgateway
 
@@ -123,8 +123,10 @@ key and trusted identity headers, and forwards the request to agentgateway.
 
 If a request fails, check both systems:
 
-- A `403` from the Agent Network endpoint usually means the peer is not authorized by the
-  selected NetBird policy.
+- A `401` from the Agent Network endpoint usually means the peer is not in the source groups of
+  any enabled Agent Network policy. A `403` means a later policy check refused it, for example
+  because no provider is authorized for the peer. Proxies older than v0.84.0 return `403` in
+  both cases.
 - A `401` from agentgateway usually means the raw virtual key stored in NetBird does not
   match the hash configured in agentgateway.
 - A model routed with zero cost usually needs an explicit model and pricing row in NetBird.

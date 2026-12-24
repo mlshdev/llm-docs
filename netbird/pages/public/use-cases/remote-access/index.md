@@ -1,4 +1,4 @@
-> Pinned source for NetBird v0.85.0: [netbirdio/docs@5cc034de4ba41fd83324c94e3d42432dc77c715e:src/pages/use-cases/remote-access/index.mdx](https://github.com/netbirdio/docs/blob/5cc034de4ba41fd83324c94e3d42432dc77c715e/src/pages/use-cases/remote-access/index.mdx)
+> Pinned source for NetBird v0.86.0: [netbirdio/docs@3a7e023c2db8a9c900028314ab001032821c3662:src/pages/use-cases/remote-access/index.mdx](https://github.com/netbirdio/docs/blob/3a7e023c2db8a9c900028314ab001032821c3662/src/pages/use-cases/remote-access/index.mdx)
 
 # Remote Access
 
@@ -82,16 +82,17 @@ Your Laptop ──────► NetBird Tunnel ──────► Exit Node
 
 ## Which Scenario Do I Need?
 
-| I want to...                                            | Scenario     | Feature to Use                                                                  |
-| ------------------------------------------------------- | ------------ | ------------------------------------------------------------------------------- |
-| Access home devices from my laptop                      | VPN-to-Site  | [Networks](https://docs.netbird.io/use-cases/remote-access/access-home-devices) |
-| Access office resources while traveling                 | VPN-to-Site  | [Networks](https://docs.netbird.io/manage/networks)                             |
-| Reach Active Directory and Windows file shares remotely | VPN-to-Site  | [Networks](https://docs.netbird.io/use-cases/remote-access/active-directory)    |
-| Let an office server connect to my laptop               | Site-to-VPN  | [Networks](https://docs.netbird.io/use-cases/remote-access/site-to-vpn)         |
-| Connect two home networks together                      | Site-to-Site | [Networks](https://docs.netbird.io/use-cases/remote-access/site-to-site)        |
-| Link branch offices                                     | Site-to-Site | [Networks](https://docs.netbird.io/use-cases/remote-access/site-to-site)        |
-| Bridge cloud VPC with on-premise network                | Site-to-Site | [Networks](https://docs.netbird.io/use-cases/remote-access/cloud-to-on-premise) |
-| Route all internet traffic through a specific peer      | Exit Node    | [Routes](https://docs.netbird.io/use-cases/remote-access/exit-nodes) only       |
+| I want to...                                                  | Scenario      | Feature to Use                                                                          |
+| ------------------------------------------------------------- | ------------- | --------------------------------------------------------------------------------------- |
+| Access home devices from my laptop                            | VPN-to-Site   | [Networks](https://docs.netbird.io/use-cases/remote-access/access-home-devices)         |
+| Access office resources while traveling                       | VPN-to-Site   | [Networks](https://docs.netbird.io/manage/networks)                                     |
+| Reach Active Directory and Windows file shares remotely       | VPN-to-Site   | [Networks](https://docs.netbird.io/use-cases/remote-access/active-directory)            |
+| Let an office server connect to my laptop                     | Site-to-VPN   | [Networks](https://docs.netbird.io/use-cases/remote-access/site-to-vpn)                 |
+| Connect two home networks together                            | Site-to-Site  | [Networks](https://docs.netbird.io/use-cases/remote-access/site-to-site)                |
+| Link branch offices                                           | Site-to-Site  | [Networks](https://docs.netbird.io/use-cases/remote-access/site-to-site)                |
+| Bridge cloud VPC with on-premise network                      | Site-to-Site  | [Networks](https://docs.netbird.io/use-cases/remote-access/cloud-to-on-premise)         |
+| Route all internet traffic through a specific peer            | Exit Node     | [Routes](https://docs.netbird.io/use-cases/remote-access/exit-nodes) only               |
+| Give an internal app an HTTPS address, public or NetBird-only | Reverse Proxy | [Reverse Proxy](https://docs.netbird.io/use-cases/remote-access/expose-internal-domain) |
 
 ## How It Works
 
