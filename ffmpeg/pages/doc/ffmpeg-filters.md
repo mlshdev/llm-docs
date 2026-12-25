@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-filters.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-filters.texi)
 
 # Description
 
@@ -26077,8 +26077,17 @@ Default value is **`ypr`**.
 - in\_trans
   Set if input video is transposed. Boolean value, by default disabled.
 
+The default output size and `id_fov` use the size of the input after
+undoing the transpose.
+
 - out\_trans
   Set if output video needs to be transposed. Boolean value, by default disabled.
+
+`w` and `h` set the transposed size, the field of view options
+apply before the transpose.
+
+When exactly one of `in_trans` and `out_trans` is enabled,
+the output sample aspect ratio is the inverse of the input sample aspect ratio.
 
 - h\_offset
 

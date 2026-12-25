@@ -2,13 +2,13 @@
 
 Source repository: https://github.com/FFmpeg/FFmpeg
 Tracked branch: master
-Source commit: 271954a4f86ea08285c6f3187258d5f5de1b4b8a
+Source commit: ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d
 
 # Document: Synopsis
 
 Source path: doc/ffmpeg.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg.texi
 Description: ffmpeg \[global\options] {\[input\file\options] -i inputurl} ... {\[output\file\options] outputurl} ...
 
 # Synopsis
@@ -3973,8 +3973,8 @@ Maintainers for the specific components are listed in the file
 # Document: Synopsis
 
 Source path: doc/ffplay.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffplay.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffplay.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffplay.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffplay.texi
 Description: ffplay \[options] \[inputurl]
 
 # Synopsis
@@ -4735,8 +4735,8 @@ Maintainers for the specific components are listed in the file
 # Document: Synopsis
 
 Source path: doc/ffprobe.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffprobe.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffprobe.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffprobe.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffprobe.texi
 Description: ffprobe \[options] inputurl
 
 # Synopsis
@@ -5844,8 +5844,8 @@ Maintainers for the specific components are listed in the file
 # Document: Description
 
 Source path: doc/ffmpeg-utils.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-utils.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-utils.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-utils.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-utils.texi
 Description: This document describes some generic features and utilities provided by the libavutil library.
 
 # Description
@@ -7016,8 +7016,8 @@ Maintainers for the specific components are listed in the file
 # Document: Description
 
 Source path: doc/ffmpeg-scaler.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-scaler.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-scaler.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-scaler.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-scaler.texi
 Description: The FFmpeg rescaler provides a high-level interface to the libswscale library image conversion utilities. In particular it allows one to perform image rescaling and pixel format conversion.
 
 # Description
@@ -7266,8 +7266,8 @@ Maintainers for the specific components are listed in the file
 # Document: Description
 
 Source path: doc/ffmpeg-resampler.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-resampler.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-resampler.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-resampler.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-resampler.texi
 Description: The FFmpeg resampler provides a high-level interface to the libswresample library audio resampling utilities. In particular it allows one to perform audio resampling, audio channel layout rematrixing, and convert audio…
 
 # Description
@@ -7526,8 +7526,8 @@ Maintainers for the specific components are listed in the file
 # Document: Description
 
 Source path: doc/ffmpeg-codecs.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-codecs.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-codecs.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-codecs.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-codecs.texi
 Description: This document describes the codecs (decoders and encoders) provided by the libavcodec library.
 
 # Description
@@ -14971,8 +14971,8 @@ Maintainers for the specific components are listed in the file
 # Document: Description
 
 Source path: doc/ffmpeg-formats.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-formats.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-formats.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-formats.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-formats.texi
 Description: This document describes the supported formats (muxers and demuxers) provided by the libavformat library.
 
 # Description
@@ -19038,21 +19038,33 @@ ffmpeg -f lavfi -re -i testsrc -c:v h264 -hls_flags delete_segments \
 ```
 
 - hls\_enc *bool*
-  Enable (1) or disable (0) the AES128 encryption.
-  When enabled every segment generated is encrypted and the encryption key
-  is saved as *playlist name*.key.
+  Enable (1) or disable (0) segment encryption. MPEG-TS uses AES-128
+  and fmp4 uses SAMPLE-AES. When enabled, the encryption key is saved as
+  *playlist name*.key by default. See `hls_key_info_file` for
+  supplying an existing key and `hls_enc_key_url` for setting the URL.
 
 - hls\_enc\_key *key*
   Specify a 16-octet key to encrypt the segments, by default it is randomly
   generated.
 
 - hls\_enc\_key\_url *keyurl*
-  If set, *keyurl* is prepended instead of *baseurl* to the key filename
-  in the playlist.
+  Write the generated key to *keyurl* and use the same value as the
+  key URI in the playlist.
 
 - hls\_enc\_iv *iv*
   Specify the 16-octet initialization vector for every segment instead of the
   autogenerated ones.
+
+- encryption\_key *key*
+  Specify a 16-octet media encryption key in hexadecimal for fmp4 SAMPLE-AES
+  segments. With `hls_enc`, this key replaces random key generation.
+  If `hls_enc_key` or `hls_key_info_file` supplies a key,
+  `encryption_key` must match its bytes or be omitted.
+
+- encryption\_kid *kid*
+  Specify a 16-octet key identifier in hexadecimal for fmp4 SAMPLE-AES
+  segments. It is stored in the initialization section and defaults to a
+  random identifier shared by all variants.
 
 - hls\_segment\_type *flags*
   Possible values:
@@ -19064,6 +19076,15 @@ ffmpeg -f lavfi -re -i testsrc -c:v h264 -hls_flags delete_segments \
   - fmp4
     Output segment files in fragmented MP4 format, similar to MPEG-DASH.
     fmp4 files may be used in HLS version 7 and above.
+
+When segment encryption is enabled with `hls_enc` or
+`hls_key_info_file`, fmp4 segments are encrypted with the
+SAMPLE-AES method using the `cenc-aes-cbc` encryption scheme, and the
+playlist key tag is written with `METHOD=SAMPLE-AES`.
+For video, the MP4 muxer supports CBCS with H.264, HEVC, AV1, and VP9.
+The MP4 muxer supplies the IV. `hls_enc_iv` and the optional IV
+in `hls_key_info_file` are ignored. Encrypted fmp4 output does
+not support `periodic_rekey` or `append_list`.
 
 - hls\_fmp4\_init\_filename *filename*
   Set filename for the fragment files header file, default filename is `init.mp4`.
@@ -19080,6 +19101,7 @@ will produce init like this `1602678741_init.mp4`.
 
 - hls\_fmp4\_init\_resend *bool*
   Resend init file after m3u8 file refresh every time, default is *0*.
+  This option is ignored with `hls_flags single_file`.
 
 When `var_stream_map` is set with two or more variant streams, the
 *filename* pattern must contain the string "%v", this string specifies
@@ -21364,8 +21386,8 @@ Maintainers for the specific components are listed in the file
 # Document: Description
 
 Source path: doc/ffmpeg-devices.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-devices.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-devices.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-devices.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-devices.texi
 Description: This document describes the input and output devices provided by the libavdevice library.
 
 # Description
@@ -23448,8 +23470,8 @@ Maintainers for the specific components are listed in the file
 # Document: Description
 
 Source path: doc/ffmpeg-filters.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-filters.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-filters.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-filters.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-filters.texi
 Description: This document describes filters, sources, and sinks provided by the libavfilter library.
 
 # Description
@@ -49529,8 +49551,17 @@ Default value is **`ypr`**.
 - in\_trans
   Set if input video is transposed. Boolean value, by default disabled.
 
+The default output size and `id_fov` use the size of the input after
+undoing the transpose.
+
 - out\_trans
   Set if output video needs to be transposed. Boolean value, by default disabled.
+
+`w` and `h` set the transposed size, the field of view options
+apply before the transpose.
+
+When exactly one of `in_trans` and `out_trans` is enabled,
+the output sample aspect ratio is the inverse of the input sample aspect ratio.
 
 - h\_offset
 
@@ -59125,8 +59156,8 @@ Maintainers for the specific components are listed in the file
 # Document: Description
 
 Source path: doc/ffmpeg-protocols.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-protocols.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-protocols.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-protocols.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-protocols.texi
 Description: This document describes the input and output protocols provided by the libavformat library.
 
 # Description
@@ -61828,8 +61859,8 @@ Maintainers for the specific components are listed in the file
 # Document: Description
 
 Source path: doc/ffmpeg-bitstream-filters.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-bitstream-filters.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/ffmpeg-bitstream-filters.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-bitstream-filters.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-bitstream-filters.texi
 Description: This document describes the bitstream filters provided by the libavcodec library.
 
 # Description
@@ -63160,8 +63191,8 @@ Maintainers for the specific components are listed in the file
 # Document: Introduction
 
 Source path: doc/developer.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/developer.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/developer.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/developer.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/developer.texi
 Description: This text is concerned with the development of FFmpeg itself. Information on using the FFmpeg libraries in other programs can be found elsewhere, e.g. in: ----------------------------------------------------------------…
 
 # Introduction
@@ -64523,8 +64554,8 @@ Send an announcement to the mailing list.
 # Document: General Questions
 
 Source path: doc/faq.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/faq.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/faq.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/faq.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/faq.texi
 Description: Because no one has taken on that task yet. FFmpeg development is driven by the tasks that are important to the individual developers. If there is a feature that is important to you, the best way to get it implemented is…
 
 # General Questions
@@ -65199,8 +65230,8 @@ causing FATE to not find files. Just replace `~` by the full path.
 # Document: Introduction
 
 Source path: doc/fate.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/fate.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/fate.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/fate.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/fate.texi
 Description: FATE is an extended regression suite on the client-side and a means for results aggregation and presentation on the server-side.
 
 # Introduction
@@ -65480,8 +65511,8 @@ make V=1 SAMPLES=/var/fate/samples THREADS=2 CPUFLAGS=mmx fate
 # Document: External libraries
 
 Source path: doc/general.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/general.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/general.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/general.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/general.texi
 Description: FFmpeg can be hooked up with a number of external libraries to add support for more formats. None of them are used by default, their use has to be explicitly requested by passing the appropriate flags to ./configure.
 
 # External libraries
@@ -67158,8 +67189,8 @@ performance on systems without hardware floating point support).
 # Document: Organisation
 
 Source path: doc/community.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/community.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/community.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/community.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/community.texi
 Description: The FFmpeg project is organized through a community working on global consensus.
 
 <a id="organisation"></a>
@@ -67350,8 +67381,8 @@ Finally, keep in mind the immortal words of Bill and Ted,
 # Document: Introduction
 
 Source path: doc/git-howto.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/git-howto.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/git-howto.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/git-howto.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/git-howto.texi
 Description: This document aims in giving some quick references on a set of useful Git commands. You should always use the extensive and detailed documentation provided directly by Git:
 
 # Introduction
@@ -67817,8 +67848,8 @@ problems with the Git server.
 # Document: General Questions
 
 Source path: doc/mailing-list-faq.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/mailing-list-faq.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/mailing-list-faq.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/mailing-list-faq.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/mailing-list-faq.texi
 Description: A mailing list is not much different than emailing someone, but the main difference is that your message is received by everyone who subscribes to the list. It is somewhat like a forum but in email form.
 
 # General Questions
@@ -68230,8 +68261,8 @@ Send a message to <ffmpeg-user-owner@ffmpeg.org>.
 # Document: Unix-like
 
 Source path: doc/platform.texi
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/platform.texi
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/platform.texi
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/platform.texi
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/platform.texi
 Description: If you compiled FFmpeg libraries statically and you want to use them to build your own shared library, you may need to force PIC support (with --enable-pic during FFmpeg configure) and add the following option to your p…
 
 # Unix-like
@@ -68499,8 +68530,8 @@ changes.)
 # Document: FFmpeg README
 
 Source path: README.md
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/README.md
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/README.md
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/README.md
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/README.md
 Description: FFmpeg is a collection of libraries and tools to process multimedia content such as audio, video, subtitles and related metadata.
 
 # FFmpeg README
@@ -68553,8 +68584,8 @@ See <https://ffmpeg.org/developer.html> for more information.
 # Document: Installing FFmpeg
 
 Source path: INSTALL.md
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/INSTALL.md
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/INSTALL.md
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/INSTALL.md
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/INSTALL.md
 Description: configure can be launched from a directory different from the FFmpeg sources to build the objects out of tree. To do this, use an absolute path when launching configure, e.g. /ffmpegdir/ffmpeg/configure.
 
 # Installing FFmpeg
@@ -68586,8 +68617,8 @@ Description: configure can be launched from a directory different from the FFmpe
 # Document: Note to Github users
 
 Source path: CONTRIBUTING.md
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/CONTRIBUTING.md
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/CONTRIBUTING.md
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/CONTRIBUTING.md
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/CONTRIBUTING.md
 Description: Patches should be submitted to Forgejo or the ffmpeg-devel mailing list using git format-patch or git send-email. Github pull requests should be avoided because they are not part of our review process and will be ignore…
 
 # Note to Github users
@@ -68604,8 +68635,8 @@ Files are laid out so that a path names what a file is and the logical group it 
 # Document: Build System.Txt
 
 Source path: doc/build_system.txt
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/build_system.txt
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/build_system.txt
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/build_system.txt
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/build_system.txt
 Description: FFmpeg currently uses a custom build system, this text attempts to document some of its obscure features and options.
 
 FFmpeg currently uses a custom build system, this text attempts to document
@@ -68680,8 +68711,8 @@ sometimes but note that it will still not run all reg tests.
 # Document: Filter design
 
 Source path: doc/filter_design.txt
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/filter_design.txt
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/filter_design.txt
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/filter_design.txt
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/filter_design.txt
 Description: This document explains guidelines that should be observed (or ignored with good reason) when writing filters for libavfilter.
 
 # Filter design
@@ -68978,8 +69009,8 @@ the work.
 # Document: FFmpeg Infrastructure:
 
 Source path: doc/infra.txt
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/infra.txt
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/infra.txt
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/infra.txt
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/infra.txt
 Description: Trademark:
 
 # FFmpeg Infrastructure:
@@ -69176,8 +69207,8 @@ Wikipedia entry:
 # Document: FFmpeg's bug/feature request tracker manual
 
 Source path: doc/issue_tracker.txt
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/issue_tracker.txt
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/issue_tracker.txt
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/issue_tracker.txt
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/issue_tracker.txt
 Description: FFmpeg uses Trac for tracking issues, new issues and changes to existing issues can be done through a web interface.
 
 # FFmpeg's bug/feature request tracker manual
@@ -69396,8 +69427,8 @@ issues related to the wiki
 # Document: FFmpeg multithreading methods
 
 Source path: doc/multithreading.txt
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/multithreading.txt
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/multithreading.txt
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/multithreading.txt
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/multithreading.txt
 Description: FFmpeg provides two methods for multithreading codecs.
 
 # FFmpeg multithreading methods
@@ -69471,8 +69502,8 @@ Before accessing a reference frame or its MVs, call ff\_progress\_frame\_await()
 # Document: optimization Tips (for libavcodec):
 
 Source path: doc/optimization.txt
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/optimization.txt
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/optimization.txt
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/optimization.txt
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/optimization.txt
 Description: If you plan to do non-x86 architecture specific optimizations (SIMD normally), then take a look in the x86/ directory, as most important functions are already optimized for x86.
 
 # optimization Tips (for libavcodec):
@@ -69748,8 +69779,8 @@ a bit old (note "+" is valid for input-output, even though the next disagrees)
 # Document: Rate Distortion.Txt
 
 Source path: doc/rate_distortion.txt
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/rate_distortion.txt
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/rate_distortion.txt
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/rate_distortion.txt
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/rate_distortion.txt
 Description: A Quick Description Of Rate Distortion Theory.
 
 A Quick Description Of Rate Distortion Theory.
@@ -69816,8 +69847,8 @@ Copyright: LGPL
 # Document: Tablegen.Txt
 
 Source path: doc/tablegen.txt
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/tablegen.txt
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/tablegen.txt
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/tablegen.txt
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/tablegen.txt
 Description: Writing a table generator
 
 Writing a table generator
@@ -69895,8 +69926,8 @@ under the "ifdef CONFIG\_HARDCODED\_TABLES" section in the Makefile.
 # Document: Transforms
 
 Source path: doc/transforms.md
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/transforms.md
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/transforms.md
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/transforms.md
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/transforms.md
 Description: The basis transforms used for FFT and various other derived functions are based on the following unrollings. The functions can be easily adapted to double precision floats as well.
 
 # Transforms
@@ -70941,8 +70972,8 @@ static av_always_inline void fft15(TXComplex *out, TXComplex *in,
 # Document: Bootstrap
 
 Source path: doc/writing_filters.txt
-Pinned source: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/writing_filters.txt
-Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/271954a4f86ea08285c6f3187258d5f5de1b4b8a/doc/writing_filters.txt
+Pinned source: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/writing_filters.txt
+Canonical documentation: https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/writing_filters.txt
 Description: This document is a tutorial/initiation for writing simple filters in libavfilter.
 
 This document is a tutorial/initiation for writing simple filters in
