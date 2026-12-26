@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-formats.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/17390c2aafca07f5706fd072cc947e185706e8ee/doc/ffmpeg-formats.texi)
 
 # Description
 
@@ -2374,7 +2374,14 @@ Streaming) files.
   skip writing the mfra/tfra/mfro trailer for fragmented files
 
 - use\_metadata\_tags
-  use mdta atom for metadata
+  Write all movie metadata keys as `mdta`. 3GP, 3G2 and PSP ignore this flag.
+  Without it, MOV writes only the `com.apple.quicktime.*` keys this way, and
+  `date`, `location` and other generic tags replace the values of the
+  equivalent QuickTime keys. The other formats except PSP then write a QuickTime
+  location in decimal degrees as `loci`. MP4 writes the QuickTime capture
+  date as `date` user data; without this flag, a generic `date` takes
+  precedence. To remove the location, clear `location`, any
+  `location-*lang*` and `com.apple.quicktime.location.ISO6709`.
 
 - write\_colr
   write colr atom even if the color info is unspecified. This flag is

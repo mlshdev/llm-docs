@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/filter_design.txt](https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/filter_design.txt)
+> Pinned source for FFmpeg master: [doc/filter_design.txt](https://github.com/FFmpeg/FFmpeg/blob/17390c2aafca07f5706fd072cc947e185706e8ee/doc/filter_design.txt)
 
 # Filter design
 

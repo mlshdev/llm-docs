@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d/doc/ffmpeg-codecs.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-codecs.texi](https://github.com/FFmpeg/FFmpeg/blob/17390c2aafca07f5706fd072cc947e185706e8ee/doc/ffmpeg-codecs.texi)
 
 # Description
 
@@ -1239,6 +1239,39 @@ use entropy coding synchronization and packs its tiles into slices in a layout
 the traversal supports. Every other picture is decoded in tile scan order as
 before. With slice threading, a picture whose tiles are all carried in one
 slice is still decoded tile-parallel, whatever this option is set to.
+
+## vvc
+
+Versatile Video Coding (VVC, ITU-T H.266 or ISO/IEC 23090-3) decoder.
+
+The software decoder supports monochrome, 4:2:0, 4:2:2 and 4:4:4 video
+with 8, 10, 12, 14 or 16 bits per sample.
+
+On supported devices, VAAPI can decode 8-bit and 10-bit 4:2:0 video
+conforming to the Main 10 profile.
+
+The decoder supports multilayer bitstreams. It decodes the layers of the
+target output layer set (OLS) and outputs the pictures of its output layers,
+the pictures of an access unit in ascending `nuh_layer_id` order. Each
+frame of a multilayer bitstream carries its `nuh_layer_id` in the
+`vvc_layer_id` frame metadata entry.
+
+An output layer set that requires decoding multiple layers is decoded
+in software.
+
+### Options
+
+- target\_ols
+  Index of the target OLS. The default of -1 follows the operating point
+  information (OPI) NAL unit when it specifies an OLS. Otherwise, in the
+  first access unit, select the OLS with the most layers. Among those with
+  the most layers, prefer the one with the most output layers, then the
+  lowest index.
+
+- output\_layer
+  Output only the layer with this `nuh_layer_id`, which must be an output
+  layer of the target OLS. The layers it depends on are still decoded. The
+  default of -1 outputs all output layers of the target OLS.
 
 ## rawvideo
 
