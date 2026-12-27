@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-bitstream-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/17390c2aafca07f5706fd072cc947e185706e8ee/doc/ffmpeg-bitstream-filters.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-bitstream-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/a2d9195ddd3048514aaf1e36bd4596c19144bf15/doc/ffmpeg-bitstream-filters.texi)
 
 # Description
 
@@ -204,6 +204,22 @@ Blocks in DV which are marked as damaged are replaced by blocks of the specified
 ## eac3\_core
 
 Extract the core from a E-AC-3 stream, dropping extra channels.
+
+## eac3\_frame\_merge
+
+Merge E-AC-3 frames into packets of six audio blocks, or 1536 samples, as
+ISOBMFF samples (ETSI TS 102 366 Annex F.2) and MPEG-TS access units
+(ATSC A/52 Annex G.3.3) require. Packets that hold more blocks are split.
+
+Groups start at the first frame, regardless of the converter sync flag. The
+first frame supplies the timestamp. At end of stream, the remaining blocks are
+output as a shorter packet. A packet that does not start with a valid frame,
+or that does not complete a group exactly, returns an error and is dropped with
+the unfinished group. Before the first output packet, an invalid packet is
+dropped alone, with a warning. Data after the valid frames of a packet is kept.
+Only substream 0 and its dependent substreams are supported, and a packet must
+start with an independent frame. A packet without data is dropped if it arrives
+inside a group.
 
 ## eia608\_to\_smpte436m
 

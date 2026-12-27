@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/17390c2aafca07f5706fd072cc947e185706e8ee/doc/ffmpeg-filters.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/a2d9195ddd3048514aaf1e36bd4596c19144bf15/doc/ffmpeg-filters.texi)
 
 # Description
 
@@ -10870,12 +10870,12 @@ It accepts the following parameters:
 - w, out\_w
   The width of the output video. It defaults to `iw`.
   This expression is evaluated during the filter configuration, when the
-  `w` or `out_w` command is sent, or when the input frame size changes.
+  `w` or `out_w` command is sent, or when the input size changes.
 
 - h, out\_h
   The height of the output video. It defaults to `ih`.
   This expression is evaluated during the filter configuration, when the
-  `h` or `out_h` command is sent, or when the input frame size changes.
+  `h` or `out_h` command is sent, or when the input size changes.
 
 - x
   The horizontal position, in the input video, of the left edge of the output
@@ -10909,7 +10909,9 @@ expressions containing the following constants:
 - in\_w
 
 - in\_h
-  The input width and height.
+  The input width and height. For a hardware frame that is already cropped,
+  they are the size of the visible part, and *x* and *y* are
+  relative to it. A command uses the visible size of the last frame.
 
 - iw
 

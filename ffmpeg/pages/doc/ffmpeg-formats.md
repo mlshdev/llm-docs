@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/17390c2aafca07f5706fd072cc947e185706e8ee/doc/ffmpeg-formats.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/a2d9195ddd3048514aaf1e36bd4596c19144bf15/doc/ffmpeg-formats.texi)
 
 # Description
 
@@ -5731,6 +5731,8 @@ the specified time and the time set by *force\_key\_frames*.
 This option specifies to start a new segment whenever a reference
 stream key frame is found and the sequential number (starting from 0)
 of the frame is greater or equal to the next value in the list.
+In MP4 and MPEG-TS segments, E-AC-3 frames are counted in packets of six
+audio blocks.
 
 - segment\_wrap *limit*
   Wrap around segment index once it reaches *limit*.
