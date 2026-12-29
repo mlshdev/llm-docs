@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/a2d9195ddd3048514aaf1e36bd4596c19144bf15/doc/ffmpeg-formats.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/ad382e70c0f523c2e2dbfd316dfcbb5cff4fd55a/doc/ffmpeg-formats.texi)
 
 # Description
 
@@ -4079,9 +4079,12 @@ ffmpeg -f lavfi -re -i testsrc -c:v h264 -hls_flags delete_segments \
   Specify a 16-octet key to encrypt the segments, by default it is randomly
   generated.
 
+- hls\_enc\_key\_uri *keyuri*
+  Write the value of *keyuri* as key URI in the playlist.
+
 - hls\_enc\_key\_url *keyurl*
   Write the generated key to *keyurl* and use the same value as the
-  key URI in the playlist.
+  key URI in the playlist if `hls_enc_key_uri` is not supplied.
 
 - hls\_enc\_iv *iv*
   Specify the 16-octet initialization vector for every segment instead of the
@@ -5340,6 +5343,7 @@ ffmpeg -i file.mpg -c copy \
 ## mxf, mxf\_d10, mxf\_opatom
 
 The `mxf_opatom` muxer writes one clip-wrapped essence element.
+It requires seekable output.
 It does not accept ProRes or ancillary data, including EIA-608 captions
 mapped to ANC. For ProRes, use `-f mxf` when OP1a is suitable.
 
