@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/rate_distortion.txt](https://github.com/FFmpeg/FFmpeg/blob/ad382e70c0f523c2e2dbfd316dfcbb5cff4fd55a/doc/rate_distortion.txt)
+> Pinned source for FFmpeg master: [doc/rate_distortion.txt](https://github.com/FFmpeg/FFmpeg/blob/a0dfdb5e0979d893f0267de7b7bde08f275d2b5b/doc/rate_distortion.txt)
 
 A Quick Description Of Rate Distortion Theory.
 

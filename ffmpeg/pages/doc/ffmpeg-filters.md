@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/ad382e70c0f523c2e2dbfd316dfcbb5cff4fd55a/doc/ffmpeg-filters.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/a0dfdb5e0979d893f0267de7b7bde08f275d2b5b/doc/ffmpeg-filters.texi)
 
 # Description
 
@@ -8508,6 +8508,61 @@ the frame).
 
 ```text
 addroi=0:0:100:ih:+1/5
+```
+
+## alphableed
+
+Propagate RGB color information from visible pixels into transparent regions of
+an RGBA image. This is useful for preventing edge artifacts when images with
+straight alpha transparency are scaled or resampled, and the color of a pixel
+with zero alpha is sampled.
+
+The filter uses iterative color propagation. In each iteration, pixels without
+color information are assigned the alpha-weighted average RGB color of their
+already-filled neighbors. The alpha values of the original pixels are used as
+initial weights.
+
+Only RGB color information is propagated. The original alpha channel
+is preserved by default.
+
+The filter accepts the following options:
+
+- radius
+  Set the maximum number of bleeding iterations. Each iteration propagates color
+  information by one pixel from the already-filled region. A value of zero
+  disables propagation. Default is `4`. Allowed range is from `0` to
+  `256`.
+
+- threshold
+  Set the normalized alpha threshold for selecting color seeds. Pixels with alpha
+  at or below this value are treated as uncolored and can receive propagated
+  color. Default is `0.01`. Allowed range is from `0.0` to `1.0`.
+
+- reset\_alpha
+  If enabled, set the alpha component to zero for pixels whose original alpha is
+  at or below `threshold`. This applies whether or not the pixel receives
+  propagated color. Disabled by default.
+
+- fill\_color
+  Set the RGBA color used to fill pixels that remain unfilled after all bleeding
+  iterations have completed. Useful for unifying all different transparent colors
+  to a single color in order to improve the compressability of the color planes.
+
+The color is specified using the standard FFmpeg color syntax. If not
+specified, remaining pixels are left unchanged.
+
+The alpha component of this color is always applied as specified and is not
+affected by `reset_alpha`.
+
+### Examples
+
+-
+
+Clear alpha of pixels below the default threshold and also fill regions that
+remain unfilled after propagation with fully transparent black:
+
+```text
+ffmpeg -i input.png -vf alphableed=reset_alpha=1:fill_color=black@0 output.png
 ```
 
 ## alphaextract

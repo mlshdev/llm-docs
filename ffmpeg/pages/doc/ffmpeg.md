@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg.texi](https://github.com/FFmpeg/FFmpeg/blob/ad382e70c0f523c2e2dbfd316dfcbb5cff4fd55a/doc/ffmpeg.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg.texi](https://github.com/FFmpeg/FFmpeg/blob/a0dfdb5e0979d893f0267de7b7bde08f275d2b5b/doc/ffmpeg.texi)
 
 # Synopsis
 
@@ -3413,6 +3413,19 @@ ffmpeg -filter_complex 'color=c=red' -t 5 out.mkv
   to the `-ss` option is considered an actual timestamp, and is not
   offset by the start time of the file. This matters only for files which do
   not start from timestamp 0, such as transport streams.
+
+- -seek\_preroll\[:*stream\_specifier*] *samples* (*input,per-stream*)
+  Set the number of samples to decode and discard before the target of a seek
+  in the matching audio streams, in place of the pre-roll declared by the
+  container or the decoder. It can be longer or shorter.
+
+When an audio stream matches, this also adds the `preroll` flag to the
+seeks in the input, unless `-seek_flags` is set. The flag applies to all
+the streams of the input: the streams without this option use the pre-roll they
+declare, and the video can start from an earlier keyframe. With stream copy, the
+packets of the pre-roll are part of the output.
+
+This option does not apply to the inpoints of the concat demuxer.
 
 - -thread\_queue\_size *size* (*output*)
   This option specifies the maximum number of packets per stream that may be

@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/general.texi](https://github.com/FFmpeg/FFmpeg/blob/ad382e70c0f523c2e2dbfd316dfcbb5cff4fd55a/doc/general.texi)
+> Pinned source for FFmpeg master: [doc/general.texi](https://github.com/FFmpeg/FFmpeg/blob/a0dfdb5e0979d893f0267de7b7bde08f275d2b5b/doc/general.texi)
 
 # External libraries
 
@@ -63,7 +63,7 @@ the (L)GPL, so pass `--enable-version3` and
 FFmpeg can use the AMD Advanced Media Framework library
 for accelerated H.264 and HEVC(only windows) encoding on hardware with Video Coding Engine (VCE).
 
-To enable support you must obtain the AMF framework header files(version 1.4.9+) from
+To enable support you must obtain the AMF framework header files (version 1.5.3+) from
 <https://github.com/GPUOpen-LibrariesAndSDKs/AMF.git>.
 
 Create an `AMF/` directory in the system include path.

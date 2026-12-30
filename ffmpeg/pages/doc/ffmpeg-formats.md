@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/ad382e70c0f523c2e2dbfd316dfcbb5cff4fd55a/doc/ffmpeg-formats.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/a0dfdb5e0979d893f0267de7b7bde08f275d2b5b/doc/ffmpeg-formats.texi)
 
 # Description
 
@@ -2402,8 +2402,19 @@ remuxed to get a regular, non-fragmented file of what had been
 written into the unfinished file.
 
 - movie\_timescale *scale*
-  Set the timescale written in the movie header box (`mvhd`).
-  Range is 1 to INT\_MAX. Default is `1000`.
+  Set the timescale written in the movie header box (`mvhd`). The
+  durations in the track header (`tkhd`) and edit list (`elst`)
+  boxes use the same timescale.
+
+Range is 0 to INT\_MAX. Default is `0`, which derives the timescale
+from the stream time bases: the least common multiple of their
+denominators, ignoring attached pictures, but at least `1000`. If
+that value does not fit, `1000` is used. For example, video with a
+time base of 1/90000 and audio with a time base of 1/48000 give
+`720000`.
+
+Set it to `1000` to get the fixed timescale that was the default
+before.
 
 - rtpflags *flags*
   Add RTP hinting tracks to the output file.
