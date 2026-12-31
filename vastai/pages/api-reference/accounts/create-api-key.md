@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#post /api/v0/auth/apikeys](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/api-reference/openapi.yaml%23post%20/api/v0/auth/apikeys)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#post /api/v0/auth/apikeys](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/api-reference/openapi.yaml%23post%20/api/v0/auth/apikeys)
 > Canonical documentation: https://docs.vast.ai/api-reference/accounts/create-api-key
 
 # create api-key
@@ -17,8 +17,8 @@ CLI Usage: `vastai create api-key --name <name> --permission_file <permissions_f
   - Schema (object)
     - `name` (required; string): Name for the API key
       - Example: `read-only-key`
-    - `permissions` (object): JSON object containing permission definitions
-      - Example: `{"read":true,"write":false}`
+    - `permissions` (object): The permission tree: `api`, then categories, optionally routes, methods and constraints. See [Permissions](https://docs.vast.ai/api-reference/permissions). Omit it to give the key your own permissions.
+      - Example: `{"api":{"instance_write":{"api.instance":{"PUT":{"constraints":{"id":{"eq":1227},"state":{"eq":"stopped"},"label":{"eq":null}}}}}}}`
     - `key_params` (object): Optional wildcard parameters for advanced keys
       - Example: `{"ip_whitelist":["1.2.3.4"]}`
 
@@ -35,8 +35,8 @@ CLI Usage: `vastai create api-key --name <name> --permission_file <permissions_f
         - anyOf:
           - `variant 1` (boolean): False when permissions are disabled
             - Example: `false`
-          - `variant 2` (object): Object defining the permissions when enabled
-            - Example: `{"read":true,"write":false}`
+          - `variant 2` (object): The permissions stored for the key. `*` holds the default routes every key gets (see [What Every Key Can Do](https://docs.vast.ai/api-reference/permissions#what-every-key-can-do)).
+            - Example: `{"api":{"*":{"api.auth.apikeys":{"GET":{}},"api.auth.sessions":{"GET":{}},"api.ssh.keys":{},"api.users.current":{"GET":{}},"api.users.root":{"GET":{}},"api.users.crisp-identity":{"GET":{}},"api.user.save_context":{"PUT":{}},"api.user.verify-email":{"POST":{}},"api.user.created_templates":{"GET":{}},"api.team":{"POST":{}},"api.template":{"GET":{}},"api.template.params":{"GET":{}},"api.template_v1":{"GET":{}},"api.instances":{"GET":{}},"api.instances_v1":{"GET":{}},"api.instances.count":{"GET":{}},"api.hubspot.newsletters":{"GET":{}}},"instance_write":{"api.instance":{"PUT":{"constraints":{"id":{"eq":1227},"state":{"eq":"stopped"},"label":{"eq":null}}}}}}}`
 - `400`: Bad Request
   - Media type: `application/json`
     - Schema (object)

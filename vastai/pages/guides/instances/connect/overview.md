@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/instances/connect/overview.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/guides/instances/connect/overview.mdx)
+> Pinned source for Vast.ai main: [guides/instances/connect/overview.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/guides/instances/connect/overview.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/instances/connect/overview
 
 # Overview
@@ -46,7 +46,7 @@ This is mostly automatic under the hood, but it does require that your docker im
 With the SSH launch option your docker image entrypoint is not called as we must override it.
 Instead we allow you to specify an onstart script which is called as part of the new entrypoint.
 
-So if you are using making a template from an existing docker image, you typically will want to find its entrypoint command and move that to the onstart.
+So if you are making a template from an existing docker image, you typically will want to find its entrypoint command and move that to the onstart.
 
 More information on [SSH/SCP](https://docs.vast.ai/guides/instances/connect/ssh)
 
@@ -59,6 +59,6 @@ This is mostly automatic under the hood, but it does require that your docker im
 With the Jupyter launch option your docker image entrypoint is not called as we must override it.
 Instead we allow you to specify an onstart script which is called as part of the new entrypoint.
 
-So if you are using making a template from an existing docker image, you typically will want to find its entrypoint command and move that to the onstart.
+So if you are making a template from an existing docker image, you typically will want to find its entrypoint command and move that to the onstart.
 
 More information on [Jupyter and installing the certificate](https://docs.vast.ai/guides/instances/connect/jupyter)

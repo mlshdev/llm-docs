@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/a0dfdb5e0979d893f0267de7b7bde08f275d2b5b/doc/ffmpeg-formats.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-formats.texi](https://github.com/FFmpeg/FFmpeg/blob/cadec7fea5346500fd2866e596650e35f87319d4/doc/ffmpeg-formats.texi)
 
 # Description
 
@@ -2237,12 +2237,30 @@ of the other conditions to apply.
 
 - encryption\_iv *encryption\_iv*
   Set the media constant encryption IV in hexadecimal format (16 bytes). This is
-  only supported with `cenc-aes-cbc` encryption scheme. Setting it otherwise is no-op.
+  only supported with `cenc-aes-cbc` encryption scheme. If omitted, the muxer
+  generates a random constant IV per track, or uses 16 zero bytes in bitexact mode.
+
+- encryption\_version *encryption\_version*
+  Set the version of ISO/IEC 23001-7 (Common Encryption) to use. Allowed values are `cenc-v1`, `cenc-v3`.
+  With `cenc-aes-ctr` encryption scheme, `cenc-v1` is the default for H.264 and HEVC codecs, while VP9 and AV1 codecs always use `cenc-v3`.
+  `cenc-aes-cbc` defaults to `cenc-v3` even when `cenc-v1` requested.
+  `cenc-v3` does not support layered HEVC and is only supported with H.264, HEVC, AV1 and VP9 video codecs.
+  This option does not have effect on audio codecs.
+
+- allow\_saiz\_version *bool*
+  Allow `saiz` values greater than 255 by using version 1 or 2, as defined in ISO/IEC 14496-12:2026.
+  When this option is enabled in conjunction with encryption, it adds the mandatory `saie` brand
+  in `compatible_brands` in the `ftyp` box.
+  This option is useful with codecs with complex subsample structures, such as HEVC or AV1.
+  Without encryption, this option has no effect. When encryption is activated, only `mp4` and `ismv` muxers
+  support this option and `movflags +cmaf` is unsupported.
 
 - encryption\_scheme *scheme*
-  configure the encryption scheme, allowed values are `none`,
+  Configure the encryption scheme, allowed values are `none`,
   `cenc-aes-ctr` and `cenc-aes-cbc`
   The QuickTime `mov` muxer does not support `cenc-aes-ctr` nor `cenc-aes-cbc`.
+  The `cenc-aes-cbc` scheme is supported only by the `mp4` muxer and
+  does not support RTP hinting, PCM or IAMF tracks.
 
 - frag\_duration *duration*
   Create fragments that are *duration* microseconds long.

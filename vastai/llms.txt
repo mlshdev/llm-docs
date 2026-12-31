@@ -1,6 +1,6 @@
 # Vast.ai main
 
-> Documentation generated from the latest `main` branch commit of [vast-ai/docs](https://github.com/vast-ai/docs) and pinned to immutable source commit `47e077a738c87be15563ec4fcf4ea3ca81a0e0e1`.
+> Documentation generated from the latest `main` branch commit of [vast-ai/docs](https://github.com/vast-ai/docs) and pinned to immutable source commit `a474815157c776d52cdc74bbb490eccfbaae6d02`.
 
 - [Full documentation](llms-full.txt): Complete normalized corpus for Vast.ai main.
 - [Provenance manifest](manifest.json): Source ref, commit, document count, and generation notes.
@@ -14,7 +14,7 @@
 - [Welcome](pages/guides/get-started/index.md): Vast.ai is a marketplace for affordable GPU cloud computing. We make it easy for anyone to: (3338 bytes)
 - [Sign up and rent your first GPU](pages/guides/get-started/quickstart.md): This Quickstart will guide you through setting up your Vast.ai account and running your first instance in just a few steps.&#x20; (7137 bytes)
 - [Concepts](pages/guides/concepts.md): The core vocabulary of the Vast.ai platform, marketplace, offers, instances, templates, endpoints, workers. (5988 bytes)
-- [Manage API keys](pages/guides/reference/api-keys.md): Create, scope, rotate, and revoke Vast.ai API keys for the CLI, SDK, and REST API. (6326 bytes)
+- [Manage API keys](pages/guides/reference/api-keys.md): Create, scope, rotate, and revoke Vast.ai API keys for the CLI, SDK, and REST API. (6858 bytes)
 - [Quick Start](pages/guides/templates/quickstart.md): To jump right in and run a template, follow these steps. (2756 bytes)
 - [Using Vast.ai with Agents](pages/guides/get-started/agents.md): Manage Vast.ai GPU instances, serverless endpoints, volumes, and billing from coding agents like Claude Code, Codex, and Cursor. (8530 bytes)
 - [Teams Quickstart](pages/guides/teams/teams-quickstart.md): This quickstart guide will walk you through how to create a team, invite new team members and assign them to different roles. (4536 bytes)
@@ -27,12 +27,12 @@
 - [Finding & Renting Instances](pages/guides/instances/choosing/find-and-rent.md): Find and rent GPU instances on Vast.ai. Learn how to search, filter, understand offer cards, and configure your instance. (6800 bytes)
 - [Instance Types](pages/guides/instances/choosing/instance-types.md): Understand Vast.ai instance types - On-demand, Reserved, and Interruptible. Learn how each type works, their differences, and when to use each. (4820 bytes)
 - [Choosing a Template](pages/guides/instances/choosing/templates.md): Select the right template for your Vast.ai instance. Templates define your Docker image, launch mode, and initialization settings. (4466 bytes)
-- [Reserved Instances](pages/guides/instances/choosing/reserved-instances.md): Save up to 50% on GPU costs by pre-paying for reserved instances. Learn how to convert on-demand instances to reserved pricing. (6156 bytes)
-- [Overview](pages/guides/instances/connect/overview.md): Learn about Vast.ai connection methods-SSH, Jupyter, and Entrypoint-and how each controls instance access and workflow. (3131 bytes)
+- [Reserved Instances](pages/guides/instances/choosing/reserved-instances.md): Save up to 50% on GPU costs by pre-paying for reserved instances. Learn how to convert on-demand instances to reserved pricing. (6154 bytes)
+- [Overview](pages/guides/instances/connect/overview.md): Learn about Vast.ai connection methods-SSH, Jupyter, and Entrypoint-and how each controls instance access and workflow. (3119 bytes)
 - [SSH Connection](pages/guides/instances/connect/ssh.md): Learn how to securely connect to Vast.ai instances using SSH. Generate keys, establish connections, use port forwarding, and integrate with VS Code. (10578 bytes)
 - [Jupyter](pages/guides/instances/connect/jupyter.md): Run Jupyter on Vast.ai with proxy or direct HTTPS. Learn setup, TLS certificate installation, and secure connections for smooth AI/ML development. (5588 bytes)
-- [Windows SSH Guide](pages/guides/instances/connect/windows-guide.md): Learn how to securely connect to Vast.ai instances using SSH on Windows. Understand the basics of SSH, how to generate and add keys, and how to use PuTTY and MobaXterm for GUI-based connections. (6947 bytes)
-- [Instance Portal](pages/guides/instances/connect/instance-portal.md): The Instance Portal is the first application you will see after clicking the 'Open' button to access an instance that has been loaded with a Vast.ai Docker image. Many of our recommended templates include the Instance P… (8254 bytes)
+- [Windows SSH Guide](pages/guides/instances/connect/windows-guide.md): Learn how to securely connect to Vast.ai instances using SSH on Windows. Understand the basics of SSH, how to generate and add keys, and how to use PuTTY and MobaXterm for GUI-based connections. (6945 bytes)
+- [Instance Portal](pages/guides/instances/connect/instance-portal.md): The Instance Portal is the first application you will see after clicking the 'Open' button to access an instance that has been loaded with a Vast.ai Docker image. Many of our recommended templates include the Instance P… (8255 bytes)
 - [Networking & Ports](pages/guides/instances/connect/networking.md): Understand how Vast.ai handles networking, port mapping, and environment variables for Docker instances. (5285 bytes)
 - [Storage Types](pages/guides/instances/storage/types.md): Understand the different storage options available on Vast.ai instances, including container storage and volumes. (4239 bytes)
 - [Volumes](pages/guides/instances/storage/volumes.md): The Storage page allows you to easily access and manage your volumes - storage that can be attached to your instances for data storage. (9220 bytes)
@@ -86,16 +86,16 @@
 - [Templates](pages/guides/templates/introduction.md): A template is how Vast helps you launch an instance, setting up your rented machine with whatever software and formatting you need. Templates are generally used for launching instances through the web interface, but the… (4829 bytes)
 - [Creating Templates](pages/guides/templates/creating-templates.md): Creating a template is simple - it's just telling Vast.ai how you want your instances to be configured. This guide will walk you through creating your first template step by step. (6144 bytes)
 - [Managing Templates](pages/guides/templates/managing-templates.md): If you want to make changes to a template you previously saved, simply navigate back to the templates page and select 'My Templates'. Here you'll be able to make your changes by clicking the pencil icon. (2445 bytes)
-- [Template Settings](pages/guides/templates/template-settings.md): This guide documents all settings and options available when configuring a template. Use this guide when you need to understand what a specific setting does or how to configure a particular option. (10593 bytes)
+- [Template Settings](pages/guides/templates/template-settings.md): This guide documents all settings and options available when configuring a template. Use this guide when you need to understand what a specific setting does or how to configure a particular option. (10594 bytes)
 - [Advanced Setup](pages/guides/templates/advanced-setup.md): This guide covers advanced customization techniques available on the Vast.ai platform. These features allow you to extend and enhance your templates beyond basic configuration. (6904 bytes)
 - [Custom Docker images for GB200](pages/guides/templates/custom-docker-images-gb200.md): Check Arm compatibility, build a multi-platform Docker image, and test your application on GB200. (8455 bytes)
 - [Creating Templates for GROBID](pages/guides/templates/examples/grobid.md): This guide demonstrates creating a template using an existing Docker image. See our Creating Templates guide for more details on template configuration. We will be using the image from GROBID on dockerhub. (5661 bytes)
 
 ## Teams
 
-- [Teams Overview](pages/guides/teams/teams-overview.md): Vast.ai's Teams feature extends our powerful GPU compute services to collaborative environments. It allows multiple users to work together seamlessly in a shared space, managing serverless workers for AI Inference and G… (2337 bytes)
+- [Teams Overview](pages/guides/teams/teams-overview.md): Vast.ai's Teams feature extends our powerful GPU compute services to collaborative environments. It allows multiple users to work together seamlessly in a shared space, managing serverless workers for AI Inference and G… (2334 bytes)
 - [Managing Your Team](pages/guides/teams/managing-teams.md): This guide covers all the operations you'll need to manage your team after creation, including inviting members, managing roles, editing settings, and more. (5223 bytes)
-- [Teams Roles](pages/guides/teams/teams-roles.md): Team roles in Vast.ai's platform are designed to streamline collaboration and enhance security by assigning specific permissions and access levels to different members of a team. These roles determine what actions a tea… (4809 bytes)
+- [Teams Roles](pages/guides/teams/teams-roles.md): Team roles in Vast.ai's platform are designed to streamline collaboration and enhance security by assigning specific permissions and access levels to different members of a team. These roles determine what actions a tea… (4807 bytes)
 - [Legacy Teams](pages/guides/teams/legacy-teams.md): Originally, the process of creating a team involved converting a user's personal account into a special team account. This legacy method has now been replaced with the ability to create separate team accounts. (619 bytes)
 
 ## Account & billing
@@ -126,7 +126,7 @@
 
 - [CLI Hello World](pages/cli/hello-world.md): The Vast.ai CLI gives you command-line access to the entire platform, authentication, GPU search, instance lifecycle, templates, volumes, serverless endpoints, and more. Anything you can do in the web console, you can a… (8230 bytes)
 - [CLI Authentication](pages/cli/authentication.md): Every request to the Vast.ai API requires an API key. The CLI stores your key locally and includes it automatically in every command. This page covers how to set up, verify, and manage API keys through the CLI. (2819 bytes)
-- [CLI Permissions](pages/cli/permissions.md): Every API key has a set of permissions that control which endpoints it can access. This page covers permission categories, how to build scoped keys, and how to manage team roles through the CLI. (5774 bytes)
+- [CLI Permissions](pages/cli/permissions.md): Every API key has a set of permissions that control which endpoints it can access. This page covers permission categories, how to build scoped keys, and how to manage team roles through the CLI. (11612 bytes)
 - [CLI Rate Limits and Errors](pages/cli/rate-limits.md): The Vast.ai CLI automatically retries rate-limited requests. You do not need to implement your own retry logic -- the CLI handles HTTP 429 responses with exponential backoff out of the box. (3232 bytes)
 - [CLI Templates](pages/cli/templates.md): A template is a configuration bundle that stores default settings for instance creation. Instead of passing every parameter each time you create an instance, you define a template once and reference it by its hashid. Yo… (15140 bytes)
 - [vastai create api-key](pages/cli/reference/create-api-key.md): Create a new api-key with restricted permissions. Can be sent to other users and teammates (1355 bytes)
@@ -278,7 +278,7 @@
 - [SDK Hello World](pages/sdk/python/quickstart.md): The Vast.ai SDK gives you programmatic access to the entire platform from Python, authentication, GPU search, instance lifecycle, templates, volumes, serverless endpoints, and more. Anything you can do in the web consol… (7928 bytes)
 - [VastAI](pages/sdk/python/reference/vastai.md): The VastAI class is the main client for interacting with the Vast.ai platform. It wraps the CLI commands as Python methods with typed signatures. (1531 bytes)
 - [SDK Authentication](pages/sdk/python/authentication.md): Every request to the Vast.ai API requires an API key. The SDK accepts your key at initialization and includes it automatically in every call. This page covers how to set up, verify, and manage API keys through the SDK. (3133 bytes)
-- [SDK Permissions](pages/sdk/python/permissions.md): Every API key has a set of permissions that control which endpoints it can access. This page covers permission categories, how to build scoped keys, and how to manage team roles through the SDK. (6109 bytes)
+- [SDK Permissions](pages/sdk/python/permissions.md): Every API key has a set of permissions that control which endpoints it can access. This page covers permission categories, how to build scoped keys, and how to manage team roles through the SDK. (12138 bytes)
 - [SDK Rate Limits and Errors](pages/sdk/python/rate-limits.md): The Vast.ai SDK automatically retries rate-limited requests. You do not need to implement your own retry logic -- both the VastAI client and the serverless client handle retries with exponential backoff out of the box. (4101 bytes)
 - [VastAI.create_api_key](pages/sdk/python/reference/create-api-key.md): Create a new API key. (549 bytes)
 - [VastAI.delete_api_key](pages/sdk/python/reference/delete-api-key.md): Delete an API key. (362 bytes)
@@ -424,7 +424,7 @@
 - [API Hello World](pages/api-reference/hello-world.md): The Vast.ai REST API gives you programmatic control over GPU instances, useful for automation, CI/CD pipelines, or building your own tooling on top of Vast. (8594 bytes)
 - [API Reference](pages/api-reference/introduction.md): REST API for managing GPU instances, machines, templates, volumes, serverless endpoints, and billing on Vast.ai. (2559 bytes)
 - [Authentication](pages/api-reference/authentication.md): Every request to the Vast.ai API must include an API key. This page covers how to create keys, how to include them in requests, and key lifecycle details. (3089 bytes)
-- [Permissions](pages/api-reference/permissions.md): Every API key has a set of permissions that control which endpoints it can access. This page is the comprehensive reference for permission categories, how they map to API routes, and how to build custom scoped keys. (10739 bytes)
+- [Permissions](pages/api-reference/permissions.md): Every API key has a set of permissions that control which endpoints it can access. This page is the comprehensive reference for permission categories, how they map to API routes, and how to build custom scoped keys. (18403 bytes)
 - [Two-Factor Authentication Endpoints](pages/api-reference/two-factor-authentication-endpoints.md): This document describes all 2FA API endpoints. Base URL: https://console.vast.ai. (41232 bytes)
 - [Rate Limits and Errors](pages/api-reference/rate-limits-and-errors.md): This page describes how Vast.ai public API errors and rate limits work, along with practical retry guidance. (1781 bytes)
 
@@ -454,7 +454,7 @@
 - [VMs](pages/host/vms.md): Vast now supports VM instances running on Kernel Virtual Machine (KVM) in addition to Docker container based instances. VM support is currently an optional feature for hosts as it usually requires additional configurati… (5291 bytes)
 - [Set a Maintenance Window](pages/host/set-maintenance-window.md): Schedule a maintenance window on one machine or on many at once from the Machines page, so renters are warned before you take hardware down. (7429 bytes)
 - [Upgrade the Kernel](pages/host/upgrade-kernel.md): Check whether your host machine's kernel is up to date, install the update, and confirm the machine came back online. (15951 bytes)
-- [Upgrade the NVIDIA Driver](pages/host/upgrade-nvidia-driver.md): Update your host’s NVIDIA driver with DKMS and keep it at the selected version. (13718 bytes)
+- [Upgrade the NVIDIA Driver](pages/host/upgrade-nvidia-driver.md): Update your host’s NVIDIA driver with DKMS and keep it at the selected version. (13485 bytes)
 - [Upgrade Docker and System Packages](pages/host/upgrade-docker-and-packages.md): Safely upgrade Docker, containerd, the NVIDIA stack, and other system packages on a Vast.ai host machine without disrupting clients. (15346 bytes)
 - [Disable SSH Password Login](pages/host/disable-ssh-password-login.md): Turn off SSH password login to protect your machine. (5167 bytes)
 - [Check SSD Health](pages/host/ssd-health.md): Read the SMART data on your machine's drives, tell a worn drive from a failing one, and replace one before it takes instances down with it. (29480 bytes)
@@ -559,7 +559,7 @@
 - [change bid](pages/api-reference/instances/change-bid.md): PUT /api/v0/instances/bidprice/{id} (1411 bytes)
 - [cleanup machine](pages/api-reference/machines/cleanup-machine.md): PUT /api/v0/machines/{machineid}/cleanup (1638 bytes)
 - [show api keys](pages/api-reference/accounts/show-api-keys.md): GET /api/v0/auth/apikeys (1245 bytes)
-- [create api-key](pages/api-reference/accounts/create-api-key.md): POST /api/v0/auth/apikeys (1896 bytes)
+- [create api-key](pages/api-reference/accounts/create-api-key.md): POST /api/v0/auth/apikeys (2927 bytes)
 - [show workergroup](pages/api-reference/serverless/show-workergroup.md): GET /api/v0/workergroups (2039 bytes)
 - [create workergroup](pages/api-reference/serverless/create-workergroup.md): POST /api/v0/workergroups (2499 bytes)
 - [show endpoints](pages/api-reference/serverless/show-endpoints.md): GET /api/v0/endptjobs (1762 bytes)

@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [host/cli/self-test-machine.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/host/cli/self-test-machine.mdx)
+> Pinned source for Vast.ai main: [host/cli/self-test-machine.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/host/cli/self-test-machine.mdx)
 > Canonical documentation: https://docs.vast.ai/host/cli/self-test-machine
 
 # vastai self-test machine

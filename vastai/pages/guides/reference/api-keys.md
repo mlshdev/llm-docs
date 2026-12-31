@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/reference/api-keys.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/guides/reference/api-keys.mdx)
+> Pinned source for Vast.ai main: [guides/reference/api-keys.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/guides/reference/api-keys.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/reference/api-keys
 
 # Manage API keys
@@ -19,13 +19,13 @@ This page covers everything you need to create, use, scope, rotate, and revoke A
 
 2. Find the **API Keys** section and click **+New**.
 
-   ![New API key](https://raw.githubusercontent.com/vast-ai/docs/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/images/console-keys-6.webp)
+   ![New API key](https://raw.githubusercontent.com/vast-ai/docs/a474815157c776d52cdc74bbb490eccfbaae6d02/images/console-keys-6.webp)
 
 3. Give the key a descriptive name (e.g. `ci-deploy`, `local-dev`, `prod-scaler`). The name only helps you identify keys later; it isn't sent in requests.
 
 4. Select the permissions for this key. Defaults to full access; restrict for scoped keys (see below).
 
-   ![API key permissions](https://raw.githubusercontent.com/vast-ai/docs/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/images/console-keys-7.webp)
+   ![API key permissions](https://raw.githubusercontent.com/vast-ai/docs/a474815157c776d52cdc74bbb490eccfbaae6d02/images/console-keys-7.webp)
 
 5. Click **Create**. The new key is shown once. Copy it now.
 
@@ -73,13 +73,24 @@ curl -H "Authorization: Bearer $VAST_API_KEY" \
 
 Default keys have full access to your account, including billing, instance creation, and key management. For automation that only needs a subset of those, create a scoped key.
 
-Scoped keys are configured at creation time in the console (step 4 above) or via the CLI:
+In the console (step 4 above), the Standard tab picks whole permission categories, and the Advanced tab takes the permissions as JSON. With the CLI, write the same JSON to a file. This one gives a key instance management, offer search and account reads, but no billing:
+
+```json
+{
+    "api": {
+        "misc": {},
+        "user_read": {},
+        "instance_read": {},
+        "instance_write": {}
+    }
+}
+```
 
 ```bash
-vastai create api-key \
-  --name "ci-deploy" \
-  --permissions '{"manage_instances": true, "manage_billing": false}'
+vastai create api-key --name "ci-deploy" --permission_file perms.json
 ```
+
+Every key also keeps a few account-level permissions that a permission file can't remove, such as listing your instances and adding SSH keys. See [what every key can do](https://docs.vast.ai/api-reference/permissions#what-every-key-can-do).
 
 Common scoping patterns:
 
@@ -90,7 +101,7 @@ Common scoping patterns:
 | A teammate's local development            | Full access, per-user (so you can revoke independently) |
 | Production scaler / autoscaler            | Instance management only, no billing                    |
 
-See the [permissions reference](https://docs.vast.ai/api-reference/permissions) for the full list of permission flags and their effects.
+See the [permissions reference](https://docs.vast.ai/api-reference/permissions) for the categories, constraints, and the endpoints each category controls.
 
 ## Reset a key
 

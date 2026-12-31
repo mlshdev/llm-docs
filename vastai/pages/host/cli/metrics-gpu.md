@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [host/cli/metrics-gpu.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/host/cli/metrics-gpu.mdx)
+> Pinned source for Vast.ai main: [host/cli/metrics-gpu.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/host/cli/metrics-gpu.mdx)
 > Canonical documentation: https://docs.vast.ai/host/cli/metrics-gpu
 
 # vastai metrics gpu

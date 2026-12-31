@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/instances/storage/cloud-backups.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/guides/instances/storage/cloud-backups.mdx)
+> Pinned source for Vast.ai main: [guides/instances/storage/cloud-backups.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/guides/instances/storage/cloud-backups.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/instances/storage/cloud-backups
 
 # Scheduled Cloud Backups
@@ -7,7 +7,7 @@ Learn how to set up and schedule automated Vast.ai cloud backups using CLI or cr
 
 ## Introduction
 
-This guide walks you through setting up and running automated backups for your Vast.ai container instances to cloud storage. Cloud backups can you help preserve your work when using Vast's Docker-based instances. With proper backup strategies, you can ensure your valuable data remains safe and accessible even if your instance goes offline.
+This guide walks you through setting up and running automated backups for your Vast.ai container instances to cloud storage. Cloud backups can help you preserve your work when using Vast's Docker-based instances. With proper backup strategies, you can ensure your valuable data remains safe and accessible even if your instance goes offline.
 
 ## Prerequisites
 

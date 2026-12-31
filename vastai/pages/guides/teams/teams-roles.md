@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/teams/teams-roles.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/guides/teams/teams-roles.mdx)
+> Pinned source for Vast.ai main: [guides/teams/teams-roles.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/guides/teams/teams-roles.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/teams/teams-roles
 
 # Teams Roles
@@ -23,13 +23,13 @@ For more information on Permission Groups and what they allow access to, [click 
 - **Defining Permissions**: When creating a custom role, you can select from a wide range of read/write permissions, such as instance creation, billing access, etc. This allows for precise control over what each role can and cannot do.
 - **Assigning Custom Roles**: Once a custom role is created, it can be assigned to team members through the team management interface.
 
-You can create roles either in the Vast CLI or on your team dashbaord if you have permission to create roles within your team (team\_write).
+You can create roles either in the Vast CLI or on your team dashboard if you have permission to create roles within your team (team\_write).
 
-![](https://raw.githubusercontent.com/vast-ai/docs/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/images/teams-roles.webp)
+![](https://raw.githubusercontent.com/vast-ai/docs/a474815157c776d52cdc74bbb490eccfbaae6d02/images/teams-roles.webp)
 
 You can easily edit any roles on your team using the team dashboard. When editing a role you should see the same series of checkboxes and categories as before.
 
-![](https://raw.githubusercontent.com/vast-ai/docs/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/images/teams-roles-2.webp)
+![](https://raw.githubusercontent.com/vast-ai/docs/a474815157c776d52cdc74bbb490eccfbaae6d02/images/teams-roles-2.webp)
 
 ### Role Syntax
 
@@ -65,7 +65,7 @@ An example of a permissions json would look like this:
 }
 ```
 
-In order to create a granular team roles you must either use the CLI or the API. In the above example, the only API under team\_read that the user would have access to would be viewing the list of team members.
+In order to create granular team roles you must either use the CLI or the API. In the above example, the only API under team\_read that the user would have access to would be viewing the list of team members.
 
 For more information on Permissions [click here](https://docs.vast.ai/api-reference/permissions).
 

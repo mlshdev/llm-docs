@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [pytorch.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/pytorch.mdx)
+> Pinned source for Vast.ai main: [pytorch.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/pytorch.mdx)
 > Canonical documentation: https://docs.vast.ai/pytorch
 
 # PyTorch
@@ -31,7 +31,7 @@ Navigate to the [Templates tab](https://cloud.vast.ai/templates/) to view availa
   - Supports for both **AMD64** and **ARM64**(Grace) architectures, especially on CUDA 12.4+
   - You can select specific PyTorch versions via the Version Tag selector
 
-![PyTorch](https://raw.githubusercontent.com/vast-ai/docs/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/images/use-cases-ai-ml-pytorch.webp)
+![PyTorch](https://raw.githubusercontent.com/vast-ai/docs/a474815157c776d52cdc74bbb490eccfbaae6d02/images/use-cases-ai-ml-pytorch.webp)
 
 ### 2. Choosing an Instance
 
@@ -54,9 +54,9 @@ Click blue button on instance card in Instances tab when it says "Open" to acces
 
 Open Python's Interactive Shell in the jupyter terminal
 
-![](https://raw.githubusercontent.com/vast-ai/docs/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/images/use-cases-ai-ml-pytorch-2.webp)
+![](https://raw.githubusercontent.com/vast-ai/docs/a474815157c776d52cdc74bbb490eccfbaae6d02/images/use-cases-ai-ml-pytorch-2.webp)
 
-![](https://raw.githubusercontent.com/vast-ai/docs/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/images/use-cases-ai-ml-pytorch-3.webp)
+![](https://raw.githubusercontent.com/vast-ai/docs/a474815157c776d52cdc74bbb490eccfbaae6d02/images/use-cases-ai-ml-pytorch-3.webp)
 
 Verify your setup by executing these commands in Python's Interactive Shell in a Jupyter terminal:
 

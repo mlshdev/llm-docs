@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/instances/choosing/templates.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/guides/instances/choosing/templates.mdx)
+> Pinned source for Vast.ai main: [guides/instances/choosing/templates.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/guides/instances/choosing/templates.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/instances/choosing/templates
 
 # Choosing a Template

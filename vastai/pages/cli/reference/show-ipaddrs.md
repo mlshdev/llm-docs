@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [cli/reference/show-ipaddrs.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/cli/reference/show-ipaddrs.mdx)
+> Pinned source for Vast.ai main: [cli/reference/show-ipaddrs.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/cli/reference/show-ipaddrs.mdx)
 > Canonical documentation: https://docs.vast.ai/cli/reference/show-ipaddrs
 
 # vastai show ipaddrs

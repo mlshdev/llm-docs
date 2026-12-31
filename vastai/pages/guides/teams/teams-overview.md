@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/teams/teams-overview.mdx](https://github.com/vast-ai/docs/blob/47e077a738c87be15563ec4fcf4ea3ca81a0e0e1/guides/teams/teams-overview.mdx)
+> Pinned source for Vast.ai main: [guides/teams/teams-overview.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/guides/teams/teams-overview.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/teams/teams-overview
 
 # Teams Overview
@@ -20,9 +20,9 @@ Ready to create your first team? Check out our [Team Creation guide](https://doc
 
 ## Creating Multiple Teams
 
-Teams are created as separate accounts, allowing multiple teams to be created by a single user. Note: This feature is unavailble for Legacy Teams (accounts that were converted into teams directly).  Each team operates independently, with its own members, roles, and permissions. Users can seamlessly switch between their personal and team accounts using the Context Switcher.
+Teams are created as separate accounts, allowing multiple teams to be created by a single user. Note: This feature is unavailable for Legacy Teams (accounts that were converted into teams directly).  Each team operates independently, with its own members, roles, and permissions. Users can seamlessly switch between their personal and team accounts using the Context Switcher.
 
-- **Independent Team Management:** Each team has its own and members and roles.
+- **Independent Team Management:** Each team has its own members and roles.
 - **Shared Resources:** Each team shares resources such as instances, templates, machines, and certain settings with all team members.
 - **Separate Billing & Credits:** Teams maintain their own separate balance/credit, billing information, and payment history, separate from personal accounts.
 - **Easy Switching:** Users can navigate between personal and team accounts without affecting their workflow.
