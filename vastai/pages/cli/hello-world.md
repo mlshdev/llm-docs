@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [cli/hello-world.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/cli/hello-world.mdx)
+> Pinned source for Vast.ai main: [cli/hello-world.mdx](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/cli/hello-world.mdx)
 > Canonical documentation: https://docs.vast.ai/cli/hello-world
 
 # CLI Hello World

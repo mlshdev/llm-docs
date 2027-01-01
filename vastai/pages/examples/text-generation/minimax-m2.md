@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [examples/text-generation/minimax-m2.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/examples/text-generation/minimax-m2.mdx)
+> Pinned source for Vast.ai main: [examples/text-generation/minimax-m2.mdx](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/examples/text-generation/minimax-m2.mdx)
 > Canonical documentation: https://docs.vast.ai/examples/text-generation/minimax-m2
 
 # MiniMax-M2

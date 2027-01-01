@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/serverless/architecture.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/guides/serverless/architecture.mdx)
+> Pinned source for Vast.ai main: [guides/serverless/architecture.mdx](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/guides/serverless/architecture.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/serverless/architecture
 
 # Architecture
@@ -7,9 +7,9 @@ Learn how Vast Serverless operates and understand its major components.
 
 The Vast.ai Serverless architecture is a **multi-component system** that manages GPU-backed workers to efficiently serve applications. It automatically scales up or down based on **endpoint parameters**, **workergroup parameters**, and **measured load** reported by workers.
 
-![Serverless Architecture](https://raw.githubusercontent.com/vast-ai/docs/a474815157c776d52cdc74bbb490eccfbaae6d02/images/serverless-architecture-light.svg)
+![Serverless Architecture](https://raw.githubusercontent.com/vast-ai/docs/3b90f908066545a7ab2a21b74adca116855e47ac/images/serverless-architecture-light.svg)
 
-![Serverless Architecture](https://raw.githubusercontent.com/vast-ai/docs/a474815157c776d52cdc74bbb490eccfbaae6d02/images/serverless-architecture-dark.svg)
+![Serverless Architecture](https://raw.githubusercontent.com/vast-ai/docs/3b90f908066545a7ab2a21b74adca116855e47ac/images/serverless-architecture-dark.svg)
 
 ## Primary Components
 

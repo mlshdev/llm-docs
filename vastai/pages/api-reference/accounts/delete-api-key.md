@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#delete /api/v0/auth/apikeys/{id}](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/api-reference/openapi.yaml%23delete%20/api/v0/auth/apikeys/%7Bid%7D)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#delete /api/v0/auth/apikeys/{id}](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/api-reference/openapi.yaml%23delete%20/api/v0/auth/apikeys/%7Bid%7D)
 > Canonical documentation: https://docs.vast.ai/api-reference/accounts/delete-api-key
 
 # delete api key

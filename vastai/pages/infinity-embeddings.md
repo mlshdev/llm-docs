@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [infinity-embeddings.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/infinity-embeddings.mdx)
+> Pinned source for Vast.ai main: [infinity-embeddings.mdx](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/infinity-embeddings.mdx)
 > Canonical documentation: https://docs.vast.ai/infinity-embeddings
 
 # Infinity Embeddings
@@ -47,11 +47,11 @@ vastai create instance <instance-id> --image michaelf34/infinity:latest --env '-
 
 Once your instance is done setting up, you should see something like this:
 
-![IP\_address\_view](https://raw.githubusercontent.com/vast-ai/docs/a474815157c776d52cdc74bbb490eccfbaae6d02/images/infinity-embeddings-ip-address-view-infinity.webp)
+![IP\_address\_view](https://raw.githubusercontent.com/vast-ai/docs/3b90f908066545a7ab2a21b74adca116855e47ac/images/infinity-embeddings-ip-address-view-infinity.webp)
 
 Click on the highlighted button to see the IP address and correct port for our requests. To connect to your instance, we'll first need to get the IP address and port number.
 
-![Instance\_view](https://raw.githubusercontent.com/vast-ai/docs/a474815157c776d52cdc74bbb490eccfbaae6d02/images/infinity-embeddings-instance-view-infinity.webp)
+![Instance\_view](https://raw.githubusercontent.com/vast-ai/docs/3b90f908066545a7ab2a21b74adca116855e47ac/images/infinity-embeddings-instance-view-infinity.webp)
 
 Now we'll call this with the Open AI SDK:
 

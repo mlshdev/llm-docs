@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [linux-virtual-desktop.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/linux-virtual-desktop.mdx)
+> Pinned source for Vast.ai main: [linux-virtual-desktop.mdx](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/linux-virtual-desktop.mdx)
 > Canonical documentation: https://docs.vast.ai/linux-virtual-desktop
 
 # Linux Virtual Desktop
@@ -20,7 +20,7 @@ This guide will help you set up and use a Linux Virtual Desktop environment on V
 
 - A Vast.ai account
 - [(Optional) Install TLS Certificate for Jupyter](https://docs.vast.ai/guides/instances/jupyter)&#x20;
-- [(Optional) SSH client installed on your local machine and SSH public key added the Keys section at cloud.vast.ai](https://docs.vast.ai/guides/instances/sshscp)&#x20;
+- [(Optional) SSH client installed on your local machine and SSH public key added to the Keys section at cloud.vast.ai](https://docs.vast.ai/guides/instances/sshscp)&#x20;
 
 ## Initial Setup
 

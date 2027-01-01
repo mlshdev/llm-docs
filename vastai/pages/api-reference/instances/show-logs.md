@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#put /api/v0/instances/request_logs/{id}](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/api-reference/openapi.yaml%23put%20/api/v0/instances/request_logs/%7Bid%7D)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#put /api/v0/instances/request_logs/{id}](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/api-reference/openapi.yaml%23put%20/api/v0/instances/request_logs/%7Bid%7D)
 > Canonical documentation: https://docs.vast.ai/api-reference/instances/show-logs
 
 # show logs

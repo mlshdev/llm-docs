@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/instances/storage/cloud-backups.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/guides/instances/storage/cloud-backups.mdx)
+> Pinned source for Vast.ai main: [guides/instances/storage/cloud-backups.mdx](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/guides/instances/storage/cloud-backups.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/instances/storage/cloud-backups
 
 # Scheduled Cloud Backups

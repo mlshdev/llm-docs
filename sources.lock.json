@@ -89,7 +89,7 @@
       "branch": "master",
       "sourceCommit": "cadec7fea5346500fd2866e596650e35f87319d4",
       "sourceCommittedAt": "2026-12-13T22:32:57Z",
-      "observedCommit": "cadec7fea5346500fd2866e596650e35f87319d4",
+      "observedCommit": "c6fb622a103b2fa29f2b8535a23d11b9c5da9ca0",
       "documentationDigest": "537a1263a9b2e6c305fcc0da82339648df755cc4d11d7fc46ec824ef9b65f6bf"
     },
     "yt-dlp": {
@@ -132,10 +132,10 @@
     "vastai": {
       "tag": "main",
       "branch": "main",
-      "sourceCommit": "a474815157c776d52cdc74bbb490eccfbaae6d02",
-      "sourceCommittedAt": "2026-12-30T19:43:07Z",
-      "observedCommit": "a474815157c776d52cdc74bbb490eccfbaae6d02",
-      "documentationDigest": "25af11cb83d3b09a7479afa447e1090dfae006d680befdbf591252b18b9f5e1c"
+      "sourceCommit": "3b90f908066545a7ab2a21b74adca116855e47ac",
+      "sourceCommittedAt": "2026-12-31T18:15:42Z",
+      "observedCommit": "3b90f908066545a7ab2a21b74adca116855e47ac",
+      "documentationDigest": "84c86b98548d3ef30f764155a6be29e98d7596cfdeda7447a50a74f9639620f9"
     },
     "runpod": {
       "tag": "main",

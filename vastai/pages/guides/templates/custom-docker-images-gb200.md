@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/templates/custom-docker-images-gb200.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/guides/templates/custom-docker-images-gb200.mdx)
+> Pinned source for Vast.ai main: [guides/templates/custom-docker-images-gb200.mdx](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/guides/templates/custom-docker-images-gb200.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/templates/custom-docker-images-gb200
 
 # Custom Docker images for GB200

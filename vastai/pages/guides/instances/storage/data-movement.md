@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/instances/storage/data-movement.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/guides/instances/storage/data-movement.mdx)
+> Pinned source for Vast.ai main: [guides/instances/storage/data-movement.mdx](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/guides/instances/storage/data-movement.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/instances/storage/data-movement
 
 # Data Movement
@@ -19,7 +19,7 @@ For VM instances:
 
 These are in addition to standard ssh based copy protocols such as scp or sftp which you can run over ssh, built in jupyter http copy, and any other linux tools you can run inside the instance yourself (rclone, rsync, bittorent, [insync](https://www.insynchq.com/headless-for-linux) etc).
 
-The 3 built-in methods discussed here are unique in that they offer ways to copy data to/from a *stopped instance*, with some constraints. Copying data between instances accrues internet bandwidth usage charges (with prices varying across providers), unless the copy is between two instances on the same machine or local network, in which case there is no bandwidth charge.
+The 3 built-in methods discussed here are unique in that they offer ways to copy data to/from a *stopped instance*, with some constraints. Copying data between instances accrues internet bandwidth usage charges (with prices varying across providers), unless both instances are on the same physical machine, in which case there is no bandwidth charge. Copies between different machines are charged even when both are in the same datacenter.
 
 ## Cloud Sync
 
@@ -31,7 +31,7 @@ Vast currently supports Dropbox, Amazon S3 and Backblaze cloud storage providers
 
 First you will need to connect to the cloud provider on the [account page](https://cloud.vast.ai/account/) and then use the cloud sync button on the instance to start the copy operation.
 
-![Cloud Sync](https://raw.githubusercontent.com/vast-ai/docs/a474815157c776d52cdc74bbb490eccfbaae6d02/images/data-movement-cloud-sync.webp)
+![Cloud Sync](https://raw.githubusercontent.com/vast-ai/docs/3b90f908066545a7ab2a21b74adca116855e47ac/images/data-movement-cloud-sync.webp)
 
 See [Cloud Sync](https://docs.vast.ai/guides/instances/cloud-sync) for more details.
 
@@ -42,7 +42,7 @@ You can also access this feature using the `vastai cloud copy` [CLI command](htt
 ## Instance <-> Instance copy
 
 Instance to instance copy allows moving data directly between the local storage of two instances.
-If the two instances are on the same machine or the same local network (same provider and location) then the copy can run at faster local network storage speeds and there is no internet transit cost.
+If the two instances are on the same physical machine, the copy runs at local storage speeds and there is no bandwidth charge. If they are on different machines on the same local network (same provider and location), the copy can run at faster local network speeds, but standard bandwidth charges still apply.
 
 ### Using the GUI
 
@@ -50,7 +50,7 @@ You can use the copy buttons to copy data between two instances. Instances can b
 
 Click the copy button on the source instance and then on the destination instance to bring up the copy dialogue. For docker-based instances you will see the following folder dialogue.
 
-![Instance to Instance Copy](https://raw.githubusercontent.com/vast-ai/docs/a474815157c776d52cdc74bbb490eccfbaae6d02/images/data-movement-itoicopy.gif)
+![Instance to Instance Copy](https://raw.githubusercontent.com/vast-ai/docs/3b90f908066545a7ab2a21b74adca116855e47ac/images/data-movement-itoicopy.gif)
 
 Pick the folders where you want to copy to/from. Leave a '/' at the end of the source directory to copy all the files inside into the target directory, vs nesting a copy of the source dir into the target dir.
 
@@ -62,7 +62,7 @@ Pick the folders where you want to copy to/from. Leave a '/' at the end of the s
 > up the permissions on your instance ssh folder, breaking future copy
 > operations (as they use ssh authentication).
 
-![Copy Modal](https://raw.githubusercontent.com/vast-ai/docs/a474815157c776d52cdc74bbb490eccfbaae6d02/images/instances-storage-copy-modal.webp)
+![Copy Modal](https://raw.githubusercontent.com/vast-ai/docs/3b90f908066545a7ab2a21b74adca116855e47ac/images/instances-storage-copy-modal.webp)
 
 After clicking the copy button, give it 5-10 seconds to start. The status messages will display as the copy operation begins.
 
@@ -135,7 +135,7 @@ You can also use standard Linux tools like scp, ftp, rclone, or rsync to move da
 For moving code and smaller files scp is fast enough and convenient.
 However, be warned that the default ssh connection uses a proxy and can be slow for large transfers (direct ssh recommended).
 
-Instance to instance copy is generally as fast as other methods, and can be much faster (and cheaper) for moving data between instances on the same datacenter.
+Instance to instance copy is generally as fast as other methods, and can be much faster for moving data between instances in the same datacenter.
 
 ## SCP
 

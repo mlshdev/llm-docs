@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/serverless/vllm.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/guides/serverless/vllm.mdx)
+> Pinned source for Vast.ai main: [guides/serverless/vllm.mdx](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/guides/serverless/vllm.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/serverless/vllm
 
 # vLLM
@@ -23,7 +23,7 @@ A full PyWorker and Client implementation can be found [here](https://github.com
 
 ## /v1/completions/&#x20;
 
-This endpoint generates a text completion that attempts to match any context or pattern  provided in a given prompt. Provide a text prompt, and the model returns the predicted continuation. This endpoint is best suited for single-turn tasks, whereas the /v1/chat/completions endpoint is optimized for multi-turn conversational scenarios.
+This endpoint generates a text completion that attempts to match any context or pattern provided in a given prompt. Provide a text prompt, and the model returns the predicted continuation. This endpoint is best suited for single-turn tasks, whereas the /v1/chat/completions endpoint is optimized for multi-turn conversational scenarios.
 
 ### Quickstart
 

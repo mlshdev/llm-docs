@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/serverless/index.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/guides/serverless/index.mdx)
+> Pinned source for Vast.ai main: [guides/serverless/index.mdx](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/guides/serverless/index.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/serverless/index
 
 # Serverless
@@ -9,7 +9,7 @@ Vast Serverless is an AI infrastructure platform that lets you run compute-inten
 
 In addition to the standard benefits of using a serverless infrastructure, Vast Serverless provides further cost optimization through benchmarking to take advantage of the most cost-efficient GPUs in Vast’s marketplace.
 
-This enables better, more-cost effective scaling, but does require an evaluation period for each newly created endpoint to benchmark each workload against different GPU classes.
+This enables better, more cost-effective scaling, but does require an evaluation period for each newly created endpoint to benchmark each workload against different GPU classes.
 
 ## Unique Features
 

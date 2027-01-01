@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/reference/faq/billing.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/guides/reference/faq/billing.mdx)
+> Pinned source for Vast.ai main: [guides/reference/faq/billing.mdx](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/guides/reference/faq/billing.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/reference/faq/billing
 
 # Billing
@@ -17,7 +17,7 @@ Your credit card will be automatically charged periodically to pay off any outst
 ### Can you bill my card automatically so I don't have to add credit in advance?
 
 You can set a balance threshold to configure auto billing, which will attempt to maintain your balance above the threshold.
-We recommend setting a threshold around your daily or weekly spend, and then setting an balance email notification threshold around 75% of that value, so that you get notified if the auto billing fails but long before your balance depletes to zero.
+We recommend setting a threshold around your daily or weekly spend, and then setting a balance email notification threshold around 75% of that value, so that you get notified if the auto billing fails but long before your balance depletes to zero.
 
 ### How does pricing work?
 

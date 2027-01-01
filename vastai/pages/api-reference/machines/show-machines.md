@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/machines](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/api-reference/openapi.yaml%23get%20/api/v0/machines)
+> Pinned source for Vast.ai main: [api-reference/openapi.yaml#get /api/v0/machines](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/api-reference/openapi.yaml%23get%20/api/v0/machines)
 > Canonical documentation: https://docs.vast.ai/api-reference/machines/show-machines
 
 # show machines

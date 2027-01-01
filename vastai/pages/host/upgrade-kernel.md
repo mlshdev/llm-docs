@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [host/upgrade-kernel.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/host/upgrade-kernel.mdx)
+> Pinned source for Vast.ai main: [host/upgrade-kernel.mdx](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/host/upgrade-kernel.mdx)
 > Canonical documentation: https://docs.vast.ai/host/upgrade-kernel
 
 # Upgrade the Kernel

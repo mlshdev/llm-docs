@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [host/cli/unlist-machine.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/host/cli/unlist-machine.mdx)
+> Pinned source for Vast.ai main: [host/cli/unlist-machine.mdx](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/host/cli/unlist-machine.mdx)
 > Canonical documentation: https://docs.vast.ai/host/cli/unlist-machine
 
 # vastai unlist machine

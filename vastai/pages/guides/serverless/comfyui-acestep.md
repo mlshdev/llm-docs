@@ -1,4 +1,4 @@
-> Pinned source for Vast.ai main: [guides/serverless/comfyui-acestep.mdx](https://github.com/vast-ai/docs/blob/a474815157c776d52cdc74bbb490eccfbaae6d02/guides/serverless/comfyui-acestep.mdx)
+> Pinned source for Vast.ai main: [guides/serverless/comfyui-acestep.mdx](https://github.com/vast-ai/docs/blob/3b90f908066545a7ab2a21b74adca116855e47ac/guides/serverless/comfyui-acestep.mdx)
 > Canonical documentation: https://docs.vast.ai/guides/serverless/comfyui-acestep
 
 # ComfyUI ACE Step
