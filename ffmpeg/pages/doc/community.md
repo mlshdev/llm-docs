@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/community.texi](https://github.com/FFmpeg/FFmpeg/blob/cadec7fea5346500fd2866e596650e35f87319d4/doc/community.texi)
+> Pinned source for FFmpeg master: [doc/community.texi](https://github.com/FFmpeg/FFmpeg/blob/5b9943648aa7bf4717e362f54eb8d60923492db0/doc/community.texi)
 
 <a id="organisation"></a>
 

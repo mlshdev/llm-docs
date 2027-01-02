@@ -1,4 +1,4 @@
-> Pinned source for SearXNG master: [docs/dev/engines/xpath.rst](https://github.com/searxng/searxng/blob/3d7dbb6a3d56a70ee3126750a152168a9baca078/docs/dev/engines/xpath.rst)
+> Pinned source for SearXNG master: [docs/dev/engines/xpath.rst](https://github.com/searxng/searxng/blob/d2cb973ba75d807e4a3daa286ad04933ef85b3c7/docs/dev/engines/xpath.rst)
 
 <a id="xpath-engine"></a>
 

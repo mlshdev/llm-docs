@@ -1,4 +1,4 @@
-> Pinned source for SearXNG master: [docs/admin/settings/settings_ui.rst](https://github.com/searxng/searxng/blob/3d7dbb6a3d56a70ee3126750a152168a9baca078/docs/admin/settings/settings_ui.rst)
+> Pinned source for SearXNG master: [docs/admin/settings/settings_ui.rst](https://github.com/searxng/searxng/blob/d2cb973ba75d807e4a3daa286ad04933ef85b3c7/docs/admin/settings/settings_ui.rst)
 
 <a id="settings-ui"></a>
 
@@ -37,7 +37,7 @@ privacy, since the browser can records the page titles.
 
 When enabled, the results are centered instead of being in the left (or RTL)
 side of the screen.  This setting only affects the *desktop layout*
-([min-width: @tablet](https://github.com/searxng/searxng/blob/3d7dbb6a3d56a70ee3126750a152168a9baca078/client/simple/src/less/definitions.less))
+([min-width: @tablet](https://github.com/searxng/searxng/blob/d2cb973ba75d807e4a3daa286ad04933ef85b3c7/client/simple/src/less/definitions.less))
 
 **`cache_url` : `https://web.archive.org/web/`**
 

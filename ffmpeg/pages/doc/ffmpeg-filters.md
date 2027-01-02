@@ -1,4 +1,4 @@
-> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/cadec7fea5346500fd2866e596650e35f87319d4/doc/ffmpeg-filters.texi)
+> Pinned source for FFmpeg master: [doc/ffmpeg-filters.texi](https://github.com/FFmpeg/FFmpeg/blob/5b9943648aa7bf4717e362f54eb8d60923492db0/doc/ffmpeg-filters.texi)
 
 # Description
 
@@ -35340,6 +35340,7 @@ Possible values are:
 - DOVI\_RPU\_BUFFER
 - DOVI\_METADATA
 - DYNAMIC\_HDR\_VIVID
+- DYNAMIC\_HDR\_SMPTE\_2094\_APP5
 - AMBIENT\_VIEWING\_ENVIRONMENT
 - VIDEO\_HINT
 - GAIN\_MAP\_PARAMS

@@ -1,4 +1,4 @@
-> Pinned source for SearXNG master: [docs/dev/engines/engine_overview.rst](https://github.com/searxng/searxng/blob/3d7dbb6a3d56a70ee3126750a152168a9baca078/docs/dev/engines/engine_overview.rst)
+> Pinned source for SearXNG master: [docs/dev/engines/engine_overview.rst](https://github.com/searxng/searxng/blob/d2cb973ba75d807e4a3daa286ad04933ef85b3c7/docs/dev/engines/engine_overview.rst)
 
 <a id="engines-dev"></a>
 
@@ -16,7 +16,7 @@ better results.
 
 Because there is no general search API which could be used for every search
 engine, an adapter has to be built between SearXNG and the external search
-engines.  Adapters are stored under the folder [searx/engines](https://github.com/searxng/searxng/blob/3d7dbb6a3d56a70ee3126750a152168a9baca078/searx/engines).
+engines.  Adapters are stored under the folder [searx/engines](https://github.com/searxng/searxng/blob/d2cb973ba75d807e4a3daa286ad04933ef85b3c7/searx/engines).
 
 <a id="general-engine-configuration"></a>
 

@@ -1,4 +1,4 @@
-> Pinned source for SearXNG master: [docs/dev/result_types/infobox.rst](https://github.com/searxng/searxng/blob/3d7dbb6a3d56a70ee3126750a152168a9baca078/docs/dev/result_types/infobox.rst)
+> Pinned source for SearXNG master: [docs/dev/result_types/infobox.rst](https://github.com/searxng/searxng/blob/d2cb973ba75d807e4a3daa286ad04933ef85b3c7/docs/dev/result_types/infobox.rst)
 
 <a id="result-types-infobox"></a>
 
@@ -10,7 +10,7 @@
 
 The [area info box](https://docs.searxng.org/dev/result_types/index.html#area-info-box) is an area where addtional infos shown to the user.
 
-Fields used in the [infobox.html](https://github.com/searxng/searxng/blob/3d7dbb6a3d56a70ee3126750a152168a9baca078/searx/templates/simple/elements/infobox.html):
+Fields used in the [infobox.html](https://github.com/searxng/searxng/blob/d2cb973ba75d807e4a3daa286ad04933ef85b3c7/searx/templates/simple/elements/infobox.html):
 
 **img\_src: `str`**
 
